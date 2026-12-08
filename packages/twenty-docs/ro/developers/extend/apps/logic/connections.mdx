@@ -9,7 +9,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 Conexiunile sunt acreditări pe care un utilizator le deține pentru un serviciu extern (Linear, GitHub, Slack, ...). Aplicația ta declară **cum** sunt obținute acele acreditări — un **furnizor de conexiune** — și le folosește în timpul execuției pentru a efectua apeluri autentificate către API-ul terț.
 
-OAuth 2.0 este integrat, fie cu un client pe care îl înregistrați dvs. (`oauth`), fie descoperit din serviciu (`oauth-discovery`). Serviciile care se autentifică folosind un token pe care utilizatorul îl copiază din setările sale folosesc un furnizor `api-key`. Serviciile cu propriul flux de conectare — o pagină de autentificare găzduită, un ID de cont transmis prin webhook — folosesc un furnizor `custom`, unde aplicația ta gestionează fluxul, iar Twenty păstrează utilizatorul, spațiul de lucru și conexiunea salvată. Tipurile viitoare de acreditări (autentificare de bază) se vor integra în aceeași interfață — aplicațiile care deja folosesc `defineConnectionProvider({ type: 'oauth', ... })` nu vor trebui să migreze.
+OAuth 2.0 este integrat, fie cu un client pe care îl înregistrați dvs. (`oauth`), fie descoperit din serviciu (`oauth-discovery`). Serviciile care se autentifică folosind un token pe care utilizatorul îl copiază din setările sale folosesc un furnizor `api-key`. Serviciile cu propriul flux de conectare — o pagină de autentificare găzduită, un ID de cont transmis prin webhook — folosesc un furnizor `custom`, unde aplicația ta gestionează fluxul, iar ENJAZ FORCE păstrează utilizatorul, spațiul de lucru și conexiunea salvată. Tipurile viitoare de acreditări (autentificare de bază) se vor integra în aceeași interfață — aplicațiile care deja folosesc `defineConnectionProvider({ type: 'oauth', ... })` nu vor trebui să migreze.
 
 <AccordionGroup>
 
@@ -71,9 +71,9 @@ import { defineApplication } from 'twenty-sdk/define';
 export default defineApplication({
   universalIdentifier: '...',
   displayName: 'Linear',
-  description: 'Connect Linear to Twenty.',
+  description: 'Connect Linear to ENJAZ FORCE.',
   // OAuth client credentials live on the app registration (one OAuth app per
-  // Twenty server, configured by the admin) — not per-workspace. Declare them
+  // ENJAZ FORCE server, configured by the admin) — not per-workspace. Declare them
   // as serverVariables so the admin can fill them in once for all installs.
   serverVariables: {
     LINEAR_CLIENT_ID: {
@@ -97,12 +97,12 @@ Puncte cheie:
 * `scope` stabilește cine se conectează: `'WORKSPACE'` (implicit) pentru conexiuni partajate cu întregul spațiu de lucru, `'USER'` pentru conexiunile pe care fiecare membru le realizează pentru sine. Consultă mai jos „Conexiuni de spațiu de lucru sau personale”.
 * `logo` este o cale către un activ inclus în pachet în folderul `public/` al aplicației dvs., servit prin activele publice ale aplicației. Este afișat pe rândul „Conectare cu”; când este omisă, rândul nu afișează nicio siglă.
 * `clientIdVariable` / `clientSecretVariable` sunt **nume**, nu valori — trebuie să se potrivească cheilor declarate în `defineApplication.serverVariables`. Valorile reale `client_id` și `client_secret` sunt introduse de administratorul serverului prin interfața de înregistrare a aplicației și nu sunt niciodată comise în repo-ul tău.
-* Secretul clientului este utilizat de Twenty numai pentru a schimba și reîmprospăta tokenuri: nu este transmis niciodată funcțiilor logice, iar `process.env[clientSecretVariable]` este nedefinit acolo. ID-ul clientului este încă disponibil.
-* Folosește `serverVariables` (nu `applicationVariables`) — acreditările OAuth sunt la nivel de server și există o singură aplicație OAuth pentru fiecare server Twenty.
+* Secretul clientului este utilizat de ENJAZ FORCE numai pentru a schimba și reîmprospăta tokenuri: nu este transmis niciodată funcțiilor logice, iar `process.env[clientSecretVariable]` este nedefinit acolo. ID-ul clientului este încă disponibil.
+* Folosește `serverVariables` (nu `applicationVariables`) — acreditările OAuth sunt la nivel de server și există o singură aplicație OAuth pentru fiecare server ENJAZ FORCE.
 * Până când ambele `serverVariables` sunt completate, fila de Vizualizare generală a aplicației afișează un indiciu de tipul "necesită server admin" și butonul "Adaugă conexiune" este dezactivat.
 * `type` este `'oauth'` (cu un bloc `oauth`), `'oauth-discovery'` (cu un bloc `oauthDiscovery`, vedeți mai jos), `'custom'` (cu un bloc `custom`, vedeți "Fluxuri de conexiune personalizate") sau `'api-key'` (fără bloc, vedeți "Conexiuni cu cheie API"). Discriminatorul este compatibil cu versiunile viitoare: tipurile viitoare vor adăuga noi blocuri de subconfigurare alături de acestea.
 
-Pentru un serviciu care își publică setările OAuth, cum ar fi un server MCP la distanță, declarați `type: 'oauth-discovery'` cu `oauthDiscovery: { resourceUrl }`, un URL HTTP sau HTTPS. La momentul conectării, Twenty descoperă serverul de autorizare din resursă (RFC 9728), se identifică prin documentul său de metadate ale clientului atunci când serverul îl acceptă, în caz contrar înregistrează dinamic un client și reîmprospătează tokenurile ca orice conexiune OAuth. Nu sunt necesare `serverVariables`. Funcționalitatea de descoperire este disponibilă în Twenty 2.59.0: dacă aplicația dvs. declară un furnizor `oauth-discovery`, declarați `"engines": { "twenty": ">=2.59.0" }` în `package.json` al acesteia.
+Pentru un serviciu care își publică setările OAuth, cum ar fi un server MCP la distanță, declarați `type: 'oauth-discovery'` cu `oauthDiscovery: { resourceUrl }`, un URL HTTP sau HTTPS. La momentul conectării, ENJAZ FORCE descoperă serverul de autorizare din resursă (RFC 9728), se identifică prin documentul său de metadate ale clientului atunci când serverul îl acceptă, în caz contrar înregistrează dinamic un client și reîmprospătează tokenurile ca orice conexiune OAuth. Nu sunt necesare `serverVariables`. Funcționalitatea de descoperire este disponibilă în ENJAZ FORCE 2.59.0: dacă aplicația dvs. declară un furnizor `oauth-discovery`, declarați `"engines": { "twenty": ">=2.59.0" }` în `package.json` al acesteia.
 
 URL-ul de callback OAuth pe care furnizorul tău trebuie să îl includă pe lista albă este:
 
@@ -130,11 +130,11 @@ export default defineConnectionProvider({
 });
 ```
 
-**Adăugați conexiune** și **Reconectați** deschid o pagină de setări în care membrul lipește cheia. Twenty o stochează criptată în conexiune, iar `getConnection` o returnează ca `accessToken`, cu `providerType: 'api-key'`. Twenty nu o reîmprospătează și nu o revocă niciodată: când serviciul o respinge, apelați `reportConnectionAuthFailure` pentru ca membrului să i se solicite să se reconecteze cu una nouă.
+**Adăugați conexiune** și **Reconectați** deschid o pagină de setări în care membrul lipește cheia. ENJAZ FORCE o stochează criptată în conexiune, iar `getConnection` o returnează ca `accessToken`, cu `providerType: 'api-key'`. ENJAZ FORCE nu o reîmprospătează și nu o revocă niciodată: când serviciul o respinge, apelați `reportConnectionAuthFailure` pentru ca membrului să i se solicite să se reconecteze cu una nouă.
 
 Declară un `identifyAccountLogicFunctionUniversalIdentifier` (consultă "Identifică contul conectat"). Aceasta rulează cu cheia lipită ca `accessToken` înainte ca orice să fie salvat, astfel încât un apel la endpointul "cine sunt eu" al serviciului verifică atât cheia, cât și denumește conexiunea. Dacă generează o excepție, cheia este respinsă, iar membrul vede eroarea. Fără aceasta, orice cheie nevidă este salvată, iar conexiunea este denumită după e-mailul membrului.
 
-Furnizorii de chei API sunt incluși în Twenty 2.59.0: declarați `"engines": { "twenty": ">=2.59.0" }` în `package.json` al aplicației dvs.
+Furnizorii de chei API sunt incluși în ENJAZ FORCE 2.59.0: declarați `"engines": { "twenty": ">=2.59.0" }` în `package.json` al aplicației dvs.
 
 </Accordion>
 
@@ -163,7 +163,7 @@ export default defineConnectionProvider({
 Referințele la o funcție logică sau la un furnizor de conexiune sunt scrise ca `...UniversalIdentifier: '\<uuid>'`. Forma anterioară de obiect `{ universalIdentifier: '\<uuid>' }` (de exemplu, `onConnectLogicFunction: { universalIdentifier }`) este învechită: este încă acceptată, dar va fi eliminată într-o versiune viitoare.
 </Note>
 
-**Adăugarea conexiunii** și **Reconectarea** funcționează ca pentru OAuth. Twenty verifică dacă membrul se poate conecta, semnează o stare cu durată scurtă pentru încercare și rulează funcția logică de autorizare cu un `callbackUrl` care o include. Returnați unde să fie trimis utilizatorul:
+**Adăugarea conexiunii** și **Reconectarea** funcționează ca pentru OAuth. ENJAZ FORCE verifică dacă membrul se poate conecta, semnează o stare cu durată scurtă pentru încercare și rulează funcția logică de autorizare cu un `callbackUrl` care o include. Returnați unde să fie trimis utilizatorul:
 
 ```ts src/logic-functions/handlers/linkedin-authorize-handler.ts
 import { type AuthorizeConnectionPayload } from 'twenty-sdk/logic-function';
@@ -198,7 +198,7 @@ export const linkedinAuthorizeHandler = async ({
 };
 ```
 
-Transmiteți `callbackUrl` serviciului fără modificări. Twenty o acceptă ca redirecționare în browser (`GET`) și ca notificare de server (`POST`) și rulează funcția logică de callback pentru fiecare solicitare cu metoda acesteia, parametrii de interogare (fără `state`), anteturile, corpul analizat și `rawBody` (octeții exacți ai solicitării, `null` pentru `GET`). Returnează contul pe care îl dovedește cererea sau `null` atunci când nu conține niciunul — de obicei, când browserul revine, în timp ce ID-ul contului este transmis prin notificare:
+Transmiteți `callbackUrl` serviciului fără modificări. ENJAZ FORCE o acceptă ca redirecționare în browser (`GET`) și ca notificare de server (`POST`) și rulează funcția logică de callback pentru fiecare solicitare cu metoda acesteia, parametrii de interogare (fără `state`), anteturile, corpul analizat și `rawBody` (octeții exacți ai solicitării, `null` pentru `GET`). Returnează contul pe care îl dovedește cererea sau `null` atunci când nu conține niciunul — de obicei, când browserul revine, în timp ce ID-ul contului este transmis prin notificare:
 
 ```ts src/logic-functions/handlers/linkedin-callback-handler.ts
 import { type ConnectionCallbackPayload } from 'twenty-sdk/logic-function';
@@ -262,17 +262,17 @@ Callback-ul returnează:
 
 Ambele funcții rulează în timp ce membrul așteaptă o redirecționare, astfel încât timpul lor de expirare este limitat la 10 secunde. Un eșec sau un rezultat returnat nevalid anulează conexiunea: nimic nu este salvat, iar funcția logică on-connect nu rulează. Funcția logică on-connect rulează când o conexiune este creată, reconectată sau restaurată, dar nu din nou când serviciul raportează un cont deja conectat. Starea expiră după o oră, astfel încât o notificare sosită mai târziu este respinsă. Serviciile reîncearcă frecvent notificările: o repetare pentru un cont deja conectat actualizează acea conexiune, astfel încât returnarea din nou a aceluiași cont este sigură.
 
-Twenty nu reîmprospătează și nu revocă conexiunile personalizate. Eliberează ceea ce serviciul deține pentru cont în funcția logică setată ca `onDisconnectLogicFunctionUniversalIdentifier`.
+ENJAZ FORCE nu reîmprospătează și nu revocă conexiunile personalizate. Eliberează ceea ce serviciul deține pentru cont în funcția logică setată ca `onDisconnectLogicFunctionUniversalIdentifier`.
 
 `type` al unui furnizor, la fel ca `scope` al acestuia, nu se poate modifica după ce este sincronizat: pentru a muta un serviciu între `oauth`, `oauth-discovery`, `custom` și `api-key`, declarați un furnizor nou cu un `universalIdentifier` nou.
 
-Furnizorii personalizați sunt disponibili în Twenty 2.52.0.
+Furnizorii personalizați sunt disponibili în ENJAZ FORCE 2.52.0.
 
 </Accordion>
 
 <Accordion title="Identificați contul conectat" description="Împiedicați o reconectare să schimbe în mod silențios conturile sursă">
 
-Când un utilizator face clic pe **Reconnect**, nimic nu îl împiedică să autorizeze un alt cont sursă decât cel cu care a fost realizată conexiunea: spațiul de lucru Slack B în locul spațiului de lucru A, o altă organizație GitHub, un alt cont Google. Fără o modalitate de a le diferenția, Twenty ar suprascrie tokenurile lui A cu cele ale lui B, iar tot ce a construit aplicația dvs. pe baza acelei conexiuni ar începe în mod silențios să comunice cu B.
+Când un utilizator face clic pe **Reconnect**, nimic nu îl împiedică să autorizeze un alt cont sursă decât cel cu care a fost realizată conexiunea: spațiul de lucru Slack B în locul spațiului de lucru A, o altă organizație GitHub, un alt cont Google. Fără o modalitate de a le diferenția, ENJAZ FORCE ar suprascrie tokenurile lui A cu cele ale lui B, iar tot ce a construit aplicația dvs. pe baza acelei conexiuni ar începe în mod silențios să comunice cu B.
 
 Setați `identifyAccountLogicFunctionUniversalIdentifier` la o funcție logică din aceeași aplicație care returnează un ID stabil pentru contul din spatele tokenului emis recent:
 
@@ -293,7 +293,7 @@ export default defineConnectionProvider({
 });
 ```
 
-**Când se execută.** Sincron, în interiorul callbackului OAuth, imediat după ce codul de autorizare este schimbat pentru tokenuri și **înainte** ca orice element să fie salvat. Utilizatorul așteaptă redirecționarea, astfel că, atunci când aplicația este instalată sau sincronizată, Twenty limitează `timeoutSeconds` al funcției la 10, indiferent de ce declară manifestul; păstrați-l la o singură cerere către endpointul furnizorului „cine sunt eu”. Hookul on-connect, dacă există, rulează totuși ulterior, după ce conexiunea este salvată.
+**Când se execută.** Sincron, în interiorul callbackului OAuth, imediat după ce codul de autorizare este schimbat pentru tokenuri și **înainte** ca orice element să fie salvat. Utilizatorul așteaptă redirecționarea, astfel că, atunci când aplicația este instalată sau sincronizată, ENJAZ FORCE limitează `timeoutSeconds` al funcției la 10, indiferent de ce declară manifestul; păstrați-l la o singură cerere către endpointul furnizorului „cine sunt eu”. Hookul on-connect, dacă există, rulează totuși ulterior, după ce conexiunea este salvată.
 
 **Încărcătură utilă.** Handlerul primește tokenul de acces provizoriu. Nu a fost încă persistat, deci `getConnection` nu îl poate returna; utilizați-l direct și nu îl înregistrați în jurnal.
 
@@ -306,7 +306,7 @@ type IdentifyAccountPayload = {
 };
 ```
 
-`idToken` este `id_token` brut al unui furnizor OpenID Connect, pentru furnizorii care identifică contul în revendicările lor, în loc să o facă printr-un endpoint "who am I". Twenty îl primește direct de la endpoint-ul de token al furnizorului prin TLS, cazul în care OpenID Connect permite unui client să se bazeze pe conexiune în locul semnăturii, astfel că Twenty nu verifică semnătura și nu trimite niciun `nonce`. Decodifică-l și verifică `iss` și `aud` înainte de a avea încredere într-o revendicare. Este inclus în Twenty 2.67.0: dacă funcția ta îl citește, declară `"engines": { "twenty": ">=2.67.0" }` în `package.json` al aplicației.
+`idToken` este `id_token` brut al unui furnizor OpenID Connect, pentru furnizorii care identifică contul în revendicările lor, în loc să o facă printr-un endpoint "who am I". ENJAZ FORCE îl primește direct de la endpoint-ul de token al furnizorului prin TLS, cazul în care OpenID Connect permite unui client să se bazeze pe conexiune în locul semnăturii, astfel că ENJAZ FORCE nu verifică semnătura și nu trimite niciun `nonce`. Decodifică-l și verifică `iss` și `aud` înainte de a avea încredere într-o revendicare. Este inclus în ENJAZ FORCE 2.67.0: dacă funcția ta îl citește, declară `"engines": { "twenty": ">=2.67.0" }` în `package.json` al aplicației.
 
 **Rezultat.** Returnați id-ul contului și, opțional, un handle de afișat:
 
@@ -318,15 +318,15 @@ type IdentifyAccountResult = {
 };
 ```
 
-* `externalAccountId` trebuie să fie stabil pe durata de viață a contului din amonte (un id de echipă, un id de organizație, un id de utilizator), niciodată un nume pe care utilizatorul îl poate modifica. Twenty îl elimină de spațiile de la început și de la sfârșit și îl stochează în conexiune la prima conectare.
-* `handle`, atunci când este returnat, înlocuiește handle-ul pe care Twenty l-ar deduce altfel (e-mailul OIDC din `id_token` sau e-mailul utilizatorului care se conectează). Returnați ceva ce recunoaște un utilizator, cum ar fi numele spațiului de lucru Slack.
-* `name`, atunci când este returnat, denumește conexiunea atunci când este creată, în loc de `\<displayName> #\<n>`. O reconectare păstrează numele existent. `name`, aici și în rezultatul callbackului personalizat, este disponibil odată cu Twenty 2.66.0: dacă aplicația ta îl returnează, declară `"engines": { "twenty": ">=2.66.0" }` în `package.json`.
-* Returnați `{ externalAccountId: null }` atunci când furnizorul nu are un id stabil de oferit. Twenty se comportă apoi ca și cum nu ar fi fost declarată nicio funcție de identificare: nu este stocat niciun id, o reconectare șterge orice id stocat anterior, iar reconectările nu sunt verificate. Un simplu `null` sau lipsa unei valori returnate este tratată ca o eroare, astfel încât un handler care uită să returneze o valoare nu poate dezactiva verificarea în mod silențios.
+* `externalAccountId` trebuie să fie stabil pe durata de viață a contului din amonte (un id de echipă, un id de organizație, un id de utilizator), niciodată un nume pe care utilizatorul îl poate modifica. ENJAZ FORCE îl elimină de spațiile de la început și de la sfârșit și îl stochează în conexiune la prima conectare.
+* `handle`, atunci când este returnat, înlocuiește handle-ul pe care ENJAZ FORCE l-ar deduce altfel (e-mailul OIDC din `id_token` sau e-mailul utilizatorului care se conectează). Returnați ceva ce recunoaște un utilizator, cum ar fi numele spațiului de lucru Slack.
+* `name`, atunci când este returnat, denumește conexiunea atunci când este creată, în loc de `\<displayName> #\<n>`. O reconectare păstrează numele existent. `name`, aici și în rezultatul callbackului personalizat, este disponibil odată cu ENJAZ FORCE 2.66.0: dacă aplicația ta îl returnează, declară `"engines": { "twenty": ">=2.66.0" }` în `package.json`.
+* Returnați `{ externalAccountId: null }` atunci când furnizorul nu are un id stabil de oferit. ENJAZ FORCE se comportă apoi ca și cum nu ar fi fost declarată nicio funcție de identificare: nu este stocat niciun id, o reconectare șterge orice id stocat anterior, iar reconectările nu sunt verificate. Un simplu `null` sau lipsa unei valori returnate este tratată ca o eroare, astfel încât un handler care uită să returneze o valoare nu poate dezactiva verificarea în mod silențios.
 * Dacă funcția generează o excepție, expiră sau returnează orice altceva, conexiunea **nu** este salvată, iar utilizatorul revine pe pagina de setări cu o eroare. Generați o excepție doar atunci când chiar nu puteți identifica contul.
 
-**Refuzarea reconectării.** La o reconectare, Twenty compară `externalAccountId` returnat cu cel stocat în conexiune. Dacă diferă, callback-ul este refuzat înainte de a se scrie ceva: tokenurile, handle-ul și domeniul de aplicare existente rămân neschimbate, hook-ul on-connect nu se execută, iar utilizatorul vede ce cont a autorizat și cărui cont îi aparține conexiunea. Conexiunile create înainte ca aplicația dvs. să declare funcția nu au încă un id stocat; următoarea lor reconectare îl stochează.
+**Refuzarea reconectării.** La o reconectare, ENJAZ FORCE compară `externalAccountId` returnat cu cel stocat în conexiune. Dacă diferă, callback-ul este refuzat înainte de a se scrie ceva: tokenurile, handle-ul și domeniul de aplicare existente rămân neschimbate, hook-ul on-connect nu se execută, iar utilizatorul vede ce cont a autorizat și cărui cont îi aparține conexiunea. Conexiunile create înainte ca aplicația dvs. să declare funcția nu au încă un id stocat; următoarea lor reconectare îl stochează.
 
-Twenty nu elimină duplicatele pe baza `externalAccountId`: conectarea aceluiași cont din amonte de două ori prin **Adăugare conexiune** creează două conexiuni. Id-ul este expus în `listConnections` și `getConnection`, astfel încât o aplicație care dorește o conexiune per cont din amonte poate detecta ea însăși duplicatele (de exemplu, în hookul său on-connect).
+ENJAZ FORCE nu elimină duplicatele pe baza `externalAccountId`: conectarea aceluiași cont din amonte de două ori prin **Adăugare conexiune** creează două conexiuni. Id-ul este expus în `listConnections` și `getConnection`, astfel încât o aplicație care dorește o conexiune per cont din amonte poate detecta ea însăși duplicatele (de exemplu, în hookul său on-connect).
 
 **Scrierea funcției.** Majoritatea furnizorilor expun un singur endpoint care descrie tokenul curent. Pentru Slack, acesta este `auth.test`, care returnează spațiul de lucru (`team_id`, `team`) și utilizatorul din spatele tokenului:
 
@@ -363,7 +363,7 @@ export default defineLogicFunction({
 
 Alți furnizori urmează același model, indiferent dacă endpointul lor „cine sunt eu” este REST sau GraphQL. Generați o excepție atunci când furnizorul respinge tokenul și returnați id-ul ca șir: convertiți id-urile numerice, precum id-urile de utilizator GitHub, cu `String(id)`.
 
-Identificarea este disponibilă în Twenty 2.48.0. Dacă aplicația dvs. se bazează pe aceasta, declarați `"engines": { "twenty": ">=2.48.0" }` în `package.json` al acesteia.
+Identificarea este disponibilă în ENJAZ FORCE 2.48.0. Dacă aplicația dvs. se bazează pe aceasta, declarați `"engines": { "twenty": ">=2.48.0" }` în `package.json` al acesteia.
 
 </Accordion>
 
@@ -408,9 +408,9 @@ type CheckConnectionResult =
     };
 ```
 
-Un `WARNING` sau `ERROR` marchează rândul conexiunii ca necesitând acțiune și afișează titlul, descrierea și acțiunea ca banner deasupra conexiunilor. `action.location` poate fi o cale în Twenty sau un URL https pe propriile gazde ale furnizorului (punctele sale finale OAuth sau URL-ul său de resurse pentru `oauth-discovery`), astfel încât să poți trimite membrul să instaleze aplicația ta sau să acorde consimțământul la furnizor; orice alt link este eliminat. Dacă verificarea generează o eroare sau returnează orice altceva, nu se afișează nimic, așa că generează o eroare în loc să ghicești atunci când furnizorul nu poate răspunde.
+Un `WARNING` sau `ERROR` marchează rândul conexiunii ca necesitând acțiune și afișează titlul, descrierea și acțiunea ca banner deasupra conexiunilor. `action.location` poate fi o cale în ENJAZ FORCE sau un URL https pe propriile gazde ale furnizorului (punctele sale finale OAuth sau URL-ul său de resurse pentru `oauth-discovery`), astfel încât să poți trimite membrul să instaleze aplicația ta sau să acorde consimțământul la furnizor; orice alt link este eliminat. Dacă verificarea generează o eroare sau returnează orice altceva, nu se afișează nimic, așa că generează o eroare în loc să ghicești atunci când furnizorul nu poate răspunde.
 
-Câmpul este disponibil odată cu Twenty 2.66.0: declară `"engines": { "twenty": ">=2.66.0" }` în `package.json` al aplicației tale atunci când îl utilizezi.
+Câmpul este disponibil odată cu ENJAZ FORCE 2.66.0: declară `"engines": { "twenty": ">=2.66.0" }` în `package.json` al aplicației tale atunci când îl utilizezi.
 
 </Accordion>
 
@@ -540,7 +540,7 @@ Fiecare conexiune are:
 | `providerType`      | `'oauth'`, `'custom'` sau `'api-key'`, tipul furnizorului de conexiune (conexiunile `oauth-discovery` raportează `'oauth'`). Verificați-l pentru a restrânge `accessToken`                                                                                                       |
 | `accessToken`       | Token de acces OAuth actual (reîmprospătat automat dacă a expirat), setat întotdeauna când `providerType` este `'oauth'`. Pentru `'custom'`, `null`, cu excepția cazului în care callbackul a returnat unul. Pentru `'api-key'`, cheia introdusă de membru                       |
 | `name`              | Numele afișat al conexiunii (derivat automat la callback-ul OAuth, poate fi redenumit de utilizator)                                                                                                                                                                             |
-| `identificator`     | Eticheta contului din amonte conectat, reîmprospătată la fiecare reconectare: `handle` returnat de funcția de identificare când există unul, altfel e-mailul din OIDC `id_token` returnat la schimbul de tokenuri, revenind la e-mailul utilizatorului Twenty care se conectează |
+| `identificator`     | Eticheta contului din amonte conectat, reîmprospătată la fiecare reconectare: `handle` returnat de funcția de identificare când există unul, altfel e-mailul din OIDC `id_token` returnat la schimbul de tokenuri, revenind la e-mailul utilizatorului ENJAZ FORCE care se conectează |
 | `externalAccountId` | Id stabil al contului din amonte returnat de funcția de identificare sau `null` atunci când furnizorul nu declară niciunul ori conexiunea este anterioară acesteia. Nu este unic: utilizați-l pentru a elimina dvs. duplicatele de conexiuni                                     |
 | `authFailedAt`      | Setat atunci când cea mai recentă reîmprospătare a eșuat sau când aplicația a raportat acreditarea ca fiind expirată prin `reportConnectionAuthFailure`; utilizatorul trebuie să se reconecteze                                                                                  |
 | `authFailedReason`  | Explicație ușor de înțeles pentru `authFailedAt`, atunci când raportorul a furnizat una; afișată pe pagina cu detaliile conexiunii din setări                                                                                                                                    |
@@ -571,7 +571,7 @@ Aceasta setează `authFailedAt` și motivul opțional pentru conexiune. Rândul 
 
 Raportați numai eșecurile pe care o reconectare le-ar remedia efectiv (o respingere de tip `invalid_auth` de la furnizor), niciodată erorile de rețea tranzitorii. O aplicație își poate raporta numai propriile conexiuni, iar un utilizator al cererii își poate raporta numai propriile acreditări personale.
 
-Mutația din spatele acestei funcții auxiliare este livrată odată cu Twenty 2.40.0, astfel că apelarea ei către un server mai vechi eșuează. Dacă aplicația dvs. o utilizează, declarați dependența în `package.json`: `"engines": { "twenty": ">=2.40.0" }`.
+Mutația din spatele acestei funcții auxiliare este livrată odată cu ENJAZ FORCE 2.40.0, astfel că apelarea ei către un server mai vechi eșuează. Dacă aplicația dvs. o utilizează, declarați dependența în `package.json`: `"engines": { "twenty": ">=2.40.0" }`.
 
 </Accordion>
 
@@ -613,7 +613,7 @@ const conn = connections.find((c) => c.scope === 'WORKSPACE');
 
 Sunt permise mai multe conexiuni per (utilizator, furnizor), astfel încât același utilizator poate avea "Personal Linear" și "Work Linear" una lângă alta.
 
-Domeniul de aplicare al furnizorului este disponibil în Twenty 2.49.0. Dacă aplicația ta declară `scope`, declară `"engines": { "twenty": ">=2.49.0" }` în `package.json` al acesteia. În aceeași versiune, `scope` al unei conexiuni înlocuiește `visibility`, care rămâne disponibil ca alias depreciat cu litere mici. `listConnections` și `getConnection` din `twenty-sdk` 2.49.0 citesc `scope`, astfel încât aplicațiile construite cu acesta necesită un server 2.49.0.
+Domeniul de aplicare al furnizorului este disponibil în ENJAZ FORCE 2.49.0. Dacă aplicația ta declară `scope`, declară `"engines": { "twenty": ">=2.49.0" }` în `package.json` al acesteia. În aceeași versiune, `scope` al unei conexiuni înlocuiește `visibility`, care rămâne disponibil ca alias depreciat cu litere mici. `listConnections` și `getConnection` din `twenty-sdk` 2.49.0 citesc `scope`, astfel încât aplicațiile construite cu acesta necesită un server 2.49.0.
 
 </Accordion>
 
@@ -624,7 +624,7 @@ Pentru fiecare furnizor de conexiune, administratorul serverului trebuie mai în
 1. Mergi la setările pentru dezvoltatori ale furnizorului (de ex. https://linear.app/settings/api/applications/new).
 2. Setează **Redirect URI** la `\<SERVER_URL>/auth/apps/callback`.
 3. Copiază **Client ID** și **Client Secret** generate.
-4. Deschide aplicația instalată în Twenty ca administrator de server → setează valorile pe `serverVariables` corespunzătoare.
+4. Deschide aplicația instalată în ENJAZ FORCE ca administrator de server → setează valorile pe `serverVariables` corespunzătoare.
 5. Membrii spațiului de lucru pot apoi să adauge conexiuni la furnizori `WORKSPACE` din secțiunea **Conexiuni** a fiecărei aplicații.
 
 </Accordion>

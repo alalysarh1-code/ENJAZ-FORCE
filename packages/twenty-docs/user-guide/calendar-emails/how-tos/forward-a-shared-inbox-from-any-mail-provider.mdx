@@ -1,13 +1,13 @@
 ---
 title: Forward a Shared Inbox from Any Email Provider
-description: Point a shared inbox at a Twenty email channel, whatever mail provider you use.
+description: Point a shared inbox at an ENJAZ FORCE email channel, whatever mail provider you use.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Twenty receives shared inbox mail by having your provider send a copy of every incoming message to a private address that Twenty generates for you. Once that is in place, the inbox appears in your workspace.
+ENJAZ FORCE receives shared inbox mail by having your provider send a copy of every incoming message to a private address that ENJAZ FORCE generates for you. Once that is in place, the inbox appears in your workspace.
 
 Forwarding is the first part of an email channel. To also reply or send campaigns from it, see [Email Channels](/user-guide/calendar-emails/capabilities/email-channels).
 
@@ -18,7 +18,7 @@ Microsoft 365 and Google Workspace each have their own guide:
 
 This page covers every other provider.
 
-## Part 1: Create the channel in Twenty
+## Part 1: Create the channel in ENJAZ FORCE
 
 1. Go to **Settings → Communication**.
 2. Click **Add email channel**.
@@ -37,7 +37,7 @@ This page covers every other provider.
   style={{ width: '100%' }}
 />
 
-6. Twenty now shows a **Forwarding address**. It ends in `@inbound.twenty.com`. Click **Copy**.
+6. ENJAZ FORCE now shows a **Forwarding address**. It ends in `@inbound.twenty.com`. Click **Copy**.
 
 <img
   src="/images/user-guide/emails/inbound-channels/05-twenty-forwarding-address.png"
@@ -53,7 +53,7 @@ This page covers every other provider.
 
 Most providers offer more than one way to pass mail on, and only one of them works here.
 
-Twenty reads the `From` header of each message it receives to determine who wrote it. That is how a message is linked to the right person and company.
+ENJAZ FORCE reads the `From` header of each message it receives to determine who wrote it. That is how a message is linked to the right person and company.
 
 - **Automatic forwarding on the mail server** leaves the original sender in place. Your customer remains the sender, the message is linked to their record, and replies go back to them. Some providers call this **Redirect**, others call it **Forwarding**. This is the option to use.
 - **Forwarding as an attachment**, or any rule that composes a new message, replaces the sender with your own address. Every conversation then appears to come from you, and no message is matched to a contact.
@@ -62,7 +62,7 @@ Use the automatic forwarding setting in your mail account or on your mail server
 
 <Warning>
   Also avoid rules that strip attachments or convert messages to plain text.
-  Twenty stores each message exactly as it arrives.
+  ENJAZ FORCE stores each message exactly as it arrives.
 </Warning>
 
 Where the option exists, choose the one that **keeps a copy** in the original mailbox, so your team can continue to use the inbox as before.
@@ -90,12 +90,12 @@ If your provider is not listed, you can still connect it. In almost every mail p
 
 ## Part 4: Test it
 
-Send an email from an outside address (a personal Gmail works) to `contact@yourcompany.com`. It should appear in Twenty within a minute or two.
+Send an email from an outside address (a personal Gmail works) to `contact@yourcompany.com`. It should appear in ENJAZ FORCE within a minute or two.
 
 ## Troubleshooting
 
 <Accordion title="Nothing arrives">
-  Compare the forwarding address character for character with the one in Twenty.
+  Compare the forwarding address character for character with the one in ENJAZ FORCE.
   A single wrong character means the mail goes nowhere and is silently dropped.
 </Accordion>
 
@@ -120,7 +120,7 @@ Send an email from an outside address (a personal Gmail works) to `contact@yourc
 <Accordion title="The channel receives mail but cannot send">
   Receiving and sending are separate. Sending requires your domain to be
   verified under the channel's **Sending domain** section, which means adding
-  the **Domain authentication** records Twenty lists there. See [Email
+  the **Domain authentication** records ENJAZ FORCE lists there. See [Email
   Channels](/user-guide/calendar-emails/capabilities/email-channels) for which
   records each use needs.
 </Accordion>

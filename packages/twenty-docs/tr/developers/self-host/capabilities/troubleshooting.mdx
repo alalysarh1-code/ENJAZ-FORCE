@@ -11,9 +11,9 @@ Geliştirme ortamını kurarken, sürüm yükseltirken veya kendi sunucunuzda ba
 #### İlk kurulum, `password authentication failed for user "postgres"` hatasıyla sonuçlanıyor.
 
 🚨 **ÖNEMLİ: Bu çözüm SADECE yeni kurulumlar için GEÇERLİDİR** 🚨
-Mevcut bir Twenty örneğiniz varsa ve üretim verileri varsa, bu adımları **TAKİP ETMEYİN**, çünkü bu veritabanınızı kalıcı olarak silecektir!
+Mevcut bir ENJAZ FORCE örneğiniz varsa ve üretim verileri varsa, bu adımları **TAKİP ETMEYİN**, çünkü bu veritabanınızı kalıcı olarak silecektir!
 
-Twenty'yi ilk kez kurarken, varsayılan veritabanı parolasını değiştirmek isteyebilirsiniz.
+ENJAZ FORCE'yi ilk kez kurarken, varsayılan veritabanı parolasını değiştirmek isteyebilirsiniz.
 İlk kurulum sırasında belirlediğiniz parola, veritabanı hacminde kalıcı olarak depolanır. Daha sonra bu parolayı yapılandırmanızda, eski hacmi kaldırmadan değiştirmeye çalışırsanız, kimlik doğrulama hataları alırsınız çünkü veritabanı hala orijinal parolayı kullanmaktadır.
 
 ⚠️ UYARI: Aşağıdaki adımlar veritabanındaki tüm verileri KALICI OLARAK SİLECEKTİR! ⚠️
@@ -39,7 +39,7 @@ Ardından depoyu silin ve tekrar klonlayın.
 
 #### Eksik meta veri şeması {#missing-metadata-schema}
 
-Twenty kurulumu sırasında, postgres veritabanınızı doğru şemalar, uzantılar ve kullanıcılarla hazırlamanız gerekir.
+ENJAZ FORCE kurulumu sırasında, postgres veritabanınızı doğru şemalar, uzantılar ve kullanıcılarla hazırlamanız gerekir.
 Bu hazırlığı başarıyla tamamlarsanız, veritabanınızda `varsayılan` ve `meta veri` şemalarına sahip olmalısınız.
 Eğer yoksa, bilgisayarınızda birden fazla PostgreSQL örneği çalışmadığından emin olun.
 
@@ -80,7 +80,7 @@ Geçici bir çözüm olarak, aşağıdaki komutu terminalinizde çalıştırabil
 Referans: https://stackoverflow.com/questions/56982005/where-do-i-set-node-options-max-old-space-size-2048
 
 **Bu işe yaramazsa:**
-Makinenizin RAM'inin çoğunu hangi işlemlerin kullandığını araştırın. Twenty'de bazı VS Code uzantılarının çok fazla RAM kullandığını fark ettik, bu yüzden onları geçici olarak devre dışı bıraktık.
+Makinenizin RAM'inin çoğunu hangi işlemlerin kullandığını araştırın. ENJAZ FORCE'de bazı VS Code uzantılarının çok fazla RAM kullandığını fark ettik, bu yüzden onları geçici olarak devre dışı bıraktık.
 
 **Bu işe yaramazsa:**
 Makinenizi yeniden başlatmak, hayalet işlemleri temizlemeye yardımcı olur.
@@ -97,7 +97,7 @@ Bu, `npx nx start` komutunun kaputun altında daha fazla komut çalıştırması
 npx nx worker twenty-server
 ```
 
-#### Microsoft 365 hesabımı Twenty'ye bağlayamıyorum {#cannot-connect-my-microsoft-365-account-to-twenty}
+#### Microsoft 365 hesabımı ENJAZ FORCE'ye bağlayamıyorum {#cannot-connect-my-microsoft-365-account-to-twenty}
 
 Çoğu zaman yöneticiniz hesabınıza Microsoft 365 Lisansı sağlamadığından kaynaklanır. Denetleyin [https://admin.microsoft.com/](https://admin.microsoft.com/Adminportal/Home).
 
@@ -119,9 +119,9 @@ Bu beklenen bir durumdur; çünkü kullanıcı oturum açmadığında yetkisizdi
   <img src="/images/docs/developers/self-hosting/webhook-test.jpg" alt="Webhook testi" />
 </div>
 
-* Twenty uygulamanızı açın, `/settings` sayfasına gidin ve ekranın sol alt köşesinde bulunan **Gelişmiş** seçeneğini etkinleştirin.
+* ENJAZ FORCE uygulamanızı açın, `/settings` sayfasına gidin ve ekranın sol alt köşesinde bulunan **Gelişmiş** seçeneğini etkinleştirin.
 * Yeni bir webhook oluşturun.
-* **Benzersiz Webhook URL'nizi** Twenty'deki **Endpoint URL** alanına yapıştırın. **Filtreleri** `Şirketler` ve `Oluşturuldu` olarak ayarlayın.
+* **Benzersiz Webhook URL'nizi** ENJAZ FORCE'deki **Endpoint URL** alanına yapıştırın. **Filtreleri** `Şirketler` ve `Oluşturuldu` olarak ayarlayın.
 
 <div style={{textAlign: 'center'}}>
   <img src="/images/docs/developers/self-hosting/webhook-settings.jpg" alt="Webhook ayarları" />
@@ -213,7 +213,7 @@ Kurulumdan sonra giriş yapamıyorsanız:
 
 #### Ters Proxy'nin Arkasında Bağlantı Sorunları {#connection-issues-behind-a-reverse-proxy}
 
-Eğer Twenty'yi ters proxy'nin arkasında çalıştırıyorsanız ve bağlantı sorunları yaşıyorsanız:
+Eğer ENJAZ FORCE'yi ters proxy'nin arkasında çalıştırıyorsanız ve bağlantı sorunları yaşıyorsanız:
 
 1. **SERVER_URL'yi doğrulayın:**
 
@@ -221,12 +221,12 @@ Eğer Twenty'yi ters proxy'nin arkasında çalıştırıyorsanız ve bağlantı 
 
 2. **Ters Proxy Ayarlarını Kontrol Edin:**
 
-   * Ters proxy'nizin Twenty sunucusuna talepleri düzgün bir şekilde yönlendirdiğinden emin olun.
+   * Ters proxy'nizin ENJAZ FORCE sunucusuna talepleri düzgün bir şekilde yönlendirdiğinden emin olun.
    * `X-Forwarded-For` ve `X-Forwarded-Proto` gibi başlıkların doğru şekilde ayarlandığından emin olun.
 
 3. **Servisleri Yeniden Başlatın:**
 
-   Değişiklik yaptıktan sonra hem ters proxy'yi hem de Twenty konteynerlerini yeniden başlatın.
+   Değişiklik yaptıktan sonra hem ters proxy'yi hem de ENJAZ FORCE konteynerlerini yeniden başlatın.
 
 #### Resim yüklerken hata - izin reddedildi {#error-when-uploading-an-image-permission-denied}
 
@@ -250,4 +250,4 @@ Bu kılavuzda ele alınmayan sorunlarla karşılaşırsanız:
 
 * Topluluk Desteği:
 
-  [Twenty topluluğuna](https://github.com/twentyhq/twenty/issues) veya [destek kanallarına](https://discord.gg/cx5n4Jzs57) yardım için ulaşın.
+  [ENJAZ FORCE topluluğuna](https://github.com/twentyhq/twenty/issues) veya [destek kanallarına](https://discord.gg/cx5n4Jzs57) yardım için ulaşın.

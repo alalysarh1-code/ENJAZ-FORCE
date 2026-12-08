@@ -8,10 +8,10 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 ## Resumen {#overview}
 
 <Warning>
-**¿Instalando por primera vez?** Siga la [guía de instalación de Docker Compose](/es/developers/self-host/capabilities/docker-compose) para ejecutar Twenty, luego regrese aquí para la configuración.
+**¿Instalando por primera vez?** Siga la [guía de instalación de Docker Compose](/es/developers/self-host/capabilities/docker-compose) para ejecutar ENJAZ FORCE, luego regrese aquí para la configuración.
 </Warning>
 
-Twenty ofrece **dos modos de configuración** para adaptarse a diferentes necesidades de implementación:
+ENJAZ FORCE ofrece **dos modos de configuración** para adaptarse a diferentes necesidades de implementación:
 
 **Acceso al panel de administración:** Solo los usuarios con privilegios de administrador (`canAccessFullAdminPanel: true`) pueden acceder a la interfaz de configuración.
 
@@ -23,7 +23,7 @@ IS_CONFIG_VARIABLES_IN_DB_ENABLED=true  # default
 
 **La mayoría de las configuraciones se realizan a través de la interfaz** después de la instalación:
 
-1. Acceda a su instancia de Twenty (normalmente `http://localhost:3000`)
+1. Acceda a su instancia de ENJAZ FORCE (normalmente `http://localhost:3000`)
 2. Vaya a **Configuración / Panel de Administración / Variables de Configuración**
 3. Configure integraciones, correo electrónico, almacenamiento y más
 4. Los cambios se aplican inmediatamente (dentro de 15 segundos para implementaciones multicontenedor)
@@ -52,14 +52,14 @@ Algunas configuraciones de infraestructura como las conexiones de base de datos 
 
 ## Claves de cifrado {#encryption-keys}
 
-Twenty utiliza dos claves de cifrado definidas únicamente mediante variables de entorno:
+ENJAZ FORCE utiliza dos claves de cifrado definidas únicamente mediante variables de entorno:
 
 | Variable                  | Propósito                                                                                                                                                                              | Obligatorio                                                                                                            |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | `ENCRYPTION_KEY`          | Clave principal utilizada para cifrar secretos en reposo (tokens OAuth, variables de la aplicación, claves privadas de firma, secretos TOTP, valores de configuración confidenciales). | Sí para nuevas instalaciones (las instalaciones heredadas pueden en su lugar depender de `APP_SECRET` — ver más abajo) |
 | `FALLBACK_ENCRYPTION_KEY` | Clave solo para verificación. Se establece durante una rotación como la *anterior* `ENCRYPTION_KEY` para que las filas existentes sigan siendo descifrables.                           | Solo durante la rotación                                                                                               |
 
-Para mantener la compatibilidad con versiones anteriores, si `ENCRYPTION_KEY` no está definida, Twenty recurre a `APP_SECRET` para el cifrado en reposo, lo que coincide con el comportamiento heredado de implementaciones más antiguas. Las nuevas instalaciones siempre deben establecer una `ENCRYPTION_KEY` dedicada.
+Para mantener la compatibilidad con versiones anteriores, si `ENCRYPTION_KEY` no está definida, ENJAZ FORCE recurre a `APP_SECRET` para el cifrado en reposo, lo que coincide con el comportamiento heredado de implementaciones más antiguas. Las nuevas instalaciones siempre deben establecer una `ENCRYPTION_KEY` dedicada.
 
 Genera valores con `openssl rand -base64 32` y guárdalos en un lugar seguro (un gestor de secretos, configuración sellada, etc.). Perder la `ENCRYPTION_KEY` significa perder el acceso a todos los secretos almacenados en la base de datos.
 
@@ -80,7 +80,7 @@ IS_CONFIG_VARIABLES_IN_DB_ENABLED=false
 
 ## Modo de múltiples espacios de trabajo {#multi-workspace-mode}
 
-De forma predeterminada, Twenty se ejecuta en **modo de un solo espacio de trabajo** — ideal para la mayoría de las implementaciones autoalojadas en las que necesitas una instancia de CRM para tu organización.
+De forma predeterminada, ENJAZ FORCE se ejecuta en **modo de un solo espacio de trabajo** — ideal para la mayoría de las implementaciones autoalojadas en las que necesitas una instancia de CRM para tu organización.
 
 ### Modo de un solo espacio de trabajo (predeterminado) {#single-workspace-mode-default}
 
@@ -88,7 +88,7 @@ De forma predeterminada, Twenty se ejecuta en **modo de un solo espacio de traba
 IS_MULTIWORKSPACE_ENABLED=false  # default
 ```
 
-* Un espacio de trabajo por instancia de Twenty
+* Un espacio de trabajo por instancia de ENJAZ FORCE
 * El primer usuario se convierte automáticamente en administrador con privilegios completos (`canImpersonate` y `canAccessFullAdminPanel`)
 * Los nuevos registros se deshabilitan después de crear el primer espacio de trabajo
 * Estructura de URL simple: `https://your-domain.com`
@@ -100,7 +100,7 @@ IS_MULTIWORKSPACE_ENABLED=true
 DEFAULT_SUBDOMAIN=app  # default value
 ```
 
-Habilita el modo de múltiples espacios de trabajo para implementaciones tipo SaaS en las que varios equipos independientes necesitan sus propios espacios de trabajo en la misma instancia de Twenty.
+Habilita el modo de múltiples espacios de trabajo para implementaciones tipo SaaS en las que varios equipos independientes necesitan sus propios espacios de trabajo en la misma instancia de ENJAZ FORCE.
 
 **Diferencias clave respecto al modo de un solo espacio de trabajo:**
 
@@ -154,7 +154,7 @@ Cuando está habilitado, solo los usuarios con `canAccessFullAdminPanel` pueden 
    * `https://{your-domain}/auth/google/redirect` (para SSO)
    * `https://{your-domain}/auth/google-apis/get-access-token` (para integraciones)
 
-### Configurar en Twenty {#configure-in-twenty}
+### Configurar en ENJAZ FORCE {#configure-in-twenty}
 
 1. Vaya a **Configuración → Panel de Administración → Variables de Configuración**
 2. Encuentre la sección **Google Auth**
@@ -186,7 +186,7 @@ En [Pantalla de consentimiento OAuth](https://console.cloud.google.com/apis/cred
 ## Integración con Microsoft 365 {#microsoft-365-integration}
 
 <Warning>
-Los usuarios deben tener una [licencia de Microsoft 365](https://admin.microsoft.com/Adminportal/Home) para poder usar la API de Calendar y Messaging. No podrán sincronizar su cuenta en Twenty sin una.
+Los usuarios deben tener una [licencia de Microsoft 365](https://admin.microsoft.com/Adminportal/Home) para poder usar la API de Calendar y Messaging. No podrán sincronizar su cuenta en ENJAZ FORCE sin una.
 </Warning>
 
 ### Cree un proyecto en Microsoft Azure {#create-a-project-in-microsoft-azure}
@@ -207,7 +207,7 @@ En la Consola de Microsoft Azure habilite las siguientes APIs en "Permisos":
 * Microsoft Graph: offline_access
 
 <Note>
-Todos estos permisos son obligatorios, incluso si solo desea sincronizar correos electrónicos y eventos de calendario. Twenty siempre solicita "Mail.ReadWrite", "Mail.Send" y "Calendars.ReadWrite" cuando un usuario conecta su cuenta, por lo que los permisos de solo lectura como "Mail.Read" o "Calendars.Read" no son suficientes.
+Todos estos permisos son obligatorios, incluso si solo desea sincronizar correos electrónicos y eventos de calendario. ENJAZ FORCE siempre solicita "Mail.ReadWrite", "Mail.Send" y "Calendars.ReadWrite" cuando un usuario conecta su cuenta, por lo que los permisos de solo lectura como "Mail.Read" o "Calendars.Read" no son suficientes.
 </Note>
 
 <Note>
@@ -221,7 +221,7 @@ Necesita agregar las siguientes URIs de redirección a su proyecto:
 * `https://{your-domain}/auth/microsoft/redirect` si quieres usar el inicio de sesión único de Microsoft
 * `https://{your-domain}/auth/microsoft-apis/get-access-token`
 
-### Configurar en Twenty {#configure-in-twenty-2}
+### Configurar en ENJAZ FORCE {#configure-in-twenty-2}
 
 1. Vaya a **Configuración → Panel de Administración → Variables de Configuración**
 2. Encuentre la sección **Microsoft Auth**
@@ -292,7 +292,7 @@ Se cobra por un trabajo hasta que se completa o falla definitivamente, y los car
 
 ## Conexiones salientes a hosts internos {#outbound-connections-to-internal-hosts}
 
-De forma predeterminada, Twenty rechaza las conexiones salientes a direcciones IP privadas/internas (protección SSRF). Esto abarca las acciones de flujo de trabajo HTTP, los webhooks, los proveedores de identidad SSO y las conexiones IMAP/SMTP/CalDAV. Si su proveedor de identidad, servidor de correo o de calendario se ejecuta en una red privada, indique su nombre de host o dirección IP literal:
+De forma predeterminada, ENJAZ FORCE rechaza las conexiones salientes a direcciones IP privadas/internas (protección SSRF). Esto abarca las acciones de flujo de trabajo HTTP, los webhooks, los proveedores de identidad SSO y las conexiones IMAP/SMTP/CalDAV. Si su proveedor de identidad, servidor de correo o de calendario se ejecuta en una red privada, indique su nombre de host o dirección IP literal:
 
 ```bash
 OUTBOUND_HTTP_ALLOWED_INTERNAL_HOSTS=keycloak,mail.internal,192.168.1.10
@@ -355,7 +355,7 @@ Esta lista no cubre los archivos adjuntos de IA: las imágenes y los PDF llegan 
 ## Almacenamiento de S3 {#s3-storage}
 
 <Warning>
-De forma predeterminada, Twenty almacena los archivos cargados en el sistema de archivos local. Para implementaciones en producción, usa S3 o un servicio compatible con S3 (MinIO, DigitalOcean Spaces, etc.). para garantizar que los archivos persistan tras los reinicios de los contenedores y escalen en varias instancias de servidor.
+De forma predeterminada, ENJAZ FORCE almacena los archivos cargados en el sistema de archivos local. Para implementaciones en producción, usa S3 o un servicio compatible con S3 (MinIO, DigitalOcean Spaces, etc.). para garantizar que los archivos persistan tras los reinicios de los contenedores y escalen en varias instancias de servidor.
 </Warning>
 
 Establece `STORAGE_TYPE=S_3` y configura las variables `STORAGE_S3_*` a través del panel de administración o `.env`.
@@ -430,11 +430,11 @@ Una carga se escribe primero en una ruta pendiente, se valida, luego se copia a 
 
 ### Endpoint y direccionamiento {#endpoint-and-addressing}
 
-Twenty siempre utiliza direccionamiento de estilo de ruta, por lo que las solicitudes van a `https://endpoint/bucket/key`. Para AWS S3 nativo, deje `STORAGE_S3_ENDPOINT` sin configurar: el SDK crea `https://s3.{region}.amazonaws.com` a partir de `STORAGE_S3_REGION`, por lo que una región escrita incorrectamente se manifiesta como un error de DNS en lugar de un error de S3. Configure el endpoint solo para servicios compatibles con S3 o cuando el servidor acceda a S3 mediante un endpoint de interfaz de VPC.
+ENJAZ FORCE siempre utiliza direccionamiento de estilo de ruta, por lo que las solicitudes van a `https://endpoint/bucket/key`. Para AWS S3 nativo, deje `STORAGE_S3_ENDPOINT` sin configurar: el SDK crea `https://s3.{region}.amazonaws.com` a partir de `STORAGE_S3_REGION`, por lo que una región escrita incorrectamente se manifiesta como un error de DNS en lugar de un error de S3. Configure el endpoint solo para servicios compatibles con S3 o cuando el servidor acceda a S3 mediante un endpoint de interfaz de VPC.
 
 ### CORS
 
-Cuando `STORAGE_S3_PRESIGNED_URL_ENABLED` es `true`, los navegadores se comunican directamente con el bucket. Las descargas son solicitudes `GET` y las cargas son solicitudes `PUT` que incluyen una cabecera `Content-Type`, lo que hace que el navegador envíe primero una solicitud de comprobación previa. Por lo tanto, la política CORS del bucket debe permitir su origen de Twenty, ambos métodos y esa cabecera:
+Cuando `STORAGE_S3_PRESIGNED_URL_ENABLED` es `true`, los navegadores se comunican directamente con el bucket. Las descargas son solicitudes `GET` y las cargas son solicitudes `PUT` que incluyen una cabecera `Content-Type`, lo que hace que el navegador envíe primero una solicitud de comprobación previa. Por lo tanto, la política CORS del bucket debe permitir su origen de ENJAZ FORCE, ambos métodos y esa cabecera:
 
 ```json
 [
@@ -455,7 +455,7 @@ Los errores de carga llegan a la interfaz de usuario como un error genérico. El
 
 ## Funciones de lógica e intérprete de código
 
-Twenty admite funciones de lógica para flujos de trabajo y el intérprete de código para el análisis de datos con IA. Ambos ejecutan código proporcionado por el usuario y requieren una configuración explícita por motivos de seguridad.
+ENJAZ FORCE admite funciones de lógica para flujos de trabajo y el intérprete de código para el análisis de datos con IA. Ambos ejecutan código proporcionado por el usuario y requieren una configuración explícita por motivos de seguridad.
 
 ### Valores Predeterminados de Seguridad {#security-defaults}
 
@@ -511,7 +511,7 @@ LOGIC_FUNCTION_TYPE=DISABLED  # default when NODE_ENV=production
 | E2B         | `CODE_INTERPRETER_TYPE=E_2_B`    | Producción con ejecución en sandbox       | Alta (sandbox aislado) |
 
 <Note>
-Al usar `LOGIC_FUNCTION_TYPE=DISABLED` o `CODE_INTERPRETER_TYPE=DISABLED`, cualquier intento de ejecución devolverá un error. Esto es útil si desea ejecutar Twenty sin estas capacidades.
+Al usar `LOGIC_FUNCTION_TYPE=DISABLED` o `CODE_INTERPRETER_TYPE=DISABLED`, cualquier intento de ejecución devolverá un error. Esto es útil si desea ejecutar ENJAZ FORCE sin estas capacidades.
 </Note>
 
 ## API y front-end en hosts separados {#api-and-front-end-on-separate-hosts}
@@ -539,6 +539,6 @@ subdominios distintos), también establece `AUTH_COOKIE_SAME_SITE=none`, lo cual
 Con varios espacios de trabajo habilitados, no listes aquí todos los subdominios de los espacios de trabajo.
 En su lugar, enruta las rutas de la API (`/graphql`, `/metadata`, `/rest`, `/auth/`,
 `/client-config`, `/file`) al back-end en cada nombre de host de cada espacio de trabajo, de modo que cada
-espacio de trabajo permanezca en el mismo origen — así es como funciona Twenty Cloud.
+espacio de trabajo permanezca en el mismo origen — así es como funcionan ENJAZ FORCE Cloud.
 
 <PageBanner illustration="dev-self-host" />

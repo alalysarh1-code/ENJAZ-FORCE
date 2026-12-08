@@ -70,7 +70,7 @@ Forbidden:
 
 ## Idempotency
 
-Find by deterministic name or slug before creating. Single-record queries throw on absence in some Twenty versions — treat not-found as "needs create."
+Find by deterministic name or slug before creating. Single-record queries throw on absence in some ENJAZ FORCE versions — treat not-found as "needs create."
 
 ## Permissions
 

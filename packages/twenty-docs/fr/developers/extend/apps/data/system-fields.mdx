@@ -1,11 +1,11 @@
 ---
 title: Ciblage des métadonnées système
-description: Résolvez les identifiants universels déterministes des métadonnées Twenty provisionnées automatiquement sur chaque objet, afin que votre application puisse s’y référer sans les coder en dur.
+description: Résolvez les identifiants universels déterministes des métadonnées ENJAZ FORCE provisionnées automatiquement sur chaque objet, afin que votre application puisse s’y référer sans les coder en dur.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
-Chaque objet dans Twenty est fourni avec des **métadonnées système** que vous ne déclarez jamais vous‑même, comme un ensemble de champs et une vue principale en liste avec ses colonnes. Le serveur crée l’ensemble de ces éléments lorsque l’objet est provisionné, et cet ensemble s’agrandit au fur et à mesure que Twenty évolue.
+Chaque objet dans ENJAZ FORCE est fourni avec des **métadonnées système** que vous ne déclarez jamais vous‑même, comme un ensemble de champs et une vue principale en liste avec ses colonnes. Le serveur crée l’ensemble de ces éléments lorsque l’objet est provisionné, et cet ensemble s’agrandit au fur et à mesure que ENJAZ FORCE évolue.
 
 Comme vous ne les déclarez pas, il n’existe pas de constante `universalIdentifier` que vous puissiez importer. À la place, le serveur **dérive** chaque identifiant de manière déterministe, et `twenty-sdk` expose la même dérivation afin que votre manifeste puisse résoudre la valeur exacte utilisée par le serveur.
 
@@ -19,7 +19,7 @@ Alors, comment référencer `createdAt` en tant que colonne dans une [vue](/fr/d
 
 ### Le problème
 
-Depuis Twenty 2.19, l'identifiant universel d'un champ système est **dérivé de manière déterministe** par le serveur à partir de trois entrées : l'identifiant universel de l'application, l'identifiant universel de l'objet et le nom du champ. Inventer un id et le coder en dur ne fonctionnera pas : il ne correspond à rien sur le serveur, et la synchronisation rejette la référence orpheline :
+Depuis ENJAZ FORCE 2.19, l'identifiant universel d'un champ système est **dérivé de manière déterministe** par le serveur à partir de trois entrées : l'identifiant universel de l'application, l'identifiant universel de l'objet et le nom du champ. Inventer un id et le coder en dur ne fonctionnera pas : il ne correspond à rien sur le serveur, et la synchronisation rejette la référence orpheline :
 
 ```
 Dev sync failed: viewField: INVALID_VIEW_DATA: Field metadata not found
@@ -97,7 +97,7 @@ Le même id résolu fonctionne partout où un `fieldMetadataUniversalIdentifier`
 
 <Note>
   `getSystemRelationFieldUniversalIdentifier` est disponible dans `twenty-sdk`
-  à partir de la version 2.23 et nécessite un serveur Twenty en version 2.23 ou ultérieure.
+  à partir de la version 2.23 et nécessite un serveur ENJAZ FORCE en version 2.23 ou ultérieure.
 </Note>
 
 Outre les champs système scalaires ci-dessus, le serveur met également à disposition quatre **champs de relation système** sur chaque objet : `timelineActivities`, `attachments`, `noteTargets` et `taskTargets`, chacun pointant vers l’objet de relation standard correspondant.
@@ -144,7 +144,7 @@ Comme pour les champs système scalaires, l’id résolu fonctionne partout où 
 <Note>
   `getSystemViewUniversalIdentifier` et `getSystemViewFieldUniversalIdentifier`
   sont disponibles dans `twenty-sdk` à partir de la version 2.26 et nécessitent
-  un serveur Twenty en version 2.26 ou ultérieure.
+  un serveur ENJAZ FORCE en version 2.26 ou ultérieure.
 </Note>
 
 Le serveur provisionne également une **vue système** sur chaque objet : la vue principale en liste (`All {objectLabelPlural}`, indexée sur `ViewKey.INDEX` (dérivée de `SYSTEM_VIEW_KEYS.INDEX`)), avec une colonne par champ affichable. Comme pour les champs de relation système, leurs identifiants sont dérivés **sans nom**, de sorte que renommer un objet ou un champ ne les modifie jamais.
@@ -182,7 +182,7 @@ const rocketNameColumnId = getSystemViewFieldUniversalIdentifier({
 });
 ```
 
-Notez le premier argument : une colonne est placée dans l’espace de noms de l’application propriétaire du **champ qu’elle affiche**, et non de celle propriétaire de la vue. Un champ que votre application ajoute à un objet standard obtient sa colonne dérivée sous votre application, sur une vue appartenant à Twenty.
+Notez le premier argument : une colonne est placée dans l’espace de noms de l’application propriétaire du **champ qu’elle affiche**, et non de celle propriétaire de la vue. Un champ que votre application ajoute à un objet standard obtient sa colonne dérivée sous votre application, sur une vue appartenant à ENJAZ FORCE.
 
 <Warning>
   Les vues système et leurs colonnes sont **la propriété du serveur** : résolvez leurs identifiants pour les référencer, jamais pour les déclarer. `key` sur
@@ -190,9 +190,9 @@ Notez le premier argument : une colonne est placée dans l’espace de noms de l
   `defineViewField()` pour ce même champ sur une vue système entre en conflit avec celle‑ci.
 </Warning>
 
-## Objets standard de Twenty
+## Objets standard de ENJAZ FORCE
 
-Pour un objet Twenty **standard** (Person, Company, Opportunity, …), vous n’avez rien à dériver : les identifiants sont des constantes pré‑calculées que vous pouvez importer directement, à la fois pour les champs et pour les vues.
+Pour un objet ENJAZ FORCE **standard** (Person, Company, Opportunity, …), vous n’avez rien à dériver : les identifiants sont des constantes pré‑calculées que vous pouvez importer directement, à la fois pour les champs et pour les vues.
 
 ```ts
 import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

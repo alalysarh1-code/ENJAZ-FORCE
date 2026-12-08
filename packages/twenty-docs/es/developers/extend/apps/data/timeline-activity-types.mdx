@@ -70,7 +70,7 @@ export default defineTimelineActivityType({
 
 Por defecto se emite un evento `actualizado` a través de cada actualización de fuente. Establece `emit.through.triggerFieldUniversalIdentifiers` cuando solo los cambios a los campos de origen seleccionados deben aparecer en las líneas de tiempo de destino.
 
-Un evento `linked` recibe una marca de tiempo en el momento en que se registra. Cuando el registro de origen tiene su propio momento en el tiempo, configure `emit.through.happensAtFieldUniversalIdentifier` en un campo `DATE_TIME` o `DATE` del objeto de origen: la línea de tiempo ancla el evento al valor de ese campo y lo sigue cuando el valor cambia. Los eventos estándar de correo electrónico y calendario de Twenty usan esto para anclarse a `receivedAt` y `startsAt`.
+Un evento `linked` recibe una marca de tiempo en el momento en que se registra. Cuando el registro de origen tiene su propio momento en el tiempo, configure `emit.through.happensAtFieldUniversalIdentifier` en un campo `DATE_TIME` o `DATE` del objeto de origen: la línea de tiempo ancla el evento al valor de ese campo y lo sigue cuando el valor cambia. Los eventos estándar de correo electrónico y calendario de ENJAZ FORCE usan esto para anclarse a `receivedAt` y `startsAt`.
 
 Omita `emit` para un evento de dominio explícito que tu función lógica se crea. Esto evita producir tanto una fila de auditoría automática como una fila explícita para la misma operación.
 

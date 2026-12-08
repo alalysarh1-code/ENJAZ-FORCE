@@ -5,9 +5,9 @@
 | Suite                                 | Command          | What it runs against                                                 |
 | ------------------------------------- | ---------------- | -------------------------------------------------------------------- |
 | Unit (`*.test.ts`)                    | `yarn test:unit` | Pure functions, with the modules around them mocked. No server.      |
-| Integration (`*.integration-test.ts`) | `yarn test`      | The real handlers, a live Twenty server, and a fake Slack workspace. |
+| Integration (`*.integration-test.ts`) | `yarn test`      | The real handlers, a live ENJAZ FORCE server, and a fake Slack workspace. |
 
-The integration suite needs a Twenty server; `src/__tests__/global-setup.ts`
+The integration suite needs an ENJAZ FORCE server; `src/__tests__/global-setup.ts`
 deploys and installs the app on it before the first test and uninstalls it
 after the last one. CI spawns that server (see `ci-twenty-apps.yaml`); locally,
 point `TWENTY_API_URL` / `TWENTY_API_KEY` at your own instance.

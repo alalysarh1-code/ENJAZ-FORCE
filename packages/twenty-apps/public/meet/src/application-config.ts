@@ -20,7 +20,7 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   galleryImages: [
     'public/gallery/meet-cover-image-1.png',
@@ -64,7 +64,7 @@ export default defineApplication({
     },
     [MEET_PUBSUB_AUDIENCE_SERVER_VARIABLE_NAME]: {
       description:
-        'Audience set on the Pub/Sub push subscription that delivers Meet events to Twenty.',
+        'Audience set on the Pub/Sub push subscription that delivers Meet events to ENJAZ FORCE.',
       isSecret: false,
       isRequired: true,
     },

@@ -13,4 +13,4 @@
 ## 📌 Heads up
 
 - **Free to run** — generation uses no external API, so there's no per-document charge.
-- **A hands-on reference** — this is the app built in the [Document Generator tutorial](https://docs.twenty.com/developers/extend/apps/tutorials/document-generator/overview), a tour through most of the Twenty SDK.
+- **A hands-on reference** — this is the app built in the [Document Generator tutorial](https://docs.twenty.com/developers/extend/apps/tutorials/document-generator/overview), a tour through most of the ENJAZ FORCE SDK.

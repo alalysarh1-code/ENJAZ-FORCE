@@ -27,5 +27,5 @@ it('interpolates main-process messages in production', async () => {
   expect(getTrayTitle(state, now)).toBe('60m');
   expect(
     new TwentyRequestError(404, 'https://api.twenty.com/meetings').message,
-  ).toBe('Twenty returned 404 for /meetings. Please try again.');
+  ).toBe('ENJAZ FORCE returned 404 for /meetings. Please try again.');
 });

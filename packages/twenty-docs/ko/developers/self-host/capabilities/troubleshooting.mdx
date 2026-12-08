@@ -13,7 +13,7 @@ title: 문제 해결
 ⚠️ 경고: 다음 단계는 데이터베이스 데이터를 **영구적으로 삭제합니다!** ⚠️
 중요한 데이터가 없는 새 설치인 경우에만 진행하십시오.
 
-Twenty를 처음 설치할 때, 기본 데이터베이스 비밀번호를 변경하고 싶을 수 있습니다.
+ENJAZ FORCE를 처음 설치할 때, 기본 데이터베이스 비밀번호를 변경하고 싶을 수 있습니다.
 첫 설치 시 설정한 비밀번호는 데이터베이스 볼륨에 영구 저장됩니다. 나중에 기존의 볼륨을 제거하지 않고 설정에서 비밀번호를 변경하려고 하면, 데이터베이스에서 원래 비밀번호를 사용하고 있기 때문에 인증 오류가 발생할 수 있습니다.
 
 ⚠️ 경고: 다음 단계는 데이터베이스 데이터를 **영구적으로 삭제합니다!** ⚠️ 경고: 다음 단계는 데이터베이스 데이터를 **영구적으로 삭제합니다!** ⚠️
@@ -39,7 +39,7 @@ git config --global core.autocrlf false
 
 #### 메타데이터 스키마 누락 {#missing-metadata-schema}
 
-Twenty 설치 중에 적절한 스키마, 확장, 사용자를 사용하여 postgres 데이터베이스를 프로비저닝해야 합니다.
+ENJAZ FORCE 설치 중에 적절한 스키마, 확장, 사용자를 사용하여 postgres 데이터베이스를 프로비저닝해야 합니다.
 프로비저닝이 성공적으로 이루어지면 데이터베이스에 `기본` 및 `메타데이터` 스키마가 있어야 합니다.
 그렇지 않다면, 컴퓨터에서 둘 이상의 PostgreSQL 인스턴스가 실행되고 있지 않은지 확인하십시오.
 
@@ -80,7 +80,7 @@ WSL에서 `npx nx run twenty-server:start`만 실행하려고 했으나 아래�
 참고: https://stackoverflow.com/questions/56982005/where-do-i-set-node-options-max-old-space-size-2048
 
 **작동하지 않는 경우:**
-어떤 프로세스가 머신의 RAM 대부분을 사용하고 있는지 조사하십시오. Twenty에서는 일부 VS Code 확장이 많은 RAM을 사용하고 있음을 발견하여, 이를 일시적으로 비활성화했습니다.
+어떤 프로세스가 머신의 RAM 대부분을 사용하고 있는지 조사하십시오. ENJAZ FORCE에서는 일부 VS Code 확장이 많은 RAM을 사용하고 있음을 발견하여, 이를 일시적으로 비활성화했습니다.
 
 **작동하지 않는 경우:**
 머신을 다시 시작하면 유령 프로세스를 정리하는 데 도움이 됩니다.
@@ -97,7 +97,7 @@ WSL에서 `npx nx run twenty-server:start`만 실행하려고 했으나 아래�
 npx nx worker twenty-server
 ```
 
-#### Microsoft 365 계정을 Twenty에 연결할 수 없습니다 {#cannot-connect-my-microsoft-365-account-to-twenty}
+#### Microsoft 365 계정을 ENJAZ FORCE에 연결할 수 없습니다 {#cannot-connect-my-microsoft-365-account-to-twenty}
 
 대부분의 경우, 관리자님께서 계정에 대한 Microsoft 365 라이센스를 활성화하지 않았기 때문입니다. [https://admin.microsoft.com/](https://admin.microsoft.com/Adminportal/Home)에서 확인하십시오.
 
@@ -119,9 +119,9 @@ npx nx worker twenty-server
   <img src="/images/docs/developers/self-hosting/webhook-test.jpg" alt="웹훅 테스트" />
 </div>
 
-* Twenty 앱을 열고 `/settings`로 이동하여 화면 왼쪽 하단에 있는 **고급** 토글을 활성화하십시오.
+* ENJAZ FORCE 앱을 열고 `/settings`로 이동하여 화면 왼쪽 하단에 있는 **고급** 토글을 활성화하십시오.
 * 새 웹훅 생성.
-* **고유한 웹훅 URL**을 Twenty의 **엔드포인트 URL** 필드에 붙여넣습니다. **필터**를 `회사`와 `생성됨`으로 설정하십시오.
+* **고유한 웹훅 URL**을 ENJAZ FORCE의 **엔드포인트 URL** 필드에 붙여넣습니다. **필터**를 `회사`와 `생성됨`으로 설정하십시오.
 
 <div style={{textAlign: 'center'}}>
   <img src="/images/docs/developers/self-hosting/webhook-settings.jpg" alt="웹훅 설정" />
@@ -213,7 +213,7 @@ add_header X-Accel-Buffering no always;
 
 #### 리버스 프록시 뒤에서 연결 문제 {#connection-issues-behind-a-reverse-proxy}
 
-Twenty를 리버스 프록시 뒤에서 실행 중이며 연결 문제가 있는 경우:
+ENJAZ FORCE를 리버스 프록시 뒤에서 실행 중이며 연결 문제가 있는 경우:
 
 1. **SERVER_URL 확인:**
 
@@ -221,12 +221,12 @@ Twenty를 리버스 프록시 뒤에서 실행 중이며 연결 문제가 있는
 
 2. **리버스 프록시 설정 확인:**
 
-   * 리버스 프록시가 Twenty 서버로 요청을 정확히 전달하는지 확인하십시오.
+   * 리버스 프록시가 ENJAZ FORCE 서버로 요청을 정확히 전달하는지 확인하십시오.
    * `X-Forwarded-For`, `X-Forwarded-Proto`와 같은 헤더가 적절히 설정되어 있는지 확인하십시오.
 
 3. **서비스 재시작:**
 
-   변경 후, 리버스 프록시와 Twenty 컨테이너를 모두 다시 시작하십시오.
+   변경 후, 리버스 프록시와 ENJAZ FORCE 컨테이너를 모두 다시 시작하십시오.
 
 #### 이미지 업로드 시 권한 거부 오류 발생 {#error-when-uploading-an-image-permission-denied}
 
@@ -250,4 +250,4 @@ Twenty를 리버스 프록시 뒤에서 실행 중이며 연결 문제가 있는
 
 * 커뮤니티 지원:
 
-  [Twenty 커뮤니티](https://github.com/twentyhq/twenty/issues)나 [지원 채널](https://discord.gg/cx5n4Jzs57)에 문의하십시오.
+  [ENJAZ FORCE 커뮤니티](https://github.com/twentyhq/twenty/issues)나 [지원 채널](https://discord.gg/cx5n4Jzs57)에 문의하십시오.

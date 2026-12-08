@@ -1,7 +1,7 @@
-# Fireflies for Twenty
+# Fireflies for ENJAZ FORCE
 
 Sync [Fireflies](https://fireflies.ai) call transcripts and AI summaries into
-`CallRecording` records linked to the matching `CalendarEvent` in your Twenty
+`CallRecording` records linked to the matching `CalendarEvent` in your ENJAZ FORCE
 CRM — searchable, in context, and ready for AI agents and workflows to act
 on. Plus on-demand workflow tools to sync, list, and search Fireflies calls
 from the AI chat or workflow builder.
@@ -29,21 +29,21 @@ the first hit:
 
 1. **Provider-native event ID** — Fireflies' `calendar_id` / `cal_id` is
    matched against `CalendarChannelEventAssociation.eventExternalId`. Covers
-   events synced into Twenty from Google Calendar (including individual
+   events synced into ENJAZ FORCE from Google Calendar (including individual
    instances of recurring events, where Fireflies returns the per-instance
    id with timestamp on `cal_id`).
 2. **iCalUID** — Fireflies' `calendar_id` is matched against
    `CalendarEvent.iCalUid`. Covers events synced from Outlook / CalDAV,
    where Fireflies returns the RFC 5545 iCalUID directly.
 
-Both identifiers are populated by Twenty's calendar drivers on every synced
+Both identifiers are populated by ENJAZ FORCE's calendar drivers on every synced
 CalendarEvent, so any meeting that's been pulled in via Google / Outlook /
 CalDAV calendar sync will match exactly. The matcher does **not** fall back
 to fuzzy URL matching — if the transcript can't be tied to a synced calendar
 event, the CallRecording is still created, just without a linked calendar
 event. This avoids silently linking transcripts to the wrong event.
 
-## What gets added to your Twenty workspace
+## What gets added to your ENJAZ FORCE workspace
 
 The app writes to the standard **CallRecording** object (no new schema):
 
@@ -93,13 +93,13 @@ CallRecording, pass the `id` from a list result into **Sync Fireflies Call**.
 
 ## Installing
 
-1. Open **Settings → Applications** in your Twenty workspace.
+1. Open **Settings → Applications** in your ENJAZ FORCE workspace.
 2. Find **Fireflies** in the available apps and click **Install**.
 3. Follow [Self-hosting setup](#self-hosting-setup-admin-only) below to wire
    up the API key and webhook (admin-only, one-time).
 
 > **Heads up:** if you see *"Fireflies is not configured"* on the first
-> webhook, your Twenty admin needs to follow the
+> webhook, your ENJAZ FORCE admin needs to follow the
 > [Self-hosting setup](#self-hosting-setup-admin-only) section.
 
 ## Upgrading from 0.1.x
@@ -129,9 +129,9 @@ What this connector intentionally does **not** support in v1:
   the calendar sync fills the link.
 - **Per-user Fireflies accounts.** All transcripts come through one
   workspace-shared API key (set by the admin). Per-user OAuth-style
-  connections require extending Twenty's connection provider system and are
+  connections require extending ENJAZ FORCE's connection provider system and are
   planned once we have evidence that workspace-shared is too coarse.
-- **Editing transcripts or summaries in Twenty.** The CallRecording fields
+- **Editing transcripts or summaries in ENJAZ FORCE.** The CallRecording fields
   are writable but the next Fireflies sync overwrites any manual edits —
   treat them as read-only.
 
@@ -140,20 +140,20 @@ What this connector intentionally does **not** support in v1:
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | Webhook returns `Fireflies is not configured` | `FIREFLIES_API_KEY` not set | Admin: paste the API key in **Settings → Applications → Fireflies → Settings** |
-| Webhook returns `Invalid webhook signature` | `FIREFLIES_WEBHOOK_SECRET` mismatch between Fireflies and Twenty | Re-copy the signing secret from the Fireflies webhook configuration and paste it into the Twenty app settings |
-| CallRecording is created but has no linked CalendarEvent | The meeting was never on a synced calendar in Twenty, or the workspace has no Google/Outlook/CalDAV calendar connection set up | Connect the relevant calendar provider in **Settings → Accounts** so the calendar event lands in Twenty with `eventExternalId` and `iCalUid` populated, then re-run **Sync Fireflies Call** for that transcript. Manually-created CalendarEvents are intentionally not matched in v1 |
+| Webhook returns `Invalid webhook signature` | `FIREFLIES_WEBHOOK_SECRET` mismatch between Fireflies and ENJAZ FORCE | Re-copy the signing secret from the Fireflies webhook configuration and paste it into the ENJAZ FORCE app settings |
+| CallRecording is created but has no linked CalendarEvent | The meeting was never on a synced calendar in ENJAZ FORCE, or the workspace has no Google/Outlook/CalDAV calendar connection set up | Connect the relevant calendar provider in **Settings → Accounts** so the calendar event lands in ENJAZ FORCE with `eventExternalId` and `iCalUid` populated, then re-run **Sync Fireflies Call** for that transcript. Manually-created CalendarEvents are intentionally not matched in v1 |
 | Transcript appears empty | Fireflies returned no sentences (call too short, audio failed) | Check the call in the Fireflies dashboard; nothing this app can do |
 | Summary appears empty | Fireflies hasn't summarized the call yet, or the call was too short to summarize | Fireflies sends `meeting.summarized` separately from `meeting.transcribed` (typically a minute or two later); ensure that event is subscribed to in your Webhooks V2 config |
 | Summary is populated but Transcript isn't (or vice versa) | Only one of the two Fireflies events is subscribed to | Subscribe to both `meeting.transcribed` and `meeting.summarized` in your Fireflies Webhooks V2 configuration |
 | Fireflies API errors with `401` | API key wrong, rotated, or revoked | Generate a new key in Fireflies → Integrations → Fireflies API → Regenerate, then update `FIREFLIES_API_KEY` |
 | **Sync Fireflies Call** reports `No CallRecording was written` | Fireflies returned no transcript sentences and no summary for the call, or the per-field outcomes show transient Fireflies API failures | Check the `fieldOutcomes` array in the result — `skipped` means Fireflies had no content for that field; `error` means Fireflies-side failure (retry, or inspect the error message) |
-| **List / Search** tools return `count: 0` for a contact you've definitely talked to | Email mismatch — Fireflies stores the address as the participant joined the meeting with, which may differ from the contact's primary address in Twenty (aliases, plus-addressing, work vs. personal) | Try the contact's other known email addresses; cross-check the `participants` list on a known matching call |
+| **List / Search** tools return `count: 0` for a contact you've definitely talked to | Email mismatch — Fireflies stores the address as the participant joined the meeting with, which may differ from the contact's primary address in ENJAZ FORCE (aliases, plus-addressing, work vs. personal) | Try the contact's other known email addresses; cross-check the `participants` list on a known matching call |
 
 ---
 
 ## Self-hosting setup (admin-only)
 
-This section is for Twenty server admins. If you're on Twenty Cloud, skip
+This section is for ENJAZ FORCE server admins. If you're on ENJAZ FORCE Cloud, skip
 this — the credentials may already be configured.
 
 ### 1. Generate a Fireflies API key
@@ -170,8 +170,8 @@ format (`meetingId` / `eventType: "Transcription completed"`) is **not**
 supported.
 
 1. Open the Webhooks V2 page: https://app.fireflies.ai/integrations/api/webhook
-2. Set the **Webhook URL** to your Twenty deployment's webhook endpoint:
-   `https://<your-twenty-domain>/webhook/fireflies`. Twenty resolves the
+2. Set the **Webhook URL** to your ENJAZ FORCE deployment's webhook endpoint:
+   `https://<your-twenty-domain>/webhook/fireflies`. ENJAZ FORCE resolves the
    target workspace from the request's `Host` header, so the URL must match
    the workspace's public domain — `localhost` is not valid in the
    Fireflies UI. For local development, expose your dev server with a
@@ -179,7 +179,7 @@ supported.
    or skip the Fireflies UI entirely and POST a signed payload directly to
    your local endpoint.
 3. Set a **Signing Secret** (a long random string — generate one with
-   `openssl rand -hex 32`). Save it; you'll paste it into Twenty next.
+   `openssl rand -hex 32`). Save it; you'll paste it into ENJAZ FORCE next.
 4. Under **Events**, subscribe to **both**:
    - **`meeting.transcribed`** — fires when the transcript is ready and
      writes it to the CallRecording's **Transcript** field.
@@ -189,9 +189,9 @@ supported.
    populated; the app dispatches per event.
 5. **Save** the configuration.
 
-### 3. Wire the credentials into Twenty
+### 3. Wire the credentials into ENJAZ FORCE
 
-1. In Twenty: **Settings → Applications → Fireflies → Settings tab**.
+1. In ENJAZ FORCE: **Settings → Applications → Fireflies → Settings tab**.
 2. Paste the Fireflies API key into the `FIREFLIES_API_KEY` row.
 3. Paste the signing secret into the `FIREFLIES_WEBHOOK_SECRET` row.
 

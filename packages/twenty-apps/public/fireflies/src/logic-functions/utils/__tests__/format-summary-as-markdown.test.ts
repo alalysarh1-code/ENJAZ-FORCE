@@ -50,7 +50,7 @@ describe('formatSummaryAsMarkdown', () => {
       buildTranscript({
         overview: '- **Item 1:** First point',
         action_items: '**Abdul**\nDo something (00:10)',
-        keywords: ['Twenty', 'Fireflies'],
+        keywords: ['ENJAZ FORCE', 'Fireflies'],
         topics_discussed: ['Integration', 'Roadmap'],
         short_summary: 'irrelevant',
       }),
@@ -72,7 +72,7 @@ describe('formatSummaryAsMarkdown', () => {
         '',
         '## Keywords',
         '',
-        'Twenty, Fireflies',
+        'ENJAZ FORCE, Fireflies',
       ].join('\n'),
     );
   });

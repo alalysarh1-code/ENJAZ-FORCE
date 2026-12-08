@@ -119,7 +119,7 @@ export const DesktopSettings = () => {
       }}
     >
       <Section.Header
-        title={t('Twenty for macOS')}
+        title={t('ENJAZ FORCE for macOS')}
         description={t(
           'Record meetings on your computer and find transcripts and summaries in this workspace.',
         )}
@@ -135,7 +135,7 @@ export const DesktopSettings = () => {
             textDecoration: 'none',
           }}
         >
-          {t('Download Twenty for macOS')}
+          {t('Download ENJAZ FORCE for macOS')}
         </a>
       ) : (
         <p>
@@ -144,7 +144,7 @@ export const DesktopSettings = () => {
       )}
       <p>
         {t(
-          'Requires macOS 14.2 or later on Apple silicon. Install Twenty in Applications, then connect this workspace through your browser. Each person signs in with their own Twenty account.',
+          'Requires macOS 14.2 or later on Apple silicon. Install ENJAZ FORCE in Applications, then connect this workspace through your browser. Each person signs in with their own ENJAZ FORCE account.',
         )}
       </p>
       {error && (

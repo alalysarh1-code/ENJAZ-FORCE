@@ -1,9 +1,9 @@
 # Media Notes
 
-Example Twenty app demonstrating media recording with the **standard web
+Example ENJAZ FORCE app demonstrating media recording with the **standard web
 APIs**: the sandbox polyfills `navigator.mediaDevices.getUserMedia` and
 `MediaRecorder`, so the recording code reads like it would in any web page.
-The only Twenty-specific call is `uploadFile` from
+The only ENJAZ FORCE-specific call is `uploadFile` from
 `twenty-sdk/front-component`, which stores the recorded blob in a FILES
 field.
 
@@ -14,7 +14,7 @@ URL.
 
 ## Run the e2e regression test
 
-The test drives the full flow against a local Twenty instance with Chromium's
+The test drives the full flow against a local ENJAZ FORCE instance with Chromium's
 fake media devices (no real microphone or camera needed):
 
 Cookie sessions are credentialed, so the front only authenticates from the

@@ -6,9 +6,9 @@ export default defineApplication({
   universalIdentifier: APPLICATION_UNIVERSAL_IDENTIFIER,
   displayName: 'Telegram',
   description:
-    'Connect Telegram accounts to workspace members so they can use Twenty from a direct message with the bot.',
+    'Connect Telegram accounts to workspace members so they can use ENJAZ FORCE from a direct message with the bot.',
   logo: 'public/telegram.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   websiteUrl:
     'https://github.com/twentyhq/twenty/tree/main/packages/twenty-apps/public/telegram',

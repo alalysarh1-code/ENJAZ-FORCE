@@ -8,7 +8,7 @@ export default defineApplication({
   description:
     'Your CRM, in the conversation. Mention the bot or DM it to read, create, update and soft-delete records without leaving Slack, and post messages, ephemerals, updates, deletes and reactions from your workflows.',
   logoUrl: 'public/slack.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   websiteUrl:
     'https://github.com/twentyhq/twenty/tree/main/packages/twenty-apps/public/slack',

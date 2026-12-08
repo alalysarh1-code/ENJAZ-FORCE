@@ -81,7 +81,7 @@ const ingestUnipileMessage = async ({
   if (ingestedMessageCount === 0) {
     return {
       handled: false,
-      reason: 'Message carries no content or nobody in it is in Twenty',
+      reason: 'Message carries no content or nobody in it is in ENJAZ FORCE',
     };
   }
 

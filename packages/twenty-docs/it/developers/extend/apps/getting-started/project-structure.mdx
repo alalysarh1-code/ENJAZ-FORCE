@@ -1,6 +1,6 @@
 ---
 title: Struttura del progetto
-description: Cosa contiene un'app Twenty creata con lo scaffold — file, cartelle e cosa fa ognuno di essi.
+description: Cosa contiene un'app ENJAZ FORCE creata con lo scaffold — file, cartelle e cosa fa ognuno di essi.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -72,7 +72,7 @@ my-twenty-app/
 Il valore `engines.twenty` generato imposta la versione minima del server alla versione major e minor di quell'SDK. I flussi di lavoro GitHub Actions generati bloccano separatamente la CLI.
 
 * **`twenty-sdk`** fornisce definizioni delle app, helper di runtime e integrazione del renderer. Usa il pacchetto **`twenty`** installato separatamente per i comandi CLI e gli strumenti di build/scaffolding.
-* **`twenty-client-sdk`** *viene* importato dal codice della tua app (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), ma Twenty lo fornisce a runtime: le funzioni di logica lo ricevono da un layer SDK generato e i componenti di front-end lo risolvono da moduli forniti dal server. La copia installata viene utilizzata solo per il type checking e per la build al momento del deploy, quindi non è mai necessario includerla nel bundle distribuito.
+* **`twenty-client-sdk`** *viene* importato dal codice della tua app (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), man ENJAZ FORCE lo fornisce a runtime: le funzioni di logica lo ricevono da un layer SDK generato e i componenti di front-end lo risolvono da moduli forniti dal server. La copia installata viene utilizzata solo per il type checking e per la build al momento del deploy, quindi non è mai necessario includerla nel bundle distribuito.
 
 Mantenere uno qualsiasi dei pacchetti sotto `dependencies` lo inserisce nel bundle di runtime dell'app installata, dove rappresenta solo zavorra. `twenty app build` emette un avviso quando uno dei due è ancora elencato sotto `dependencies`.
 

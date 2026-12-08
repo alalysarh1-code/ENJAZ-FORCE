@@ -15,7 +15,7 @@ vi.mock('twenty-client-sdk/core', () => ({
 }));
 
 describe('createFathomCoreApiClient', () => {
-  it('runs as the application and retries Twenty rate limits', () => {
+  it('runs as the application and retries ENJAZ FORCE rate limits', () => {
     createFathomCoreApiClient();
 
     expect(mocks.coreApiClientConstructor).toHaveBeenCalledExactlyOnceWith({

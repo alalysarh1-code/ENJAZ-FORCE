@@ -9,10 +9,10 @@ export class TwentyRequestError extends Error {
     super(
       status === 401
         ? i18n._(
-            'Twenty returned {status} for {path}. Reconnect your workspace.',
+            'ENJAZ FORCE returned {status} for {path}. Reconnect your workspace.',
             { status, path },
           )
-        : i18n._('Twenty returned {status} for {path}. Please try again.', {
+        : i18n._('ENJAZ FORCE returned {status} for {path}. Please try again.', {
             status,
             path,
           }),

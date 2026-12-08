@@ -1,14 +1,14 @@
 ---
 title: Primitivele
 sidebarTitle: Prezentare generală
-description: Controale fundamentale pentru construirea de interfețe cu Twenty UI.
+description: Controale fundamentale pentru construirea de interfețe cu ENJAZ FORCE UI.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Primitivele sunt controalele fundamentale din Twenty UI. Acestea includ elemente de intrare, elemente de afișare, navigare și controale compuse, cum ar fi Select, Popover și AlertDialog. Fiecare primitivă primește date și funcții callback de la aplicația dvs.
+Primitivele sunt controalele fundamentale din ENJAZ FORCE UI. Acestea includ elemente de intrare, elemente de afișare, navigare și controale compuse, cum ar fi Select, Popover și AlertDialog. Fiecare primitivă primește date și funcții callback de la aplicația dvs.
 
 Importați primitive dintr-un punct de intrare al familiei, cum ar fi `twenty-ui/primitives/input`. Punctul de intrare agregat `twenty-ui/primitives` exportă, de asemenea, fiecare familie de primitive. Consultați [Noțiuni introductive](/ro/ui/getting-started) pentru instalare și configurarea temei.
 
@@ -53,11 +53,11 @@ Imbricați Popup în Positioner și Positioner în Portal. Plasați conținutul 
 
 Fiecare parte randată își păstrează propriile atribute native, ținta ref și compoziția de randare. [Autocomplete](/ro/ui/primitives/input/autocomplete) păstrează, de asemenea, părțile instalate upstream pentru colecție, grupare, grilă, filtrare și stare.
 
-[Dialog](/ro/ui/primitives/surfaces/dialog) și [AlertDialog](/ro/ui/primitives/surfaces/alert-dialog) expun părți separate `Portal`, `Backdrop`, `Viewport` și `Popup`. Configurează montarea și destinația pentru Portal, aspectul suprapunerii pentru Backdrop și Viewport, precum și dimensiunea și focalizarea conținutului pentru Popup. Fiecare parte își păstrează propriile atribute native, ținta ref și compoziția de randare. Aceste API-uri de dialog sunt pentru UI independentă și gazda Twenty. Componentele Front utilizează [API-ul de dialog al gazdei SDK](/ro/developers/extend/apps/layout/front-components#host-communication-api).
+[Dialog](/ro/ui/primitives/surfaces/dialog) și [AlertDialog](/ro/ui/primitives/surfaces/alert-dialog) expun părți separate `Portal`, `Backdrop`, `Viewport` și `Popup`. Configurează montarea și destinația pentru Portal, aspectul suprapunerii pentru Backdrop și Viewport, precum și dimensiunea și focalizarea conținutului pentru Popup. Fiecare parte își păstrează propriile atribute native, ținta ref și compoziția de randare. Aceste API-uri de dialog sunt pentru UI independentă și gazdan ENJAZ FORCE. Componentele Front utilizează [API-ul de dialog al gazdei SDK](/ro/developers/extend/apps/layout/front-components#host-communication-api).
 
 ### Componente personalizate {#custom-components}
 
-Pentru părțile care acceptă `render`, transmiteți un element sau o componentă compatibilă pentru a înlocui elementul implicit. De exemplu, `Popover.Trigger` poate utiliza un `Button` Twenty UI, păstrându-și comportamentul de declanșator.
+Pentru părțile care acceptă `render`, transmiteți un element sau o componentă compatibilă pentru a înlocui elementul implicit. De exemplu, `Popover.Trigger` poate utiliza un `Button` ENJAZ FORCE UI, păstrându-și comportamentul de declanșator.
 
 Un înveliș personalizat trebuie să transmită proprietățile și ref furnizate către elementul interactiv. Acest lucru păstrează gestionarele de evenimente, atributele de accesibilitate, poziționarea și restabilirea focalizării. Acest exemplu le redirecționează prin `Button`, care le atașează butonului său nativ.
 

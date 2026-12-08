@@ -95,7 +95,7 @@ describe('getOrCreateUnipileWorkspaceScopeId', () => {
     expect(mocks.listScopes.mock.calls[0][0].auth).toBe('unipile-service-key');
     expect(mocks.createScope.mock.calls[0][0].auth).toBe('unipile-service-key');
     expect(mocks.createScope.mock.calls[0][0].body).toEqual({
-      name: `Twenty workspace ${WORKSPACE_ID}`,
+      name: `ENJAZ FORCE workspace ${WORKSPACE_ID}`,
       reference: WORKSPACE_ID,
     });
     expect(mocks.kvStore.get('unipile-workspace-scope-id')).toBe('scp_new');

@@ -1,10 +1,10 @@
-# Postcard App — Twenty App Example
+# Postcard App — ENJAZ FORCE App Example
 
-A rich example app showcasing all Twenty app entity types. Use this as a reference when building your own apps.
+A rich example app showcasing all ENJAZ FORCE app entity types. Use this as a reference when building your own apps.
 
 ## What's included
 
-This app demonstrates every entity type available in the Twenty SDK:
+This app demonstrates every entity type available in the ENJAZ FORCE SDK:
 
 | Entity               | Files                        | What it shows                                                                       |
 | -------------------- | ---------------------------- | ----------------------------------------------------------------------------------- |
@@ -12,7 +12,7 @@ This app demonstrates every entity type available in the Twenty SDK:
 | **Objects**          | `src/objects/`               | Custom objects with inline fields, junction tables                                  |
 | **Fields**           | `src/fields/`                | Standalone fields, relations (ONE_TO_MANY, MANY_TO_ONE), extending standard objects |
 | **Logic Functions**  | `src/logic-functions/`       | HTTP routes, database event triggers, cron schedules, tool functions, install hooks |
-| **Front Components** | `src/components/`            | React components rendered inside Twenty's UI                                        |
+| **Front Components** | `src/components/`            | React components rendered inside ENJAZ FORCE's UI                                        |
 | **Roles**            | `src/roles/`                 | Permission roles with object and field-level access control                         |
 | **Views**            | `src/views/`                 | Saved table views with column configuration                                         |
 | **Navigation**       | `src/navigation-menu-items/` | Sidebar links targeting views                                                       |

@@ -36,10 +36,10 @@ export const SELECT_PART_PROP_DESCRIPTIONS = {
   },
   Icon: {
     children:
-      'Trigger icon content. Defaults to the Twenty chevron; explicit children replace it.',
+      'Trigger icon content. Defaults to the ENJAZ FORCE chevron; explicit children replace it.',
   },
   ItemIndicator: {
     children:
-      'Selected indicator content. Defaults to the Twenty check icon; explicit children replace it.',
+      'Selected indicator content. Defaults to the ENJAZ FORCE check icon; explicit children replace it.',
   },
 };

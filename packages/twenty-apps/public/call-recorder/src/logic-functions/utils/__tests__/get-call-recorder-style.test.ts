@@ -14,7 +14,7 @@ describe('getCallRecorderStyle', () => {
   });
 
   it.each(['', 'workspace', 'LOGO'])(
-    'falls back to the Twenty style for %j',
+    'falls back to the ENJAZ FORCE style for %j',
     (value) => {
       vi.stubEnv('CALL_RECORDER_STYLE', value);
 

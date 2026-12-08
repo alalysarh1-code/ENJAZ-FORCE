@@ -59,7 +59,7 @@ describe('buildCameraTileWorkspaceComposites', () => {
     expect(renderedTexts()).toEqual([CAMERA_TILE_POWERED_BY_LABEL]);
   });
 
-  it('leaves the tile to the Twenty fallback without a logo or a drawable name', async () => {
+  it('leaves the tile to the ENJAZ FORCE fallback without a logo or a drawable name', async () => {
     const composites = await buildCameraTileWorkspaceComposites({
       sharp,
       renderText,

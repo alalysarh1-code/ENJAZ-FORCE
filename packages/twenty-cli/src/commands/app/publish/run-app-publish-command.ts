@@ -39,7 +39,7 @@ export const runAppPublishCommand: CommandRun = async (context) => {
     throw new CliError({
       code: 'INVALID_INPUT',
       exitCode: EXIT_CODE.USAGE,
-      message: 'npm publishing does not use a Twenty remote.',
+      message: 'npm publishing does not use an ENJAZ FORCE remote.',
     });
   }
 

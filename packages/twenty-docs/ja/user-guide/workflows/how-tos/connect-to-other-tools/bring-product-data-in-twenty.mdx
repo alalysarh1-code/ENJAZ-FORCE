@@ -1,9 +1,9 @@
 ---
-title: 製品データを Twenty に取り込む
+title: 製品データを ENJAZ FORCE に取り込む
 description: データウェアハウスの製品カタログデータをスケジュールに基づいてCRMに同期します。
 ---
 
-このパターンを使用して、データウェアハウス（例: Snowflake、BigQuery、PostgreSQL）の製品データとTwentyの同期を維持します。
+このパターンを使用して、データウェアハウス（例: Snowflake、BigQuery、PostgreSQL）の製品データとENJAZ FORCEの同期を維持します。
 
 ## ワークフローの構成 {#workflow-structure}
 
@@ -11,7 +11,7 @@ description: データウェアハウスの製品カタログデータをスケ�
 2. **Code**: データウェアハウスをクエリする
 3. **Code**（任意）：データを配列として整形
 4. **Iterator**: 各製品をループ処理する
-5. **Upsert Record**: Twentyで作成または更新
+5. **Upsert Record**: ENJAZ FORCEで作成または更新
 
 <img src="/images/user-guide/workflows/create_users_workflow.png" style={{width:'100%'}} />
 

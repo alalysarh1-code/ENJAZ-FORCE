@@ -37,7 +37,7 @@ const TARGET_USER_ID = 'target-user-id';
 const TARGET_USER_WORKSPACE_ID = 'target-user-workspace-id';
 const MEMBERSHIP_CREATED_AT = new Date('2026-01-01T00:00:00.000Z');
 const REPLACEMENT_PROVISIONING_URI =
-  'otpauth://totp/Twenty%20-%20Apple:target@example.com?secret=REPLACEMENT';
+  'otpauth://totp/ENJAZ%20FORCE%20-%20Apple:target@example.com?secret=REPLACEMENT';
 
 const ACTOR = {
   id: 'actor-user-id',

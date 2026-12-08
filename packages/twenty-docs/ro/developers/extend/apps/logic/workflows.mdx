@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Definiți un flux de lucru {#define-a-workflow}
 
-Aplicațiile pot include fluxuri de lucru. Fiecare apel `defineWorkflow()` descrie un flux de lucru: un declanșator și pașii pe care îi execută. La instalare, Twenty îl creează ca flux de lucru activ în spațiul de lucru, gata de rulare.
+Aplicațiile pot include fluxuri de lucru. Fiecare apel `defineWorkflow()` descrie un flux de lucru: un declanșator și pașii pe care îi execută. La instalare, ENJAZ FORCE îl creează ca flux de lucru activ în spațiul de lucru, gata de rulare.
 
 Acest flux de lucru rulează atunci când este creată o companie. Apelează una dintre funcțiile logice ale aplicației, apoi scrie rezultatul în companie:
 
@@ -68,7 +68,7 @@ export default defineWorkflow({
 
 Puncte cheie:
 
-* Fluxul de lucru și fiecare pas au nevoie de propriul `universalIdentifier`, iar declanșatorul poate avea unul. Păstrați-le stabile între versiuni: astfel Twenty identifică fluxul de lucru instalat la următoarea instalare.
+* Fluxul de lucru și fiecare pas au nevoie de propriul `universalIdentifier`, iar declanșatorul poate avea unul. Păstrați-le stabile între versiuni: astfel ENJAZ FORCE identifică fluxul de lucru instalat la următoarea instalare.
 * `nextStepIds` conectează graful. Declanșatorul indică spre primii pași, iar fiecare pas indică spre pașii care se execută după acesta.
 * Un pas citește rezultatul anterior cu `{{trigger.\<path>}}` sau `{{\<step universalIdentifier>.\<path>}}`.
 * Compilarea validează întreaga definiție: tipurile de declanșatoare sau pași neacceptate, legăturile de pași defecte și referințele la pași necunoscuți o fac să eșueze.
@@ -82,7 +82,7 @@ Pașii și declanșatoarele indică metadate prin identificator universal, nicio
 * **Funcții logice**: cele proprii ale aplicației, expuse ca [acțiune de flux de lucru](/ro/developers/extend/apps/logic/logic-functions#exposing-a-function-as-an-ai-tool-or-workflow-action) cu `workflowActionTriggerSettings`. Aplicația personalizată a spațiului de lucru poate, de asemenea, să facă referire la acțiunile fluxurilor de lucru ale celorlalte aplicații instalate în spațiul de lucru, la fel cum pot fluxurile de lucru create în aplicație.
 * **Agenți**: cei proprii ai aplicației, din [`defineAgent()`](/ro/developers/extend/apps/logic/skills-and-agents).
 
-O referință pe care Twenty nu o poate rezolva face instalarea să eșueze.
+O referință pe care ENJAZ FORCE nu o poate rezolva face instalarea să eșueze.
 
 ## Declanșatoare {#triggers}
 
@@ -96,7 +96,7 @@ O referință pe care Twenty nu o poate rezolva face instalarea să eșueze.
 
 Un flux de lucru manual fără `availability` nu primește nicio intrare în meniul de comenzi.
 
-Fiecare declanșator acceptă, de asemenea, opțional `name`, `position` și `outputSchema`, care doar determină cum arată fluxul de lucru în editor. Fără acestea, Twenty folosește un nume precum `Manual trigger`, plasează declanșatorul în partea de sus a pânzei și calculează schema de ieșire din setări.
+Fiecare declanșator acceptă, de asemenea, opțional `name`, `position` și `outputSchema`, care doar determină cum arată fluxul de lucru în editor. Fără acestea, ENJAZ FORCE folosește un nume precum `Manual trigger`, plasează declanșatorul în partea de sus a pânzei și calculează schema de ieșire din setări.
 
 Un flux de lucru webhook ascultă la `https://\<your-twenty-domain>/webhooks/workflows/\<workspaceId>/\<workflowId>`, unde `workflowId` este id-ul fluxului de lucru instalat. Corpul cererii este disponibil ca `{{trigger.\<path>}}`.
 

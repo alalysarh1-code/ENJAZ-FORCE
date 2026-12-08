@@ -34,7 +34,7 @@ export default defineTimelineActivityType({
 
 ## Eventi automatici ed espliciti {#automatic-and-explicit-events}
 
-Aggiungi `emit` quando Twenty dovrebbe creare questo tipo automaticamente. `emit.on` supporta `created`, `updated`, `deleted`, `restored`, `linked`, e `unlinked`, mentre `emit.objectUniversalIdentifier` identifica l'oggetto sorgente. Solo un tipo efficace può gestire la stessa chiave di emissione — `on`, oggetto e opzionale attraverso la relazione — in uno spazio di lavoro.
+Aggiungi `emit` quando ENJAZ FORCE dovrebbe creare questo tipo automaticamente. `emit.on` supporta `created`, `updated`, `deleted`, `restored`, `linked`, e `unlinked`, mentre `emit.objectUniversalIdentifier` identifica l'oggetto sorgente. Solo un tipo efficace può gestire la stessa chiave di emissione — `on`, oggetto e opzionale attraverso la relazione — in uno spazio di lavoro.
 
 Senza `emit.through`, l'evento è scritto sulla timeline del record di origine. Per adattarlo ai record correlati, imposta `emit.through.relationFieldUniversalIdentifier` o a una relazione diretta tra molti o a una [relazione di giunzione uno-a-molto](/it/developers/extend/apps/data/relations#junction-relations) sull'oggetto sorgente. Amante delle relazioni morph ad ogni membro del loro gruppo morph, in modo da una singola dichiarazione può colpire diversi tipi di oggetti.
 
@@ -70,7 +70,7 @@ export default defineTimelineActivityType({
 
 Per impostazione predefinita, viene emesso un evento `updated` through per ogni aggiornamento della sorgente. Imposta `emit.through.triggerFieldUniversalIdentifiers` quando solo le modifiche ai campi sorgente selezionati devono apparire nelle timeline di destinazione.
 
-Un evento `linked` viene contrassegnato da una marca temporale nel momento in cui viene scritto. Quando il record di origine contiene il proprio momento temporale, imposta `emit.through.happensAtFieldUniversalIdentifier` su un campo `DATE_TIME` o `DATE` dell'oggetto di origine: la cronologia ancora invece l'evento al valore di quel campo e lo segue quando il valore cambia. Gli eventi email e calendario standard di Twenty usano questa opzione per ancorarsi a `receivedAt` e `startsAt`.
+Un evento `linked` viene contrassegnato da una marca temporale nel momento in cui viene scritto. Quando il record di origine contiene il proprio momento temporale, imposta `emit.through.happensAtFieldUniversalIdentifier` su un campo `DATE_TIME` o `DATE` dell'oggetto di origine: la cronologia ancora invece l'evento al valore di quel campo e lo segue quando il valore cambia. Gli eventi email e calendario standard di ENJAZ FORCE usano questa opzione per ancorarsi a `receivedAt` e `startsAt`.
 
 Ometti `emit` per un evento di dominio esplicito creato dalla tua funzione logica. In questo modo si evita di produrre sia una riga di audit automatica sia una riga esplicita per la stessa operazione.
 
@@ -85,11 +85,11 @@ export default defineTimelineActivityType({
 });
 ```
 
-Crea eventi espliciti con [`createTimelineActivity()`](/it/developers/extend/apps/logic/logic-functions#create-a-timeline-activity). Il codice dell'app usa identificatori universali stabili; Twenty risolve gli ID dei metadati specifici dell'installazione.
+Crea eventi espliciti con [`createTimelineActivity()`](/it/developers/extend/apps/logic/logic-functions#create-a-timeline-activity). Il codice dell'app usa identificatori universali stabili; ENJAZ FORCE risolve gli ID dei metadati specifici dell'installazione.
 
 ## Rendering personalizzato {#custom-rendering}
 
-Senza un componente front, Twenty esegue il rendering di una riga generica nativa a partire dall'etichetta del tipo, dall'icona e dai metadati dell'oggetto collegato. Questo funziona per oggetti standard e personalizzati senza un renderer specifico dell'oggetto.
+Senza un componente front, ENJAZ FORCE esegue il rendering di una riga generica nativa a partire dall'etichetta del tipo, dall'icona e dai metadati dell'oggetto collegato. Questo funziona per oggetti standard e personalizzati senza un renderer specifico dell'oggetto.
 
 Per dettagli personalizzati, imposta `frontComponentUniversalIdentifier` su un componente front appartenente alla stessa app:
 
@@ -103,7 +103,7 @@ export default defineTimelineActivityType({
 });
 ```
 
-La riga nativa rimane la presentazione compressa. Twenty monta il componente front solo dopo che l'utente espande quella riga, evitando una sandbox e un worker per ogni evento visibile. All'interno del componente, chiama `useTimelineActivityId()` da `twenty-sdk/front-component` per leggere l'ID della riga e recuperare tutti i dati necessari alla presentazione. Restituisce `null` quando il componente viene sottoposto a rendering al di fuori di una riga della timeline.
+La riga nativa rimane la presentazione compressa. ENJAZ FORCE monta il componente front solo dopo che l'utente espande quella riga, evitando una sandbox e un worker per ogni evento visibile. All'interno del componente, chiama `useTimelineActivityId()` da `twenty-sdk/front-component` per leggere l'ID della riga e recuperare tutti i dati necessari alla presentazione. Restituisce `null` quando il componente viene sottoposto a rendering al di fuori di una riga della timeline.
 
 ## Sovrascrivere la presentazione di un'altra applicazione
 
@@ -170,7 +170,7 @@ mutation ResetTimelineActivityType($id: UUID!) {
 | `universalIdentifier`                             | Sì           | UUID stabile per il tipo tra installazioni e aggiornamenti                                                                        |
 | `name`                                            | Sì           | Nome programmatico locale dell'app; deve essere univoco all'interno dell'app                                                      |
 | `label`                                           | Sì           | Testo dell'azione rivolto all'utente usato dal renderer nativo                                                                    |
-| `icon`                                            | No           | Nome dell'icona Twenty visualizzata accanto all'evento                                                                            |
+| `icon`                                            | No           | Nome dell'iconan ENJAZ FORCE visualizzata accanto all'evento                                                                            |
 | `emit`                                            | No           | Dichiarazione di emissione automatica; ometti per i tipi solo espliciti                                                           |
 | `emit.on`                                         | Con emit     | Azione di audit che causa la scrittura di questo tipo                                                                             |
 | `emit.objectUniversalIdentifier`                  | Con emit     | Oggetto i cui record emettono questo tipo                                                                                         |

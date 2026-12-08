@@ -98,7 +98,7 @@ export const presentSlackRecordDetails = async (
     await presentDetailsError({
       slackClient,
       triggerId,
-      message: 'Record details are only available to Twenty workspace members.',
+      message: 'Record details are only available to ENJAZ FORCE workspace members.',
     });
 
     return { ok: true, skipped: 'Viewer does not map to a workspace member' };
@@ -110,7 +110,7 @@ export const presentSlackRecordDetails = async (
     await presentDetailsError({
       slackClient,
       triggerId,
-      message: 'The Twenty workspace URL is not configured.',
+      message: 'The ENJAZ FORCE workspace URL is not configured.',
     });
 
     return { ok: true, skipped: 'Workspace URL is unavailable' };
@@ -130,7 +130,7 @@ export const presentSlackRecordDetails = async (
     await presentDetailsError({
       slackClient,
       triggerId,
-      message: 'This preview does not point to a Twenty record.',
+      message: 'This preview does not point to an ENJAZ FORCE record.',
     });
 
     return { ok: true, skipped: 'No resolvable record in the event' };
@@ -163,7 +163,7 @@ export const presentSlackRecordDetails = async (
       triggerId,
       message: isDefined(record)
         ? 'This record has no name to show.'
-        : 'This record could not be found in Twenty.',
+        : 'This record could not be found in ENJAZ FORCE.',
     });
 
     return { ok: true, skipped: 'Record is missing or unreadable' };

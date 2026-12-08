@@ -1,14 +1,14 @@
 ---
 title: العناصر الأساسية
 sidebarTitle: نظرة عامة
-description: عناصر التحكم الأساسية لبناء واجهات باستخدام Twenty UI.
+description: عناصر التحكم الأساسية لبناء واجهات باستخدام ENJAZ FORCE UI.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## نظرة عامة {#overview}
 
-العناصر الأساسية هي عناصر التحكم التأسيسية في Twenty UI. تتضمن عناصر إدخال وعناصر عرض وتنقّل وعناصر تحكم مركبة مثل Select وPopover وAlertDialog. يتلقى كل عنصر أساسي البيانات ودوال الاستدعاء الخلفي من تطبيقك.
+العناصر الأساسية هي عناصر التحكم التأسيسية في ENJAZ FORCE UI. تتضمن عناصر إدخال وعناصر عرض وتنقّل وعناصر تحكم مركبة مثل Select وPopover وAlertDialog. يتلقى كل عنصر أساسي البيانات ودوال الاستدعاء الخلفي من تطبيقك.
 
 استورد العناصر الأساسية من نقطة إدخال عائلة، مثل `twenty-ui/primitives/input`. يُصدّر الإدخال المجمّع `twenty-ui/primitives` أيضًا كل مجموعة من العناصر الأولية. راجع [بدء الاستخدام](/ar/ui/getting-started) للتثبيت وإعداد النسق.
 
@@ -53,11 +53,11 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 يحافظ كل جزء معروض على سماته الأصلية الخاصة به، وهدف ref، وتركيب العرض. يحافظ [Autocomplete](/ar/ui/primitives/input/autocomplete) أيضًا على أجزاء المجموعة والتجميع والشبكة والتصفية والحالة المثبّتة من المصدر الأساسي.
 
-يعرض [Dialog](/ar/ui/primitives/surfaces/dialog) و[AlertDialog](/ar/ui/primitives/surfaces/alert-dialog) أجزاء `Portal` و`Backdrop` و`Viewport` و`Popup` منفصلة. اضبط التركيب والوجهة في Portal، ومظهر التراكب في Backdrop وViewport، وحجم المحتوى والتركيز في Popup. يحافظ كل جزء على سماته الأصلية وهدف المرجع وتركيب العرض الخاص به. واجهات برمجة تطبيقات مربع الحوار هذه مخصصة لواجهة المستخدم المستقلة ومضيف Twenty. تستخدم مكونات Front [واجهة برمجة تطبيقات مربع حوار مضيف SDK](/ar/developers/extend/apps/layout/front-components#host-communication-api).
+يعرض [Dialog](/ar/ui/primitives/surfaces/dialog) و[AlertDialog](/ar/ui/primitives/surfaces/alert-dialog) أجزاء `Portal` و`Backdrop` و`Viewport` و`Popup` منفصلة. اضبط التركيب والوجهة في Portal، ومظهر التراكب في Backdrop وViewport، وحجم المحتوى والتركيز في Popup. يحافظ كل جزء على سماته الأصلية وهدف المرجع وتركيب العرض الخاص به. واجهات برمجة تطبيقات مربع الحوار هذه مخصصة لواجهة المستخدم المستقلة ومضيف ENJAZ FORCE. تستخدم مكونات Front [واجهة برمجة تطبيقات مربع حوار مضيف SDK](/ar/developers/extend/apps/layout/front-components#host-communication-api).
 
 ### المكوّنات المخصصة {#custom-components}
 
-بالنسبة إلى الأجزاء التي تدعم `render`، مرّر عنصرًا أو مكوّنًا متوافقًا لاستبدال العنصر الافتراضي. على سبيل المثال، يمكن لـ `Popover.Trigger` استخدام `Button` من واجهة Twenty مع الاحتفاظ بسلوك المشغّل الخاص به.
+بالنسبة إلى الأجزاء التي تدعم `render`، مرّر عنصرًا أو مكوّنًا متوافقًا لاستبدال العنصر الافتراضي. على سبيل المثال، يمكن لـ `Popover.Trigger` استخدام `Button` من واجهة ENJAZ FORCE مع الاحتفاظ بسلوك المشغّل الخاص به.
 
 يجب أن يمرّر الغلاف المخصص الخصائص وref المزوّدين إلى العنصر التفاعلي. يحافظ هذا على معالجات الأحداث، وسمات إمكانية الوصول، والتموضع، واستعادة التركيز. يمرّرها هذا المثال عبر `Button`، الذي يربطها بزره الأصلي.
 

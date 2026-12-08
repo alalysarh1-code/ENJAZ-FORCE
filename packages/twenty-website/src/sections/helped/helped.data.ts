@@ -16,22 +16,22 @@ export type HelpedCardRecord = {
 export const HELPED_CARDS: readonly HelpedCardRecord[] = [
   {
     wordmark: 'W3villa',
-    heading: msg`Ship a product on Twenty`,
-    body: msg`W3villa built W3Grads for AI mock interviews at scale, with Twenty as the operational backbone.`,
+    heading: msg`Ship a product on ENJAZ FORCE`,
+    body: msg`W3villa built W3Grads for AI mock interviews at scale, with ENJAZ FORCE as the operational backbone.`,
     illustration: 'target',
     href: '/customers/w3villa',
   },
   {
     wordmark: 'AC&T',
     heading: msg`Own your CRM end to end`,
-    body: msg`AC&T replaced a shuttered vendor CRM with self-hosted Twenty and cut CRM costs by more than 90%.`,
+    body: msg`AC&T replaced a shuttered vendor CRM with self-hosted ENJAZ FORCE and cut CRM costs by more than 90%.`,
     illustration: 'spaceship',
     href: '/customers/act-education',
   },
   {
     wordmark: 'NetZero',
     heading: msg`Grow with a flexible foundation`,
-    body: msg`NetZero runs a modular Twenty setup across carbon credits, ag products, and industrial systems.`,
+    body: msg`NetZero runs a modular ENJAZ FORCE setup across carbon credits, ag products, and industrial systems.`,
     illustration: 'money',
     href: '/customers/netzero',
   },

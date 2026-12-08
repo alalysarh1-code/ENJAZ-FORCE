@@ -6,7 +6,7 @@ All notable changes to this application are documented in this file.
 
 - Add personal Fathom connections: each member can connect their own account
   from App preferences and import their own calls and history.
-- Fix imports that failed silently or looped, and retry Twenty and Fathom rate
+- Fix imports that failed silently or looped, and retry ENJAZ FORCE and Fathom rate
   limits.
 - Fix the daily media reconciliation, which failed in every workspace.
 - Return partial results from List Fathom Calls By Participant instead of
@@ -42,7 +42,7 @@ All notable changes to this application are documented in this file.
 ## 0.1.0
 
 - Add per-user Fathom OAuth and signed webhook registration.
-- Sync new Fathom recordings into idempotent Twenty Call Recordings.
+- Sync new Fathom recordings into idempotent ENJAZ FORCE Call Recordings.
 - Delete registered Fathom webhooks when the app is uninstalled.
 - Import the last 31 days of recordings when a Fathom account is connected
   and accept manual history imports, paced per connected account.

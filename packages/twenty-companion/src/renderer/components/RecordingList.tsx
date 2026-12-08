@@ -24,7 +24,7 @@ export const RecordingList = ({ state, isPending, command }: ActionProps) => {
             <button
               type="button"
               disabled={isPending('open-recording')}
-              title={i18n._('Open in Twenty')}
+              title={i18n._('Open in ENJAZ FORCE')}
               onClick={() =>
                 void command({
                   type: 'open-recording',
@@ -75,7 +75,7 @@ export const RecordingList = ({ state, isPending, command }: ActionProps) => {
     >
       <p>
         {i18n._(
-          'Your recorded conversations will appear here and in your Twenty workspace.',
+          'Your recorded conversations will appear here and in your ENJAZ FORCE workspace.',
         )}
       </p>
     </Empty>

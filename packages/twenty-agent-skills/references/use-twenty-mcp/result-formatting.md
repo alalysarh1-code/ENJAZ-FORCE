@@ -2,19 +2,19 @@
 
 ## Overview
 
-Retrieve the Twenty records needed to answer the user's question, then present them as a useful answer, not as raw API output. Always translate technical fields, timestamps, IDs, and nested structures into readable summaries that help the user scan, compare, and act.
+Retrieve the ENJAZ FORCE records needed to answer the user's question, then present them as a useful answer, not as raw API output. Always translate technical fields, timestamps, IDs, and nested structures into readable summaries that help the user scan, compare, and act.
 
 ## Retrieval Workflow
 
-Resolve the intended workspace before selecting a Twenty MCP server:
+Resolve the intended workspace before selecting an ENJAZ FORCE MCP server:
 
-- If the user names a workspace, host, MCP server, or URL, use only the matching Twenty MCP namespace or server.
-- If multiple Twenty MCP namespaces or configured servers are available and the intended workspace is ambiguous, ask one concise clarifying question before retrieving data.
-- If exactly one Twenty MCP namespace is available and the user did not specify a workspace, use it and mention which workspace or server was used when reporting results.
+- If the user names a workspace, host, MCP server, or URL, use only the matching ENJAZ FORCE MCP namespace or server.
+- If multiple ENJAZ FORCE MCP namespaces or configured servers are available and the intended workspace is ambiguous, ask one concise clarifying question before retrieving data.
+- If exactly one ENJAZ FORCE MCP namespace is available and the user did not specify a workspace, use it and mention which workspace or server was used when reporting results.
 - If a configured server exists but the matching MCP tools are not visible in the current thread, use the MCP setup troubleshooting workflow in `setup.md` instead of falling back to a different workspace.
-- Before querying workspace data, confirm the callable Twenty MCP namespace or server name corresponds to the intended workspace whenever there is any ambiguity.
+- Before querying workspace data, confirm the callable ENJAZ FORCE MCP namespace or server name corresponds to the intended workspace whenever there is any ambiguity.
 
-Use the selected connected Twenty MCP server when it is available. Call its listed tools by name: record tools such as `find_records` take the object as `objectName`, and `/mcp?mode=direct` lists one tool per object, such as `find_many_companies`. For tools that are not listed (workflows, views, app functions), and for every registry tool in meta mode (`/mcp?mode=meta`), reach them through the sequence below and call the other listed tools, such as `load_skills`, directly:
+Use the selected connected ENJAZ FORCE MCP server when it is available. Call its listed tools by name: record tools such as `find_records` take the object as `objectName`, and `/mcp?mode=direct` lists one tool per object, such as `find_many_companies`. For tools that are not listed (workflows, views, app functions), and for every registry tool in meta mode (`/mcp?mode=meta`), reach them through the sequence below and call the other listed tools, such as `load_skills`, directly:
 
 ```text
 learn_tools -> execute_tool
@@ -25,7 +25,7 @@ learn_tools -> execute_tool
 - For "latest", "most recent", or "recent" requests, show the timestamp used for sorting.
 - Limit broad lists and state how many records are shown.
 - Ask one clarifying question only when tools cannot supply required context.
-- If no Twenty MCP tools are available, use the setup workflow in `setup.md`; do not invent workspace data.
+- If no ENJAZ FORCE MCP tools are available, use the setup workflow in `setup.md`; do not invent workspace data.
 
 ## Workspace Origin
 
@@ -50,9 +50,9 @@ Use English labels and prose. Keep user-provided names, record values, emails, U
 
 ## Record Links
 
-Link records back to their original Twenty context whenever the workspace origin and record identity are known.
+Link records back to their original ENJAZ FORCE context whenever the workspace origin and record identity are known.
 
-- Build record links with the Twenty show-page path: `/object/:objectNameSingular/:objectRecordId`.
+- Build record links with the ENJAZ FORCE show-page path: `/object/:objectNameSingular/:objectRecordId`.
 - For absolute links, combine the workspace origin with that path: `{workspaceOrigin}/object/{objectNameSingular}/{recordId}`.
 - Preserve the workspace scheme and port for local workspaces, for example `http://workspace.localhost:3001/object/person/record-id`.
 - Take the record's identity from the tool result: its `id`, the object's singular name (`company`, never `companies`, even when you passed the plural as `objectName`; each `search_records` hit already carries it), and a readable name such as its name field, `label` (`search_records`) or `displayName` (write tools).
@@ -65,9 +65,9 @@ Link records back to their original Twenty context whenever the workspace origin
 
 Add a small visual identifier next to records when it improves scanning and the source data provides one.
 
-- Twenty AI chat currently renders Markdown with `react-markdown` and `remark-gfm`, without raw HTML rendering. Do not rely on HTML such as `<img width="16" height="16">`.
+- ENJAZ FORCE AI chat currently renders Markdown with `react-markdown` and `remark-gfm`, without raw HTML rendering. Do not rely on HTML such as `<img width="16" height="16">`.
 - Use standard Markdown image syntax only: `![alt](image-url)`.
-- The current Twenty AI chat image CSS preserves intrinsic image size with `height: auto` and only caps `max-width`. Do not place full-size photos or large avatars in tables unless the image URL is already a small thumbnail.
+- The current ENJAZ FORCE AI chat image CSS preserves intrinsic image size with `height: auto` and only caps `max-width`. Do not place full-size photos or large avatars in tables unless the image URL is already a small thumbnail.
 - Prefer the record's own `avatarUrl`, logo, or image field when present and non-empty.
 - For People, show the person's avatar or profile image only when the URL is known to be a small thumbnail. If there is no suitable image, keep the linked name and do not generate fake headshots.
 - For Companies, Workspaces, domains, or records mainly identified by an email/domain, prefer a small favicon or logo when the record provides a safe public website, domain, or avatar URL.
@@ -111,7 +111,7 @@ Convert raw field names into user-facing labels:
 - `workspaceMemberId` -> `Workspace member`
 - `opportunityStage` -> `Opportunity stage`
 
-Prefer the label users see in Twenty when it is available from metadata. Otherwise, split camelCase, snake_case, and kebab-case into normal words.
+Prefer the label users see in ENJAZ FORCE when it is available from metadata. Otherwise, split camelCase, snake_case, and kebab-case into normal words.
 
 ## Value Formatting
 
@@ -143,7 +143,7 @@ Make tables easy to scan before making them visually decorative.
 - If the table is compact and the image is known to be consistently small, it is acceptable to put `![alt](url) [Name](record-url)` in one cell. Do not also add emoji or extra symbols before the name.
 - Keep fixed-format fields such as `Created`, `Updated`, `Amount`, and `Source` to the right of variable-width fields such as `Name`, `Company`, `Person`, and `Domain`.
 - Use a consistent date format within a table so rows line up visually, for example `May 5, 2026, 11:43 AM` or `May 5, 11:43`.
-- Prefer natural links over extra link columns: link the record name to Twenty, and link the domain or email only when that external destination is useful.
+- Prefer natural links over extra link columns: link the record name to ENJAZ FORCE, and link the domain or email only when that external destination is useful.
 - Avoid raw ID columns in normal user-facing tables. IDs are long, visually dominant, and destroy alignment unless the user asks for them.
 
 ## Markdown Patterns

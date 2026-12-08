@@ -1,7 +1,7 @@
 {
   "name": "@twentyhq/linkedin",
   "version": "1.4.0",
-  "description": "LinkedIn messages in Twenty: each member connects their LinkedIn account through Unipile and their conversations land on People timelines.",
+  "description": "LinkedIn messages in ENJAZ FORCE: each member connects their LinkedIn account through Unipile and their conversations land on People timelines.",
   "license": "MIT",
   "engines": {
     "node": "^26.5.1",

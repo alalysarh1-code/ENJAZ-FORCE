@@ -1,5 +1,5 @@
 ---
-title: إنشاء ملف PDF من Twenty
+title: إنشاء ملف PDF من ENJAZ FORCE
 description: أنشئ سير عمل لإنشاء ملف PDF (مثل عرض سعر) وإرفاقه بسجل.
 ---
 
@@ -7,12 +7,12 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## نظرة عامة {#overview}
 
-أنشئ أو اجلب ملف PDF تلقائيًا وأرفقه بسجل في Twenty. يُستخدم هذا عادةً لإنشاء عروض أسعار أو فواتير أو تقارير مرتبطة بالشركات أو الفرص أو كائنات أخرى.
+أنشئ أو اجلب ملف PDF تلقائيًا وأرفقه بسجل في ENJAZ FORCE. يُستخدم هذا عادةً لإنشاء عروض أسعار أو فواتير أو تقارير مرتبطة بالشركات أو الفرص أو كائنات أخرى.
 
 يستخدم سير العمل هذا **المحفز اليدوي** بحيث يتمكن المستخدمون من إنشاء ملف PDF عند الطلب لأي سجل محدد. تتولى **الوظيفة المنطقية** ما يلي:
 
 1. تنزيل ملف PDF من عنوان URL (من خدمة إنشاء PDF)
-2. رفع الملف إلى Twenty
+2. رفع الملف إلى ENJAZ FORCE
 3. إنشاء مرفق مرتبط بالسجل
 
 ## المتطلبات الأساسية {#prerequisites}
@@ -57,7 +57,7 @@ export const main = async (
   params: { companyId: string },
 ) => {
   const { companyId } = params;
-  // Replace with your Twenty GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
+  // Replace with your ENJAZ FORCE GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
   // Cloud: https://api.twenty.com/graphql
   // Self-hosted: https://your-domain.com/graphql
 
@@ -319,6 +319,6 @@ export const main = async (
 
 * [مشغلات سير العمل](/ar/user-guide/workflows/capabilities/workflow-triggers)
 * [الوظائف المنطقية](/ar/user-guide/workflows/capabilities/workflow-actions#code)
-* [إنشاء عرض سعر أو فاتورة من Twenty](/ar/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
+* [إنشاء عرض سعر أو فاتورة من ENJAZ FORCE](/ar/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
 
 <PageBanner illustration="card-page-tutorial-documents" />

@@ -8,7 +8,7 @@ Docker kontejnery jsou určeny pro produkční provoz nebo vlastní hostování.
 
 ## Přehled {#overview}
 
-Tato příručka poskytuje podrobný návod k instalaci a konfiguraci aplikace Twenty pomocí Docker Compose. Cílem je zjednodušit proces a zabránit běžným úskalím, která by mohla narušit vaše nastavení.
+Tato příručka poskytuje podrobný návod k instalaci a konfiguraci aplikace ENJAZ FORCE pomocí Docker Compose. Cílem je zjednodušit proces a zabránit běžným úskalím, která by mohla narušit vaše nastavení.
 
 **Důležité:** Měňte pouze nastavení výslovně uvedená v tomto průvodci. Změna jiných konfigurací může vést k problémům.
 
@@ -21,7 +21,7 @@ Viz [Nastavení proměnných prostředí](/cs/developers/self-host/capabilities/
 
 ## Možnost 1: Jednořádkový skript {#option-1-one-line-script}
 
-Nainstalujte nejnovější stabilní verzi Twenty jedním příkazem:
+Nainstalujte nejnovější stabilní verzi ENJAZ FORCE jedním příkazem:
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -106,9 +106,9 @@ curl http://localhost:3000
 
 ## Konfigurace {#configuration}
 
-### Otevření Twenty pro Externí Přístup {#expose-twenty-to-external-access}
+### Otevření ENJAZ FORCE pro Externí Přístup {#expose-twenty-to-external-access}
 
-Ve výchozím nastavení běží Twenty na `localhost` na portu `3000`. Uživatelské rozhraní určuje adresu API podle původu (origin) prohlížeče, takže se načte z libovolného názvu hostitele, který směřuje na kontejner — přesto však nastavte `SERVER_URL` na svou veřejnou adresu URL: server ji používá pro generované odkazy (e-maily, zpětná volání OAuth) a ke zjištění, zda se používá HTTPS, pro zabezpečené soubory cookie.
+Ve výchozím nastavení běží ENJAZ FORCE na `localhost` na portu `3000`. Uživatelské rozhraní určuje adresu API podle původu (origin) prohlížeče, takže se načte z libovolného názvu hostitele, který směřuje na kontejner — přesto však nastavte `SERVER_URL` na svou veřejnou adresu URL: server ji používá pro generované odkazy (e-maily, zpětná volání OAuth) a ke zjištění, zda se používá HTTPS, pro zabezpečené soubory cookie.
 
 #### Porozumění `SERVER_URL` {#understanding-server_url}
 
@@ -120,11 +120,11 @@ Ve výchozím nastavení běží Twenty na `localhost` na portu `3000`. Uživate
 
 ### Požadavky na SSL {#ssl-requirements}
 
-SSL (HTTPS) je potřebné pro správné fungování některých funkcí prohlížeče. I když tyto funkce mohou fungovat během místního vývoje (protože prohlížeče zacházejí s localhost jinak), správná konfigurace SSL je nutná při hostování Twenty na běžné doméně.
+SSL (HTTPS) je potřebné pro správné fungování některých funkcí prohlížeče. I když tyto funkce mohou fungovat během místního vývoje (protože prohlížeče zacházejí s localhost jinak), správná konfigurace SSL je nutná při hostování ENJAZ FORCE na běžné doméně.
 
 Například rozhraní schránky může vyžadovat zabezpečený kontext - některé funkce jako tlačítka kopírování v aplikaci nemusí fungovat bez povoleného HTTPS.
 
-Důrazně doporučujeme nastavit Twenty za reverzní proxy se SSL ukončením pro optimální bezpečnost a funkčnost.
+Důrazně doporučujeme nastavit ENJAZ FORCE za reverzní proxy se SSL ukončením pro optimální bezpečnost a funkčnost.
 
 #### Konfigurace `SERVER_URL` {#configuring-server_url}
 
@@ -257,5 +257,5 @@ Pokud narazíte na jakýkoli problém, zkontrolujte sekci [Řešení potíží](
 ## Spravovaný hosting {#managed-hosting}
 
 <Tip>
-  Nechcete Twenty provozovat a spravovat sami? [Najděte si certifikovaného hostingového partnera Twenty](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose), který pro vás zajistí nasazení, hosting a kompletní správu vaší instance od začátku do konce. *(Nebo kontaktujte náš tým: [contact@twenty.com](mailto:contact@twenty.com).)*
+  Nechcete ENJAZ FORCE provozovat a spravovat sami? [Najděte si certifikovaného hostingového partneran ENJAZ FORCE](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose), který pro vás zajistí nasazení, hosting a kompletní správu vaší instance od začátku do konce. *(Nebo kontaktujte náš tým: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>

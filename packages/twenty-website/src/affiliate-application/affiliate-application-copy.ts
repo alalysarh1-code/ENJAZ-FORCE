@@ -1,7 +1,7 @@
 import { msg } from '@lingui/core/macro';
 
 export const AFFILIATE_APPLICATION_COPY = {
-  title: msg`Apply as a\n*Twenty creator*`,
+  title: msg`Apply as a\n*ENJAZ FORCE creator*`,
   subtitle: msg`We review every application within 5 business days and send your link once you're approved.`,
   fields: {
     name: msg`Full name`,
@@ -16,7 +16,7 @@ export const AFFILIATE_APPLICATION_COPY = {
     countryPlaceholder: msg`Select your country`,
     countrySearchPlaceholder: msg`Search a country…`,
     countrySearchEmpty: msg`No matching country.`,
-    promotionPlan: msg`How you plan to promote Twenty`,
+    promotionPlan: msg`How you plan to promote ENJAZ FORCE`,
     promotionPlanPlaceholder: msg`Reviews, tutorials, migration guides, client recommendations…`,
   },
   errors: {
@@ -26,7 +26,7 @@ export const AFFILIATE_APPLICATION_COPY = {
     mainChannel: msg`Please enter the link to your main channel, for example youtube.com/@yourname.`,
     audienceSize: msg`Audience size must be 200 characters or fewer.`,
     country: msg`Country must be 100 characters or fewer.`,
-    promotionPlan: msg`How you plan to promote Twenty must be 2,000 characters or fewer.`,
+    promotionPlan: msg`How you plan to promote ENJAZ FORCE must be 2,000 characters or fewer.`,
     acceptsTerms: msg`Please agree to the program terms.`,
     unexpected: msg`Something went wrong. Please try again.`,
   },

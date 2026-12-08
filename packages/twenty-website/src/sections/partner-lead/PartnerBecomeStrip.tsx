@@ -61,11 +61,11 @@ export function PartnerBecomeStrip() {
       <BecomeRow>
         <BecomeCopy>
           <Heading as="h2" size="xs" weight="regular">
-            {i18n._(msg`Want to *offer* Twenty services?`)}
+            {i18n._(msg`Want to *offer* ENJAZ FORCE services?`)}
           </Heading>
           <Body muted size="sm">
             {i18n._(
-              msg`Agencies and freelancers who implement Twenty can join as integrators.`,
+              msg`Agencies and freelancers who implement ENJAZ FORCE can join as integrators.`,
             )}
           </Body>
           <LearnMoreLink href="/partners/integrators">

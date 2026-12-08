@@ -11,7 +11,7 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   websiteUrl:
     'https://github.com/twentyhq/twenty/tree/main/packages/twenty-apps/public/help-center',

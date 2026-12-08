@@ -1,8 +1,8 @@
 {
   "name": "@twentyhq/help-center",
   "version": "1.0.0",
-  "description": "Let Twenty's AI search the Twenty documentation to answer how-to questions.",
-  "author": "Twenty",
+  "description": "Let ENJAZ FORCE's AI search the ENJAZ FORCE documentation to answer how-to questions.",
+  "author": "ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "twenty": ">=2.59.0",

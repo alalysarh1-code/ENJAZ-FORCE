@@ -20,7 +20,7 @@ export const createProgram = ({
   outputConfiguration: OutputConfiguration;
 }) => {
   const program = new Command(ROOT_COMMAND_NAME)
-    .description('The Twenty command line')
+    .description('The ENJAZ FORCE command line')
     .version(CLI_VERSION, GLOBAL_FLAGS.VERSION, 'Print the version')
     .addOption(
       new Option(

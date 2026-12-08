@@ -1,6 +1,6 @@
 ---
 title: CodeEditor
-description: Editează și afișează cod într-un editor Monaco stilizat cu tema Twenty.
+description: Editează și afișează cod într-un editor Monaco stilizat cu teman ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -11,7 +11,7 @@ import CodeEditorHeaderReference from '/snippets/ui/generated/components/code-ed
 
 ## Prezentare generală {#overview}
 
-`CodeEditor` redă un editor [Monaco](https://microsoft.github.io/monaco-editor/) care urmează tema Twenty în modurile luminos și întunecat. `CodeEditorHeader` adaugă deasupra o bară pentru un titlu, file sau acțiuni. Ambele provin din `twenty-ui/components/code-editor`, un punct de intrare separat, astfel încât restul Twenty UI funcționează fără Monaco.
+`CodeEditor` redă un editor [Monaco](https://microsoft.github.io/monaco-editor/) care urmează teman ENJAZ FORCE în modurile luminos și întunecat. `CodeEditorHeader` adaugă deasupra o bară pentru un titlu, file sau acțiuni. Ambele provin din `twenty-ui/components/code-editor`, un punct de intrare separat, astfel încât restul ENJAZ FORCE UI funcționează fără Monaco.
 
 <StoryEmbed storyId="ui-components-codeeditor--display" title="Exemplu de editor de cod" height={280} />
 
@@ -76,9 +76,9 @@ export const PayloadEditor = () => {
 
 `CodeEditorProps` include contractul editorului Monaco React instalat. `onChange(value, event)` primește conținutul (`string | undefined`) și evenimentul original `IModelContentChangedEvent`, inclusiv intervalele modificate, versiunea și detaliile de anulare/refacere. Gestionează o valoare nedefinită la limita la care aplicația ta necesită un șir de caractere.
 
-`beforeMount(monaco)` rulează după definirea temei Twenty și înainte de crearea editorului. `onMount(editor, monaco)` primește instanța editorului după aplicarea temei selectate. `onValidate(markers)` primește diagnosticele Monaco neschimbate. `overrideServices` este transmis la crearea editorului.
+`beforeMount(monaco)` rulează după definirea temei ENJAZ FORCE și înainte de crearea editorului. `onMount(editor, monaco)` primește instanța editorului după aplicarea temei selectate. `onValidate(markers)` primește diagnosticele Monaco neschimbate. `overrideServices` este transmis la crearea editorului.
 
-Un `Loader` Twenty este afișat până când se încarcă Monaco. Transmiteți `loading` pentru a personaliza acel conținut sau setați `isLoading` pentru a-l menține vizibil în timp ce se încarcă propriile date. `isLoading` demontează un editor existent și respectă regulile Monaco React de eliminare a modelelor.
+Un `Loader` ENJAZ FORCE este afișat până când se încarcă Monaco. Transmiteți `loading` pentru a personaliza acel conținut sau setați `isLoading` pentru a-l menține vizibil în timp ce se încarcă propriile date. `isLoading` demontează un editor existent și respectă regulile Monaco React de eliminare a modelelor.
 
 ## Modele și valori {#models-and-values}
 
@@ -101,11 +101,11 @@ export const FileEditor = () => (
 
 ## Integrare nativă {#native-integration}
 
-`ref` indică spre div-ul extern al grupului Twenty, care utilizează implicit `display: contents`. Aceasta menține secțiunea Monaco în dimensionarea și aspectul flex ale părintelui. Div-ul extern nu are o casetă de aspect măsurabilă.
+`ref` indică spre div-ul extern al grupului ENJAZ FORCE, care utilizează implicit `display: contents`. Aceasta menține secțiunea Monaco în dimensionarea și aspectul flex ale părintelui. Div-ul extern nu are o casetă de aspect măsurabilă.
 
 Utilizați `containerProps` pentru atributele native, gestionarii de evenimente, clasa și stilul div-ului extern. Fundalul, chenarul, spațierea internă și dimensiunile necesită suprascrierea valorii sale `display`. Preferați secțiunea `wrapperProps` a Monaco React pentru stiluri de aspect și un ref nativ măsurabil. `className` vizează div-ul containerului editorului din acea secțiune; utilizați `onMount` pentru instanța editorului Monaco.
 
-Secțiunea Monaco React conține propriul conținut de încărcare până când editorul este pregătit. În timpul configurării inițiale a Monaco inclusă în pachet sau când este activ `isLoading`, Twenty redă un încărcător separat fără `wrapperProps` sau `className`. `containerProps` și `ref` externe rămân disponibile în aceste stări.
+Secțiunea Monaco React conține propriul conținut de încărcare până când editorul este pregătit. În timpul configurării inițiale a Monaco inclusă în pachet sau când este activ `isLoading`, ENJAZ FORCE redă un încărcător separat fără `wrapperProps` sau `className`. `containerProps` și `ref` externe rămân disponibile în aceste stări.
 
 ```tsx
 import { useRef } from 'react';
@@ -169,9 +169,9 @@ Monaco React activează implicit `automaticLayout`. Dacă îl dezactivați în `
 
 Transmite un `resizeLabel` localizat pentru a denumi mânerul de redimensionare pentru cititoarele de ecran.
 
-Twenty furnizează valori implicite pentru font, formatare, bară de derulare, minimapă și spațiere internă. `contentPadding="comfortable"` lărgește, de asemenea, spațiul dintre numerele liniilor și cod. `options` ale apelantului înlocuiesc valorile implicite corespunzătoare, inclusiv întregul obiect `padding` și `lineDecorationsWidth`.
+ENJAZ FORCE furnizează valori implicite pentru font, formatare, bară de derulare, minimapă și spațiere internă. `contentPadding="comfortable"` lărgește, de asemenea, spațiul dintre numerele liniilor și cod. `options` ale apelantului înlocuiesc valorile implicite corespunzătoare, inclusiv întregul obiect `padding` și `lineDecorationsWidth`.
 
-O valoare explicită pentru `theme` are prioritate față de `options.theme`; în caz contrar, editorul urmează tema luminoasă sau întunecată Twenty. Definiți teme Monaco personalizate în `beforeMount`. Temele Monaco sunt globale, astfel încât modificarea uneia afectează alte editoare Monaco de pe aceeași pagină. `transparentBackground` controlează independent aspectul wrapperului Twenty.
+O valoare explicită pentru `theme` are prioritate față de `options.theme`; în caz contrar, editorul urmează tema luminoasă sau întunecată ENJAZ FORCE. Definiți teme Monaco personalizate în `beforeMount`. Temele Monaco sunt globale, astfel încât modificarea uneia afectează alte editoare Monaco de pe aceeași pagină. `transparentBackground` controlează independent aspectul wrapperului ENJAZ FORCE.
 
 ## Validare {#validation}
 

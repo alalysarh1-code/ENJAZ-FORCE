@@ -1,15 +1,15 @@
 ---
 title: Server MCP
-description: Collega gli assistenti AI al tuo spazio di lavoro di Twenty utilizzando il Model Context Protocol.
+description: Collega gli assistenti AI al tuo spazio di lavoro di ENJAZ FORCE utilizzando il Model Context Protocol.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Twenty espone un server [MCP](https://modelcontextprotocol.io/) affinché gli assistenti AI — Claude Desktop, Claude Code, Cursor, ChatGPT e altri — possano leggere e scrivere i dati del tuo CRM in linguaggio naturale.
+ENJAZ FORCE espone un server [MCP](https://modelcontextprotocol.io/) affinché gli assistenti AI — Claude Desktop, Claude Code, Cursor, ChatGPT e altri — possano leggere e scrivere i dati del tuo CRM in linguaggio naturale.
 
-Usa l'**URL dello spazio di lavoro** (l'URL che usi per accedere a Twenty) come endpoint MCP. Su Twenty Cloud, l'URL del tuo spazio di lavoro potrebbe essere `https://{mycompany}.twenty.com` oppure un dominio personalizzato. Il server è disponibile all'indirizzo:
+Usa l'**URL dello spazio di lavoro** (l'URL che usi per accedere an ENJAZ FORCE) come endpoint MCP. Su ENJAZ FORCE Cloud, l'URL del tuo spazio di lavoro potrebbe essere `https://{mycompany}.twenty.com` oppure un dominio personalizzato. Il server è disponibile all'indirizzo:
 
 | Ambiente          | Endpoint MCP                                                                   |
 | ----------------- | ------------------------------------------------------------------------------ |
@@ -45,7 +45,7 @@ Aggiungi questo alla configurazione del tuo client MCP, sostituendo `{your-works
 
 È tutto — non è necessaria alcuna chiave API. Quando il client si connette per la prima volta, eseguirà:
 
-1. Scoprire i metadati OAuth di Twenty tramite `/.well-known/oauth-protected-resource` e `/.well-known/oauth-authorization-server`
+1. Scoprire i metadati OAuth di ENJAZ FORCE tramite `/.well-known/oauth-protected-resource` e `/.well-known/oauth-authorization-server`
 2. Registrarsi come client OAuth tramite registrazione dinamica del client (RFC 7591)
 3. Aprire il browser per autorizzare l'accesso
 4. Ricevere i token e connettersi al server MCP
@@ -80,7 +80,7 @@ Per creare una chiave API, vai su **Impostazioni → Sviluppatori → API → Cr
 
 ### 1. Copia la configurazione {#1-copy-the-config}
 
-Vai su **Impostazioni → AI → MCP** in Twenty. Scegli il metodo di autenticazione (OAuth o Chiave API), copia lo snippet JSON (userà già l'URL del tuo spazio di lavoro) e incollalo nel file di configurazione del tuo client MCP.
+Vai su **Impostazioni → AI → MCP** in ENJAZ FORCE. Scegli il metodo di autenticazione (OAuth o Chiave API), copia lo snippet JSON (userà già l'URL del tuo spazio di lavoro) e incollalo nel file di configurazione del tuo client MCP.
 
 | Client             | Percorso del file di configurazione                                                                                                                                                     |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -91,7 +91,7 @@ Vai su **Impostazioni → AI → MCP** in Twenty. Scegli il metodo di autenticaz
 
 ### 2. Connetti {#2-connect}
 
-Riavvia il tuo client MCP (o ricarica la configurazione). Se usi OAuth verrai reindirizzato a Twenty per autorizzare l'accesso. Se usi una chiave API la connessione è immediata.
+Riavvia il tuo client MCP (o ricarica la configurazione). Se usi OAuth verrai reindirizzato an ENJAZ FORCE per autorizzare l'accesso. Se usi una chiave API la connessione è immediata.
 
 ### 3. Inizia a usarlo {#3-start-using-it}
 
@@ -113,7 +113,7 @@ Una volta connesso, il server MCP elenca gli stessi strumenti in ogni area di la
 
 Poiché l'elenco non dipende dai tuoi oggetti, rimane valido per i client che lo archiviano, come le app pubblicate in una directory. Gli strumenti che vedi dipendono comunque dal tuo ruolo.
 
-Le funzioni delle app installate e gli strumenti dei server MCP che hai connesso a Twenty variano in base allo spazio di lavoro, quindi questo elenco non li include. Usa la modalità diretta per raggiungerli.
+Le funzioni delle app installate e gli strumenti dei server MCP che hai connesso an ENJAZ FORCE variano in base allo spazio di lavoro, quindi questo elenco non li include. Usa la modalità diretta per raggiungerli.
 
 L'elenco contiene circa un centinaio di definizioni di strumenti. I client che caricano gli strumenti su richiesta, come fanno per impostazione predefinita Claude, Claude Code, Codex e ChatGPT, lo gestiscono bene. Un client che carica anticipatamente tutte le definizioni degli strumenti può utilizzare gran parte del proprio contesto: collegalo invece alla modalità meta.
 
@@ -145,7 +145,7 @@ Le connessioni MCP ereditano le autorizzazioni dell'utente autenticato (OAuth) o
 
 ## Configurazione self-hosted {#self-hosted-configuration}
 
-Per le istanze self-hosted, sostituisci `{your-workspace-url}` con l'URL del tuo server. Assicurati che `SERVER_URL` nel tuo ambiente corrisponda all'URL pubblico della tua istanza Twenty — viene utilizzato per generare i metadati di discovery OAuth.
+Per le istanze self-hosted, sostituisci `{your-workspace-url}` con l'URL del tuo server. Assicurati che `SERVER_URL` nel tuo ambiente corrisponda all'URL pubblico della tua istanzan ENJAZ FORCE — viene utilizzato per generare i metadati di discovery OAuth.
 
 ```bash
 SERVER_URL=https://twenty.yourcompany.com

@@ -11,7 +11,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 Containerele Docker sunt destinate găzduirii în producție sau auto-găzduirii. Pentru a contribui, consultați [Configurarea locală](/ro/developers/contribute/capabilities/local-setup).
 </Warning>
 
-Acest ghid oferă instrucțiuni pas cu pas pentru a instala și configura aplicația Twenty folosind Docker Compose. Scopul este de a face procesul direct și de a preveni capcanele comune care ar putea deteriora configurarea dvs.
+Acest ghid oferă instrucțiuni pas cu pas pentru a instala și configura aplicațian ENJAZ FORCE folosind Docker Compose. Scopul este de a face procesul direct și de a preveni capcanele comune care ar putea deteriora configurarea dvs.
 
 **Important:** Modificați numai setările menționate explicit în acest ghid. Modificarea altor configurații poate duce la probleme.
 
@@ -24,7 +24,7 @@ Consultați [Setup Environment Variables](/ro/developers/self-host/capabilities/
 
 ## Opțiunea 1: Script într-o singură linie {#option-1-one-line-script}
 
-Instalați cea mai recentă versiune stabilă a Twenty cu o singură comandă:
+Instalați cea mai recentă versiune stabilă an ENJAZ FORCE cu o singură comandă:
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -125,9 +125,9 @@ curl http://localhost:3000
 
 ## Configurație {#configuration}
 
-### Expuneți Twenty pentru Acces Extern {#expose-twenty-to-external-access}
+### Expuneți ENJAZ FORCE pentru Acces Extern {#expose-twenty-to-external-access}
 
-Implicit, Twenty rulează pe `localhost` la portul `3000`. Interfața de utilizator accesează API-ul folosind originea proprie a browserului, astfel încât se poate încărca de pe orice nume de gazdă care ajunge la container — totuși setează `SERVER_URL` la URL-ul tău public: serverul îl folosește pentru linkuri generate (e-mailuri, callback-uri OAuth) și pentru a detecta utilizarea HTTPS, necesară pentru cookie-uri securizate.
+Implicit, ENJAZ FORCE rulează pe `localhost` la portul `3000`. Interfața de utilizator accesează API-ul folosind originea proprie a browserului, astfel încât se poate încărca de pe orice nume de gazdă care ajunge la container — totuși setează `SERVER_URL` la URL-ul tău public: serverul îl folosește pentru linkuri generate (e-mailuri, callback-uri OAuth) și pentru a detecta utilizarea HTTPS, necesară pentru cookie-uri securizate.
 
 #### Înțelegerea `SERVER_URL` {#understanding-server_url}
 
@@ -139,13 +139,13 @@ Implicit, Twenty rulează pe `localhost` la portul `3000`. Interfața de utiliza
 
 ### Cerințe SSL {#ssl-requirements}
 
-SSL (HTTPS) este necesar pentru funcționarea corespunzătoare a anumitor funcții ale browserului. Deși aceste funcții pot funcționa în timpul dezvoltării locale (deoarece browserele tratează localhost diferit), o configurare SSL corespunzătoare este necesară când găzduiți Twenty pe un domeniu obișnuit.
+SSL (HTTPS) este necesar pentru funcționarea corespunzătoare a anumitor funcții ale browserului. Deși aceste funcții pot funcționa în timpul dezvoltării locale (deoarece browserele tratează localhost diferit), o configurare SSL corespunzătoare este necesară când găzduiți ENJAZ FORCE pe un domeniu obișnuit.
 
 De exemplu, API-ul pentru clipboard ar putea necesita un context securizat - unele funcții precum butoanele de copiere din aplicație ar putea să nu funcționeze fără HTTPS activat.
 
-Recomandăm cu tărie configurarea Twenty din spatele unui proxy revers cu terminare SSL pentru securitate și funcționalitate optimă.
+Recomandăm cu tărie configurarean ENJAZ FORCE din spatele unui proxy revers cu terminare SSL pentru securitate și funcționalitate optimă.
 
-<Tip>Înainte de a expune Twenty pe internet, citiți [Securizarea instanței dvs.](/ro/developers/self-host/capabilities/security). Majoritatea echipelor pot păstra aplicația privată și pot deschide doar câteva căi.</Tip>
+<Tip>Înainte de a expune ENJAZ FORCE pe internet, citiți [Securizarea instanței dvs.](/ro/developers/self-host/capabilities/security). Majoritatea echipelor pot păstra aplicația privată și pot deschide doar câteva căi.</Tip>
 
 #### Configurarea `SERVER_URL` {#configuring-server_url}
 
@@ -278,7 +278,7 @@ Dacă întâmpinați vreo problemă, verificați [Depanare](/ro/developers/self-
 ## Găzduire gestionată {#managed-hosting}
 
 <Tip>
-  Preferiți să nu rulați și să nu întrețineți Twenty chiar dumneavoastră? [Găsiți un partener Twenty certificat pentru găzduire](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) care să vă implementeze, găzduiască și gestioneze instanța de la un capăt la altul. *(Sau contactați echipa noastră: [contact@twenty.com](mailto:contact@twenty.com).)*
+  Preferiți să nu rulați și să nu întrețineți ENJAZ FORCE chiar dumneavoastră? [Găsiți un partener ENJAZ FORCE certificat pentru găzduire](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) care să vă implementeze, găzduiască și gestioneze instanța de la un capăt la altul. *(Sau contactați echipa noastră: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>
 
 <PageBanner illustration="dev-self-host" />

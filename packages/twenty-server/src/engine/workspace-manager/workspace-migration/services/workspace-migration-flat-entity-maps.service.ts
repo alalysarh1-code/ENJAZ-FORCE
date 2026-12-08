@@ -262,7 +262,7 @@ export class WorkspaceMigrationFlatEntityMapsService {
 
     if (!isDefined(twentyStandardApplicationId)) {
       throw new FlatEntityMapsException(
-        'Twenty standard application not found in workspace',
+        'ENJAZ FORCE standard application not found in workspace',
         FlatEntityMapsExceptionCode.ENTITY_NOT_FOUND,
       );
     }

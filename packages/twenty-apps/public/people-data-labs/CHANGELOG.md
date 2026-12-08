@@ -9,7 +9,7 @@ All notable changes to this application are documented in this file.
   selected output field is present. Both are empty by default.
 - Add a **Required fields for a match** input to the enrichment workflow steps.
   An empty selection uses the app setting. Refreshing a record that already has
-  a PDL ID skips the requirements. Twenty versions without the multiselect
+  a PDL ID skips the requirements. ENJAZ FORCE versions without the multiselect
   show a text list that accepts field labels or PDL field names.
 
 ## 1.3.0
@@ -27,4 +27,4 @@ All notable changes to this application are documented in this file.
 - Add a **Minimum likelihood for name-based matches** input to the enrichment
   workflow steps. Explicit workflow inputs take precedence over the app
   settings.
-- Require Twenty `>=2.36.0`: labels for app settings only exist from 2.36.
+- Require ENJAZ FORCE `>=2.36.0`: labels for app settings only exist from 2.36.

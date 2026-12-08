@@ -17,7 +17,7 @@ function validateEnvironmentOrThrow(): { apiUrl: string; apiKey: string } {
 async function checkServerOrThrow(apiUrl: string) {
   const response = await fetch(`${apiUrl}/healthz`).catch(() => {
     throw new Error(
-      `Twenty server is not reachable at ${apiUrl}. ` +
+      `ENJAZ FORCE server is not reachable at ${apiUrl}. ` +
         'Make sure the server is running before executing integration tests.',
     );
   });

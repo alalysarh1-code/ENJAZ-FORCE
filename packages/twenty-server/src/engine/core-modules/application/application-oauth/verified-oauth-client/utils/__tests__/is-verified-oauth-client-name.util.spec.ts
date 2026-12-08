@@ -2,13 +2,13 @@ import { isVerifiedOAuthClientName } from 'src/engine/core-modules/application/a
 
 describe('isVerifiedOAuthClientName', () => {
   it.each([
-    'Twenty CLI',
-    '  twenty cli ',
-    'TWENTY CLI',
-    'Twenty  CLI',
-    'Twenty\u00a0CLI',
-    'Twen\u200bty CLI',
-    '\uff34wenty CLI',
+    'ENJAZ FORCE CLI',
+    '  enjaz force cli ',
+    'ENJAZ FORCE CLI',
+    'ENJAZ FORCE  CLI',
+    'ENJAZ FORCE\u00a0CLI',
+    'ENJAZ\u200b FORCE CLI',
+    '\uff25\uff2e\uff2a\uff21\uff3a FORCE CLI',
     'Claude',
     'claude code',
     'ChatGPT',
@@ -16,7 +16,7 @@ describe('isVerifiedOAuthClientName', () => {
     expect(isVerifiedOAuthClientName(name)).toBe(true);
   });
 
-  it.each(['Twenty CLI 2', 'My assistant', ''])(
+  it.each(['ENJAZ FORCE CLI 2', 'My assistant', ''])(
     'should not match "%s"',
     (name) => {
       expect(isVerifiedOAuthClientName(name)).toBe(false);

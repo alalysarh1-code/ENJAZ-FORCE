@@ -1,9 +1,9 @@
 ---
 title: Conceitos
-description: Como as aplicações Twenty funcionam — modelo de entidade, sandboxing e ciclo de vida da instalação.
+description: Como as aplicações ENJAZ FORCE funcionam — modelo de entidade, sandboxing e ciclo de vida da instalação.
 ---
 
-As aplicações Twenty são pacotes TypeScript que estendem seu espaço de trabalho com objetos personalizados, lógica, componentes de UI e recursos de IA. Elas são executadas na plataforma Twenty com sandboxing completo e controles de permissão.
+As aplicações ENJAZ FORCE são pacotes TypeScript que estendem seu espaço de trabalho com objetos personalizados, lógica, componentes de UI e recursos de IA. Elas são executadas na plataforman ENJAZ FORCE com sandboxing completo e controles de permissão.
 
 ## Como as aplicações funcionam {#how-apps-work}
 
@@ -47,14 +47,14 @@ your-app/
 | **Vista**                       | Vistas de lista de registros pré-configuradas                                                 | [Vistas](/pt/developers/extend/apps/layout/views)                                                                              |
 | **Item do menu de navegação**   | Entradas personalizadas na barra lateral                                                      | [Itens do menu de navegação](/pt/developers/extend/apps/layout/navigation-menu-items)                                          |
 | **Layout da Página**            | Abas e widgets na página de detalhes de um registro                                           | [Layouts de página](/pt/developers/extend/apps/layout/page-layouts)                                                            |
-| **Componente de front-end**     | UI React em sandbox dentro do Twenty                                                          | [Componentes de front-end](/pt/developers/extend/apps/layout/front-components)                                                 |
+| **Componente de front-end**     | UI React em sandbox dentro do ENJAZ FORCE                                                          | [Componentes de front-end](/pt/developers/extend/apps/layout/front-components)                                                 |
 | **Dependências compartilhadas** | Dependências compartilhadas pelos componentes de front-end do app, declaradas em package.json | [Dependências compartilhadas](/pt/developers/extend/apps/layout/front-components#sharing-dependencies-across-front-components) |
 | **Item do menu de comandos**    | Ações rápidas e entradas Cmd+K                                                                | [Itens do menu de comandos](/pt/developers/extend/apps/layout/command-menu-items)                                              |
 
 ## Sandboxing
 
 * **Funções lógicas** são executadas em processos Node.js isolados no servidor. Eles acessam dados apenas por meio do cliente de API tipado, que atua como a pessoa que disparou a execução ou como o próprio app. Consulte [Qual acesso uma chamada usa](/pt/developers/extend/apps/logic/logic-functions#whose-access-a-call-uses).
-* **Componentes de front-end** executam em Web Workers usando Remote DOM — isolados da página principal, mas renderizando elementos DOM nativos (não iframes). Eles se comunicam com o Twenty por meio de uma API de host com passagem de mensagens.
+* **Componentes de front-end** executam em Web Workers usando Remote DOM — isolados da página principal, mas renderizando elementos DOM nativos (não iframes). Eles se comunicam com o ENJAZ FORCE por meio de uma API de host com passagem de mensagens.
 * **Permissões** são aplicadas no nível da API. Dois tokens de runtime são inseridos, ambos derivados da função declarada com `defineApplicationRole()`; o padrão é ainda mais limitado ao que a pessoa que disparou a execução pode fazer quando há alguém por trás da execução.
 
 ## Ciclo de vida do aplicativo {#app-lifecycle}
@@ -72,11 +72,11 @@ your-app/
 │   generate SDK → [post-install] → … → [uninstall]       │
 ├─────────────────────────────────────────────────────────┤
 │ Publish                                                 │
-│   npm publish → appears in Twenty marketplace           │
+│   npm publish → appears in ENJAZ FORCE marketplace           │
 └─────────────────────────────────────────────────────────┘
 ```
 
-* **`yarn twenty dev`** — observa seus arquivos-fonte e sincroniza ao vivo as alterações com um servidor Twenty conectado. O cliente de API tipado é regenerado automaticamente quando o esquema muda.
+* **`yarn twenty dev`** — observa seus arquivos-fonte e sincroniza ao vivo as alterações com um servidor ENJAZ FORCE conectado. O cliente de API tipado é regenerado automaticamente quando o esquema muda.
 * **`yarn twenty dev:build`** — compila TypeScript, empacota funções de lógica e componentes de front-end com o esbuild e produz um manifesto.
 * **Hooks de pré/pós-instalação e desinstalação** — funções opcionais que são executadas durante a instalação ou logo antes da remoção. Veja [Hooks de instalação](/pt/developers/extend/apps/config/install-hooks) para detalhes.
 

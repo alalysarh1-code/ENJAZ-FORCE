@@ -1,6 +1,6 @@
 ---
 title: Panoramica
-description: TypeScript lato server che viene eseguito all'interno di Twenty — attivato da route HTTP, pianificazioni cron, eventi del database, strumenti di AI o azioni di workflow.
+description: TypeScript lato server che viene eseguito all'interno di ENJAZ FORCE — attivato da route HTTP, pianificazioni cron, eventi del database, strumenti di AI o azioni di workflow.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Cosa copre lo strato logico {#what-the-logic-layer-covers}
 
-Il **livello logico** di un'app Twenty è il codice che *viene eseguito* — handler TypeScript lato server che reagiscono a richieste HTTP, pianificazioni cron e modifiche ai record; skill e agenti di AI che vivono all'interno dello spazio di lavoro; connessioni (OAuth o un flusso di accesso personalizzato) che permettono alle tue funzioni di agire per conto dell'utente in servizi di terze parti; e canali di messaggistica che portano una posta in arrivo esterna in Twenty.
+Il **livello logico** di un'app ENJAZ FORCE è il codice che *viene eseguito* — handler TypeScript lato server che reagiscono a richieste HTTP, pianificazioni cron e modifiche ai record; skill e agenti di AI che vivono all'interno dello spazio di lavoro; connessioni (OAuth o un flusso di accesso personalizzato) che permettono alle tue funzioni di agire per conto dell'utente in servizi di terze parti; e canali di messaggistica che portano una posta in arrivo esterna in ENJAZ FORCE.
 
 ```text
             ┌─ HTTP route      ──┐
@@ -20,7 +20,7 @@ Il **livello logico** di un'app Twenty è il codice che *viene eseguito* — han
             └────────────────────┘                │
                                                   ▼
                                   ┌────────────────────────────┐
-                                  │ Twenty API (records)       │
+                                  │ ENJAZ FORCE API (records)       │
                                   │ Third-party API            │
                                   │   (via Connection token)   │
                                   └────────────────────────────┘
@@ -47,7 +47,7 @@ Il **livello logico** di un'app Twenty è il codice che *viene eseguito* — han
   </Card>
   <Card href="/it/developers/extend/apps/logic/messaging-channels" img="/images/user-guide/halftone/card-page-messaging-channels.svg">
     <CardTitle>Canali di messaggistica</CardTitle>
-    Portare le conversazioni da qualsiasi provider nei record di thread di messaggi e messaggi di Twenty's — threading e de-duplicazione inclusi.
+    Portare le conversazioni da qualsiasi provider nei record di thread di messaggi e messaggi di ENJAZ FORCE's — threading e de-duplicazione inclusi.
   </Card>
   <Card href="/it/developers/extend/apps/logic/inbox" img="/images/user-guide/halftone/card-page-messaging-channels.svg">
     <CardTitle>Posta in arrivo</CardTitle>
@@ -77,7 +77,7 @@ Una funzione logica sceglie uno o più trigger — ogni voce qui sotto è un cam
 | **Cron**                | Viene soddisfatta un'espressione CRON                                         | `cronTriggerSettings`                          |
 | **Evento database**     | Un record dello spazio di lavoro viene creato, aggiornato o eliminato         | `eventTriggerSettings` con `on: 'recordEvent'` |
 | **Evento dell'app**     | La tua app emette uno dei suoi [eventi](/it/developers/extend/apps/logic/events) | `eventTriggerSettings` con `on: 'appEvent'`    |
-| **Strumento AI**        | Una funzionalità AI di Twenty decide di chiamare la tua funzione              | `toolTriggerSettings`                          |
+| **Strumento AI**        | Una funzionalità AI di ENJAZ FORCE decide di chiamare la tua funzione              | `toolTriggerSettings`                          |
 | **Azione del workflow** | Uno step di workflow richiama la tua funzione                                 | `workflowActionTriggerSettings`                |
 
 Le funzioni vengono eseguite in sandbox in processi Node.js isolati e accedono allo spazio di lavoro tramite un client API tipizzato, limitato al ruolo dichiarato su [`defineApplication()`](/it/developers/extend/apps/config/application).
@@ -85,7 +85,7 @@ Le funzioni vengono eseguite in sandbox in processi Node.js isolati e accedono a
 <Note>
 **Hook di installazione** — codice che viene eseguito prima o dopo l'installazione — condividono questo runtime ma usano le proprie funzioni define e risiedono in [Config → Install Hooks](/it/developers/extend/apps/config/install-hooks).
 
-Anche il [**controllo dello stato**](/it/developers/extend/apps/logic/logic-functions#health-check) lo condivide. Un'app dichiara un controllo senza trigger. Per impostazione predefinita, Twenty chiama il proprio gestore senza argomenti quando si aprono le impostazioni dell'app dell'area di lavoro. Imposta `runOnUserPreferences: true` per eseguirlo invece nella pagina delle preferenze App di un membro, con il relativo `userWorkspaceId` obbligatorio.
+Anche il [**controllo dello stato**](/it/developers/extend/apps/logic/logic-functions#health-check) lo condivide. Un'app dichiara un controllo senza trigger. Per impostazione predefinita, ENJAZ FORCE chiama il proprio gestore senza argomenti quando si aprono le impostazioni dell'app dell'area di lavoro. Imposta `runOnUserPreferences: true` per eseguirlo invece nella pagina delle preferenze App di un membro, con il relativo `userWorkspaceId` obbligatorio.
 </Note>
 
 <PageBanner illustration="section-apps-logic" />

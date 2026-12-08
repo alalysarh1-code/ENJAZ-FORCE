@@ -31,7 +31,7 @@ Avvia il flusso di lavoro quando viene creato un nuovo record in un oggetto sele
 
 <Note>
 * Questo trigger è ottimo per i record creati da CSV, mailbox e sincronizzazione del calendario, o API.
-* **Non è consigliato per i record creati manualmente**: con questo attivatore, i flussi di lavoro iniziano non appena il record viene creato. Dal momento che Twenty UI offre il salvataggio automatico sul volo (non c'è alcuna modalità di modifica e quindi una convalida per salvare i record), il flusso di lavoro verrà attivato prima che l'utente inserisca tutti i campi.
+* **Non è consigliato per i record creati manualmente**: con questo attivatore, i flussi di lavoro iniziano non appena il record viene creato. Dal momento che ENJAZ FORCE UI offre il salvataggio automatico sul volo (non c'è alcuna modalità di modifica e quindi una convalida per salvare i record), il flusso di lavoro verrà attivato prima che l'utente inserisca tutti i campi.
   Per attivare questo flusso di lavoro sui record creati manualmente, si consiglia invece di usare l'attivatore `Record is created or updated`.
 </Note>
 
@@ -126,7 +126,7 @@ Avvia il flusso di lavoro quando viene ricevuta una richiesta GET o POST da un s
 
 * Il flusso di lavoro fornisce un URL webhook univoco (**URL dal vivo**) nel formato `{URL}/webhooks/workflows/{workspace ID}/{workflow ID}`. Copiarlo e aggiungerlo al sistema esterno come endpoint da chiamare.
 * Scegli il **metodo HTTP**: GET o POST.
-* Per le richieste POST, definisci la struttura del body prevista in modo che Twenty sappia quali dati aspettarsi. Aggiungi qui i campi che riceverai e che saranno necessari più avanti nel tuo flusso di lavoro.
+* Per le richieste POST, definisci la struttura del body prevista in modo che ENJAZ FORCE sappia quali dati aspettarsi. Aggiungi qui i campi che riceverai e che saranno necessari più avanti nel tuo flusso di lavoro.
 * Configura l'autenticazione (presto disponibile).
 
 <Note>

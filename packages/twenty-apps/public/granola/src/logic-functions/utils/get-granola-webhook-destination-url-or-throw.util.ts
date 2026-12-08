@@ -14,7 +14,7 @@ export const getGranolaWebhookDestinationUrlOrThrow = ({
       GRANOLA_WEBHOOK_RESOLVER_UNIVERSAL_IDENTIFIER,
   });
   if (destinationUrl.protocol !== 'https:') {
-    throw new Error('Granola requires a public HTTPS Twenty server URL.');
+    throw new Error('Granola requires a public HTTPS ENJAZ FORCE server URL.');
   }
   destinationUrl.search = '';
   destinationUrl.hash = '';

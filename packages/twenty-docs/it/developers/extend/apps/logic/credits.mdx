@@ -48,7 +48,7 @@ Le operazioni vengono conteggiate nel contatore dei crediti dello spazio di lavo
   La fatturazione per prezzo è in fase di distribuzione ed è disattivata per impostazione predefinita: finché non viene abilitata per un workspace, la build convalida `billing.prices` ma al workspace non viene addebitato alcun costo.
 </Warning>
 
-Un prezzo viene addebitato in valuta reale anziché in crediti. Viene fatturato come voce dell'abbonamento Twenty dello spazio di lavoro, in modo che lo spazio di lavoro mantenga un'unica fattura. Per ora i prezzi sono solo in dollari statunitensi.
+Un prezzo viene addebitato in valuta reale anziché in crediti. Viene fatturato come voce dell'abbonamento ENJAZ FORCE dello spazio di lavoro, in modo che lo spazio di lavoro mantenga un'unica fattura. Per ora i prezzi sono solo in dollari statunitensi.
 
 ```ts src/application-config.ts
 billing: {
@@ -85,7 +85,7 @@ billing: {
 | `valuta`              | Facoltativo. `USD` è per ora l'unica valuta supportata, nonché quella predefinita                                                                                                                                                                                                               |
 | `per`                 | Ometti per una tariffa fissa. `WORKSPACE_MEMBER` rende l'importo una tariffa per membro del workspace. `CONNECTED_ACCOUNT` lo rende una tariffa per account connesso tramite uno dei provider di connessione della tua app [provider di connessione](/it/developers/extend/apps/logic/connections) |
 
-Un prezzo segue l'intervallo di fatturazione dello spazio di lavoro: uno spazio di lavoro con un piano Twenty mensile paga l'importo mensile, mentre uno spazio di lavoro con un piano annuale paga una volta all'anno 12 volte l'importo mensile.
+Un prezzo segue l'intervallo di fatturazione dello spazio di lavoro: uno spazio di lavoro con un piano ENJAZ FORCE mensile paga l'importo mensile, mentre uno spazio di lavoro con un piano annuale paga una volta all'anno 12 volte l'importo mensile.
 
 La fatturazione inizia quando l'installazione viene completata e termina con la disinstallazione, ripartita proporzionalmente ai giorni rimanenti del periodo di fatturazione. Un prezzo `per: 'WORKSPACE_MEMBER'` segue il numero di membri del workspace. Un prezzo `per: 'CONNECTED_ACCOUNT'` segue il numero di account connessi alla tua app nello spazio di lavoro. Gli account di tutti i provider di connessione della tua app vengono conteggiati insieme: con un provider Google e uno Microsoft, uno spazio di lavoro con due account Google e un account Microsoft paga per tre. Il prezzo non viene fatturato quando non è connesso alcun account e un account disconnesso non viene più fatturato. A uno spazio di lavoro in prova non viene addebitato nulla prima della fine del periodo di prova.
 
@@ -116,7 +116,7 @@ billing: {
 },
 ```
 
-`icon` è facoltativo: un nome di icona Twenty (ad es. `IconUserSearch`) visualizzato accanto all'etichetta nella ripartizione dei crediti della tua app nella relativa pagina delle impostazioni.
+`icon` è facoltativo: un nome di iconan ENJAZ FORCE (ad es. `IconUserSearch`) visualizzato accanto all'etichetta nella ripartizione dei crediti della tua app nella relativa pagina delle impostazioni.
 
 `operationType` è facoltativo e per impostazione predefinita è `APP_OPERATION`, la categoria dedicata agli addebiti delle app. Impostalo solo quando la spesa rientra effettivamente in una delle categorie della piattaforma: `AI_CHAT_TOKEN`, `AI_WORKFLOW_TOKEN`, `WORKFLOW_EXECUTION`, `CODE_EXECUTION`, `WEB_SEARCH`, `CALL_RECORDING`, `EMAIL_SEND`, `APP_OPERATION`. Determina il modo in cui la spesa viene misurata e quale unità di conteggio si applica (token, invocazioni, minuti), ma non è ciò che leggono gli amministratori. Lo è `label`.
 
@@ -179,7 +179,7 @@ Dichiarare gli addebiti indica alla piattaforma come *misurare* la tua app; non 
 
 ```ts src/application-config.ts
 billing: {
-  description: '$0.02 per minute recorded, billed to your Twenty credits',
+  description: '$0.02 per minute recorded, billed to your ENJAZ FORCE credits',
 },
 ```
 

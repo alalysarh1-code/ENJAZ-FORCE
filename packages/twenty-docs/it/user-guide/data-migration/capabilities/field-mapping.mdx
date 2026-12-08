@@ -8,23 +8,23 @@ import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## Come funziona la mappatura dei campi {#how-field-mapping-works}
 
-Quando carichi un file, Twenty analizza le colonne e tenta di abbinarle ai campi esistenti.
+Quando carichi un file, ENJAZ FORCE analizza le colonne e tenta di abbinarle ai campi esistenti.
 
 ### Mappatura automatica {#automatic-mapping}
 
-Twenty tenta di abbinare le colonne in base a:
+ENJAZ FORCE tenta di abbinare le colonne in base a:
 
 * Nomi delle intestazioni di colonna (corrispondenze esatte o simili)
 * Rilevamento del tipo di dati (date, numeri, email)
 * Modelli comuni dei campi
 
-<Note>**Suggerimento rapido:** Esporta alcune righe dall'oggetto che desideri importare. Il file esportato avrà esattamente i nomi di colonna che Twenty si aspetta, rendendo la mappatura automatica agevole durante l'importazione.</Note>
+<Note>**Suggerimento rapido:** Esporta alcune righe dall'oggetto che desideri importare. Il file esportato avrà esattamente i nomi di colonna che ENJAZ FORCE si aspetta, rendendo la mappatura automatica agevole durante l'importazione.</Note>
 
 ### Opzioni di mappatura manuale {#manual-mapping-options}
 
 Per ogni colonna, puoi:
 
-* **Mappa a un campo**: seleziona dal menu a discesa il campo di Twenty corrispondente
+* **Mappa a un campo**: seleziona dal menu a discesa il campo di ENJAZ FORCE corrispondente
 * **Non importare**: ignora completamente la colonna (i dati non verranno importati)
 
 <Note>**I campi devono esistere prima dell'importazione.** L'importazione crea record, non campi. Crea i campi personalizzati in **Impostazioni → Modello dati** prima di importare.</Note>
@@ -101,7 +101,7 @@ Le date scritte con le barre vengono lette con il mese per primo, quindi `DD/MM/
 
 ### Campi ID {#id-fields}
 
-Specificare un `id` durante l'importazione è facoltativo. Twenty ne genera automaticamente uno se non viene fornito.
+Specificare un `id` durante l'importazione è facoltativo. ENJAZ FORCE ne genera automaticamente uno se non viene fornito.
 
 Casi d'uso per la mappatura di una colonna `id`:
 
@@ -127,7 +127,7 @@ Simili ai campi dominio:
 * Per i link secondari, usa la colonna **Link / Link secondari** con questo formato:
 
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### Campi a selezione multipla {#multi-select-fields}
@@ -157,7 +157,7 @@ Se un record ha già selezionato `VALUE2` e `VALUE3` e importi `["VALUE1"]`, il 
 
 ### Campi telefono {#phone-fields}
 
-Telefono è un campo annidato con più colonne. Se il prefisso telefonico è vuoto, Twenty lo ricava dal numero (e dal codice paese, se fornito)
+Telefono è un campo annidato con più colonne. Se il prefisso telefonico è vuoto, ENJAZ FORCE lo ricava dal numero (e dal codice paese, se fornito)
 
 * **Telefoni / Numero di telefono principale**: Il numero di telefono (es. `4159095555`)
 * **Telefoni / Codice paese del telefono principale**: Codice paese (es. `US`)

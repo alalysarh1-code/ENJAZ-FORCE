@@ -31,4 +31,4 @@ AI credits based on the model's token usage.
   automatic Fathom summary, such as past Fathom's free-plan limit or very short
   calls, don't sync on their own.
 - **Changes in Fathom don't flow back.** Editing, unsharing or deleting a call
-  in Fathom leaves the Twenty copy as it was.
+  in Fathom leaves the ENJAZ FORCE copy as it was.

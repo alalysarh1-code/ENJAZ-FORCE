@@ -41,7 +41,7 @@ export const unfurlSlackRecordLinks = async (
   );
 
   if (recordLinks.length === 0) {
-    return { ok: true, skipped: 'No Twenty record links in the message' };
+    return { ok: true, skipped: 'No ENJAZ FORCE record links in the message' };
   }
 
   const slackClientResult = await getSlackClient();

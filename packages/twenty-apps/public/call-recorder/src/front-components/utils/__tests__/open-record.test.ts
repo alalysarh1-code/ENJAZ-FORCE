@@ -20,7 +20,7 @@ describe('openRecord', () => {
     vi.clearAllMocks();
   });
 
-  it('lets the host open the record where Twenty is configured to', async () => {
+  it('lets the host open the record where ENJAZ FORCE is configured to', async () => {
     await openRecord({
       objectNameSingular: 'callRecording',
       recordId: 'call-recording-id',

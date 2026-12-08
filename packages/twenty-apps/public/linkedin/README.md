@@ -4,7 +4,7 @@
 
 ## What you get
 
-- **LinkedIn conversations in your CRM**: reply without leaving Twenty
+- **LinkedIn conversations in your CRM**: reply without leaving ENJAZ FORCE
 - **Contacts can be created automatically**
 - **Personal chats stay personal**: imported conversations are private by default
 
@@ -20,6 +20,6 @@ Nothing is imported until you pick conversations in **Import → Selected chats*
 
 ## Privacy
 
-Accounts are linked through [Unipile](https://www.unipile.com): it holds the LinkedIn session and relays messages and files between LinkedIn and Twenty. Disconnecting an account or uninstalling the app deletes that account from Unipile.
+Accounts are linked through [Unipile](https://www.unipile.com): it holds the LinkedIn session and relays messages and files between LinkedIn and ENJAZ FORCE. Disconnecting an account or uninstalling the app deletes that account from Unipile.
 
 Import rules, limits and self-hosting are covered in [SETUP.md](./SETUP.md).

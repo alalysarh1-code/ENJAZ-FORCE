@@ -1,13 +1,13 @@
 ---
 title: Importa dati via API
-description: Quando e come usare le API di Twenty per importazioni di dati su larga scala.
+description: Quando e come usare le API di ENJAZ FORCE per importazioni di dati su larga scala.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Twenty offre sia **GraphQL** che **API REST** per l'importazione programmatica dei dati. Usa l'API quando l'importazione CSV non è pratica per il tuo volume di dati o quando hai bisogno di importazioni automatizzate e ricorrenti.
+ENJAZ FORCE offre sia **GraphQL** che **API REST** per l'importazione programmatica dei dati. Usa l'API quando l'importazione CSV non è pratica per il tuo volume di dati o quando hai bisogno di importazioni automatizzate e ricorrenti.
 
 ## Quando usare l'importazione via API {#when-to-use-api-import}
 
@@ -25,7 +25,7 @@ Twenty offre sia **GraphQL** che **API REST** per l'importazione programmatica d
 
 ## Limiti di frequenza delle API {#api-rate-limits}
 
-Twenty applica limiti di frequenza per garantire la stabilità del sistema:
+ENJAZ FORCE applica limiti di frequenza per garantire la stabilità del sistema:
 
 | Limite                                            | Valore                   |
 | ------------------------------------------------- | ------------------------ |
@@ -63,7 +63,7 @@ Chiunque abbia la tua chiave API può accedere ai dati del tuo spazio di lavoro 
 
 ### Passaggio 2: Scegli la tua API {#step-2-choose-your-api}
 
-Twenty supporta due tipi di API:
+ENJAZ FORCE supporta due tipi di API:
 
 | API         | Ideale per                                                         | Documentazione                               |
 | ----------- | ------------------------------------------------------------------ | -------------------------------------------- |
@@ -79,7 +79,7 @@ Entrambe le API supportano:
 
 ### Passaggio 3: Crea i tuoi campi personalizzati {#step-3-create-your-custom-fields}
 
-Se il tuo vecchio CRM ha proprietà personalizzate, ricreale in Twenty prima di importare i record. Se sono più di una manciata, usa uno script con l'API Metadata anziché aggiungerli manualmente — vedi [Crea campi con l'API Metadata](/it/developers/extend/api#create-fields-with-the-metadata-api).
+Se il tuo vecchio CRM ha proprietà personalizzate, ricreale in ENJAZ FORCE prima di importare i record. Se sono più di una manciata, usa uno script con l'API Metadata anziché aggiungerli manualmente — vedi [Crea campi con l'API Metadata](/it/developers/extend/api#create-fields-with-the-metadata-api).
 
 ### Passaggio 4: Pianifica l'ordine di importazione {#step-4-plan-your-import-order}
 
@@ -109,7 +109,7 @@ Proprio come per le importazioni CSV, **l'ordine è importante** per le relazion
 
 * Pulisci e convalida i tuoi dati prima di importare
 * Verifica che i campi obbligatori siano compilati
-* Verifica che i formati soddisfino i requisiti di Twenty (vedi [Mappatura dei campi](/it/user-guide/data-migration/capabilities/field-mapping))
+* Verifica che i formati soddisfino i requisiti di ENJAZ FORCE (vedi [Mappatura dei campi](/it/user-guide/data-migration/capabilities/field-mapping))
 
 ### Registra tutto {#log-everything}
 
@@ -120,7 +120,7 @@ Proprio come per le importazioni CSV, **l'ordine è importante** per le relazion
 ### Testa prima {#test-first}
 
 * Esegui un test con un piccolo batch (10-20 record)
-* Verifica che i dati compaiano correttamente in Twenty
+* Verifica che i dati compaiano correttamente in ENJAZ FORCE
 * Poi esegui l'importazione completa
 
 ### Usa l'upsert per evitare duplicati {#upsert-to-avoid-duplicates}

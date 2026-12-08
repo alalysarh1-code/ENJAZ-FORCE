@@ -161,7 +161,7 @@ export function HelpedScene() {
           </EyebrowExitTarget>
           <div className={headlineMeasureClassName}>
             <Heading as="h2" size="lg" weight="light">
-              {i18n._(msg`Dev teams power company-wide *change with Twenty*`)}
+              {i18n._(msg`Dev teams power company-wide *change with ENJAZ FORCE*`)}
             </Heading>
           </div>
         </HeadlineBlock>

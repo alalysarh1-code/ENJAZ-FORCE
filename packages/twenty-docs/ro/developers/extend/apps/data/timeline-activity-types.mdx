@@ -70,7 +70,7 @@ export default defineTimelineActivityType({
 
 Un `updated` prin eveniment este emis implicit pentru fiecare actualizare sursă. Setați `emit.through.triggerFieldUniversalIdentifiers` când numai modificările câmpurilor sursă selectate ar trebui să apară în termenele țintă.
 
-Unui eveniment `linked` i se atribuie o marcă temporală în momentul în care este scris. Când înregistrarea-sursă are propriul moment în timp, setați `emit.through.happensAtFieldUniversalIdentifier` la un câmp `DATE_TIME` sau `DATE` din obiectul-sursă: cronologia fixează în schimb evenimentul la valoarea acelui câmp și îl urmărește atunci când valoarea se modifică. Evenimentele standard de e-mail și calendar ale Twenty folosesc aceasta pentru a se fixa la `receivedAt` și `startsAt`.
+Unui eveniment `linked` i se atribuie o marcă temporală în momentul în care este scris. Când înregistrarea-sursă are propriul moment în timp, setați `emit.through.happensAtFieldUniversalIdentifier` la un câmp `DATE_TIME` sau `DATE` din obiectul-sursă: cronologia fixează în schimb evenimentul la valoarea acelui câmp și îl urmărește atunci când valoarea se modifică. Evenimentele standard de e-mail și calendar ale ENJAZ FORCE folosesc aceasta pentru a se fixa la `receivedAt` și `startsAt`.
 
 Omiteți `emit` pentru un eveniment de domeniu explicit pe care funcția logică îl creează. Astfel se evită realizarea atât a unui rând automat de audit, cât și a unui rând explicit pentru aceeași operațiune.
 

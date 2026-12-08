@@ -3,7 +3,7 @@ title: OAuth
 description: PKCE を用いた認可コードフロー、およびサーバー間アクセス向けのクライアントクレデンシャル。
 ---
 
-Twenty は、ユーザー向けアプリでは認可コード + PKCE、サーバー間アクセスではクライアントクレデンシャルを用いた OAuth 2.0 を実装しています。 クライアントは [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) に従って動的に登録され、ダッシュボードでの手動セットアップは不要です。
+ENJAZ FORCE は、ユーザー向けアプリでは認可コード + PKCE、サーバー間アクセスではクライアントクレデンシャルを用いた OAuth 2.0 を実装しています。 クライアントは [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) に従って動的に登録され、ダッシュボードでの手動セットアップは不要です。
 
 ## OAuth を使用するタイミング
 
@@ -12,11 +12,11 @@ Twenty は、ユーザー向けアプリでは認可コード + PKCE、サーバ
 | 社内向けスクリプト、自動化          | [API キー](/ja/developers/extend/api#authentication)                              |
 | ユーザーの代理として動作する外部アプリ    | **OAuth — 認可コード**                                                            |
 | サーバー間、ユーザーコンテキストなし     | **OAuth — クライアントクレデンシャル**                                                    |
-| UI 拡張機能を備えた Twenty アプリ | [アプリ](/ja/developers/extend/apps/getting-started/quick-start)（OAuth は自動で処理されます） |
+| UI 拡張機能を備えた ENJAZ FORCE アプリ | [アプリ](/ja/developers/extend/apps/getting-started/quick-start)（OAuth は自動で処理されます） |
 
 ## クライアントを登録
 
-Twenty は [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) に準拠した**動的クライアント登録**をサポートします。 手動セットアップは不要—プログラムで登録します:
+ENJAZ FORCE は [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) に準拠した**動的クライアント登録**をサポートします。 手動セットアップは不要—プログラムで登録します:
 
 ```bash
 POST /oauth/register
@@ -56,7 +56,7 @@ Content-Type: application/json
 
 ## 認可コードフロー
 
-アプリが Twenty ユーザーの代理として動作する場合にこのフローを使用します。
+アプリが ENJAZ FORCE ユーザーの代理として動作する場合にこのフローを使用します。
 
 ### 1. ユーザーを認可にリダイレクト
 
@@ -85,7 +85,7 @@ GET /oauth/authorize?
 
 ### 2. コールバックを処理
 
-認可後、Twenty はあなたの `redirect_uri` にリダイレクトします:
+認可後、ENJAZ FORCE はあなたの `redirect_uri` にリダイレクトします:
 
 ```
 https://myapp.com/callback?code=AUTH_CODE&state=random_state_value
@@ -155,7 +155,7 @@ scope=api
 
 ## サーバーディスカバリー
 
-Twenty は標準のディスカバリーエンドポイントで OAuth 設定を公開しています:
+ENJAZ FORCE は標準のディスカバリーエンドポイントで OAuth 設定を公開しています:
 
 ```
 GET /.well-known/oauth-authorization-server

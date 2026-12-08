@@ -51,7 +51,7 @@ export function EnterpriseActivateHero() {
           <BodyMeasure>
             <Body muted size="sm">
               {i18n._(
-                msg`Your checkout is complete. Follow the steps below to copy your license key into your Twenty instance.`,
+                msg`Your checkout is complete. Follow the steps below to copy your license key into your ENJAZ FORCE instance.`,
               )}
             </Body>
           </BodyMeasure>

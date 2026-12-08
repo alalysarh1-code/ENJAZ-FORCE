@@ -23,7 +23,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Spawn Twenty test instance
+      - name: Spawn ENJAZ FORCE test instance
         id: twenty
         uses: twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test@main
         with:
@@ -38,7 +38,7 @@ jobs:
           node-version-file: '.nvmrc'
           cache: yarn
 
-      - name: Install Twenty CLI
+      - name: Install ENJAZ FORCE CLI
         run: npm install -g twenty@CLI-VERSION-TO-BE-GENERATED
 
       - name: Install dependencies

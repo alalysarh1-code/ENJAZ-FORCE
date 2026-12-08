@@ -1,10 +1,10 @@
-# Set Up Twenty MCP
+# Set Up ENJAZ FORCE MCP
 
 ## Overview
 
-Use this reference to configure a workspace-specific Twenty MCP endpoint. The skill must not assume a fixed workspace domain; collect the user's workspace URL first, normalize it to an MCP URL, then configure and authenticate the MCP client of the agent in use.
+Use this reference to configure a workspace-specific ENJAZ FORCE MCP endpoint. The skill must not assume a fixed workspace domain; collect the user's workspace URL first, normalize it to an MCP URL, then configure and authenticate the MCP client of the agent in use.
 
-Self-hosted instances are first-class targets. Any Twenty workspace works: managed cloud, self-hosted on a custom domain, or a local instance over HTTP. Never require a `twenty.com` workspace.
+Self-hosted instances are first-class targets. Any ENJAZ FORCE workspace works: managed cloud, self-hosted on a custom domain, or a local instance over HTTP. Never require a `twenty.com` workspace.
 
 ## Required User Input
 
@@ -51,7 +51,7 @@ A trailing slash that survives normalization produces `//mcp` or `/mcp//mcp`, ne
 
 ## Setup Per Agent
 
-The Twenty MCP server uses streamable HTTP transport with OAuth authentication. Configure it with the agent the user is actually running.
+The ENJAZ FORCE MCP server uses streamable HTTP transport with OAuth authentication. Configure it with the agent the user is actually running.
 
 ### Codex
 
@@ -73,7 +73,7 @@ OAuth guards specific to this client:
 - Codex can open OAuth on its own when it sees the new MCP server. Run `codex mcp login <server-name>` only if that window does not appear.
 - Do not manually run `open <authorization-url>` for an OAuth URL printed by `codex mcp add` unless the user confirms no browser tab opened. Opening the same authorization URL twice creates two callback tabs with the same `state` and different one-time `code` values.
 
-The Twenty marketplace plugin for this client bundles a `setup-mcp.sh` helper that automates URL normalization, server naming, and this add-then-login sequence.
+The ENJAZ FORCE marketplace plugin for this client bundles a `setup-mcp.sh` helper that automates URL normalization, server naming, and this add-then-login sequence.
 
 ### Claude Code
 
@@ -135,15 +135,15 @@ learn_tools -> execute_tool
 
 ### Debugging Workflow
 
-Use this workflow when the user reports missing tools, unexpected workspace data, authentication failures, or suspects the agent queried the wrong Twenty workspace.
+Use this workflow when the user reports missing tools, unexpected workspace data, authentication failures, or suspects the agent queried the wrong ENJAZ FORCE workspace.
 
 1. Identify the intended workspace URL or host from the user's request, using Required User Input when it is missing.
 2. Normalize the intended workspace to its MCP URL with the URL Normalization rules above.
-3. Inspect the configured Twenty MCP servers and compare their URLs to the intended normalized URL (`codex mcp list`, `claude mcp list`, or the client's MCP config file).
+3. Inspect the configured ENJAZ FORCE MCP servers and compare their URLs to the intended normalized URL (`codex mcp list`, `claude mcp list`, or the client's MCP config file).
 4. If no configured server points at the intended MCP URL, configure one with a workspace-specific name using the per-agent setup above.
 5. If the server exists but authentication fails, or MCP startup reports `Auth required`, run the client's OAuth login for that exact server.
 6. If the configured server is correct and authenticated but its tools are not visible in the current session, explain that the session may have loaded tools before the server was added or authenticated. Ask the user to reload the agent or start a new session so it picks up the updated MCP config.
-7. Before querying workspace data, confirm the callable Twenty MCP namespace or tool name corresponds to the intended server. If only a different Twenty server is callable, do not use it as a fallback unless the user explicitly asks.
+7. Before querying workspace data, confirm the callable ENJAZ FORCE MCP namespace or tool name corresponds to the intended server. If only a different ENJAZ FORCE server is callable, do not use it as a fallback unless the user explicitly asks.
 8. When reporting results, state which workspace URL or MCP server was used if there was any ambiguity.
 
 ### Common Failure Modes

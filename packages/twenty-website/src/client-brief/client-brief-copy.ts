@@ -2,7 +2,7 @@ import { msg } from '@lingui/core/macro';
 
 export const CLIENT_BRIEF_COPY = {
   title: msg`Tell us what you need\n*We'll find the right partner*`,
-  subtitle: msg`Share your CRM project brief and our team will match you with a certified Twenty partner.`,
+  subtitle: msg`Share your CRM project brief and our team will match you with a certified ENJAZ FORCE partner.`,
   back: msg`← Back`,
   next: msg`Continue →`,
   skip: msg`Skip for now`,
@@ -46,7 +46,7 @@ export const CLIENT_BRIEF_COPY = {
     identity: msg`You`,
   },
   hostingOptions: {
-    cloud: msg`Cloud (Twenty-hosted)`,
+    cloud: msg`Cloud (ENJAZ FORCE-hosted)`,
     selfHosting: msg`Self-hosting`,
   },
 };

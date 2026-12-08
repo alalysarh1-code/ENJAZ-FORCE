@@ -1,13 +1,13 @@
 # Setup
 
-LinkedIn accounts are connected through [Unipile](https://www.unipile.com) (API v2). On Twenty Cloud this is already configured: only [Import rules and limits](#import-rules-and-limits) apply there. The rest of this guide is for self-hosted instances and local development.
+LinkedIn accounts are connected through [Unipile](https://www.unipile.com) (API v2). On ENJAZ FORCE Cloud this is already configured: only [Import rules and limits](#import-rules-and-limits) apply there. The rest of this guide is for self-hosted instances and local development.
 
 ## Prerequisites
 
 - Node.js (version in `.nvmrc`) and Yarn 4
-- A Twenty server on 2.64 or later
+- An ENJAZ FORCE server on 2.64 or later
 - A Unipile application on [dashboardv2.unipile.com](https://dashboardv2.unipile.com)
-- A public HTTPS URL reaching the Twenty server, so Unipile can deliver webhooks (a tunnel such as `cloudflared tunnel --url http://localhost:3000` in development)
+- A public HTTPS URL reaching the ENJAZ FORCE server, so Unipile can deliver webhooks (a tunnel such as `cloudflared tunnel --url http://localhost:3000` in development)
 
 ## 1. Configure Unipile
 
@@ -20,7 +20,7 @@ LinkedIn accounts are connected through [Unipile](https://www.unipile.com) (API 
 
 The WhatsApp app can share the same Unipile application: give each app its own webhook endpoint, each one ignores the events of the other provider.
 
-## 2. Configure Twenty
+## 2. Configure ENJAZ FORCE
 
 1. Install the app on its owner workspace; the webhook URL only answers once it is installed there.
 2. Open LinkedIn under **Settings → Developers → Apps → My apps** and, in the **Config** tab, set these **Server Variables**:
@@ -38,7 +38,7 @@ The WhatsApp app can share the same Unipile application: give each app its own w
 | Webhook | `linkedin-webhook-resolver` | Checks the `unipile-signature` header and dispatches the event to the workspace that connected the account |
 | New message | `linkedin-handle-webhook-event` | Ingests the message into the member's channel; flags the connection when LinkedIn signs the account out |
 | Connection check | `linkedin-check-connection` | Reads the Unipile account's status when a member opens their connections, and shows a banner when it is signed out or interrupted |
-| Reply | `linkedin-send-message` | Sends a reply written in Twenty to the conversation's Unipile chat; the `message.new` webhook that follows is de-duplicated on the returned message id |
+| Reply | `linkedin-send-message` | Sends a reply written in ENJAZ FORCE to the conversation's Unipile chat; the `message.new` webhook that follows is de-duplicated on the returned message id |
 | Install, upgrade | `linkedin-post-install` | Binds channels connected before replies existed to the `linkedin-messaging` provider, and keeps connections made before 1.2.0 on **All chats**, their import policy until **Selected chats** became the default |
 | Disconnect, uninstall | `linkedin-on-disconnect`, `linkedin-uninstall` | Deletes the channel and the Unipile account, which Unipile bills per connected account |
 
@@ -49,10 +49,10 @@ Everything that talks to Unipile lives in `src/unipile` and depends on nothing e
 ## Import rules and limits
 
 - **Shared files are attached up to 25 MB.** Images, videos, voice notes and documents come with their message.
-- **Replies go to existing conversations.** You can reply from Twenty to any imported conversation, with files totaling up to 25 MB per reply once message attachments are enabled on your workspace. Starting a new conversation happens on LinkedIn.
+- **Replies go to existing conversations.** You can reply from ENJAZ FORCE to any imported conversation, with files totaling up to 25 MB per reply once message attachments are enabled on your workspace. Starting a new conversation happens on LinkedIn.
 - **Nothing is imported until you choose.** A connection starts on **Selected chats** with no conversation selected. Pick conversations in **Import**, or choose **All chats** or **Contacts only**. Connections made before 1.2.0 stay on **All chats**.
 - **Recent history is imported on its own.** With **All chats** or **Contacts only**, connecting your account imports your 50 most recent conversations, most recent first, and so does reconnecting it or changing what gets imported (import, contact auto-creation, people matching). LinkedIn allows about 100 profile lookups a day per account: the import keeps part of them for new messages and, once its share is used, resumes the next day.
-- **You can pick the conversations to import.** In **Import**, choose **Selected chats** and tick the conversations Twenty should bring in: only those are imported, new messages and history alike, whoever is in them. The list shows your 200 most recent conversations at most, and up to 200 can be selected.
+- **You can pick the conversations to import.** In **Import**, choose **Selected chats** and tick the conversations ENJAZ FORCE should bring in: only those are imported, new messages and history alike, whoever is in them. The list shows your 200 most recent conversations at most, and up to 200 can be selected.
 - **Contacts only and group chats start from names.** There, a participant's LinkedIn profile is first looked up only when a Person has the same first and last name, so a contact saved under another name is not recognized until their LinkedIn URL is known. Once a contact is found and contact auto-creation applies, the other participants are looked up too, so they can be created.
 - **A group conversation shows on every member.** Each message of a group is linked to all its members, so the conversation appears on the record of each of them. Members of groups imported earlier are linked the next time the history is imported.
 - **Namesakes are not guessed.** When several People share a participant's name, nobody is linked: add the LinkedIn URL to the right Person and their messages link to it.

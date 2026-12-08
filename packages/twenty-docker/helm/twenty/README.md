@@ -1,6 +1,6 @@
-# Twenty Helm Chart
+# ENJAZ FORCE Helm Chart
 
-Deploy Twenty CRM on Kubernetes with server, worker, PostgreSQL, and Redis components.
+Deploy ENJAZ FORCE CRM on Kubernetes with server, worker, PostgreSQL, and Redis components.
 
 ## Features
 - Server and worker deployments with full env exposure via `values.yaml`.

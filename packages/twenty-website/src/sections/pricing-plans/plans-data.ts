@@ -208,7 +208,7 @@ const ORGANIZATION_FEATURES_SELF_HOST: PlanFeature[] = [
   },
   {
     title: msg`Answers from the team that builds it`,
-    description: msg`Twenty team support`,
+    description: msg`ENJAZ FORCE team support`,
     visual: { kind: 'icon', icon: IconHeadset },
   },
 ];

@@ -93,7 +93,7 @@ describe('slackHealthCheckHandler', () => {
     });
   });
 
-  it('should report a Slack workspace claimed by another Twenty workspace', async () => {
+  it('should report a Slack workspace claimed by another ENJAZ FORCE workspace', async () => {
     vi.mocked(resolveSlackConnectionHealth).mockResolvedValue({
       connectionHealth: 'team_claimed_by_another_workspace',
       installedSlackTeamId: 'T0INSTALLED',

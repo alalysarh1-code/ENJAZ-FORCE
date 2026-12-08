@@ -150,7 +150,7 @@ export class TwentyClient {
   async companion<TResponse>(body: object): Promise<TResponse> {
     const connectionVersion = this.connectionVersion;
     if (!this.credentials)
-      throw new Error(i18n._('Connect your Twenty workspace first.'));
+      throw new Error(i18n._('Connect your ENJAZ FORCE workspace first.'));
     if (this.credentials.expiresAt < Date.now() + 60_000) {
       if (!this.refreshing) {
         const refreshing = this.refresh().finally(() => {
@@ -161,7 +161,7 @@ export class TwentyClient {
       await this.refreshing;
     }
     if (!this.credentials || connectionVersion !== this.connectionVersion)
-      throw new Error(i18n._('Reconnect your Twenty workspace.'));
+      throw new Error(i18n._('Reconnect your ENJAZ FORCE workspace.'));
     if (!this.context) {
       const context = await this.discoverEndpoint(this.credentials);
       if (connectionVersion === this.connectionVersion) this.context = context;
@@ -171,7 +171,7 @@ export class TwentyClient {
       !this.credentials ||
       connectionVersion !== this.connectionVersion
     )
-      throw new Error(i18n._('Reconnect your Twenty workspace.'));
+      throw new Error(i18n._('Reconnect your ENJAZ FORCE workspace.'));
     const serverUrl = this.credentials.serverUrl;
     try {
       const response = await requestJson<TResponse>(this.context.endpoint, {
@@ -231,7 +231,7 @@ export class TwentyClient {
     if (metadata.errors?.length) {
       throw new Error(
         i18n._(
-          'Twenty could not load your workspace. Try refreshing, or reconnect in Settings if this continues.',
+          'ENJAZ FORCE could not load your workspace. Try refreshing, or reconnect in Settings if this continues.',
         ),
       );
     }

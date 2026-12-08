@@ -95,11 +95,11 @@ export function PartnerServicesExplainer() {
         <ExplainerAside>
           <Eyebrow>{i18n._(msg`Services`)}</Eyebrow>
           <Heading as="h2" size="sm" weight="light">
-            {i18n._(msg`What a Twenty partner does`)}
+            {i18n._(msg`What an ENJAZ FORCE partner does`)}
           </Heading>
           <Body muted size="sm">
             {i18n._(
-              msg`Four kinds of work, delivered by teams that build on Twenty every day.`,
+              msg`Four kinds of work, delivered by teams that build on ENJAZ FORCE every day.`,
             )}
           </Body>
         </ExplainerAside>

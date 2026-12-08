@@ -1,13 +1,13 @@
 ---
 title: MCP Server
-description: Připojte asistenty AI ke svému pracovnímu prostoru Twenty pomocí protokolu Model Context Protocol.
+description: Připojte asistenty AI ke svému pracovnímu prostoru ENJAZ FORCE pomocí protokolu Model Context Protocol.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
-Twenty zpřístupňuje server [MCP](https://modelcontextprotocol.io/), aby AI asistenti — Claude Desktop, Claude Code, Cursor, ChatGPT a další — mohli číst a zapisovat data vašeho CRM pomocí přirozeného jazyka.
+ENJAZ FORCE zpřístupňuje server [MCP](https://modelcontextprotocol.io/), aby AI asistenti — Claude Desktop, Claude Code, Cursor, ChatGPT a další — mohli číst a zapisovat data vašeho CRM pomocí přirozeného jazyka.
 
-Použijte svou **adresu URL pracovní oblasti** (adresu URL, kterou používáte k přístupu k Twenty) jako koncový bod MCP. V Twenty Cloud může vaše adresa URL pracovní oblasti být `https://{mycompany}.twenty.com` nebo vlastní doména. Server je dostupný na:
+Použijte svou **adresu URL pracovní oblasti** (adresu URL, kterou používáte k přístupu k ENJAZ FORCE) jako koncový bod MCP. V ENJAZ FORCE Cloud může vaše adresa URL pracovní oblasti být `https://{mycompany}.twenty.com` nebo vlastní doména. Server je dostupný na:
 
 | Prostředí           | Koncový bod MCP                                                               |
 | ------------------- | ----------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ Přidejte toto do konfigurace svého klienta MCP a nahraďte `{your-workspace-ur
 
 To je vše — není potřeba žádný klíč API. Když se klient připojí poprvé, provede:
 
-1. Získá metadata OAuth služby Twenty pomocí `/.well-known/oauth-protected-resource` a `/.well-known/oauth-authorization-server`
+1. Získá metadata OAuth služby ENJAZ FORCE pomocí `/.well-known/oauth-protected-resource` a `/.well-known/oauth-authorization-server`
 2. Zaregistruje se jako klient OAuth prostřednictvím dynamické registrace klienta (RFC 7591)
 3. Otevře váš prohlížeč k autorizaci přístupu
 4. Převezme tokeny a připojí se k serveru MCP
@@ -76,7 +76,7 @@ Chcete-li vytvořit klíč API, přejděte do **Settings → MCP & APIs → API 
 
 ### 1. Zkopírujte konfiguraci
 
-V Twenty přejděte do **Settings → MCP & APIs → MCP**. Vyberte metodu ověření (OAuth nebo klíč API), zkopírujte úryvek JSON (už bude používat adresu URL vaší pracovní oblasti) a vložte jej do konfiguračního souboru klienta MCP.
+V ENJAZ FORCE přejděte do **Settings → MCP & APIs → MCP**. Vyberte metodu ověření (OAuth nebo klíč API), zkopírujte úryvek JSON (už bude používat adresu URL vaší pracovní oblasti) a vložte jej do konfiguračního souboru klienta MCP.
 
 | Klient             | Umístění konfiguračního souboru                                                                                                                                   |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -87,7 +87,7 @@ V Twenty přejděte do **Settings → MCP & APIs → MCP**. Vyberte metodu ově�
 
 ### 2. Připojení
 
-Restartujte svého klienta MCP (nebo znovu načtěte konfiguraci). Pokud používáte OAuth, budete přesměrováni do Twenty k autorizaci přístupu. Pokud používáte klíč API, připojení je okamžité.
+Restartujte svého klienta MCP (nebo znovu načtěte konfiguraci). Pokud používáte OAuth, budete přesměrováni do ENJAZ FORCE k autorizaci přístupu. Pokud používáte klíč API, připojení je okamžité.
 
 ### 3. Začněte jej používat
 
@@ -99,7 +99,7 @@ Požádejte svého AI asistenta, aby pracoval s vaším CRM:
 
 ## Dostupné nástroje
 
-Po připojení server MCP zpřístupní nástroje, které odpovídají rozhraní Twenty API. Doporučený pracovní postup je:
+Po připojení server MCP zpřístupní nástroje, které odpovídají rozhraní ENJAZ FORCE API. Doporučený pracovní postup je:
 
 1. **`learn_tools`** — získat vstupní schéma pro konkrétní nástroje
 2. **`execute_tool`** — spustit nástroj
@@ -115,7 +115,7 @@ Připojení MCP dědí oprávnění ověřeného uživatele (OAuth) nebo roli p�
 
 ## Konfigurace pro self-hosting
 
-U samostatně hostovaných instancí nahraďte `{your-workspace-url}` adresou URL svého serveru. Ujistěte se, že `SERVER_URL` ve vašem prostředí odpovídá veřejné adrese URL vaší instance Twenty — tato hodnota se používá k vygenerování metadat pro zjišťování OAuth.
+U samostatně hostovaných instancí nahraďte `{your-workspace-url}` adresou URL svého serveru. Ujistěte se, že `SERVER_URL` ve vašem prostředí odpovídá veřejné adrese URL vaší instance ENJAZ FORCE — tato hodnota se používá k vygenerování metadat pro zjišťování OAuth.
 
 ```bash
 SERVER_URL=https://twenty.yourcompany.com

@@ -112,4 +112,4 @@ translations and CSS, README selection, immutable symlink copies, concurrent
 snapshots, release ownership, failed/cancelled builds and failed snapshot
 consumers. The build/apply contract runs CLI snapshots against a local HTTP
 fixture, including uploads, sync, pull-base recording, release and client
-generation. It does not contact a live Twenty workspace.
+generation. It does not contact a live ENJAZ FORCE workspace.

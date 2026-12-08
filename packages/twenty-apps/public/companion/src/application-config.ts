@@ -12,13 +12,13 @@ export default defineApplication({
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
   category: 'Productivity',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   applicationVariables: {
     DESKTOP_DOWNLOAD_URL: {
       universalIdentifier: 'e436eaee-c56e-4da4-834e-fd30a1ded1df',
       label: 'macOS download URL',
       description:
-        'HTTPS link to the published Twenty installer for macOS (Apple silicon). Shown to workspace members in desktop setup. Leave empty until a release is available.',
+        'HTTPS link to the published ENJAZ FORCE installer for macOS (Apple silicon). Shown to workspace members in desktop setup. Leave empty until a release is available.',
       type: FieldType.TEXT,
       isSecret: false,
       value: '',
@@ -28,7 +28,7 @@ export default defineApplication({
         COMPANION_SUMMARY_ENABLED_APP_VARIABLE_UNIVERSAL_IDENTIFIER,
       label: 'AI summaries',
       description:
-        'Generate summaries of desktop recordings using Twenty AI credits when billing is enabled.',
+        'Generate summaries of desktop recordings using ENJAZ FORCE AI credits when billing is enabled.',
       type: FieldType.BOOLEAN,
       isSecret: false,
       value: true,

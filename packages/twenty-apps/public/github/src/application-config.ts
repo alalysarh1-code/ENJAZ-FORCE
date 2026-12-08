@@ -11,7 +11,7 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Product management',
   websiteUrl: 'https://github.com',
   termsUrl: 'https://www.twenty.com/terms',
@@ -19,12 +19,12 @@ export default defineApplication({
   issueReportUrl: 'https://github.com/twentyhq/twenty/issues',
   serverVariables: {
     GITHUB_CLIENT_ID: {
-      description: 'Client ID of the Twenty GitHub App.',
+      description: 'Client ID of the ENJAZ FORCE GitHub App.',
       isSecret: false,
       isRequired: true,
     },
     GITHUB_CLIENT_SECRET: {
-      description: 'Client secret of the Twenty GitHub App.',
+      description: 'Client secret of the ENJAZ FORCE GitHub App.',
       isSecret: true,
       isRequired: true,
     },

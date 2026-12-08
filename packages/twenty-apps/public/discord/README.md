@@ -1,6 +1,6 @@
-# Discord for Twenty
+# Discord for ENJAZ FORCE
 
-Connect Discord to your Twenty workflows. Post messages, edit them, react,
+Connect Discord to your ENJAZ FORCE workflows. Post messages, edit them, react,
 delete, and browse channels — all from the workflow builder or the AI chat.
 
 ## What you can do
@@ -26,12 +26,12 @@ available in workflows and the AI chat:
 
 ## Installing
 
-1. Open **Settings → Applications** in your Twenty workspace.
+1. Open **Settings → Applications** in your ENJAZ FORCE workspace.
 2. Find **Discord** in the available apps and click **Install**.
 3. Use any of the tools above in a workflow step or via the AI chat.
 
 > **Heads up:** if you see *"Discord is not configured"* on the first run,
-> your Twenty admin needs to follow the [Self-hosting setup](#self-hosting-setup-admin-only)
+> your ENJAZ FORCE admin needs to follow the [Self-hosting setup](#self-hosting-setup-admin-only)
 > section below — they need to create a Discord application and provide the
 > bot token before the tools work.
 
@@ -63,7 +63,7 @@ What this connector intentionally does **not** support in v1:
 - **Webhooks.** Uses the bot REST API only.
 - **Slash commands / interactions.** The bot doesn't register or respond to
   `/commands`.
-- **Per-workspace identity.** All Twenty workspaces in the same Twenty
+- **Per-workspace identity.** All ENJAZ FORCE workspaces in the same ENJAZ FORCE
   deployment share the same Discord bot.
 - **2000-character message limit.** Discord rejects longer payloads with
   HTTP 400.
@@ -86,14 +86,14 @@ What this connector intentionally does **not** support in v1:
 
 ## Self-hosting setup (admin-only)
 
-This section is for Twenty server admins. If you're on Twenty Cloud, skip
+This section is for ENJAZ FORCE server admins. If you're on ENJAZ FORCE Cloud, skip
 this — the bot credentials are already configured.
 
 ### 1. Create a Discord application
 
 1. Visit https://discord.com/developers/applications and click
    **New Application**.
-2. Name it (e.g. *"Twenty Bot"*) and create. Use a dedicated app — don't
+2. Name it (e.g. *"ENJAZ FORCE Bot"*) and create. Use a dedicated app — don't
    reuse one configured for other bots.
 3. Sidebar → **Bot** tab → **Reset Token** → copy the token immediately
    (it's only shown once; if you lose it, reset again).
@@ -110,9 +110,9 @@ this — the bot credentials are already configured.
 5. Open the URL in your browser, pick the Discord server, authorize.
    Repeat for each server you want workflows to post in.
 
-### 3. Wire the bot token into Twenty
+### 3. Wire the bot token into ENJAZ FORCE
 
-1. In Twenty: **Settings → Applications → Discord → Settings tab**
+1. In ENJAZ FORCE: **Settings → Applications → Discord → Settings tab**
    (gear icon).
 2. Paste the bot token into the `DISCORD_BOT_TOKEN` row. Saves on blur.
 

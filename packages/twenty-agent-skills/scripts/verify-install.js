@@ -132,7 +132,7 @@ for (const skillName of skillNames) {
 }
 
 if (failures.length > 0) {
-  console.error('Installed Twenty agent skills failed verification:');
+  console.error('Installed ENJAZ FORCE agent skills failed verification:');
 
   for (const failure of failures) {
     console.error(`- ${failure}`);

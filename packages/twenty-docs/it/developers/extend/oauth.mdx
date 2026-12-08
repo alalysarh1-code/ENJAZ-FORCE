@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Twenty implementa OAuth 2.0 con codice di autorizzazione + PKCE per le app rivolte agli utenti e credenziali client per l'accesso da server a server. I client vengono registrati dinamicamente tramite [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — nessuna configurazione manuale in una dashboard.
+ENJAZ FORCE implementa OAuth 2.0 con codice di autorizzazione + PKCE per le app rivolte agli utenti e credenziali client per l'accesso da server a server. I client vengono registrati dinamicamente tramite [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — nessuna configurazione manuale in una dashboard.
 
 ## Quando utilizzare OAuth {#when-to-use-oauth}
 
@@ -16,11 +16,11 @@ Twenty implementa OAuth 2.0 con codice di autorizzazione + PKCE per le app rivol
 | Script interni, automazioni                       | [Chiave API](/it/developers/extend/api#authentication)                                          |
 | App esterna che agisce per conto di un utente     | **OAuth — Codice di autorizzazione**                                                         |
 | Da server a server, nessun contesto utente        | **OAuth — Credenziali client**                                                               |
-| App Twenty con estensioni dell'interfaccia utente | [App](/it/developers/extend/apps/getting-started/quick-start) (OAuth è gestito automaticamente) |
+| App ENJAZ FORCE con estensioni dell'interfaccia utente | [App](/it/developers/extend/apps/getting-started/quick-start) (OAuth è gestito automaticamente) |
 
 ## Registrare un client {#register-a-client}
 
-Twenty supporta la **registrazione dinamica dei client** secondo [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Non è necessaria alcuna configurazione manuale — registra a livello di codice:
+ENJAZ FORCE supporta la **registrazione dinamica dei client** secondo [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Non è necessaria alcuna configurazione manuale — registra a livello di codice:
 
 ```bash
 POST /oauth/register
@@ -63,7 +63,7 @@ Richiedi gli ambiti come stringa separata da spazi: `scope=api profile`
 
 ## Flusso con codice di autorizzazione {#authorization-code-flow}
 
-Usa questo flusso quando la tua app agisce per conto di un utente Twenty.
+Usa questo flusso quando la tua app agisce per conto di un utente ENJAZ FORCE.
 
 ### 1. Reindirizza l'utente per autorizzare {#1-redirect-the-user-to-authorize}
 
@@ -94,7 +94,7 @@ L'utente vede una schermata di consenso e approva o nega l'accesso.
 
 ### 2. Gestisci la callback {#2-handle-the-callback}
 
-Dopo l'autorizzazione, Twenty reindirizza al tuo `redirect_uri`:
+Dopo l'autorizzazione, ENJAZ FORCE reindirizza al tuo `redirect_uri`:
 
 ```
 https://myapp.com/callback?code=AUTH_CODE&state=random_state_value
@@ -169,7 +169,7 @@ Il token restituito ha accesso a livello di spazio di lavoro, non legato a un ut
 
 ## Scoperta del server {#server-discovery}
 
-Twenty pubblica la propria configurazione OAuth in un endpoint di discovery standard:
+ENJAZ FORCE pubblica la propria configurazione OAuth in un endpoint di discovery standard:
 
 ```
 GET /.well-known/oauth-authorization-server

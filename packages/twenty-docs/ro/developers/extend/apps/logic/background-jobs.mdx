@@ -1,6 +1,6 @@
 ---
 title: Sarcini în fundal
-description: Predă munca de durată sau supusă limitării ratei către lucrătorii Twenty, punând în coadă o altă execuție a unei funcții logice, în loc să rulezi totul inline.
+description: Predă munca de durată sau supusă limitării ratei către lucrătorii ENJAZ FORCE, punând în coadă o altă execuție a unei funcții logice, în loc să rulezi totul inline.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,7 +9,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 O rulare a unei funcții de logică este limitată de `timeoutSeconds` (maximum 900 de secunde). Orice lucru care nu poate fi finalizat în acel interval — o resincronizare completă, un fan-out per înregistrare, un API de la o terță parte care aplică limitare de rată — trebuie împărțit în execuții mai mici.
 
-`enqueueJobs` face exact asta: le cere lucrătorilor Twenty să ruleze mai târziu una dintre funcțiile de logică ale aplicației tale, o dată pentru fiecare payload, fiecare rulare în propriul său proces, cu propriul său buget de timeout. Apelantul returnează imediat.
+`enqueueJobs` face exact asta: le cere lucrătorilor ENJAZ FORCE să ruleze mai târziu una dintre funcțiile de logică ale aplicației tale, o dată pentru fiecare payload, fiecare rulare în propriul său proces, cu propriul său buget de timeout. Apelantul returnează imediat.
 
 ```text
   ┌─────────────────┐  enqueueJobs(...)  ┌──────────────┐   ┌────────────────────┐
@@ -88,7 +88,7 @@ await enqueueJobs({
 });
 ```
 
-Un ID are cel mult 128 de caractere: litere, cifre, `_`, `.` sau `-`, iar două lucrări dintr-un singur apel nu pot avea același ID. Transmite fie `payloads`, fie `jobs`, niciodată ambele. Când omiți `jobId`, Twenty generează unul.
+Un ID are cel mult 128 de caractere: litere, cifre, `_`, `.` sau `-`, iar două lucrări dintr-un singur apel nu pot avea același ID. Transmite fie `payloads`, fie `jobs`, niciodată ambele. Când omiți `jobId`, ENJAZ FORCE generează unul.
 
 Un `jobId` este, de asemenea, o cheie de idempotență: punerea în coadă a unui ID pe care coada îl păstrează încă este acceptată, dar **nu** pornește o a doua execuție, iar `getJobs` continuă să raporteze prima execuție. Astfel, reîncercarea punerii în coadă este sigură. Două avertismente: garanția durează numai cât timp lucrarea este păstrată, astfel încât același ID poate porni o execuție nouă după ce cea originală a fost eliminată, iar ID-urile sunt partajate de fiecare aplicație dintr-un spațiu de lucru, așa că adaugă un prefix ID-urilor tale dacă o coliziune ar conta.
 
@@ -168,7 +168,7 @@ Rularea pusă în coadă moștenește utilizatorul activ al funcției care a pus
 
 Sarcinile puse în coadă rămân în memorie până se finalizează, astfel încât fiecare spațiu de lucru și fiecare aplicație pot deține doar o parte din memoria cozii pe care celelalte o lasă liberă. Un singur job este, de asemenea, limitat la 20 MB de date utile serializate.
 
-`enqueueJobs` raportează ce a utilizat fiecare apel. Aceste câmpuri necesită Twenty 2.57.0 sau o versiune ulterioară, care este și versiunea minimă a serverului pentru SDK:
+`enqueueJobs` raportează ce a utilizat fiecare apel. Aceste câmpuri necesită ENJAZ FORCE 2.57.0 sau o versiune ulterioară, care este și versiunea minimă a serverului pentru SDK:
 
 | Câmp              | Ce conține                                                                                                                                                                                |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -186,7 +186,7 @@ Păstrați încărcăturile utile mici: transmiteți ID-urile înregistrărilor 
 
 ## Reîncercați după un eșec temporar {#retry-a-transient-failure}
 
-Twenty nu reîncearcă fiecare excepție din codul aplicației. O eroare obișnuită lansată este tratată ca un eșec permanent. Pentru un eșec temporar, o funcție logică pusă în coadă poate solicita până la trei reîncercări prin lansarea `RetryableLogicFunctionError`.
+ENJAZ FORCE nu reîncearcă fiecare excepție din codul aplicației. O eroare obișnuită lansată este tratată ca un eșec permanent. Pentru un eșec temporar, o funcție logică pusă în coadă poate solicita până la trei reîncercări prin lansarea `RetryableLogicFunctionError`.
 
 ```ts
 import {
@@ -208,7 +208,7 @@ export const handler = async (
 };
 ```
 
-Lansați direct `RetryableLogicFunctionError` atunci când este posibil. Dacă o extindeți, nu îi înlocuiți `name`: Twenty recunoaște numele serializat `RetryableLogicFunctionError` în toate mediile de execuție.
+Lansați direct `RetryableLogicFunctionError` atunci când este posibil. Dacă o extindeți, nu îi înlocuiți `name`: ENJAZ FORCE recunoaște numele serializat `RetryableLogicFunctionError` în toate mediile de execuție.
 
 `retryCount` este `0` pentru execuția inițială și crește doar atunci când codul aplicației solicită o reîncercare. `maxRetries` este cel mult `3` și poate fi mai mic atunci când sarcina din coadă are o limită totală de reîncercări mai mică. Eșecurile platformei nu cresc `retryCount`, deși consumă în continuare bugetul general de siguranță al cozii.
 
@@ -220,7 +220,7 @@ Reîncercările rulează din nou întregul handler și se pot produce după ce u
 
 ## Reacționează când un job eșuează definitiv {#react-when-a-job-fails-for-good}
 
-O execuție pusă în coadă se poate încheia fără ca codul tău să ajungă la propria gestionare a erorilor, de exemplu când atinge `timeoutSeconds`. Adaugă `onJobFailure` lângă `handler`, iar Twenty îl apelează o dată când o execuție pusă în coadă a funcției eșuează și nu va fi reîncercată.
+O execuție pusă în coadă se poate încheia fără ca codul tău să ajungă la propria gestionare a erorilor, de exemplu când atinge `timeoutSeconds`. Adaugă `onJobFailure` lângă `handler`, iar ENJAZ FORCE îl apelează o dată când o execuție pusă în coadă a funcției eșuează și nu va fi reîncercată.
 
 ```ts src/logic-functions/answer-request.ts
 import { defineLogicFunction } from 'twenty-sdk/define';

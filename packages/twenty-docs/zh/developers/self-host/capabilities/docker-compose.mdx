@@ -8,7 +8,7 @@ Docker 容器适用于生产环境托管或自托管。 如需参与贡献，请
 
 ## 概览 {#overview}
 
-本指南提供了使用Docker Compose安装和配置Twenty应用程序的分步说明。 其目的是使过程简单明了，并防止可能造成设置中断的常见错误。
+本指南提供了使用Docker Compose安装和配置ENJAZ FORCE应用程序的分步说明。 其目的是使过程简单明了，并防止可能造成设置中断的常见错误。
 
 **重要:** 仅修改本指南中明确提到的设置。 更改其他配置可能会导致问题。
 
@@ -21,7 +21,7 @@ Docker 容器适用于生产环境托管或自托管。 如需参与贡献，请
 
 ## 选项 1：单行脚本 {#option-1-one-line-script}
 
-通过简单的命令安装最新的Twenty稳定版本：
+通过简单的命令安装最新的ENJAZ FORCE稳定版本：
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -106,9 +106,9 @@ curl http://localhost:3000
 
 ## 配置 {#configuration}
 
-### 将Twenty暴露给外部访问 {#expose-twenty-to-external-access}
+### 将ENJAZ FORCE暴露给外部访问 {#expose-twenty-to-external-access}
 
-默认情况下，Twenty在`localhost`的端口`3000`上运行。 UI 会基于浏览器自身的源（origin）解析 API 地址，因此它可以从任何能访问该容器的主机名加载——但仍需要将 `SERVER_URL` 设置为你的公共 URL：服务器会用它来生成链接（邮件、OAuth 回调），并据此检测是否启用 HTTPS，以设置安全 Cookie。
+默认情况下，ENJAZ FORCE在`localhost`的端口`3000`上运行。 UI 会基于浏览器自身的源（origin）解析 API 地址，因此它可以从任何能访问该容器的主机名加载——但仍需要将 `SERVER_URL` 设置为你的公共 URL：服务器会用它来生成链接（邮件、OAuth 回调），并据此检测是否启用 HTTPS，以设置安全 Cookie。
 
 #### 理解`SERVER_URL` {#understanding-server_url}
 
@@ -120,11 +120,11 @@ curl http://localhost:3000
 
 ### SSL要求 {#ssl-requirements}
 
-某些浏览器功能需要SSL（HTTPS）才能正常工作。 虽然这些功能在本地开发期间可能正常工作（因为浏览器对待localhost不同），但在常规域上托管Twenty时需要正确的SSL设置。
+某些浏览器功能需要SSL（HTTPS）才能正常工作。 虽然这些功能在本地开发期间可能正常工作（因为浏览器对待localhost不同），但在常规域上托管ENJAZ FORCE时需要正确的SSL设置。
 
 例如，剪贴板API可能需要安全的上下文 - 一些功能如整个应用程序中的复制按钮可能在未启用HTTPS时无法使用。
 
-我们强烈建议您在带有SSL终止的反向代理背后设置Twenty，以实现最佳的安全性和功能。
+我们强烈建议您在带有SSL终止的反向代理背后设置ENJAZ FORCE，以实现最佳的安全性和功能。
 
 #### 配置`SERVER_URL` {#configuring-server_url}
 
@@ -257,5 +257,5 @@ docker compose up -d
 ## 托管服务 {#managed-hosting}
 
 <Tip>
-  不想自己运行和维护 Twenty 吗？ [寻找经过认证的 Twenty 托管合作伙伴](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) 来端到端部署、托管和管理你的实例。 *(或者联系我们的团队： [contact@twenty.com](mailto:contact@twenty.com)。)*
+  不想自己运行和维护 ENJAZ FORCE 吗？ [寻找经过认证的 ENJAZ FORCE 托管合作伙伴](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) 来端到端部署、托管和管理你的实例。 *(或者联系我们的团队： [contact@twenty.com](mailto:contact@twenty.com)。)*
 </Tip>

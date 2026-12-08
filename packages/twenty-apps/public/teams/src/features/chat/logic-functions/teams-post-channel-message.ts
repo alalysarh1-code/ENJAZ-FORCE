@@ -9,7 +9,7 @@ export default defineLogicFunction({
   universalIdentifier: TEAMS_POST_CHANNEL_MESSAGE_UNIVERSAL_IDENTIFIER,
   name: 'teams-post-channel-message',
   description:
-    'Post a message in a Microsoft Teams channel, sent by the Twenty bot. Takes the channel link from Teams. The Twenty app must be added to the team that owns the channel. Use it to share updates such as new deals with a team.',
+    'Post a message in a Microsoft Teams channel, sent by the ENJAZ FORCE bot. Takes the channel link from Teams. The ENJAZ FORCE app must be added to the team that owns the channel. Use it to share updates such as new deals with a team.',
   timeoutSeconds: 30,
   toolTriggerSettings: {
     inputSchema: teamsPostChannelMessageInputSchema,

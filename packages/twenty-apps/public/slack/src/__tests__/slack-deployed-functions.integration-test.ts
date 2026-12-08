@@ -110,7 +110,7 @@ describe('Slack app deployed functions', () => {
     if (webhookSecretVariable.isFilled) {
       if (!(await verifiesTestWebhookSecret())) {
         throw new Error(
-          'SLACK_WEBHOOK_SECRET is already set on this instance. Run the integration suite against a disposable Twenty instance.',
+          'SLACK_WEBHOOK_SECRET is already set on this instance. Run the integration suite against a disposable ENJAZ FORCE instance.',
         );
       }
 

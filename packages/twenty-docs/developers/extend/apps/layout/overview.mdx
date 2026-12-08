@@ -1,6 +1,6 @@
 ---
 title: Overview
-description: Place your app inside Twenty's UI — sidebar entries, saved views, record page tabs, and sandboxed React components.
+description: Place your app inside ENJAZ FORCE's UI — sidebar entries, saved views, record page tabs, and sandboxed React components.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## What the layout layer covers
 
-A Twenty app's **layout layer** is everything the user sees: where the app surfaces in the sidebar, which list views it ships, how its record detail pages are arranged, and which custom React components render inside those pages.
+An ENJAZ FORCE app's **layout layer** is everything the user sees: where the app surfaces in the sidebar, which list views it ships, how its record detail pages are arranged, and which custom React components render inside those pages.
 
 ```text
    Sidebar               Record list            Record detail page
@@ -44,7 +44,7 @@ A Twenty app's **layout layer** is everything the user sees: where the app surfa
   </Card>
   <Card href="/developers/extend/apps/layout/front-components" img="/images/user-guide/halftone/card-page-front-components.svg">
     <CardTitle>Front Components</CardTitle>
-    `defineFrontComponent` — sandboxed React components that render inside Twenty.
+    `defineFrontComponent` — sandboxed React components that render inside ENJAZ FORCE.
   </Card>
   <Card href="/developers/extend/apps/layout/command-menu-items" img="/images/user-guide/halftone/card-page-command-menu.svg">
     <CardTitle>Command Menu Items</CardTitle>
@@ -63,7 +63,7 @@ A Twenty app's **layout layer** is everything the user sees: where the app surfa
 | **App settings** | An entry in the app's settings menu; declare as many as you need | `defineSettingsMenuItem` |
 | **Command menu (Cmd+K)** | A pinned quick action or hidden command | `defineCommandMenuItem` |
 
-Front components run inside an isolated Web Worker using Remote DOM — they render *natively* in the page (not inside an iframe), but cannot reach the host page or DOM directly. Communication with Twenty happens through a message-passing host API.
+Front components run inside an isolated Web Worker using Remote DOM — they render *natively* in the page (not inside an iframe), but cannot reach the host page or DOM directly. Communication with ENJAZ FORCE happens through a message-passing host API.
 
 They are still under active development: the sandbox implements a partial DOM, so advanced usages can fail. See [Current limitations](/developers/extend/apps/layout/front-components#current-limitations).
 

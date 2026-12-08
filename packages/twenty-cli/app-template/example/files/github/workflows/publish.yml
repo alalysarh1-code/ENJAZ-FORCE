@@ -8,7 +8,7 @@
 #    workflow manually from the Actions tab.
 #
 # Publishing with provenance certifies which GitHub repository the package is
-# built from. This is also how you claim ownership of your app in a Twenty
+# built from. This is also how you claim ownership of your app in an ENJAZ FORCE
 # marketplace: the claim flow verifies you own the GitHub account or
 # organization the provenance points to.
 name: Publish
@@ -41,7 +41,7 @@ jobs:
         # Trusted publishing requires npm 11.5.1 or later.
         run: npm install -g npm@latest
 
-      - name: Install Twenty CLI
+      - name: Install ENJAZ FORCE CLI
         run: npm install -g twenty@CLI-VERSION-TO-BE-GENERATED
 
       - name: Install dependencies

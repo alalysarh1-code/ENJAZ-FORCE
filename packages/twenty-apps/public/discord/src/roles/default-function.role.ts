@@ -4,7 +4,7 @@ import { DEFAULT_ROLE_UNIVERSAL_IDENTIFIER } from 'src/constants/universal-ident
 
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
-  label: 'Twenty Discord tools role',
+  label: 'ENJAZ FORCE Discord tools role',
   description:
     'No CRM data access — tools only forward requests to Discord using the configured bot token.',
   canReadAllObjectRecords: false,

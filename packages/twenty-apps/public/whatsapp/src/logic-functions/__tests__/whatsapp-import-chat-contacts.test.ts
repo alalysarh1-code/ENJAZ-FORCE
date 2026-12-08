@@ -309,7 +309,7 @@ describe('whatsappImportChatContactsHandler', () => {
     );
   });
 
-  it('marks the conversation as failed on an error Twenty will not retry', async () => {
+  it('marks the conversation as failed on an error ENJAZ FORCE will not retry', async () => {
     mocks.resolveWhatsappChatPersons.mockRejectedValue(new Error('Boom'));
 
     await expect(

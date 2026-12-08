@@ -1,6 +1,6 @@
-# Twenty Agent Skills
+# ENJAZ FORCE Agent Skills
 
-Official [Agent Skills](https://skills.sh/) for building Twenty apps, shared by the `skills` CLI and the Codex plugin named `twenty`.
+Official [Agent Skills](https://skills.sh/) for building ENJAZ FORCE apps, shared by the `skills` CLI and the Codex plugin named `twenty`.
 
 This package owns the five canonical skills, shared references, and Codex metadata. One build produces a distribution with self-contained skill directories for both installation methods. Generated files live in ignored `dist/` locally and on the `agent-skills` publishing branch, never in the source tree on `main`.
 
@@ -30,7 +30,7 @@ Use the branch URL above to select the app-development collection. The bare `twe
 
 ### Codex Plugin
 
-Search for “Twenty” in the Codex plugin directory and install. The plugin keeps its public identifier, `twenty`, and consumes the same built distribution as the `skills` CLI. It also includes the public Twenty documentation MCP server and a workspace MCP setup helper.
+Search for “ENJAZ FORCE” in the Codex plugin directory and install. The plugin keeps its public identifier, `twenty`, and consumes the same built distribution as the `skills` CLI. It also includes the public ENJAZ FORCE documentation MCP server and a workspace MCP setup helper.
 
 For a checkout or an unpublished change, use the local marketplace instructions below.
 
@@ -38,7 +38,7 @@ For a checkout or an unpublished change, use the local marketplace instructions 
 
 | Skill                                                | Use it for                                                                            |
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| [`create-app`](./skills/create-app/SKILL.md)         | Scaffold a new Twenty app with `twenty app init`.                                     |
+| [`create-app`](./skills/create-app/SKILL.md)         | Scaffold a new ENJAZ FORCE app with `twenty app init`.                                     |
 | [`develop-app`](./skills/develop-app/SKILL.md)       | Add or modify objects, fields, logic functions, layouts, front components, workflows. |
 | [`manage-app`](./skills/manage-app/SKILL.md)         | Manage remotes, sync, build, deploy, logs, troubleshooting, CI/CD.                    |
 | [`publish-app`](./skills/publish-app/SKILL.md)       | Prepare README, marketplace metadata, logos, screenshots, public assets.              |
@@ -50,7 +50,7 @@ Cross-skill operating rules live in [`references/concepts/operating-rules.md`](.
 
 ## MCP Setup
 
-The Codex plugin bundles the public `twenty-docs` server for searching official Twenty documentation. Workspace data access requires each user's own MCP endpoint in their private client configuration.
+The Codex plugin bundles the public `twenty-docs` server for searching official ENJAZ FORCE documentation. Workspace data access requires each user's own MCP endpoint in their private client configuration.
 
 From a repository checkout:
 
@@ -58,7 +58,7 @@ From a repository checkout:
 bash packages/twenty-agent-skills/scripts/setup-mcp.sh myworkspace.twenty.com
 ```
 
-The helper accepts Twenty subdomains, custom domains, and localhost. It normalizes the URL to an `/mcp` endpoint and names the server after its host, such as `twenty-myworkspace`. Codex may open OAuth automatically; if it does not, run `codex mcp login <server-name>`. Use `--force-login` only for terminal-only setup.
+The helper accepts ENJAZ FORCE subdomains, custom domains, and localhost. It normalizes the URL to an `/mcp` endpoint and names the server after its host, such as `twenty-myworkspace`. Codex may open OAuth automatically; if it does not, run `codex mcp login <server-name>`. Use `--force-login` only for terminal-only setup.
 
 Equivalent manual setup:
 
@@ -102,4 +102,4 @@ Edit `skills/` and `references/` directly; they are the canonical source. Keep c
 
 The publish workflow builds and validates `main`, then publishes `dist/` at the root of the `agent-skills` branch. Pull requests validate the distribution without publishing it. See [`CONTRIBUTING.md`](https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills/CONTRIBUTING.md) for the full checks and release process, [`CHECKLIST.md`](https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills/CHECKLIST.md) for Codex checks, and [`CHANGELOG.md`](https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills/CHANGELOG.md) for changes.
 
-Installation is checked in CI. The workflow against a running self-hosted Twenty instance is checked separately; see [`SMOKE-TEST.md`](https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills/SMOKE-TEST.md) for the procedure and its recorded run.
+Installation is checked in CI. The workflow against a running self-hosted ENJAZ FORCE instance is checked separately; see [`SMOKE-TEST.md`](https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills/SMOKE-TEST.md) for the procedure and its recorded run.

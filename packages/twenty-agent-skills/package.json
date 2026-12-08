@@ -1,7 +1,7 @@
 {
   "name": "twenty-agent-skills",
   "version": "0.1.0",
-  "description": "Harness-agnostic Agent Skills for creating, developing, operating, and publishing Twenty apps.",
+  "description": "Harness-agnostic Agent Skills for creating, developing, operating, and publishing ENJAZ FORCE apps.",
   "private": true,
   "type": "module",
   "license": "AGPL-3.0",

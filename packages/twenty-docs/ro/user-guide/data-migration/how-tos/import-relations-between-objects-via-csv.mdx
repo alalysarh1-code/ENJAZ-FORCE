@@ -23,7 +23,7 @@ Acest ghid vă arată cum să importați relațiile dintre obiecte — de exempl
 
 Partea "unu" este **părintele**. Partea "mulți" este **copilul**.
 
-### Relații obișnuite în Twenty {#common-relations-in-twenty}
+### Relații obișnuite în ENJAZ FORCE {#common-relations-in-twenty}
 
 | Relație                 | Partea "unu" (părinte) | Partea "mulți" (copil) |
 | ----------------------- | ---------------------- | ---------------------- |
@@ -43,7 +43,7 @@ Partea "unu" este **părintele**. Partea "mulți" este **copilul**.
 
 ## Pasul 2: Importați mai întâi înregistrările părinte {#step-2-import-the-parent-records-first}
 
-Înregistrarea părinte (partea „unu”) trebuie să existe în Twenty înainte de a o putea referi.
+Înregistrarea părinte (partea „unu”) trebuie să existe în ENJAZ FORCE înainte de a o putea referi.
 
 **Ordinea importului:**
 
@@ -75,7 +75,7 @@ Trebuie să faceți referire la înregistrarea părinte folosind un **identifica
 
 Dacă aveți nevoie de `id`:
 
-1. Exportați înregistrările părinte din Twenty
+1. Exportați înregistrările părinte din ENJAZ FORCE
 2. Exportul include coloana `id`
 3. Folosiți aceste ID-uri în fișierul cu înregistrări copil
 
@@ -139,7 +139,7 @@ Domeniile sunt normalizate înainte de potrivire: `https://www.acme.com`, `www.a
 5. Finalizați maparea rămasă
 6. Revizuiți erorile și confirmați
 
-Twenty va lega automat fiecare înregistrare copil de părintele corespunzător.
+ENJAZ FORCE va lega automat fiecare înregistrare copil de părintele corespunzător.
 
 ## Pasul 7: Verificați importul {#step-7-verify-the-import}
 
@@ -156,7 +156,7 @@ După import:
 | **Ordine greșită a importului**        | Importarea Persoanelor înaintea Companiilor                                      | Importați întotdeauna mai întâi părinții, apoi copiii                          |
 | **Câmpuri unice multiple**             | Maparea atât a `companyId`, cât și a `companyDomain`                             | Mapați un singur identificator unic                                            |
 | **Câmp de relație lipsă**              | Câmpul de relație nu există în modelul de date                                   | Creați-l în **Setări → Model de date** înainte de import                       |
-| **Înregistrări inexistente**           | Înregistrarea părinte nu există în Twenty                                        | Importați mai întâi înregistrările părinte sau verificați greșelile de tastare |
+| **Înregistrări inexistente**           | Înregistrarea părinte nu există în ENJAZ FORCE                                        | Importați mai întâi înregistrările părinte sau verificați greșelile de tastare |
 | **Nepotrivire de majuscule/minuscule** | `ACME-01` în fișier dar `acme-01` în douăzeci (pentru un câmp unic personalizat) | Asigurați potrivirea exactă a majusculelor/minusculelor                        |
 
 ## Legarea la membrii spațiului de lucru {#linking-to-workspace-members}
@@ -177,7 +177,7 @@ Review proposal,jane@yourcompany.com
 <AccordionGroup>
   <Accordion title="Ce se întâmplă dacă înregistrarea mea părinte nu are un domeniu sau un email?">
     Aveți două opțiuni:
-    1. Folosiți `id`-ul Twenty (exportați înregistrările părinte pentru a obține ID-urile lor)
+    1. Folosiți `id`-ul ENJAZ FORCE (exportați înregistrările părinte pentru a obține ID-urile lor)
     2. Creați un câmp unic personalizat în modelul dvs. de date pentru a stoca un ID extern din sistemul anterior
   </Accordion>
 

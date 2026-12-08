@@ -8,23 +8,23 @@ import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## Cum funcționează maparea câmpurilor {#how-field-mapping-works}
 
-Când încărcați un fișier, Twenty analizează coloanele și încearcă să le potrivească cu câmpurile existente.
+Când încărcați un fișier, ENJAZ FORCE analizează coloanele și încearcă să le potrivească cu câmpurile existente.
 
 ### Mapare automată {#automatic-mapping}
 
-Twenty încearcă să potrivească coloanele pe baza:
+ENJAZ FORCE încearcă să potrivească coloanele pe baza:
 
 * Numele antetelor de coloană (potriviri exacte sau similare)
 * Detecția tipului de date (date, numere, e-mailuri)
 * Tipare comune de câmp
 
-<Note>**Sfat rapid:** Exportați câteva rânduri din obiectul pe care doriți să-l importați. Fișierul exportat va avea exact numele de coloane pe care Twenty le așteaptă, ceea ce face ca maparea automată să fie fără probleme în timpul importului.</Note>
+<Note>**Sfat rapid:** Exportați câteva rânduri din obiectul pe care doriți să-l importați. Fișierul exportat va avea exact numele de coloane pe care ENJAZ FORCE le așteaptă, ceea ce face ca maparea automată să fie fără probleme în timpul importului.</Note>
 
 ### Opțiuni de mapare manuală {#manual-mapping-options}
 
 Pentru fiecare coloană, puteți:
 
-* **Mapați la un câmp**: Selectați câmpul Twenty corespunzător dintr-un meniu derulant
+* **Mapați la un câmp**: Selectați câmpul ENJAZ FORCE corespunzător dintr-un meniu derulant
 * **Nu importați**: Omiteți complet coloana (datele nu vor fi importate)
 
 <Note>**Câmpurile trebuie să existe înainte de import.** Importul creează înregistrări, nu câmpuri. Creați câmpuri personalizate în **Setări → Model de date** înainte de import.</Note>
@@ -101,7 +101,7 @@ Datele scrise cu bare oblice sunt citite începând cu luna, astfel că `DD/MM/Y
 
 ### Câmpuri ID {#id-fields}
 
-Specificarea unui `id` în timpul importului este opțională. Twenty generează automat unul dacă nu este furnizat.
+Specificarea unui `id` în timpul importului este opțională. ENJAZ FORCE generează automat unul dacă nu este furnizat.
 
 Cazuri de utilizare pentru maparea unei coloane `id`:
 
@@ -127,7 +127,7 @@ Similar cu câmpurile de domeniu:
 * Pentru linkurile secundare, folosiți coloana **Linkuri / Linkuri secundare** cu acest format:
 
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### Câmpuri cu selecție multiplă {#multi-select-fields}
@@ -157,7 +157,7 @@ Dacă o înregistrare are deja selectate `VALUE2` și `VALUE3`, iar importați `
 
 ### Câmpuri de telefon {#phone-fields}
 
-Telefonul este un câmp imbricat cu mai multe coloane. Dacă prefixul de apelare este gol, Twenty îl deduce din număr (și din codul de țară, dacă este furnizat)
+Telefonul este un câmp imbricat cu mai multe coloane. Dacă prefixul de apelare este gol, ENJAZ FORCE îl deduce din număr (și din codul de țară, dacă este furnizat)
 
 * **Telefoane / Număr de telefon principal**: Numărul de telefon (de ex., `4159095555`)
 * **Telefoane / Codul de țară al telefonului principal**: Codul de țară (de ex., `US`)

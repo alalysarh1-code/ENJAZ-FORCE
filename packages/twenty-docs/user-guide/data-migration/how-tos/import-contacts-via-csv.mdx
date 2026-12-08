@@ -1,13 +1,13 @@
 ---
 title: Import Contacts via CSV
-description: Complete step-by-step guide to importing people/contacts into Twenty.
+description: Complete step-by-step guide to importing people/contacts into ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-This guide walks you through importing your contacts (People) into Twenty.
+This guide walks you through importing your contacts (People) into ENJAZ FORCE.
 
 ## Before You Start
 
@@ -51,7 +51,7 @@ If you want to link People to Companies, import Companies first. The Company mus
 ### Email Format
 
 - Must be valid email format: `name@domain.com`
-- **Must be unique** — no duplicates in your file or in Twenty
+- **Must be unique** — no duplicates in your file or in ENJAZ FORCE
 - For additional emails, use the **Emails / Additional Emails** column:
 ```
 ["jane@twenty.com","jane.doe@twenty.com"]
@@ -89,7 +89,7 @@ Jane,Doe,jane@widgets.co,CTO,https://widgets.co,2125551234,US
 ```
 
 <Note>
-**Pro tip:** Click **Download sample** during import or export a few existing People to see the exact column names Twenty expects.
+**Pro tip:** Click **Download sample** during import or export a few existing People to see the exact column names ENJAZ FORCE expects.
 </Note>
 
 ## Step 2: Access the Import Feature
@@ -108,11 +108,11 @@ Jane,Doe,jane@widgets.co,CTO,https://widgets.co,2125551234,US
 
 1. Click **Select file**
 2. Choose your CSV, XLSX, or XLS file
-3. Wait for Twenty to analyze your file
+3. Wait for ENJAZ FORCE to analyze your file
 
 ## Step 4: Map Your Columns
 
-Twenty automatically tries to match your columns to fields. Review and adjust:
+ENJAZ FORCE automatically tries to match your columns to fields. Review and adjust:
 
 1. **Check automatic mappings** — verify they're correct
 2. **Fix incorrect mappings** — click the dropdown to select the right field
@@ -134,7 +134,7 @@ Twenty automatically tries to match your columns to fields. Review and adjust:
 When mapping the company column:
 1. Find your company reference column (e.g., `companyDomain`)
 2. Map it to the **Company** relation field
-3. Twenty will link each Person to the matching Company
+3. ENJAZ FORCE will link each Person to the matching Company
 
 <Warning>
 **Map only ONE unique identifier for relations.**
@@ -146,8 +146,8 @@ Don't map both `companyId` AND `companyDomain`. Choose one—preferably domain s
 
 If you have Select or Multi-Select fields (like Lead Source):
 
-1. Twenty shows your values alongside existing options
-2. Match each value in your file to a Twenty option
+1. ENJAZ FORCE shows your values alongside existing options
+2. Match each value in your file to an ENJAZ FORCE option
 3. Or create new options if needed
 
 <Note>
@@ -156,7 +156,7 @@ Values that match an option's **API name** or exact display label are matched au
 
 ## Step 6: Review and Fix Errors
 
-Before completing the import, Twenty validates your data:
+Before completing the import, ENJAZ FORCE validates your data:
 
 1. Click **Next Steps**
 2. Rows with errors are highlighted in **yellow**
@@ -167,7 +167,7 @@ Before completing the import, Twenty validates your data:
 
 | Error | Cause | Solution |
 |-------|-------|----------|
-| **Duplicate email** | Email appears twice in your file | Remove one of the rows. An email that already exists in Twenty updates that person |
+| **Duplicate email** | Email appears twice in your file | Remove one of the rows. An email that already exists in ENJAZ FORCE updates that person |
 | **Invalid email format** | Email format incorrect | Fix to `name@domain.com` |
 | **Relation not found** | Company doesn't exist | Import Companies first or fix the reference |
 | **Missing required field** | Required field is empty | Fill in the value or remove the row |
@@ -181,7 +181,7 @@ Before completing the import, Twenty validates your data:
 
 ## After Importing Contacts
 
-Your contacts are now in Twenty! Next steps:
+Your contacts are now in ENJAZ FORCE! Next steps:
 
 1. **Verify Company links** — open a few People records to confirm they're linked to the right Company
 2. **Import Opportunities** — if needed, link them to People and Companies
@@ -192,7 +192,7 @@ Your contacts are now in Twenty! Next steps:
 To update contacts instead of creating new ones:
 
 1. Include the `email` or `id` column in your file
-2. Twenty matches records by this unique identifier
+2. ENJAZ FORCE matches records by this unique identifier
 3. Existing contacts are updated; new ones are created
 
 See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-existing-records-via-import) for details.
@@ -201,7 +201,7 @@ See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-e
 
 <AccordionGroup>
   <Accordion title="Why can't two People have the same email?">
-    Email is a unique identifier in Twenty. This prevents duplicate contacts and ensures email sync correctly links emails to the right person.
+    Email is a unique identifier in ENJAZ FORCE. This prevents duplicate contacts and ensures email sync correctly links emails to the right person.
   </Accordion>
 
   <Accordion title="What if I have people without an email?">
@@ -217,7 +217,7 @@ See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-e
   </Accordion>
 
   <Accordion title="Can I import the ID from my previous CRM?">
-    Yes! Create a custom field marked as "unique" in your data model to store the external ID. Note: the field name `id` is reserved for Twenty's internal ID.
+    Yes! Create a custom field marked as "unique" in your data model to store the external ID. Note: the field name `id` is reserved for ENJAZ FORCE's internal ID.
   </Accordion>
 
   <Accordion title="How do I fix 'relation not found' errors?">

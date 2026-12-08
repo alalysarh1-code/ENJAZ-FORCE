@@ -9,7 +9,7 @@ import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## Schema-per-tenant APIs
 
-There is no static API reference for Twenty. Each workspace has its own schema — when you add a custom object (say `Invoice`), it immediately gets REST and GraphQL endpoints identical to built-in objects like `Company` or `Person`. The API is generated from the schema, so endpoints use your object and field names directly — no opaque IDs.
+There is no static API reference for ENJAZ FORCE. Each workspace has its own schema — when you add a custom object (say `Invoice`), it immediately gets REST and GraphQL endpoints identical to built-in objects like `Company` or `Person`. The API is generated from the schema, so endpoints use your object and field names directly — no opaque IDs.
 
 Your workspace-specific API reference lives in the **API playground** (see [below](#api-playground)). It reflects your custom objects and fields and lets you execute real calls against your data.
 
@@ -74,7 +74,7 @@ An API key can do exactly what its role allows — nothing more. In particular:
 - **Reading and writing records** (Core API) requires object permissions on the objects you touch.
 - **Creating or editing objects and fields** (Metadata API) requires the **Data model** settings permission. A key whose role lacks it gets a permission error on `/rest/metadata/` and `/metadata/` write calls.
 
-The built-in **Admin** role covers both. On Twenty Cloud, creating custom roles for API keys requires the Organization plan; see [Permissions](/user-guide/permissions-access/capabilities/permissions).
+The built-in **Admin** role covers both. On ENJAZ FORCE Cloud, creating custom roles for API keys requires the Organization plan; see [Permissions](/user-guide/permissions-access/capabilities/permissions).
 
 ### Manage API keys
 

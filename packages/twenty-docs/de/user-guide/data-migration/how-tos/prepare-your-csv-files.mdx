@@ -1,6 +1,6 @@
 ---
 title: CSV-Dateien vorbereiten
-description: Vollständige Schritt-für-Schritt-Anleitung zum Formatieren deiner Daten für den Import in Twenty.
+description: Vollständige Schritt-für-Schritt-Anleitung zum Formatieren deiner Daten für den Import in ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -24,7 +24,7 @@ Bevor du beginnst, stelle sicher, dass deine Datei diese Anforderungen erfüllt:
 
 ## Schritt 2: Beispieldatei herunterladen {#step-2-download-the-sample-file}
 
-**Dies ist der wichtigste Schritt.** Die Beispieldatei zeigt dir die exakten Spaltennamen und das Format, das Twenty erwartet.
+**Dies ist der wichtigste Schritt.** Die Beispieldatei zeigt dir die exakten Spaltennamen und das Format, das ENJAZ FORCE erwartet.
 
 1. Wechsle zur Objektansicht (Personen, Unternehmen usw.)
 2. Klicke auf **⋮** → **Datensätze importieren**
@@ -35,7 +35,7 @@ Bevor du beginnst, stelle sicher, dass deine Datei diese Anforderungen erfüllt:
 
 ## Schritt 3: Doppelte Werte entfernen {#step-3-remove-duplicate-values}
 
-Twenty erzwingt die Eindeutigkeit bestimmter Felder. Duplikate führen zu Importfehlern.
+ENJAZ FORCE erzwingt die Eindeutigkeit bestimmter Felder. Duplikate führen zu Importfehlern.
 
 | Objekt                         | Eindeutige Felder                                         |
 | ------------------------------ | --------------------------------------------------------- |
@@ -47,7 +47,7 @@ Twenty erzwingt die Eindeutigkeit bestimmter Felder. Duplikate führen zu Import
 
 1. Sortiere deine Tabelle nach dem eindeutigen Feld (E-Mail oder Domain)
 2. Entferne oder führe doppelte Zeilen zusammen
-3. Prüfe auf Duplikate, die in Twenty bereits existieren
+3. Prüfe auf Duplikate, die in ENJAZ FORCE bereits existieren
 
 <Warning>**Softgelöschte Datensätze zählen für die Eindeutigkeit.** Datensätze unter Befehlsmenü → Gelöschte Datensätze anzeigen führen zu Duplikatfehlern. Lösche sie dauerhaft oder stelle sie wieder her und aktualisiere sie.</Warning>
 
@@ -63,7 +63,7 @@ Verschiedene Feldtypen erfordern spezifische Formate. Hier ist die vollständige
 ### E-Mail-Felder {#email-fields}
 
 * Muss ein gültiges E-Mail-Format haben: `name@domain.com`
-* Muss eindeutig sein (keine Duplikate in der Datei oder in Twenty)
+* Muss eindeutig sein (keine Duplikate in der Datei oder in ENJAZ FORCE)
 * Für zusätzliche E-Mails verwende dieses Format in der Spalte **Emails / Additional Emails**:
 
 ```
@@ -77,7 +77,7 @@ Verschiedene Feldtypen erfordern spezifische Formate. Hier ist die vollständige
 * Beide Spalten ausfüllen:
   * **Domain / Domain Label**: `domain.com`
   * **Domain / Domain URL**: `https://domain.com`
-* Muss innerhalb deiner Datei und in Twenty eindeutig sein
+* Muss innerhalb deiner Datei und in ENJAZ FORCE eindeutig sein
 
 ### Telefonfelder {#phone-fields}
 
@@ -165,13 +165,13 @@ Verwenden Sie das Format: `RATING_1`, `RATING_2`, `RATING_3`, `RATING_4` oder `R
 
 Füllen Sie beide Spalten aus:
 
-* **Links / Link-Label**: `Twenty`
+* **Links / Link-Label**: `ENJAZ FORCE`
 * **Links / Link-URL**: `https://twenty.com`
 
 Für sekundäre Links verwenden Sie die Spalte **Links / Sekundäre Links**:
 
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### JSON-Felder {#json-fields}
@@ -184,7 +184,7 @@ Verwenden Sie ein gültiges JSON-Format:
 
 ### ID-Felder {#id-fields}
 
-* **Optional**: Twenty erstellt IDs automatisch, wenn sie nicht angegeben werden
+* **Optional**: ENJAZ FORCE erstellt IDs automatisch, wenn sie nicht angegeben werden
 * **Format**: UUID (z. B. `c776ee49-f608-4a77-8cc8-6fe96ae1e43f`)
 * **Anwendungsfall**: ID angeben, um bestehende Datensätze zu aktualisieren, statt neue zu erstellen
 
@@ -204,7 +204,7 @@ Jane,Doe,jane@widgets.co,https://widgets.co
 
 **Wichtige Regeln für Beziehungen:**
 
-* Der übergeordnete Datensatz muss bereits in Twenty vorhanden sein
+* Der übergeordnete Datensatz muss bereits in ENJAZ FORCE vorhanden sein
 * Verwenden Sie das **Domain-URL**-Format (`https://domain.com`), nicht die Bezeichnung
 * Ordnen Sie nur EINEN eindeutigen Bezeichner zu (nicht sowohl `companyId` ALS AUCH `companyDomain`)
 * Für Workspace-Mitglieder verwenden Sie deren **E-Mail** (nicht den Namen)
@@ -222,7 +222,7 @@ Der übergeordnete Datensatz muss vorhanden sein, bevor Sie darauf verweisen kö
 
 Siehe [Beziehungen importieren](/de/user-guide/data-migration/how-tos/import-relations-between-objects-via-csv) für detaillierte Anleitungen.
 
-## Schritt 6: Sicherstellen, dass Felder in Twenty vorhanden sind {#step-6-ensure-fields-exist-in-twenty}
+## Schritt 6: Sicherstellen, dass Felder in ENJAZ FORCE vorhanden sind {#step-6-ensure-fields-exist-in-twenty}
 
 Der Import erstellt **Datensätze**, nicht **Felder**. Alle Felder, die Sie importieren möchten, müssen bereits in Ihrem Datenmodell vorhanden sein.
 

@@ -1,5 +1,5 @@
 ---
-title: Создание PDF в Twenty
+title: Создание PDF в ENJAZ FORCE
 description: Создайте рабочий процесс для создания и прикрепления PDF (например, коммерческого предложения) к записи.
 ---
 
@@ -7,12 +7,12 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Обзор {#overview}
 
-Автоматически создавайте или получайте PDF и прикрепляйте его к записи в Twenty. Это часто используют для создания коммерческих предложений, счетов или отчетов, связанных с компаниями, сделками или другими объектами.
+Автоматически создавайте или получайте PDF и прикрепляйте его к записи в ENJAZ FORCE. Это часто используют для создания коммерческих предложений, счетов или отчетов, связанных с компаниями, сделками или другими объектами.
 
 В этом рабочем процессе используется **Ручной триггер**, чтобы пользователи могли по запросу создавать PDF для любой выбранной записи. За обработку отвечает **Логическая функция**:
 
 1. Загрузка PDF по URL (из сервиса генерации PDF)
-2. Загрузка файла в Twenty
+2. Загрузка файла в ENJAZ FORCE
 3. Создание вложения, связанного с записью
 
 ## Требования {#prerequisites}
@@ -57,7 +57,7 @@ export const main = async (
   params: { companyId: string },
 ) => {
   const { companyId } = params;
-  // Replace with your Twenty GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
+  // Replace with your ENJAZ FORCE GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
   // Cloud: https://api.twenty.com/graphql
   // Self-hosted: https://your-domain.com/graphql
 
@@ -319,6 +319,6 @@ export const main = async (
 
 * [Триггеры рабочего процесса](/ru/user-guide/workflows/capabilities/workflow-triggers)
 * [Логические функции](/ru/user-guide/workflows/capabilities/workflow-actions#code)
-* [Создание коммерческого предложения или счета в Twenty](/ru/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
+* [Создание коммерческого предложения или счета в ENJAZ FORCE](/ru/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
 
 <PageBanner illustration="card-page-tutorial-documents" />

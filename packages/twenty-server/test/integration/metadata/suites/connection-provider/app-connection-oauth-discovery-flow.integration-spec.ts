@@ -266,7 +266,7 @@ describe('app connection OAuth discovery flow', () => {
     expect(response.status).toBe(200);
     expect(response.body).toMatchObject({
       client_id: `${getServerUrl()}/auth/apps/client-metadata.json`,
-      client_name: 'Twenty',
+      client_name: 'ENJAZ FORCE',
       logo_uri: expect.stringMatching(/\/images\/icons\/ios\/192\.png$/),
       software_id: 'twenty',
       redirect_uris: [`${getServerUrl()}/auth/apps/callback`],

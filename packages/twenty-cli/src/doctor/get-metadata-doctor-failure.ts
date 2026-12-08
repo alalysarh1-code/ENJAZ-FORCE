@@ -28,7 +28,7 @@ const FAILURE_MESSAGES: Partial<
   REDIRECT_NOT_FOLLOWED: {
     message:
       'The metadata endpoint redirected the request. No redirect was followed.',
-    hint: 'Configure the final Twenty API URL, including the correct protocol and base path.',
+    hint: 'Configure the final ENJAZ FORCE API URL, including the correct protocol and base path.',
   },
   PROXY_AUTH_REQUIRED: {
     message:

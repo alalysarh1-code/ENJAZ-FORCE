@@ -409,7 +409,7 @@ export class TwentyGeneratedClient {
     if (!this.fetchImplementation) {
       throw new Error(
         'Global `fetch` function is not available, ' +
-          'pass a fetch implementation to the Twenty client',
+          'pass a fetch implementation to the ENJAZ FORCE client',
       );
     }
 
@@ -472,7 +472,7 @@ export class TwentyGeneratedClient {
           return refreshedAccessToken;
         })
         .catch((refreshError: unknown) => {
-          console.error('Twenty client: token refresh failed', refreshError);
+          console.error('ENJAZ FORCE client: token refresh failed', refreshError);
 
           return null;
         })

@@ -1,17 +1,17 @@
 ---
 title: Forward a Shared Inbox from Microsoft 365
-description: Send mail from a Microsoft 365 shared mailbox into a Twenty email channel.
+description: Send mail from a Microsoft 365 shared mailbox into an ENJAZ FORCE email channel.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-An email channel gives your workspace a shared address, like `contact@yourcompany.com`. Mail sent to that address has to reach Twenty somehow. You do that by forwarding the mailbox to the private address Twenty gives you.
+An email channel gives your workspace a shared address, like `contact@yourcompany.com`. Mail sent to that address has to reach ENJAZ FORCE somehow. You do that by forwarding the mailbox to the private address ENJAZ FORCE gives you.
 
-Setup has two halves: create the channel in Twenty, then point Microsoft at it.
+Setup has two halves: create the channel in ENJAZ FORCE, then point Microsoft at it.
 
-## Part 1: Create the channel in Twenty
+## Part 1: Create the channel in ENJAZ FORCE
 
 1. Go to **Settings → Communication**.
 2. Click **Add email channel**.
@@ -22,7 +22,7 @@ Setup has two halves: create the channel in Twenty, then point Microsoft at it.
 />
 
 3. In **Source Email Address**, type the shared address you want to receive mail at, for example `contact@yourcompany.com`.
-4. In **Display Name**, type the name recipients see, for example `Twenty Contact`.
+4. In **Display Name**, type the name recipients see, for example `ENJAZ FORCE Contact`.
 5. Click **Save**.
 
 <img
@@ -30,7 +30,7 @@ Setup has two halves: create the channel in Twenty, then point Microsoft at it.
   style={{ width: '100%' }}
 />
 
-6. Twenty now shows a **Forwarding address**. It looks like `ch_2cd282d193b5@inbound.twenty.com`. Click **Copy**.
+6. ENJAZ FORCE now shows a **Forwarding address**. It looks like `ch_2cd282d193b5@inbound.twenty.com`. Click **Copy**.
 
 <img
   src="/images/user-guide/emails/inbound-channels/05-twenty-forwarding-address.png"
@@ -64,7 +64,7 @@ Skip this part if `contact@yourcompany.com` already exists in Microsoft 365.
   style={{ width: '100%' }}
 />
 
-## Part 3: Forward the mailbox to Twenty
+## Part 3: Forward the mailbox to ENJAZ FORCE
 
 1. In **Recipients → Mailboxes**, click the mailbox to open it.
 2. Click **Email forwarding**.
@@ -75,7 +75,7 @@ Skip this part if `contact@yourcompany.com` already exists in Microsoft 365.
 />
 
 3. Turn **Forward all emails sent to this mailbox** on.
-4. Choose **Forward to an external email address** and paste the forwarding address you copied from Twenty.
+4. Choose **Forward to an external email address** and paste the forwarding address you copied from ENJAZ FORCE.
 5. Tick **Deliver message to both forwarding address and mailbox** so your team keeps a copy in Outlook.
 6. Click **Save**.
 
@@ -93,7 +93,7 @@ Microsoft says changes can take up to 5 minutes to apply.
 
 ## Part 4: Allow forwarding to external addresses
 
-This step is easy to miss. Without it, no mail reaches Twenty.
+This step is easy to miss. Without it, no mail reaches ENJAZ FORCE.
 
 By default, Microsoft 365 blocks automatic forwarding to addresses outside your organization. The mail is rejected and the original sender receives a bounce that reads:
 
@@ -118,7 +118,7 @@ To allow it:
 
 ## Part 5: Test it
 
-Send an email from an outside address (a personal Gmail works) to `contact@yourcompany.com`. It should appear in Twenty within a minute or two.
+Send an email from an outside address (a personal Gmail works) to `contact@yourcompany.com`. It should appear in ENJAZ FORCE within a minute or two.
 
 ## Troubleshooting
 
@@ -129,7 +129,7 @@ Send an email from an outside address (a personal Gmail works) to `contact@yourc
 
 <Accordion title="Nothing arrives, and there is no bounce either">
   Compare the forwarding address in Exchange character for character with the
-  one in Twenty. A single wrong character means the mail is delivered nowhere
+  one in ENJAZ FORCE. A single wrong character means the mail is delivered nowhere
   useful and silently dropped.
 </Accordion>
 
@@ -141,7 +141,7 @@ Send an email from an outside address (a personal Gmail works) to `contact@yourc
 <Accordion title="The channel receives mail but cannot send">
   Receiving and sending are separate. Sending requires your domain to be
   verified under the channel's **Sending domain** section, which means adding
-  the **Domain authentication** records Twenty lists there. See [Email
+  the **Domain authentication** records ENJAZ FORCE lists there. See [Email
   Channels](/user-guide/calendar-emails/capabilities/email-channels) for which
   records each use needs.
 </Accordion>

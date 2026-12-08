@@ -1,18 +1,18 @@
 ---
 title: Forward a Shared Inbox from Google Workspace
-description: Send mail from a Google Group into a Twenty email channel.
+description: Send mail from a Google Group into an ENJAZ FORCE email channel.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-An email channel gives your workspace a shared address, like `sales@yourcompany.com`. Mail sent to that address has to reach Twenty somehow.
+An email channel gives your workspace a shared address, like `sales@yourcompany.com`. Mail sent to that address has to reach ENJAZ FORCE somehow.
 
-On Google Workspace that address is almost always a **Google Group**. You connect it by adding Twenty's private forwarding address as a member of the group. Every message the group receives is then copied to Twenty, and your team continues to receive it as before.
+On Google Workspace that address is almost always a **Google Group**. You connect it by adding ENJAZ FORCE's private forwarding address as a member of the group. Every message the group receives is then copied to ENJAZ FORCE, and your team continues to receive it as before.
 
 <Note>
-  This applies to new mail only. Twenty will not see messages the group received
+  This applies to new mail only. ENJAZ FORCE will not see messages the group received
   before you set this up.
 </Note>
 
@@ -21,9 +21,9 @@ On Google Workspace that address is almost always a **Google Group**. You connec
 You need two things:
 
 - **Access**: you must own the group, or be a Super Admin or Groups Admin in Google Workspace.
-- **A group that accepts outside addresses**: Twenty's forwarding address is external, so the group has to accept external members and accept mail from outside your company. Part 2 covers both.
+- **A group that accepts outside addresses**: ENJAZ FORCE's forwarding address is external, so the group has to accept external members and accept mail from outside your company. Part 2 covers both.
 
-## Part 1: Create the channel in Twenty
+## Part 1: Create the channel in ENJAZ FORCE
 
 1. Go to **Settings → Communication**.
 2. Click **Add email channel**.
@@ -42,7 +42,7 @@ You need two things:
   style={{ width: '100%' }}
 />
 
-6. Twenty now shows a **Forwarding address**. It looks like `ch_2cd282d193b5@inbound.twenty.com`. Click **Copy**.
+6. ENJAZ FORCE now shows a **Forwarding address**. It looks like `ch_2cd282d193b5@inbound.twenty.com`. Click **Copy**.
 
 <img
   src="/images/user-guide/emails/inbound-channels/05-twenty-forwarding-address.png"
@@ -76,7 +76,7 @@ Google turns this off for the whole organization by default, so expect it to be 
   style={{ width: '100%' }}
 />
 
-Without this, mail from outside your company never reaches the group, so it never reaches Twenty either. This is also blocked across the organization by default, and again only an admin can change it.
+Without this, mail from outside your company never reaches the group, so it never reaches ENJAZ FORCE either. This is also blocked across the organization by default, and again only an admin can change it.
 
 5. Click **Save changes**.
 
@@ -86,7 +86,7 @@ Without this, mail from outside your company never reaches the group, so it neve
   applied. Create a new group without it.
 </Warning>
 
-## Part 3: Add Twenty to the group
+## Part 3: Add ENJAZ FORCE to the group
 
 1. Click **Members** in the left sidebar.
 2. Click **Add members**.
@@ -96,7 +96,7 @@ Without this, mail from outside your company never reaches the group, so it neve
   style={{ width: '100%' }}
 />
 
-3. Paste the forwarding address you copied from Twenty into **Group members**.
+3. Paste the forwarding address you copied from ENJAZ FORCE into **Group members**.
 4. Leave **Subscription** on **Each email**. This is what makes Google send every message through.
 5. Leave **Directly add members** ticked, so Google adds the address rather than sending an invitation that cannot be accepted.
 6. Click **Add members**.
@@ -106,7 +106,7 @@ Without this, mail from outside your company never reaches the group, so it neve
   style={{ width: '100%' }}
 />
 
-That completes the setup. Twenty is now a member of the group like any other.
+That completes the setup. ENJAZ FORCE is now a member of the group like any other.
 
 ## If you do not have a group yet
 
@@ -123,7 +123,7 @@ That completes the setup. Twenty is now a member of the group like any other.
 
 ## Part 4: Test it
 
-Send an email from an outside address (a personal Gmail works) to `sales@yourcompany.com`. It should appear in Twenty within a minute or two.
+Send an email from an outside address (a personal Gmail works) to `sales@yourcompany.com`. It should appear in ENJAZ FORCE within a minute or two.
 
 ## Troubleshooting
 
@@ -137,7 +137,7 @@ Send an email from an outside address (a personal Gmail works) to `sales@yourcom
   />
 </Accordion>
 
-<Accordion title="The group receives mail but Twenty does not">
+<Accordion title="The group receives mail but ENJAZ FORCE does not">
   Open the member in the group and check its subscription is **Each email**, not
   **No email**, **Digest** or **Abridged**.
 </Accordion>
@@ -149,7 +149,7 @@ Send an email from an outside address (a personal Gmail works) to `sales@yourcom
 <Accordion title="The channel receives mail but cannot send">
   Receiving and sending are separate. Sending requires your domain to be
   verified under the channel's **Sending domain** section, which means adding
-  the **Domain authentication** records Twenty lists there. See [Email
+  the **Domain authentication** records ENJAZ FORCE lists there. See [Email
   Channels](/user-guide/calendar-emails/capabilities/email-channels) for which
   records each use needs.
 </Accordion>

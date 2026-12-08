@@ -222,7 +222,7 @@ describe('app plan', () => {
     for (const text of [
       'Plan for Plan App',
       server.url,
-      'Twenty will perform the following actions:',
+      'ENJAZ FORCE will perform the following actions:',
       '  # logicFunction "sendWelcome" will be created',
       '  + name = "sendWelcome"',
       '  # fieldMetadata "name" will be updated in-place',

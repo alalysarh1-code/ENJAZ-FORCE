@@ -10,7 +10,7 @@
 
 ## Billing
 
-Pay only for matches, in Twenty credits — **not found and skipped records are free.**
+Pay only for matches, in ENJAZ FORCE credits — **not found and skipped records are free.**
 
 - **Person match:** $0.15
 - **Company match:** $0.075

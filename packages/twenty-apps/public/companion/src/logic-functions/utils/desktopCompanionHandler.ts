@@ -10,7 +10,7 @@ export const desktopCompanionHandler = async (
   payload: RoutePayload<unknown>,
 ): Promise<object> => {
   if (!payload.userWorkspaceId)
-    throw new Error('Sign in with your Twenty account to use the companion.');
+    throw new Error('Sign in with your ENJAZ FORCE account to use the companion.');
   const body = asRecord(payload.body);
   if (!body) throw new Error('Missing companion request.');
   const userClient = new CoreApiClient({ runAs: 'user' });

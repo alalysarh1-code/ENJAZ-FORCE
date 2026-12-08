@@ -1,13 +1,13 @@
 ---
 title: Migrazione da altri CRM
-description: Guida passo-passo per migrare i tuoi dati da qualsiasi CRM a Twenty.
+description: Guida passo-passo per migrare i tuoi dati da qualsiasi CRM an ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Questa guida ti accompagna nella migrazione dei tuoi dati da qualsiasi CRM a Twenty. Il processo prevede la revisione dei tuoi dati, la preparazione del tuo spazio di lavoro Twenty, l'esportazione dal sistema attuale e l'importazione in Twenty.
+Questa guida ti accompagna nella migrazione dei tuoi dati da qualsiasi CRM an ENJAZ FORCE. Il processo prevede la revisione dei tuoi dati, la preparazione del tuo spazio di lavoro ENJAZ FORCE, l'esportazione dal sistema attuale e l'importazione in ENJAZ FORCE.
 
 <Note>Le viste, i flussi di lavoro e le autorizzazioni devono essere ricreati manualmente dopo la migrazione. Pianifica il tempo per questo lavoro di configurazione.</Note>
 
@@ -31,9 +31,9 @@ La migrazione è un'opportunità per un nuovo inizio. Non trasferire il superflu
 
 ## Passaggio 2: Mappa il tuo modello di dati {#step-2-map-your-data-model}
 
-Crea un documento di mappatura tra il tuo CRM attuale e Twenty:
+Crea un documento di mappatura tra il tuo CRM attuale e ENJAZ FORCE:
 
-| Il tuo CRM               | Twenty                     |
+| Il tuo CRM               | ENJAZ FORCE                     |
 | ------------------------ | -------------------------- |
 | Account / Organizzazione | **Azienda**                |
 | Contatto / Persona       | **Persone**                |
@@ -44,14 +44,14 @@ Crea un documento di mappatura tra il tuo CRM attuale e Twenty:
 **Per ogni campo, documenta:**
 
 * Il nome del campo di origine
-* Il campo di destinazione di Twenty
+* Il campo di destinazione di ENJAZ FORCE
 * Eventuali trasformazioni di formato necessarie (date, numeri di telefono, ecc.)
 
 <Note>Tieni a portata di mano questo documento di mappatura durante l'importazione—lo userai come riferimento quando mapperai le colonne.</Note>
 
-## Passaggio 3: Configura il tuo spazio di lavoro Twenty {#step-3-set-up-your-twenty-workspace}
+## Passaggio 3: Configura il tuo spazio di lavoro ENJAZ FORCE {#step-3-set-up-your-twenty-workspace}
 
-Prima di importare i dati, prepara il tuo spazio di lavoro Twenty:
+Prima di importare i dati, prepara il tuo spazio di lavoro ENJAZ FORCE:
 
 ### Crea oggetti e campi personalizzati {#create-custom-objects-and-fields}
 
@@ -71,7 +71,7 @@ L'importazione CSV crea record, non campi. Crea tutti i campi personalizzati in 
 <Warning>
 **Invita gli utenti PRIMA di importare i dati.**
 
-Se i tuoi dati includono riferimenti a utenti (Proprietario dell'account, Assegnatario, ecc.), tali utenti devono esistere in Twenty prima dell'importazione. In caso contrario, tali relazioni non possono essere mappate.
+Se i tuoi dati includono riferimenti a utenti (Proprietario dell'account, Assegnatario, ecc.), tali utenti devono esistere in ENJAZ FORCE prima dell'importazione. In caso contrario, tali relazioni non possono essere mappate.
 </Warning>
 
 1. Vai a **Impostazioni → Membri**
@@ -98,19 +98,19 @@ Esporta i tuoi dati dal tuo CRM attuale:
 
 ## Passaggio 5: Pulisci e formatta i tuoi dati {#step-5-clean-and-format-your-data}
 
-Apri ogni file CSV esportato in un'applicazione di fogli di calcolo e preparalo per Twenty.
+Apri ogni file CSV esportato in un'applicazione di fogli di calcolo e preparalo per ENJAZ FORCE.
 
 ### Rimuovi i duplicati {#remove-duplicates}
 
 1. Ordina per il campo univoco (email per Persone, dominio per Aziende)
 2. Rimuovi o unisci le righe duplicate
-3. Verifica che non esistano già duplicati in Twenty
+3. Verifica che non esistano già duplicati in ENJAZ FORCE
 
 ### Formatta correttamente i campi {#format-fields-correctly}
 
 | Tipo di campo          | Formato richiesto                                          |
 | ---------------------- | ---------------------------------------------------------- |
-| **Dominio**            | `domain.com` (Twenty strips `https://`, `www.` e percorsi) |
+| **Dominio**            | `domain.com` (ENJAZ FORCE strips `https://`, `www.` e percorsi) |
 | **Email**              | `name@domain.com` (deve essere univoco)                    |
 | **Data**               | `YYYY-MM-DD`                                               |
 | **Telefono**           | Tre colonne: Numero, Codice paese, Prefisso internazionale |
@@ -138,11 +138,11 @@ Consulta [Come importare le relazioni](/it/user-guide/data-migration/how-tos/imp
 Se i tuoi dati includono assegnazioni utente (Proprietario, Assegnatario):
 
 1. Aggiungi una colonna con l'**email dell'utente** (non solo il suo ID dal vecchio sistema)
-2. Usa gli stessi indirizzi email che gli utenti hanno utilizzato per unirsi al tuo spazio di lavoro Twenty
+2. Usa gli stessi indirizzi email che gli utenti hanno utilizzato per unirsi al tuo spazio di lavoro ENJAZ FORCE
 
 Consulta [Come preparare i tuoi file CSV](/it/user-guide/data-migration/how-tos/prepare-your-csv-files) per la guida completa alla formattazione.
 
-## Passaggio 6: Importa in Twenty {#step-6-import-to-twenty}
+## Passaggio 6: Importa in ENJAZ FORCE {#step-6-import-to-twenty}
 
 <Warning>
 **L'ordine di importazione è importante!**
@@ -161,7 +161,7 @@ Il record padre deve esistere prima di potervi fare riferimento.
 
 Per ogni file CSV, in ordine:
 
-1. Vai all'oggetto in Twenty
+1. Vai all'oggetto in ENJAZ FORCE
 2. Fai clic su **⋮ → Import [Object]** (ad esempio, **Import People**)
 3. Carica il file CSV
 4. Mappa le colonne ai campi:
@@ -216,7 +216,7 @@ Dopo aver importato i dati, completa la configurazione del tuo spazio di lavoro:
 ### Collega email e calendario {#connect-email-and-calendar}
 
 * Ogni utente collega il proprio account in **Impostazioni → Preferenze applicazioni**
-* Twenty inizierà a sincronizzare le email con i record dei contatti
+* ENJAZ FORCE inizierà a sincronizzare le email con i record dei contatti
 * Consulta [Email e Calendario](/it/user-guide/calendar-emails/overview)
 
 ### Forma il tuo team {#train-your-team}
@@ -228,7 +228,7 @@ Dopo aver importato i dati, completa la configurazione del tuo spazio di lavoro:
 
 | Problema                          | Causa                                       | Soluzione                                                                                                                                                                       |
 | --------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Errori di duplicazione**        | Email/dominio appare due volte nel tuo file | Rimuovi i duplicati dal file. Valori che già esistono in Twenty aggiornare il record esistente                                                                                  |
+| **Errori di duplicazione**        | Email/dominio appare due volte nel tuo file | Rimuovi i duplicati dal file. Valori che già esistono in ENJAZ FORCE aggiornare il record esistente                                                                                  |
 | **Relazione non trovata**         | Il record padre non esiste                  | Importa prima gli oggetti padre (Aziende prima delle Persone)                                                                                                                   |
 | **Campi mancanti**                | Il campo personalizzato non esiste          | Crea il campo in Impostazioni → Modello dati prima dell'importazione                                                                                                            |
 | **Errori nei campi di selezione** | Il valore non corrisponde a nessuna opzione | Usa nomi API (scegli **Mostra valori API** nel menu delle opzioni del campo per trovarli) o etichette esatte, o corrisponde al valore a mano durante la mappatura delle colonne |
@@ -262,7 +262,7 @@ Consulta [Come correggere gli errori di importazione](/it/user-guide/data-migrat
 
 <AccordionGroup>
   <Accordion title="Posso migrare i flussi di lavoro automaticamente?">
-    Al momento no. I flussi di lavoro devono essere ricreati manualmente in Twenty.
+    Al momento no. I flussi di lavoro devono essere ricreati manualmente in ENJAZ FORCE.
   </Accordion>
 
   <Accordion title="Che cosa succede agli allegati?">
@@ -281,7 +281,7 @@ Consulta [Come correggere gli errori di importazione](/it/user-guide/data-migrat
 ## Hai Bisogno di Aiuto? {#need-help}
 
 <Tip>
-  Vuoi aiuto con la tua migrazione? [Trova un partner Twenty certificato](https://twenty.com/partners/list?categories=SOLUTIONING\&ref=docs-migrate-crm) per spostare i dati, le pipeline e gli utenti end-to-end.
+  Vuoi aiuto con la tua migrazione? [Trova un partner ENJAZ FORCE certificato](https://twenty.com/partners/list?categories=SOLUTIONING\&ref=docs-migrate-crm) per spostare i dati, le pipeline e gli utenti end-to-end.
 </Tip>
 
 <PageBanner illustration="data-migration" />

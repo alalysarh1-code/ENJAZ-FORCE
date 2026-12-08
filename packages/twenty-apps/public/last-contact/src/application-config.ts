@@ -13,7 +13,7 @@ import {
 export default defineApplication({
   universalIdentifier: APPLICATION_UNIVERSAL_IDENTIFIER,
   logo: 'public/logo.png',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   galleryImages: ['public/gallery/cover.png'],
   displayName: APP_DISPLAY_NAME,

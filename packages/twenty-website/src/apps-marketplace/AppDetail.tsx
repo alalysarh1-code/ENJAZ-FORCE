@@ -200,7 +200,7 @@ export function AppDetail({ app }: AppDetailProps) {
           <Sidebar>
             <Button
               href={installUrl}
-              label={i18n._(msg`Install on Twenty`)}
+              label={i18n._(msg`Install on ENJAZ FORCE`)}
               variant="filled"
             />
             <Divider aria-hidden="true" />

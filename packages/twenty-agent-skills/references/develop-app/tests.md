@@ -1,6 +1,6 @@
 # Tests
 
-Tests use the `*.spec.ts` extension and live in sibling `__tests__/` folders next to the code they cover, matching Twenty backend conventions. Write them where `twenty app apply` does not validate correctness.
+Tests use the `*.spec.ts` extension and live in sibling `__tests__/` folders next to the code they cover, matching ENJAZ FORCE backend conventions. Write them where `twenty app apply` does not validate correctness.
 
 Always write a test file for every util or function. Whenever you create or modify a file in `src/utils/` (or any other testable function file), you MUST create or update its sibling `__tests__/<name>.spec.ts`. A util or function without a spec file is incomplete.
 
@@ -18,7 +18,7 @@ src/utils/__tests__/map-bar.util.spec.ts
 ## What To Test
 
 - Parsers in `src/utils/` — every branch of foreign API shape handling, including missing fields and empty responses.
-- Mappers in `src/utils/` — foreign-to-Twenty mapping, including the "no match" case.
+- Mappers in `src/utils/` — foreign-to-ENJAZ FORCE mapping, including the "no match" case.
 - Front-component helpers in `src/front-components/utils/` — selected-record validation, payload builders, logic-function result parsing, summary aggregation, and snackbar message formatting.
 - Bulk logic-function normalization — the canonical `records: Array<{ id: string; ...fields }>` shape, including empty arrays and records missing `id`.
 - Post-install hooks — at minimum, idempotency: run twice, assert state is identical.

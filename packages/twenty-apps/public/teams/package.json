@@ -1,8 +1,8 @@
 {
   "name": "@twentyhq/teams",
   "version": "1.5.0",
-  "description": "Sync Microsoft Teams meeting transcripts into Twenty Call Recordings, with optional AI summaries.",
-  "author": "Twenty",
+  "description": "Sync Microsoft Teams meeting transcripts into ENJAZ FORCE Call Recordings, with optional AI summaries.",
+  "author": "ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "twenty": ">=2.63.0",

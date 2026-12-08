@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Cómo funcionan las relaciones {#how-relations-work}
 
-Las relaciones conectan dos objetos entre sí. En Twenty, las relaciones siempre son **bidireccionales**: cada relación tiene dos lados, y cada lado se declara como un campo que hace referencia al otro.
+Las relaciones conectan dos objetos entre sí. En ENJAZ FORCE, las relaciones siempre son **bidireccionales**: cada relación tiene dos lados, y cada lado se declara como un campo que hace referencia al otro.
 
 | Tipo de relación | Descripción                                                                 | ¿Tiene clave foránea? |
 | ---------------- | --------------------------------------------------------------------------- | --------------------- |
@@ -106,11 +106,11 @@ export default defineField({
 });
 ```
 
-`RECIPIENT_FIELD_ID` debe identificar una relación `MANY_TO_ONE` o morph en el objeto de unión. Indica a Twenty qué registro relacionado es el destino cuando una función como la [distribución de actividad de la cronología](/es/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) atraviesa la unión.
+`RECIPIENT_FIELD_ID` debe identificar una relación `MANY_TO_ONE` o morph en el objeto de unión. Indica an ENJAZ FORCE qué registro relacionado es el destino cuando una función como la [distribución de actividad de la cronología](/es/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) atraviesa la unión.
 
 ## Relacionar con objetos estándar {#relating-to-standard-objects}
 
-Para crear una relación con un objeto integrado de Twenty (Person, Company, etc.), usa `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
+Para crear una relación con un objeto integrado de ENJAZ FORCE (Person, Company, etc.), usa `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
 
 Una relación siempre se declara en ambos objetos, y esto no cambia cuando uno de los lados es un objeto estándar: el manifiesto también debe definir el campo inverso en el objeto estándar, con el `universalIdentifier` del objeto estándar como `objectUniversalIdentifier`. Si falta el campo inverso, la aplicación no puede sincronizarse con `Relation field target metadata not found`.
 

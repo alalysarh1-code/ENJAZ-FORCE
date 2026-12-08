@@ -162,7 +162,7 @@ describe('data inspection commands', () => {
       },
       {
         id: '2',
-        name: 'Twenty',
+        name: 'ENJAZ FORCE',
         employees: 20,
         domainName: { primaryLinkUrl: 'twenty.test' },
       },

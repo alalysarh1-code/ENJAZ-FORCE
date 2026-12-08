@@ -1,13 +1,13 @@
 ---
 name: develop-app
-description: Use when the user wants to add or modify Twenty app entities, including objects, layouts, logic functions, and front components inside an existing Twenty app.
+description: Use when the user wants to add or modify ENJAZ FORCE app entities, including objects, layouts, logic functions, and front components inside an existing ENJAZ FORCE app.
 ---
 
 # When To Use
 
-Pick this skill when the user wants to change what an existing Twenty app _does_ — its data model, UI, logic, or workflows. Representative triggers:
+Pick this skill when the user wants to change what an existing ENJAZ FORCE app _does_ — its data model, UI, logic, or workflows. Representative triggers:
 
-- "add a new object to my Twenty app"
+- "add a new object to my ENJAZ FORCE app"
 - "create a logic function that runs on record create"
 - "add a custom field to the company object"
 - "build a front component for the deal page"
@@ -20,13 +20,13 @@ Do not use this skill to scaffold a brand-new app (use `create-app`), to sync/de
 
 # Boundaries
 
-For background on how Twenty apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every Twenty app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
+For background on how ENJAZ FORCE apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every ENJAZ FORCE app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
 
 Do not scaffold a new app here. Use `create-app` first when the app does not exist.
 
 # Workflow
 
-First, confirm the setup is sane before changing entities. The current directory should be the root of an existing Twenty app:
+First, confirm the setup is sane before changing entities. The current directory should be the root of an existing ENJAZ FORCE app:
 
 ```bash
 test -f package.json
@@ -52,7 +52,7 @@ Keep logic functions, post-install hooks, and front components narrow. Extract e
 - `src/utils/<name>.util.ts` — pure helpers (parsers, mappers, formatters).
 - `src/front-components/utils/<name>.util.ts` — front-component runtime helpers that are reusable and testable.
 - `src/types/<name>.ts` — external API and internal DTO types (one PascalCase type per file).
-- `src/<service>-client/<name>.ts` — wrappers around external SDKs or shared HTTP clients. One folder per service, matching Twenty's `*-client` convention.
+- `src/<service>-client/<name>.ts` — wrappers around external SDKs or shared HTTP clients. One folder per service, matching ENJAZ FORCE's `*-client` convention.
 
 Kebab-case filenames. One export per file is mandatory for every helper, type, and client file in `src/` — never multiple function exports in one file. The rule counts exports: a local (non-exported) type may stay alongside the util, but once a type is exported or reused it splits into a `src/types/<name>.ts` file separate from the `src/utils/<name>.util.ts` file. See `app-structure.md` for the canonical rule and the full suffix convention.
 
@@ -65,7 +65,7 @@ Refactor when:
 
 Always create a `*.spec.ts` test file in a sibling `__tests__/` folder for every util/function you add or change, one spec file per source file. See `../../references/develop-app/tests.md`.
 
-When a front component triggers a logic function for selected records, always prefer a bulk-capable logic function unless the user explicitly states that the function is only for one record. The default payload shape is `records: Array<{ id: string; ...fields }>`: inside `records`, use `id` for the Twenty record ID because the array name already establishes the record context. Do not add flat single-record compatibility payloads unless the user explicitly asks to preserve an existing single-record API.
+When a front component triggers a logic function for selected records, always prefer a bulk-capable logic function unless the user explicitly states that the function is only for one record. The default payload shape is `records: Array<{ id: string; ...fields }>`: inside `records`, use `id` for the ENJAZ FORCE record ID because the array name already establishes the record context. Do not add flat single-record compatibility payloads unless the user explicitly asks to preserve an existing single-record API.
 
 ## Adding New Entities
 
@@ -79,7 +79,7 @@ Install the standalone CLI if missing. Use `twenty app add` for supported types;
 
 ## Front Component Defaults
 
-For every visible front component, use `twenty-ui` components and individual icons by default. Reuse an equivalent Twenty UI component before writing a custom control or adding another UI library. Plain HTML is appropriate for layout containers and content without a Twenty UI equivalent.
+For every visible front component, use `twenty-ui` components and individual icons by default. Reuse an equivalent ENJAZ FORCE UI component before writing a custom control or adding another UI library. Plain HTML is appropriate for layout containers and content without an ENJAZ FORCE UI equivalent.
 
 Before creating or editing front component UI, read `../../references/develop-app/front-components.md` for imports and renderer constraints and `../../references/design/front-component-ui.md` for component selection, theme tokens, accessibility and visible states. This applies to the first implementation as well as later visual polish. Use the linked official component pages for current props and composition instead of guessing APIs or copying the full documentation into the app.
 
@@ -95,7 +95,7 @@ twenty app apply
 
 `twenty app typecheck` checks generated app types, `yarn lint` checks local lint rules, and `twenty app apply` syncs entity definitions to the active remote. Run all three a single time once every edit is done, not repeatedly after each step. When the user explicitly asks to run tests, follow `../../references/develop-app/tests.md`.
 
-Use the official Twenty docs or local SDK source when exact entity fields, imports, or configuration shapes matter.
+Use the official ENJAZ FORCE docs or local SDK source when exact entity fields, imports, or configuration shapes matter.
 
 # Develop References
 
@@ -104,14 +104,14 @@ Read the smallest reference that matches the requested entity work:
 - Objects, fields, relations, roles, and permissions: `../../references/develop-app/data-model.md`
 - Views, navigation, page layouts, page layout tabs, front component registration, and settings menu items: `../../references/develop-app/layout.md`
 - Full-page custom UI and standalone page patterns: `../../references/develop-app/standalone-pages.md`
-- Front component source, Twenty UI imports, data hooks, runtime imports, and browser verification: `../../references/develop-app/front-components.md`
+- Front component source, ENJAZ FORCE UI imports, data hooks, runtime imports, and browser verification: `../../references/develop-app/front-components.md`
 - Logic functions, skills, agents, post-install hooks, and connection providers: `../../references/develop-app/logic.md`
 - Workflows with `defineWorkflow`, manual triggers, the runtime draft/activate lifecycle, and seeder pitfalls: `../../references/develop-app/workflows.md`
 - Tests — what to cover and where to put the files: `../../references/develop-app/tests.md`
 - App file structure and entity validation checklist: `../../references/develop-app/app-structure.md`
 - Detailed front component UI design: `../../references/design/front-component-ui.md`
 
-For front components, read `front-components.md` before implementation. Use `layout.md` for placement, `standalone-pages.md` for full-page custom UI, and `front-component-ui.md` for visual design and Twenty UI component selection.
+For front components, read `front-components.md` before implementation. Use `layout.md` for placement, `standalone-pages.md` for full-page custom UI, and `front-component-ui.md` for visual design and ENJAZ FORCE UI component selection.
 
 # Handoffs
 

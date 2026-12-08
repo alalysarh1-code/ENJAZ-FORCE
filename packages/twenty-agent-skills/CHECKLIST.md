@@ -1,4 +1,4 @@
-# Twenty Codex Plugin — Best Practices Compliance Checklist
+# ENJAZ FORCE Codex Plugin — Best Practices Compliance Checklist
 
 This file is the authoritative compliance matrix. Every row maps an official requirement (Codex build guide, Codex best-practices guide, or OpenAI reference implementation) to either an **automated** check (a `scripts/validate-source.js` assertion function) or a **manual** sign-off.
 
@@ -28,7 +28,7 @@ A release is shippable when:
 | M9  | `interface.category` matches marketplace enum (`Coding`)                | Build guide §Marketplace     | [automated] `assertInterfaceFields` (planned)                           |
 | M10 | `interface.capabilities` non-empty subset of `Interactive,Read,Write`   | Build guide §Capabilities    | [automated] `assertInterfaceFields` (planned)                           |
 | M11 | `interface.websiteURL`, `privacyPolicyURL`, `termsOfServiceURL` present | Build guide §Publisher links | [automated] `assertInterfaceFields` (planned)                           |
-| M12 | `interface.brandColor` matches `#RRGGBB` and reflects Twenty brand      | Build guide §Marketplace     | [automated] `assertInterfaceFields` (planned), [manual] brand alignment |
+| M12 | `interface.brandColor` matches `#RRGGBB` and reflects ENJAZ FORCE brand      | Build guide §Marketplace     | [automated] `assertInterfaceFields` (planned), [manual] brand alignment |
 | M13 | `interface.defaultPrompt` is a non-empty array of strings               | Build guide §Defaults        | [automated] `assertInterfaceFields` (planned)                           |
 | M14 | All manifest paths start with `./` and stay within plugin root          | Build guide §Paths           | [automated] `assertJsonMetadata`                                        |
 

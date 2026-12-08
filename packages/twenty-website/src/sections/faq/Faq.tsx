@@ -47,7 +47,7 @@ export function Faq() {
           <Eyebrow>{i18n._(msg`Any Questions?`)}</Eyebrow>
           <HeadingMeasure>
             <Heading as="h2" size="lg" weight="light">
-              {i18n._(msg`Stop fighting custom. *Start building, with Twenty*`)}
+              {i18n._(msg`Stop fighting custom. *Start building, with ENJAZ FORCE*`)}
             </Heading>
           </HeadingMeasure>
           <CtaRow>

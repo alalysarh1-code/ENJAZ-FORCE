@@ -17,7 +17,7 @@ const createInvalidSettingError = ({
   new CliError({
     code: 'INVALID_CONFIG',
     exitCode: EXIT_CODE.USAGE,
-    message: `Remote ${remoteName} has an invalid ${field} in the Twenty config.`,
+    message: `Remote ${remoteName} has an invalid ${field} in the ENJAZ FORCE config.`,
     hint:
       field === 'proxyHeaders'
         ? 'It must be an object of header names to string values.'

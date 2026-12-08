@@ -27,7 +27,7 @@ export const bootFrontComponentMcpApp = async (
 ): Promise<void> => {
   // Options replace the defaults wholesale, so autoResize must be restated
   const app = new App(
-    { name: 'Twenty', version: '1.0.0' },
+    { name: 'ENJAZ FORCE', version: '1.0.0' },
     {},
     { autoResize: true, strict: true },
   );

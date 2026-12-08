@@ -11,7 +11,7 @@ export default defineApplication({
   description:
     'Your LinkedIn conversations, on the people and companies they are about.',
   logo: 'public/linkedin-logomark.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   emailSupport: 'contact@twenty.com',
   termsUrl: 'https://github.com/twentyhq/twenty?tab=License-1-ov-file#readme',

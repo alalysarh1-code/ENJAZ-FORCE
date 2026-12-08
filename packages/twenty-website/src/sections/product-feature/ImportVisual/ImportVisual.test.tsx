@@ -20,7 +20,7 @@ describe('ImportVisual', () => {
     renderVisual();
 
     expect(screen.getByText('Imported data')).toBeInTheDocument();
-    expect(screen.getByText('Twenty fields')).toBeInTheDocument();
+    expect(screen.getByText('ENJAZ FORCE fields')).toBeInTheDocument();
   });
 
   it('renders each imported column with its example value', () => {
@@ -31,7 +31,7 @@ describe('ImportVisual', () => {
     expect(screen.getByText('ex: dario@anthropic.com')).toBeInTheDocument();
   });
 
-  it('maps the imported columns onto Twenty fields', () => {
+  it('maps the imported columns onto ENJAZ FORCE fields', () => {
     renderVisual();
 
     expect(screen.getByText('Name')).toBeInTheDocument();

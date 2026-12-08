@@ -1,6 +1,6 @@
 ---
 title: Обзор
-description: Разместите своё приложение внутри интерфейса Twenty — элементы боковой панели, сохранённые представления, вкладки страницы записи и изолированные React‑компоненты.
+description: Разместите своё приложение внутри интерфейса ENJAZ FORCE — элементы боковой панели, сохранённые представления, вкладки страницы записи и изолированные React‑компоненты.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Что покрывает слой макета {#what-the-layout-layer-covers}
 
-**Слой компоновки** приложения Twenty — это всё, что видит пользователь: где приложение отображается в боковой панели, какие списки представлений оно поставляет, как устроены его страницы деталей записей и какие пользовательские React‑компоненты отображаются внутри этих страниц.
+**Слой компоновки** приложения ENJAZ FORCE — это всё, что видит пользователь: где приложение отображается в боковой панели, какие списки представлений оно поставляет, как устроены его страницы деталей записей и какие пользовательские React‑компоненты отображаются внутри этих страниц.
 
 ```text
    Sidebar               Record list            Record detail page
@@ -44,7 +44,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
   </Card>
   <Card href="/ru/developers/extend/apps/layout/front-components" img="/images/user-guide/halftone/card-page-front-components.svg">
     <CardTitle>Front Components</CardTitle>
-    `defineFrontComponent` — песочница, отображающая внутри Twenty.
+    `defineFrontComponent` — песочница, отображающая внутри ENJAZ FORCE.
   </Card>
   <Card href="/ru/developers/extend/apps/layout/command-menu-items" img="/images/user-guide/halftone/card-page-command-menu.svg">
     <CardTitle>Пункты меню команд</CardTitle>
@@ -63,7 +63,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 | **Настройки приложения**                 | Элемент в меню настроек приложения; объявите столько, сколько нужно                      | `defineSettingsMenuItem`                                            |
 | **Меню команд (Cmd+K)**                  | Закреплённое быстрое действие или скрытая команда                                        | `defineCommandMenuItem`                                             |
 
-Фронтенд‑компоненты выполняются внутри изолированного Web Worker с использованием Remote DOM — они отображаются *нативно* на странице (не внутри iframe), но не могут напрямую обращаться к хостовой странице или DOM. Взаимодействие с Twenty происходит через хостовый API обмена сообщениями.
+Фронтенд‑компоненты выполняются внутри изолированного Web Worker с использованием Remote DOM — они отображаются *нативно* на странице (не внутри iframe), но не могут напрямую обращаться к хостовой странице или DOM. Взаимодействие с ENJAZ FORCE происходит через хостовый API обмена сообщениями.
 
 Они все еще находятся в активной разработке: песочница реализует частичный DOM, поэтому сложные варианты использования могут завершаться сбоем. См. раздел [Текущие ограничения](/ru/developers/extend/apps/layout/front-components#current-limitations).
 

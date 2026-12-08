@@ -1,13 +1,13 @@
 ---
 title: Getting started
-description: Install Twenty UI in a React application and use its components and themes.
+description: Install ENJAZ FORCE UI in a React application and use its components and themes.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Twenty UI is Twenty's open-source React UI library. It provides foundational primitives, shared components, icons, and theme tokens with prebuilt CSS, so your application does not need a CSS-in-JS compiler.
+ENJAZ FORCE UI is ENJAZ FORCE's open-source React UI library. It provides foundational primitives, shared components, icons, and theme tokens with prebuilt CSS, so your application does not need a CSS-in-JS compiler.
 
 ## Install
 
@@ -23,7 +23,7 @@ The [code editor](/ui/components/code-editor/code-editor) has a separate entry p
 yarn add @monaco-editor/react monaco-editor
 ```
 
-If you are building a Twenty app, follow [Using Twenty UI components](/developers/extend/apps/layout/front-components#using-twenty-ui-components). The front component renderer supplies the workspace theme and has a different setup from a standalone browser application. Keep `twenty-ui`, `twenty-sdk`, and `twenty-client-sdk` on the same version.
+If you are building an ENJAZ FORCE app, follow [Using ENJAZ FORCE UI components](/developers/extend/apps/layout/front-components#using-twenty-ui-components). The front component renderer supplies the workspace theme and has a different setup from a standalone browser application. Keep `twenty-ui`, `twenty-sdk`, and `twenty-client-sdk` on the same version.
 
 ## Load styles and provide a theme
 
@@ -47,13 +47,13 @@ export const App = () => (
 );
 ```
 
-The component stylesheet includes a global reset. Review its effect when adding Twenty UI to an existing application.
+The component stylesheet includes a global reset. Review its effect when adding ENJAZ FORCE UI to an existing application.
 
 ## Override styles
 
-Twenty UI puts component styles and the reset in the `twenty-ui` cascade layer. Styles you write outside a layer, such as a `className`, a CSS module, or a CSS-in-JS rule, override those layered rules regardless of selector specificity or import order. Theme stylesheets declare their variables in the same `twenty-ui` layer. The optional editor's global Monaco rules remain unlayered.
+ENJAZ FORCE UI puts component styles and the reset in the `twenty-ui` cascade layer. Styles you write outside a layer, such as a `className`, a CSS module, or a CSS-in-JS rule, override those layered rules regardless of selector specificity or import order. Theme stylesheets declare their variables in the same `twenty-ui` layer. The optional editor's global Monaco rules remain unlayered.
 
-Global element resets in your application are unlayered too, so they would override Twenty UI components. Declare a layer for them before Twenty UI's stylesheet loads:
+Global element resets in your application are unlayered too, so they would override ENJAZ FORCE UI components. Declare a layer for them before ENJAZ FORCE UI's stylesheet loads:
 
 ```css
 @layer reset, twenty-ui;
@@ -65,7 +65,7 @@ Global element resets in your application are unlayered too, so they would overr
 }
 ```
 
-With Tailwind CSS v4, place Twenty UI between Tailwind's base and utility layers:
+With Tailwind CSS v4, place ENJAZ FORCE UI between Tailwind's base and utility layers:
 
 ```css
 @layer theme, base, twenty-ui, components, utilities;
@@ -131,7 +131,7 @@ Import `useIsMobile`, `useIsTouchDevice`, and `useMediaQuery` from `twenty-ui/ut
 
 The query constants come from `twenty-ui/utilities`; `MOBILE_VIEWPORT` comes from `twenty-ui/theme`. Subscriptions share one `MediaQueryList` per query and update when its match changes. Hooks return `false` during server rendering, the first hydration render, and when `window.matchMedia` is unavailable.
 
-In a [Twenty front component](/developers/extend/apps/layout/front-components#current-limitations), width queries follow the widget's box. `useIsMobile` therefore follows the widget width, while `useIsTouchDevice` follows the device's primary input. Use [story overrides](/ui/testing#media-query-overrides) to exercise these states in Storybook.
+In a [ENJAZ FORCE front component](/developers/extend/apps/layout/front-components#current-limitations), width queries follow the widget's box. `useIsMobile` therefore follows the widget width, while `useIsTouchDevice` follows the device's primary input. Use [story overrides](/ui/testing#media-query-overrides) to exercise these states in Storybook.
 
 ## Continue
 

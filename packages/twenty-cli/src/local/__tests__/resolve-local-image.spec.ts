@@ -90,7 +90,7 @@ describe('local image selection', () => {
         resolveLocalImage({ version: undefined, signal }),
       ).rejects.toMatchObject({
         code: 'LOCAL_ENVIRONMENT_FAILED',
-        message: `Could not select a published Twenty image matching ^2.52.0: ${reason}`,
+        message: `Could not select a published ENJAZ FORCE image matching ^2.52.0: ${reason}`,
         cause: expect.any(Error),
       });
     },

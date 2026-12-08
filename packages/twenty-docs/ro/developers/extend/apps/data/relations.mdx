@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Cum funcționează relațiile {#how-relations-work}
 
-Relațiile conectează două obiecte între ele. În Twenty, relațiile sunt întotdeauna **bidirecționale** — fiecare relație are două părți, iar fiecare parte este declarată ca un câmp ce o referențiază pe cealaltă.
+Relațiile conectează două obiecte între ele. În ENJAZ FORCE, relațiile sunt întotdeauna **bidirecționale** — fiecare relație are două părți, iar fiecare parte este declarată ca un câmp ce o referențiază pe cealaltă.
 
 | Tip relație   | Descriere                                                                          | Are cheie străină?                     |
 | ------------- | ---------------------------------------------------------------------------------- | -------------------------------------- |
@@ -105,11 +105,11 @@ export default defineField({
 });
 ```
 
-`RECIPIENT_FIELD_ID` trebuie să identifice o relație `MANY_TO_ONE` sau morfă pe obiectul de joncțiune. Acesta indică lui Twenty care înregistrare asociată este ținta atunci când o funcționalitate precum [distribuirea activității din cronologie](/ro/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) parcurge joncțiunea.
+`RECIPIENT_FIELD_ID` trebuie să identifice o relație `MANY_TO_ONE` sau morfă pe obiectul de joncțiune. Acesta indică lui ENJAZ FORCE care înregistrare asociată este ținta atunci când o funcționalitate precum [distribuirea activității din cronologie](/ro/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) parcurge joncțiunea.
 
 ## Relaționarea cu obiectele standard {#relating-to-standard-objects}
 
-Pentru a crea o relație cu un obiect Twenty încorporat (Person, Company etc.), utilizați `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
+Pentru a crea o relație cu un obiect ENJAZ FORCE încorporat (Person, Company etc.), utilizați `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
 
 O relație este declarată întotdeauna pe ambele obiecte, iar acest lucru nu se schimbă atunci când una dintre părți este un obiect standard: manifestul trebuie să definească și câmpul invers pe obiectul standard, cu `universalIdentifier` al obiectului standard ca `objectUniversalIdentifier`. Dacă lipsește câmpul invers, aplicația nu reușește să se sincronizeze cu `Relation field target metadata not found`.
 

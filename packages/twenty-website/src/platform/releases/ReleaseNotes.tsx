@@ -75,7 +75,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         ),
       },
       {
-        title: msg`Microsoft Teams transcripts in Twenty`,
+        title: msg`Microsoft Teams transcripts in ENJAZ FORCE`,
         description: (
           <Trans>
             The new Microsoft Teams app saves your Teams meeting transcripts to
@@ -131,7 +131,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
     date: '2026-10-15',
     highlights: [
       {
-        title: msg`Twenty in Persian`,
+        title: msg`ENJAZ FORCE in Persian`,
         description: (
           <Trans>
             The interface is now available in Persian, laid out right to left.
@@ -292,7 +292,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         ),
       },
       {
-        title: msg`Granola meeting notes in Twenty`,
+        title: msg`Granola meeting notes in ENJAZ FORCE`,
         description: (
           <Trans>
             The new Granola app saves your Granola summaries and speaker
@@ -899,7 +899,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         title: msg`Email forwarding`,
         description: (
           <Trans>
-            Forward shared inboxes such as support@yourcompany.com into Twenty
+            Forward shared inboxes such as support@yourcompany.com into ENJAZ FORCE
             without connecting a full mailbox.
           </Trans>
         ),
@@ -915,7 +915,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         description: (
           <Trans>
             Recurring events from connected Google calendars now stay in sync
-            with Twenty.
+            with ENJAZ FORCE.
           </Trans>
         ),
       },
@@ -953,7 +953,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         description: (
           <Trans>
             Model your data, add business logic, and design layouts — everything
-            you need to ship an app on top of Twenty, in one place.
+            you need to ship an app on top of ENJAZ FORCE, in one place.
           </Trans>
         ),
         image: '/images/releases/2.0/2.0.0-build-anything.webp',
@@ -1931,7 +1931,7 @@ export const RELEASE_NOTES: ReleaseNote[] = [
         title: msg`Advanced Settings`,
         description: (
           <Trans>
-            To maintain the simplicity of Twenty, we are introducing "Advanced
+            To maintain the simplicity of ENJAZ FORCE, we are introducing "Advanced
             Settings." This option consolidates all settings intended for
             advanced use cases, often preferred by developers, such as API and
             function settings or security settings.

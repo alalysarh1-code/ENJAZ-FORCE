@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-console.error(`create-twenty-app has been retired. Use the standalone Twenty CLI:
+console.error(`create-twenty-app has been retired. Use the standalone ENJAZ FORCE CLI:
 
   npm install -g twenty
   twenty app init my-app

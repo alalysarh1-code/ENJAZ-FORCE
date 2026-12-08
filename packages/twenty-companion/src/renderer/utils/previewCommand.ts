@@ -118,7 +118,7 @@ export const previewCommand = (
       next.notice = {
         type: 'preview',
         message: i18n._(
-          'Preview only. This opens the recording in your Twenty workspace.',
+          'Preview only. This opens the recording in your ENJAZ FORCE workspace.',
         ),
       };
       break;
@@ -126,7 +126,7 @@ export const previewCommand = (
       next.notice = {
         type: 'preview',
         message: i18n._(
-          'Preview only. This opens all recordings in your Twenty workspace.',
+          'Preview only. This opens all recordings in your ENJAZ FORCE workspace.',
         ),
       };
       break;
@@ -134,7 +134,7 @@ export const previewCommand = (
       next.notice = {
         type: 'preview',
         message: i18n._(
-          'Preview only. This opens calendar settings in Twenty.',
+          'Preview only. This opens calendar settings in ENJAZ FORCE.',
         ),
       };
       break;

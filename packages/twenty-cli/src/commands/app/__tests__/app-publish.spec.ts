@@ -408,7 +408,7 @@ describe.skipIf(process.platform === 'win32')('app publish', () => {
     expect(result.envelope.error.hint).toContain('npm is installed');
   });
 
-  it('advertises npm publishing without requiring a Twenty target', async () => {
+  it('advertises npm publishing without requiring an ENJAZ FORCE target', async () => {
     const result = await runCliForTest(['commands', '--json']);
     expect(parseSingleJsonLine(result.stdout).data.commands).toEqual(
       expect.arrayContaining([

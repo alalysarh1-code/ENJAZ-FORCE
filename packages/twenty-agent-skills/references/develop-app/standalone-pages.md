@@ -1,8 +1,8 @@
 # Standalone Pages
 
-Use this reference when a Twenty app needs a full-page custom UI: an operational console, map, canvas, planner, status wall, or other page-sized tool.
+Use this reference when an ENJAZ FORCE app needs a full-page custom UI: an operational console, map, canvas, planner, status wall, or other page-sized tool.
 
-For general page layout and navigation entities, use `layout.md`. For front component source, runtime imports, hooks, data access, and browser verification, use `front-components.md`. For visual polish and Twenty UI component choices, use `../design/front-component-ui.md`. For CLI and deployment command details, use `../manage-app/cli-and-sync.md`.
+For general page layout and navigation entities, use `layout.md`. For front component source, runtime imports, hooks, data access, and browser verification, use `front-components.md`. For visual polish and ENJAZ FORCE UI component choices, use `../design/front-component-ui.md`. For CLI and deployment command details, use `../manage-app/cli-and-sync.md`.
 
 This reference owns only the standalone-page assembly pattern and full-page behavior. It repeats small code fragments where they are needed to show how the pieces connect, but leaves general API behavior to the linked references.
 
@@ -17,7 +17,7 @@ The current model is:
 3. Place that front component in a `definePageLayout` with `type: 'STANDALONE_PAGE'`.
 4. Surface the page with `defineNavigationMenuItem` using `NavigationMenuItemType.PAGE_LAYOUT`.
 5. Sync or install the app.
-6. Twenty resolves the sidebar item to the `/page/:pageLayoutId` route and renders the front component widget inside the page layout.
+6. ENJAZ FORCE resolves the sidebar item to the `/page/:pageLayoutId` route and renders the front component widget inside the page layout.
 
 Use these surfaces for different jobs:
 
@@ -250,7 +250,7 @@ Use `minmax(0, 1fr)` and `minHeight: 0` for scrollable grid or flex children. Wi
 
 Prefer one immersive tool surface over a dashboard made of many small cards. If the page is a mission tracker, map, editor, kanban, planner, or cockpit, make the front component own the composition and use internal panels only where they support the workflow.
 
-Assume the available area changes with Twenty chrome, the left sidebar, side panel state, tab list, and smaller screens. Use responsive CSS inside the front component:
+Assume the available area changes with ENJAZ FORCE chrome, the left sidebar, side panel state, tab list, and smaller screens. Use responsive CSS inside the front component:
 
 - Collapse side filters above or below the main surface on narrow widths.
 - Keep map, canvas, table, and timeline containers at `minHeight: 0`.
@@ -261,9 +261,9 @@ Avoid hidden overflow traps. `overflow: 'hidden'` is useful for map and canvas r
 
 ## Data And Interactivity
 
-Use `front-components.md` for fetching live workspace records, client APIs, hooks, and runtime behavior. A standalone page adds full-page loading, empty, and error states, plus navigation from its surface back into Twenty records.
+Use `front-components.md` for fetching live workspace records, client APIs, hooks, and runtime behavior. A standalone page adds full-page loading, empty, and error states, plus navigation from its surface back into ENJAZ FORCE records.
 
-Keep a record action focused on its destination and use a Twenty UI control:
+Keep a record action focused on its destination and use an ENJAZ FORCE UI control:
 
 ```tsx
 import { AppPath, navigate } from 'twenty-sdk/front-component';
@@ -321,7 +321,7 @@ console.info('Companies loaded', companies.length);
 
 Installed-app checks:
 
-- Confirm the app appears in Twenty settings or the application developer view.
+- Confirm the app appears in ENJAZ FORCE settings or the application developer view.
 - Confirm the sidebar item appears with the expected icon and label.
 - Confirm clicking the sidebar item opens `/page/:pageLayoutId`.
 - Confirm the page still renders after a hard refresh.

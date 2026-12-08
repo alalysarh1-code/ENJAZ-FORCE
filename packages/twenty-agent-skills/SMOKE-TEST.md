@@ -1,6 +1,6 @@
 # Self-Hosted Smoke Test
 
-The portable skills claim that a user can scaffold and develop a Twenty app against a self-hosted instance. This is how that claim is checked by hand. CI covers installation (`ci-agent-skills.yaml`); this covers the workflow the installed skills describe, which needs a running Twenty instance and cannot run on a CI runner.
+The portable skills claim that a user can scaffold and develop an ENJAZ FORCE app against a self-hosted instance. This is how that claim is checked by hand. CI covers installation (`ci-agent-skills.yaml`); this covers the workflow the installed skills describe, which needs a running ENJAZ FORCE instance and cannot run on a CI runner.
 
 Run it when `create-app`, `develop-app`, or `manage-app` guidance changes in a way that affects the scaffold or sync flow.
 

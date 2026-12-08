@@ -31,7 +31,7 @@ export default {
       label: 'Self hosted instance url',
       type: 'string',
       placeholder: 'https://crm.custom-url.com',
-      helpText: 'Set this only if you self-host Twenty',
+      helpText: 'Set this only if you self-host ENJAZ FORCE',
     },
   ],
   connectionLabel: '{{data.currentWorkspace.displayName}}',

@@ -1,6 +1,6 @@
 ---
 title: Prepara i tuoi file CSV
-description: Guida completa passo passo per formattare i tuoi dati per l'importazione in Twenty.
+description: Guida completa passo passo per formattare i tuoi dati per l'importazione in ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -24,7 +24,7 @@ Prima di iniziare, assicurati che il tuo file soddisfi questi requisiti:
 
 ## Passaggio 2: Scarica il file di esempio {#step-2-download-the-sample-file}
 
-**Questo è il passaggio più importante.** Il file di esempio ti mostra i nomi delle colonne e il formato esatti che Twenty si aspetta.
+**Questo è il passaggio più importante.** Il file di esempio ti mostra i nomi delle colonne e il formato esatti che ENJAZ FORCE si aspetta.
 
 1. Vai alla vista dell'oggetto (Persone, Aziende, ecc.)
 2. Fai clic su **⋮** → **Importa [Oggetto]** (ad esempio, **Importa Persone**)
@@ -35,7 +35,7 @@ Prima di iniziare, assicurati che il tuo file soddisfi questi requisiti:
 
 ## Passaggio 3: Rimuovi i valori duplicati {#step-3-remove-duplicate-values}
 
-Twenty impone l'unicità su alcuni campi. I duplicati causeranno errori di importazione.
+ENJAZ FORCE impone l'unicità su alcuni campi. I duplicati causeranno errori di importazione.
 
 | Oggetto                    | Campi unici                                                   |
 | -------------------------- | ------------------------------------------------------------- |
@@ -47,7 +47,7 @@ Twenty impone l'unicità su alcuni campi. I duplicati causeranno errori di impor
 
 1. Ordina il tuo foglio di calcolo in base al campo univoco (email o dominio)
 2. Rimuovi o unisci le righe duplicate
-3. Verifica la presenza di duplicati già esistenti in Twenty
+3. Verifica la presenza di duplicati già esistenti in ENJAZ FORCE
 
 <Warning>**I record eliminati temporaneamente contribuiscono all'univocità.** Se una riga ha lo stesso valore univoco di un record in Menu comandi → Visualizza [Oggetto] eliminati, l'importazione ripristina quel record eliminato con i nuovi dati. Eliminalo prima definitivamente se non vuoi ripristinarlo.</Warning>
 
@@ -63,7 +63,7 @@ Tipi di campo diversi richiedono formati specifici. Ecco il riferimento completo
 ### Campi email {#email-fields}
 
 * Deve avere un formato email valido: `name@domain.com`
-* Deve essere univoco (nessun duplicato nel file o in Twenty)
+* Deve essere univoco (nessun duplicato nel file o in ENJAZ FORCE)
 * Per email aggiuntive, usa questo formato nella colonna **Email / Email aggiuntive**:
 
 ```
@@ -74,7 +74,7 @@ Tipi di campo diversi richiedono formati specifici. Ecco il riferimento completo
 
 * Il campo **Nome dominio** delle Aziende memorizza solo il dominio: `https://www.domain.com/about` viene importato come `domain.com`
 * Mappa il tuo dominio su **Nome dominio / URL del link**. **Nome dominio / Etichetta del link** è facoltativo
-* Deve essere univoco all'interno del tuo file e in Twenty
+* Deve essere univoco all'interno del tuo file e in ENJAZ FORCE
 
 ### Campi telefono {#phone-fields}
 
@@ -160,13 +160,13 @@ Usa il formato: `RATING_1`, `RATING_2`, `RATING_3`, `RATING_4` o `RATING_5`
 
 Compila entrambe le colonne:
 
-* **Link / Etichetta del link**: `Twenty`
+* **Link / Etichetta del link**: `ENJAZ FORCE`
 * **Link / URL del link**: `https://twenty.com`
 
 Per i link secondari, usa la colonna **Link / Link secondari**:
 
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### Campi JSON {#json-fields}
@@ -179,7 +179,7 @@ Usa un formato JSON valido:
 
 ### Campi ID {#id-fields}
 
-* **Facoltativo**: Twenty genera automaticamente gli ID se non vengono forniti
+* **Facoltativo**: ENJAZ FORCE genera automaticamente gli ID se non vengono forniti
 * **Formato**: UUID (ad es., `c776ee49-f608-4a77-8cc8-6fe96ae1e43f`)
 * **Caso d'uso**: includi l'ID per aggiornare i record esistenti anziché crearne di nuovi
 
@@ -199,7 +199,7 @@ Jane,Doe,jane@widgets.co,https://widgets.co
 
 **Regole importanti per le relazioni:**
 
-* Il record padre deve già esistere in Twenty
+* Il record padre deve già esistere in ENJAZ FORCE
 * Usa il formato **URL del dominio** (`https://domain.com`), non l'etichetta
 * Mappa un solo identificatore univoco (non includere sia `companyId` SIA `companyDomain`)
 * Per i membri dello spazio di lavoro, usa la loro **email** (non il nome)
@@ -217,7 +217,7 @@ Il record padre deve esistere prima di potervi fare riferimento.
 
 Consulta [Come importare le relazioni](/it/user-guide/data-migration/how-tos/import-relations-between-objects-via-csv) per istruzioni dettagliate.
 
-## Passaggio 6: verifica che i campi esistano in Twenty {#step-6-ensure-fields-exist-in-twenty}
+## Passaggio 6: verifica che i campi esistano in ENJAZ FORCE {#step-6-ensure-fields-exist-in-twenty}
 
 L'importazione crea **record**, non **campi**. Tutti i campi che vuoi importare devono già esistere nel tuo modello dati.
 

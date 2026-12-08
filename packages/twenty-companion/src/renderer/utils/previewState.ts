@@ -124,7 +124,7 @@ export const previewState = (initial: CompanionState): CompanionState => {
     state.connection = 'disconnected';
     state.error = {
       message: i18n._(
-        'Could not unlock your Twenty connection. Reconnect to Twenty.',
+        'Could not unlock your ENJAZ FORCE connection. Reconnect to ENJAZ FORCE.',
       ),
     };
   }

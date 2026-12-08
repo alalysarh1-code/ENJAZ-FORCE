@@ -10,9 +10,9 @@ export default defineApplication({
   universalIdentifier: APPLICATION_UNIVERSAL_IDENTIFIER,
   displayName: 'Fireflies',
   description:
-    'Sync Fireflies call transcripts and AI summaries into CallRecording records linked to matching CalendarEvents in Twenty, and trigger sync / list / search of Fireflies calls from workflows and the AI chat.',
+    'Sync Fireflies call transcripts and AI summaries into CallRecording records linked to matching CalendarEvents in ENJAZ FORCE, and trigger sync / list / search of Fireflies calls from workflows and the AI chat.',
   logoUrl: 'public/twenty-fireflies.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   galleryImages: [
     'public/gallery/fireflies-cover-image-1.png',

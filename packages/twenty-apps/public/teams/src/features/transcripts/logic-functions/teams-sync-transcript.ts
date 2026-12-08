@@ -83,7 +83,7 @@ export default defineLogicFunction({
   universalIdentifier: TEAMS_SYNC_TRANSCRIPT_UNIVERSAL_IDENTIFIER,
   name: 'teams-sync-transcript',
   description:
-    'Sync one Teams meeting transcript from your connected Microsoft account into a Call Recording. Takes the meetingId and transcriptId returned by List My Teams Transcripts, links the recording to the matching calendar event, and leaves recordings deleted in Twenty deleted.',
+    'Sync one Teams meeting transcript from your connected Microsoft account into a Call Recording. Takes the meetingId and transcriptId returned by List My Teams Transcripts, links the recording to the matching calendar event, and leaves recordings deleted in ENJAZ FORCE deleted.',
   timeoutSeconds: 300,
   handler: teamsSyncTranscriptHandler,
   toolTriggerSettings: { inputSchema: teamsSyncTranscriptInputSchema },

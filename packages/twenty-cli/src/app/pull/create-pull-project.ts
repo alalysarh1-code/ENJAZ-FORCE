@@ -34,7 +34,7 @@ export const createPullProject = async ({
     path =
       (
         await promptInTerminal({
-          question: `No Twenty app found. Directory for the workspace custom app [./${formatDataValue(defaultDirectory)}]: `,
+          question: `No ENJAZ FORCE app found. Directory for the workspace custom app [./${formatDataValue(defaultDirectory)}]: `,
           signal,
         })
       ).trim() || defaultDirectory;

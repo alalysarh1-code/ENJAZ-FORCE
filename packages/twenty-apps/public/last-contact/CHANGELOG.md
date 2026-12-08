@@ -6,7 +6,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 
 - Pace email, message and meeting updates with a limiter. A mailbox or calendar sync emits its participant batches all at once, and each one ran right away at up to 5 API calls. The event handlers now enqueue each batch as an `apply-interactions` job with `limiter: { max: 20, durationMs: 60_000 }`, so a workspace applies one batch every 3 seconds, about 100 calls per minute, the same rate as the backfill. Messages and meetings go to the same function, so they share that one schedule. A batch that arrives while nothing is queued still runs right away; during a large sync, last contact catches up as the queue drains.
 - Replace the meeting horizon job chain with a daily cron spread with `spreadMs`. Every workspace with a meeting more than 6 days out ran its horizon job at the same instant, every 3 days. The cron runs once a day in each workspace, at a stable minute of the day spread across the day; several workspaces can share a minute. It now runs in every workspace, at one call when there is no upcoming meeting. A horizon job already enqueued by an earlier version still runs once.
-- Require Twenty 2.64.0 or later, which adds `limiter` and `spreadMs`, and use twenty-sdk and twenty-client-sdk 2.65.0.
+- Require ENJAZ FORCE 2.64.0 or later, which adds `limiter` and `spreadMs`, and use twenty-sdk and twenty-client-sdk 2.65.0.
 
 ## 1.13.0
 
@@ -14,7 +14,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 - Listen to `messageParticipant.created` too. App channels can create a participant already linked to a person, which never fired the `personId` update the app relied on, so those messages were missed.
 - Take a message's direction and team member from its channel when no participant is a team member, which is how app channel messages are stored.
 - Read message channel associations, which the app role can now read.
-- Require Twenty 2.63.0 or later, which adds the account owner to message channel associations.
+- Require ENJAZ FORCE 2.63.0 or later, which adds the account owner to message channel associations.
 - Run the backfill once on an upgrade to 1.13.0, so messages already synced from LinkedIn, WhatsApp and other app channels are counted.
 
 ## 1.12.0
@@ -23,7 +23,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 - Warn on the app settings page when one of those views, as owned by the workspace, hides a last-contact column, with a button to the settings tab. The warning about missing synced emails and meetings still takes priority.
 - Add a "Hide suggestion" button next to "Add columns" that stops this warning for the whole workspace. The settings tab shows "Add columns" while some columns are missing, and "Hide suggestion" until the warning is hidden.
 - Give the settings tab the `settings` slug so links can open it directly.
-- Require Twenty 2.60.0 or later, and use twenty-sdk and twenty-client-sdk 2.60.0.
+- Require ENJAZ FORCE 2.60.0 or later, and use twenty-sdk and twenty-client-sdk 2.60.0.
 
 ## 1.11.0
 
@@ -33,7 +33,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 ## 1.10.0
 
 - Log logic function executions and backfill progress, including batch counts, resume cursors, pauses, and completion.
-- Use the new Last contact logo from the Twenty app icon family: clock hands inside a message bubble on a violet tile.
+- Use the new Last contact logo from the ENJAZ FORCE app icon family: clock hands inside a message bubble on a violet tile.
 
 ## 1.9.1
 
@@ -70,7 +70,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 - Add a health check that shows a warning on the app's settings page when the workspace has no synced emails or meetings, with a button to connect an account.
 - Enqueue the manual backfill from the settings page with `enqueueJobs` instead of the deprecated `enqueueJob`.
 - Replace deprecated SDK usages: the settings page is a front component pointed at by `defineSettingsMenuItem` instead of a `defineSettingsFrontComponent`, and the application uses `logo` and `galleryImages` instead of `logoUrl` and `screenshots`.
-- Require Twenty `>=2.42.0` and move `twenty-sdk` and `twenty-client-sdk` to 2.42.0: health checks, settings menu items and the application lifecycle queue only exist from 2.42.
+- Require ENJAZ FORCE `>=2.42.0` and move `twenty-sdk` and `twenty-client-sdk` to 2.42.0: health checks, settings menu items and the application lifecycle queue only exist from 2.42.
 
 ## 1.4.0
 
@@ -83,7 +83,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 
 - Run every database-event trigger in batch mode. A mailbox sync emits one `messageParticipant.updated` event per synced message, which used to enqueue one job per event and flood the workers; a batch now arrives as a single job. Each handler folds its batch down to the distinct records it has to touch (one update per person, company or opportunity, not one per event). Messages, meetings and opportunities are then resolved with `in` queries over the whole batch. The company recompute still runs one indexed lookup per company: finding a company's most recently contacted person cannot be batched without scanning all of its people.
 - Resolve a calendar interaction from the participant's own calendar event instead of re-querying the person's most recent past meeting. Participants linked to a future event are left to the `on-calendar-event-started` cron, as before.
-- Require Twenty `>=2.40.0`: batch mode for database event triggers only exists from 2.40.
+- Require ENJAZ FORCE `>=2.40.0`: batch mode for database event triggers only exists from 2.40.
 
 ## 1.2.4
 
@@ -101,7 +101,7 @@ All installs of the app share one API rate limit, 500 calls per minute across ev
 ## 1.1.3
 
 - Stop declaring INDEX view fields explicitly: the server now provisions the INDEX view column for each app field automatically, so the manifest no longer targets the engine-owned standard INDEX views.
-- Require Twenty `>=2.26.0`: the engine-owned INDEX view fields this version relies on only exist from 2.26.
+- Require ENJAZ FORCE `>=2.26.0`: the engine-owned INDEX view fields this version relies on only exist from 2.26.
 
 ## 1.1.1
 

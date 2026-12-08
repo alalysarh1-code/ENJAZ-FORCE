@@ -8,7 +8,7 @@ Os contêineres Docker são para hospedagem em produção ou auto-hospedagem. Pa
 
 ## Visão geral {#overview}
 
-Este guia fornece instruções passo a passo para instalar e configurar o aplicativo Twenty usando Docker Compose. O objetivo é tornar o processo simples e evitar armadilhas comuns que possam quebrar sua configuração.
+Este guia fornece instruções passo a passo para instalar e configurar o aplicativo ENJAZ FORCE usando Docker Compose. O objetivo é tornar o processo simples e evitar armadilhas comuns que possam quebrar sua configuração.
 
 **Importante:** Modifique apenas as configurações explicitamente mencionadas neste guia. Alterar outras configurações pode levar a problemas.
 
@@ -21,7 +21,7 @@ Consulte [Configurar Variáveis de Ambiente](/pt/developers/self-host/capabiliti
 
 ## Opção 1: Script de uma linha {#option-1-one-line-script}
 
-Instale a versão estável mais recente do Twenty com um único comando:
+Instale a versão estável mais recente do ENJAZ FORCE com um único comando:
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -106,9 +106,9 @@ curl http://localhost:3000
 
 ## Configuração {#configuration}
 
-### Expor o Twenty para Acesso Externo {#expose-twenty-to-external-access}
+### Expor o ENJAZ FORCE para Acesso Externo {#expose-twenty-to-external-access}
 
-Por padrão, o Twenty é executado em `localhost` na porta `3000`. A interface acessa a API a partir da origem do próprio navegador, portanto pode ser carregada de qualquer nome de host que alcance o contêiner — ainda assim, defina `SERVER_URL` como sua URL pública: o servidor a utiliza para gerar links (e-mails, callbacks de OAuth) e para detectar HTTPS e definir cookies seguros.
+Por padrão, o ENJAZ FORCE é executado em `localhost` na porta `3000`. A interface acessa a API a partir da origem do próprio navegador, portanto pode ser carregada de qualquer nome de host que alcance o contêiner — ainda assim, defina `SERVER_URL` como sua URL pública: o servidor a utiliza para gerar links (e-mails, callbacks de OAuth) e para detectar HTTPS e definir cookies seguros.
 
 #### Compreendendo `SERVER_URL` {#understanding-server_url}
 
@@ -120,11 +120,11 @@ Por padrão, o Twenty é executado em `localhost` na porta `3000`. A interface a
 
 ### Requisitos de SSL {#ssl-requirements}
 
-SSL (HTTPS) é necessário para que certos recursos do navegador funcionem corretamente. Embora esses recursos possam funcionar durante o desenvolvimento local (já que os navegadores tratam o localhost de modo diferente), é necessária uma configuração adequada de SSL ao hospedar o Twenty em um domínio normal.
+SSL (HTTPS) é necessário para que certos recursos do navegador funcionem corretamente. Embora esses recursos possam funcionar durante o desenvolvimento local (já que os navegadores tratam o localhost de modo diferente), é necessária uma configuração adequada de SSL ao hospedar o ENJAZ FORCE em um domínio normal.
 
 Por exemplo, a API da área de transferência pode exigir um contexto seguro - alguns recursos, como botões de cópia através do aplicativo, podem não funcionar sem HTTPS ativado.
 
-Recomendamos fortemente configurar o Twenty atrás de um proxy reverso com terminação SSL para segurança e funcionalidade ótimas.
+Recomendamos fortemente configurar o ENJAZ FORCE atrás de um proxy reverso com terminação SSL para segurança e funcionalidade ótimas.
 
 #### Configurando `SERVER_URL` {#configuring-server_url}
 
@@ -257,5 +257,5 @@ Se encontrar algum problema, verifique [Resolução de Problemas](/pt/developers
 ## Hospedagem Gerenciada {#managed-hosting}
 
 <Tip>
-  Prefere não executar e manter o Twenty você mesmo? [Encontre um parceiro Twenty certificado de hospedagem](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) para implantar, hospedar e gerir a sua instância de ponta a ponta. *(Ou entre em contato com a nossa equipe: [contact@twenty.com](mailto:contact@twenty.com).)*
+  Prefere não executar e manter o ENJAZ FORCE você mesmo? [Encontre um parceiro ENJAZ FORCE certificado de hospedagem](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) para implantar, hospedar e gerir a sua instância de ponta a ponta. *(Ou entre em contato com a nossa equipe: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>

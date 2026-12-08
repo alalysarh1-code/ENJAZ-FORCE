@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Logic functions are server-side TypeScript functions that run on the Twenty platform. They can be triggered by HTTP requests, cron schedules, or database events — and can also be exposed as tools for AI agents.
+Logic functions are server-side TypeScript functions that run on the ENJAZ FORCE platform. They can be triggered by HTTP requests, cron schedules, or database events — and can also be exposed as tools for AI agents.
 
 <AccordionGroup>
 <Accordion title="defineLogicFunction" description="Define logic functions and their triggers">
@@ -85,7 +85,7 @@ You can watch logs with:
 twenty app logs
 ```
 
-Twenty replaces the value of every secret variable, as written or JSON-escaped, and anything shaped like a JSON Web Token (which covers the access tokens it injects, including ones from earlier runs), with `[REDACTED]` in a function's logs and error. A variable value shorter than 8 characters is left as written. Other encodings, such as base64, are not matched, so do not log a secret in another form. The data a function returns is not changed.
+ENJAZ FORCE replaces the value of every secret variable, as written or JSON-escaped, and anything shaped like a JSON Web Token (which covers the access tokens it injects, including ones from earlier runs), with `[REDACTED]` in a function's logs and error. A variable value shorter than 8 characters is left as written. Other encodings, such as base64, are not matched, so do not log a secret in another form. The data a function returns is not changed.
 
 </Note>
 
@@ -192,7 +192,7 @@ On the workspace host (`/s/`) and on server routes, response headers are restric
 
 #### Where route pages run
 
-Every route response carries `X-Content-Type-Options: nosniff`, so a route loaded as a script or stylesheet must declare a JavaScript or CSS content type. Most also carry a sandbox policy, which isolates the pages your routes return from the Twenty app and from other applications:
+Every route response carries `X-Content-Type-Options: nosniff`, so a route loaded as a script or stylesheet must declare a JavaScript or CSS content type. Most also carry a sandbox policy, which isolates the pages your routes return from the ENJAZ FORCE app and from other applications:
 
 ```
 Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads
@@ -203,7 +203,7 @@ A sandboxed page keeps scripts, forms, popups, modals and downloads, but runs wi
 | Where the route is served | Response headers | Sandbox |
 | --- | --- | --- |
 | `/s/` on the workspace host, and server routes | Allow-list above | Yes |
-| The workspace functions domain (`https://<workspace>.withtwenty.com` on Twenty Cloud) | All | Yes |
+| The workspace functions domain (`https://<workspace>.withtwenty.com` on ENJAZ FORCE Cloud) | All | Yes |
 | A validated custom domain of your application | All | No |
 
 A custom domain belongs to one application. Register it in **Settings → Applications → your application → Custom Domain**, add the DNS records shown there and wait until it is validated. From then on, `TWENTY_FUNCTIONS_URL` points at it, so links built with `RestApiClient` or `resolveUrl` use that domain.
@@ -327,7 +327,7 @@ The endpoint is reachable at:
 POST https://your-twenty-server.com/webhooks/server/:applicationRegistrationId/:resolverLogicFunctionUniversalIdentifier
 ```
 
-The first segment is your app registration's id, the second the resolver's `universalIdentifier` from your manifest. A route only resolves to a resolver of that registration, in its owner workspace. When your app registers the webhook itself, build the URL from inside a logic function with `getServerRouteUrl`; Twenty injects the base URL of your app's server routes as `TWENTY_SERVER_ROUTES_URL`:
+The first segment is your app registration's id, the second the resolver's `universalIdentifier` from your manifest. A route only resolves to a resolver of that registration, in its owner workspace. When your app registers the webhook itself, build the URL from inside a logic function with `getServerRouteUrl`; ENJAZ FORCE injects the base URL of your app's server routes as `TWENTY_SERVER_ROUTES_URL`:
 
 ```ts
 import { getServerRouteUrl } from 'twenty-sdk/utils';
@@ -400,7 +400,7 @@ const handler = async (event: RoutePayload) => {
   constant-time comparison.
 </Warning>
 
-**Bearer tokens.** Some providers, such as Microsoft Bot Framework, sign each request with a JWT in the `Authorization` header instead of a signature header. A server route can list `authorization` in `forwardedRequestHeaders` to receive it, and the resolver verifies it like any other signature. The platform removes the header if it carries a token issued by Twenty, so a server route never receives a Twenty session. `cookie` and `proxy-authorization` are never forwarded, and HTTP routes cannot forward any of these three headers.
+**Bearer tokens.** Some providers, such as Microsoft Bot Framework, sign each request with a JWT in the `Authorization` header instead of a signature header. A server route can list `authorization` in `forwardedRequestHeaders` to receive it, and the resolver verifies it like any other signature. The platform removes the header if it carries a token issued by ENJAZ FORCE, so a server route never receives an ENJAZ FORCE session. `cookie` and `proxy-authorization` are never forwarded, and HTTP routes cannot forward any of these three headers.
 
 For request signatures, most providers sign with HMAC-SHA256; the parts that differ are the header name, the digest encoding, and the signed-payload string. A few examples:
 
@@ -692,14 +692,14 @@ The SDK helpers that reach your application's own resources always use its acces
 
 Logic functions can be exposed on two surfaces, each with its own trigger:
 
-- **`toolTriggerSettings`** — makes the function discoverable by Twenty's AI features (chat, MCP, function calling). Uses standard JSON Schema, the format LLMs natively understand.
-- **`workflowActionTriggerSettings`** — makes the function appear as a step in the visual workflow builder. Uses Twenty's rich `InputSchema` so the builder can render proper field editors, variable pickers, and labels.
+- **`toolTriggerSettings`** — makes the function discoverable by ENJAZ FORCE's AI features (chat, MCP, function calling). Uses standard JSON Schema, the format LLMs natively understand.
+- **`workflowActionTriggerSettings`** — makes the function appear as a step in the visual workflow builder. Uses ENJAZ FORCE's rich `InputSchema` so the builder can render proper field editors, variable pickers, and labels.
 
 A function can opt into one, the other, or both. They sit alongside `cronTriggerSettings`, `eventTriggerSettings`, and `httpRouteTriggerSettings` — same pattern, same shape.
 
 <Note>
   **Relationship to the workflow Code action.** The built-in **Code** action in
-  the workflow builder is itself a logic function — Twenty creates one per Code
+  the workflow builder is itself a logic function — ENJAZ FORCE creates one per Code
   step and exposes its editor inline. `workflowActionTriggerSettings` is how you
   turn that one-off, inline code into a **reusable** action: define the function
   once in your app and it becomes selectable in any workflow, instead of being
@@ -743,7 +743,7 @@ export default defineLogicFunction({
 Key points:
 
 - A function can mix surfaces — declare both `toolTriggerSettings` and `workflowActionTriggerSettings` to expose it in chat AND in the workflow builder.
-- `toolTriggerSettings.inputSchema` and `workflowActionTriggerSettings.inputSchema` are both optional. When omitted, the manifest builder infers them from the handler source code (JSON Schema for the AI tool, Twenty's `InputSchema` for the workflow action). Provide one explicitly when you want richer typing — for example, with `FieldMetadataType`-aware fields like `CURRENCY` or `RELATION` for the workflow builder, or with `description` fields the AI agent can read:
+- `toolTriggerSettings.inputSchema` and `workflowActionTriggerSettings.inputSchema` are both optional. When omitted, the manifest builder infers them from the handler source code (JSON Schema for the AI tool, ENJAZ FORCE's `InputSchema` for the workflow action). Provide one explicitly when you want richer typing — for example, with `FieldMetadataType`-aware fields like `CURRENCY` or `RELATION` for the workflow builder, or with `description` fields the AI agent can read:
 
 ```ts
 export default defineLogicFunction({
@@ -767,7 +767,7 @@ export default defineLogicFunction({
 });
 ```
 
-To declare your parameters **once** and serve both surfaces, define a single JSON Schema (`InputJsonSchema`) and convert it for the workflow action with `jsonSchemaToInputSchema` from `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` takes the JSON Schema directly, while `workflowActionTriggerSettings.inputSchema` expects Twenty's `InputSchema`:
+To declare your parameters **once** and serve both surfaces, define a single JSON Schema (`InputJsonSchema`) and convert it for the workflow action with `jsonSchemaToInputSchema` from `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` takes the JSON Schema directly, while `workflowActionTriggerSettings.inputSchema` expects ENJAZ FORCE's `InputSchema`:
 
 ```ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -898,7 +898,7 @@ Both `input` and `output` are typed `Record<string, unknown>`, so narrow each fi
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `label`        | Name shown for the action in the workflow builder's step picker. Defaults to the function `name`.                                                                   |
 | `icon`         | Icon shown next to the action (a `tabler-icons` name, e.g. `IconBuilding`).                                                                                         |
-| `inputSchema`  | Twenty's rich `InputSchema` — what the builder renders as configurable fields (with variable pickers). Optional; inferred from the handler when omitted.            |
+| `inputSchema`  | ENJAZ FORCE's rich `InputSchema` — what the builder renders as configurable fields (with variable pickers). Optional; inferred from the handler when omitted.            |
 | `outputSchema` | Declares the shape the handler returns, so **subsequent steps can map to its output fields**. Optional; without it, the output is exposed as a single opaque value. |
 
 Putting it together — a function exposed as a workflow action, with a declared output so later steps can reference `taskId`:
@@ -1031,7 +1031,7 @@ const handler = async (params: { parentMessageId?: string }) => {
 </Note>
 
 <Note>
-**Work addresses.** `isWorkEmail(address)` from `twenty-sdk/email` tells a company address from a personal one, with the same list of free and disposable email providers Twenty itself uses. It has its own entry because that list weighs about 240 KB, so only the functions that import it bundle it:
+**Work addresses.** `isWorkEmail(address)` from `twenty-sdk/email` tells a company address from a personal one, with the same list of free and disposable email providers ENJAZ FORCE itself uses. It has its own entry because that list weighs about 240 KB, so only the functions that import it bundle it:
 
 ```ts
 import { isWorkEmail } from 'twenty-sdk/email';
@@ -1056,7 +1056,7 @@ The domain is compared as written, so lowercase the address first.
 
 ## Health check
 
-Declare a health check with `defineHealthCheck` to report whether your app is actually able to run. It is for what only the app can know: a key that is present but revoked, an account on the wrong plan, a webhook that was never registered. What Twenty can see by itself — a required variable nobody filled in — is covered by [`isRequired`](/developers/extend/apps/config/application) and needs no code.
+Declare a health check with `defineHealthCheck` to report whether your app is actually able to run. It is for what only the app can know: a key that is present but revoked, an account on the wrong plan, a webhook that was never registered. What ENJAZ FORCE can see by itself — a required variable nobody filled in — is covered by [`isRequired`](/developers/extend/apps/config/application) and needs no code.
 
 It runs server-side, so it reads secret variables like any other logic function. A workspace check has nobody behind it, so the handler needs no arguments.
 
@@ -1092,9 +1092,9 @@ The result is a discriminated union, not a boolean:
 | `status`      | Yes                       | `OK` when there is nothing to report, otherwise `SUCCESS`, `INFO`, `WARNING`, `ERROR` or `NEUTRAL`                                                                                                                                                                                                                    |
 | `title`       | For every status but `OK` | The banner's first line on the app's settings page                                                                                                                                                                                                                                                                    |
 | `description` | No                        | A second line under the title, for what to do about it                                                                                                                                                                                                                                                                |
-| `action`      | No                        | `{ label, location }` for the banner's button. `location` is where the button redirects to: a path inside Twenty such as `/settings/billing`, optionally with a hash to select a tab, or a hash alone such as `#variables` to move to a tab of your own settings page. Add `/` and a section to that tab's hash, such as `#general/connections` for the app's connections, to scroll to that section and highlight it; omit the location to land on the app's configuration tab |
+| `action`      | No                        | `{ label, location }` for the banner's button. `location` is where the button redirects to: a path inside ENJAZ FORCE such as `/settings/billing`, optionally with a hash to select a tab, or a hash alone such as `#variables` to move to a tab of your own settings page. Add `/` and a section to that tab's hash, such as `#general/connections` for the app's connections, to scroll to that section and highlight it; omit the location to land on the app's configuration tab |
 
-`OK` shows no banner at all; every other status renders the title in a banner coloured after it, so pick the one that matches how much the person needs to act. The statuses are Twenty's own `ApplicationHealthStatus`, so the plain string and the enum member are interchangeable:
+`OK` shows no banner at all; every other status renders the title in a banner coloured after it, so pick the one that matches how much the person needs to act. The statuses are ENJAZ FORCE's own `ApplicationHealthStatus`, so the plain string and the enum member are interchangeable:
 
 ```ts
 import { ApplicationHealthStatus } from 'twenty-sdk/define';
@@ -1105,11 +1105,11 @@ return {
 };
 ```
 
-Twenty runs the check when the app's settings page opens and shows the result in a banner there. Nothing is stored, so what you report is always what the check just returned.
+ENJAZ FORCE runs the check when the app's settings page opens and shows the result in a banner there. Nothing is stored, so what you report is always what the check just returned.
 
-A check that throws, times out or returns a shape Twenty cannot read is treated as **unknown**, never as an error, and no banner is shown. A third-party outage should not paint every installed app red — if it did, people would learn to ignore the signal.
+A check that throws, times out or returns a shape ENJAZ FORCE cannot read is treated as **unknown**, never as an error, and no banner is shown. A third-party outage should not paint every installed app red — if it did, people would learn to ignore the signal.
 
-The location has to stay inside Twenty, so it starts with `/` or `#`: an external, protocol-relative or relative one loses its button rather than becoming a redirect somewhere else. The button is also dropped when the app reports no location and has no configuration tab to fall back to, so a check on an app with no variables and no settings menu items shows its title without a dead button.
+The location has to stay inside ENJAZ FORCE, so it starts with `/` or `#`: an external, protocol-relative or relative one loses its button rather than becoming a redirect somewhere else. The button is also dropped when the app reports no location and has no configuration tab to fall back to, so a check on an app with no variables and no settings menu items shows its title without a dead button.
 
 ### Checking each member's own setup
 
@@ -1142,7 +1142,7 @@ export default defineHealthCheck({
 A member check runs when a member opens the app on their **Apps preferences** page, and only that member sees its banner. It runs as that member: the handler receives `{ userWorkspaceId }` from the authenticated session, and user-scoped variables hold their values. The parameter object and ID are required for this mode. It does not run on workspace app settings. Pass `userWorkspaceId` to `listConnections()` so it returns that member's connections only. A connection whose token refresh fails is left out of the list, so "no connection" covers "reconnect" too. A button with no `location` lands on the app's Overview tab on that page.
 
 <Note>
-  Member checks require Twenty 2.55.0 or later. **Apps preferences** is not enabled
+  Member checks require ENJAZ FORCE 2.55.0 or later. **Apps preferences** is not enabled
   in every workspace yet: where it is not, a member check never runs.
 </Note>
 
@@ -1167,7 +1167,7 @@ await createTimelineActivity({
 });
 ```
 
-Twenty resolves universal identifiers to the installation-specific metadata IDs, validates that the timeline activity type belongs to the calling app, and snapshots its presentation metadata on the new activity.
+ENJAZ FORCE resolves universal identifiers to the installation-specific metadata IDs, validates that the timeline activity type belongs to the calling app, and snapshots its presentation metadata on the new activity.
 
 The required inputs are `timelineActivityTypeUniversalIdentifier`, `targetObjectUniversalIdentifier`, and `targetRecordId`. You can also provide `happensAt` and `properties`. `happensAt` controls the event's position and displayed time in the timeline; it defaults to the creation time.
 
@@ -1188,7 +1188,7 @@ The logic function's role needs write permission on the standard `timelineActivi
 
 ## Typed API clients (twenty-client-sdk)
 
-The `twenty-client-sdk` package provides two typed GraphQL clients for interacting with the Twenty API from your logic functions and front components.
+The `twenty-client-sdk` package provides two typed GraphQL clients for interacting with the ENJAZ FORCE API from your logic functions and front components.
 
 | Client              | Import                       | Endpoint                                       | Generated?             |
 | ------------------- | ---------------------------- | ---------------------------------------------- | ---------------------- |
@@ -1323,7 +1323,7 @@ const { objects } = await metadataClient.query({
 
 #### Uploading files
 
-`MetadataApiClient` includes an `uploadFile` method for attaching files to file-type fields. The file goes straight to Twenty's file storage: the API issues an upload target, the client sends the bytes there, then the API confirms the upload.
+`MetadataApiClient` includes an `uploadFile` method for attaching files to file-type fields. The file goes straight to ENJAZ FORCE's file storage: the API issues an upload target, the client sends the bytes there, then the API confirms the upload.
 
 ```ts
 import { MetadataApiClient } from 'twenty-client-sdk/metadata';
@@ -1357,10 +1357,10 @@ Key points:
 </AccordionGroup>
 
 <Note>
-  When your code runs on Twenty (logic functions or front components), the platform injects credentials as environment variables:
+  When your code runs on ENJAZ FORCE (logic functions or front components), the platform injects credentials as environment variables:
 
-- `TWENTY_API_URL` — Base URL of the Twenty API
-- `TWENTY_INTERNAL_API_URL`: private address of Twenty. Logic functions only, and only when the operator sets `SERVER_INTERNAL_URL`, for example behind an authenticating proxy. The clients use it automatically, `RestApiClient.resolveUrl` included. If you call the API yourself, use it when set and fall back to `TWENTY_API_URL`. Build links you hand to browsers or other services, such as webhook URLs, from `TWENTY_API_URL` or `getServerRouteUrl`.
+- `TWENTY_API_URL` — Base URL of the ENJAZ FORCE API
+- `TWENTY_INTERNAL_API_URL`: private address of ENJAZ FORCE. Logic functions only, and only when the operator sets `SERVER_INTERNAL_URL`, for example behind an authenticating proxy. The clients use it automatically, `RestApiClient.resolveUrl` included. If you call the API yourself, use it when set and fall back to `TWENTY_API_URL`. Build links you hand to browsers or other services, such as webhook URLs, from `TWENTY_API_URL` or `getServerRouteUrl`.
 - `TWENTY_APP_ACCESS_TOKEN` — Short-lived key for the default access: a person's role intersected with your application's when someone is behind the run, your application's own role when nobody is. The person is whoever triggered the run in a logic function, whoever is looking at the page in a front component.
 - `TWENTY_APP_APPLICATION_ACCESS_TOKEN` — Short-lived key scoped to your application's own role alone. Logic functions only, always injected there, and what `runAs: 'application'` uses.
 

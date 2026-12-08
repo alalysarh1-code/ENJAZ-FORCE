@@ -1,13 +1,13 @@
 ---
 title: Pruebas
-description: Configuración de Vitest, pruebas de integración contra un servidor real de Twenty, comprobación de tipos e integración continua (CI) con GitHub Actions.
+description: Configuración de Vitest, pruebas de integración contra un servidor real de ENJAZ FORCE, comprobación de tipos e integración continua (CI) con GitHub Actions.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen {#overview}
 
-Usa la CLI independiente con `--json` para compilar, publicar, instalar y desinstalar tu aplicación desde código de pruebas. Instálala globalmente con `npm install -g twenty`. Combinado con [Vitest](https://vitest.dev/) y los clientes de API tipados, puedes escribir pruebas de integración que verifiquen que tu aplicación funciona de extremo a extremo contra un servidor real de Twenty.
+Usa la CLI independiente con `--json` para compilar, publicar, instalar y desinstalar tu aplicación desde código de pruebas. Instálala globalmente con `npm install -g twenty`. Combinado con [Vitest](https://vitest.dev/) y los clientes de API tipados, puedes escribir pruebas de integración que verifiquen que tu aplicación funciona de extremo a extremo contra un servidor real de ENJAZ FORCE.
 
 ## Uso de paquetes de npm {#using-npm-packages}
 
@@ -156,7 +156,7 @@ Para un manifiesto, lee `data.manifest` de `twenty app build --json`. Para prueb
 
 ## Ejecutar pruebas {#running-tests}
 
-Asegúrate de que tu servidor local de Twenty esté en ejecución y luego:
+Asegúrate de que tu servidor local de ENJAZ FORCE esté en ejecución y luego:
 
 ```bash filename="Terminal"
 yarn test
@@ -180,7 +180,7 @@ Esto comprueba el `tsconfig.json` de tu aplicación con el compilador de TypeScr
 
 ## CI con GitHub Actions {#ci-with-github-actions}
 
-El generador crea un flujo de trabajo listo para usar en `.github/workflows/ci.yml`. En cada push a `main` y en cada pull request, inicia un servidor efímero de Twenty en el runner (mediante la acción `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), luego ejecuta `yarn lint`, `yarn typecheck`, `yarn test:unit` y `yarn test` con `TWENTY_API_URL` / `TWENTY_API_KEY` apuntando a ese servidor. No se requieren secretos y puedes fijar la versión del servidor mediante la variable de entorno `TWENTY_VERSION` en la parte superior del flujo de trabajo.
+El generador crea un flujo de trabajo listo para usar en `.github/workflows/ci.yml`. En cada push a `main` y en cada pull request, inicia un servidor efímero de ENJAZ FORCE en el runner (mediante la acción `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), luego ejecuta `yarn lint`, `yarn typecheck`, `yarn test:unit` y `yarn test` con `TWENTY_API_URL` / `TWENTY_API_KEY` apuntando a ese servidor. No se requieren secretos y puedes fijar la versión del servidor mediante la variable de entorno `TWENTY_VERSION` en la parte superior del flujo de trabajo.
 
 Consulta [Publicación → CI/CD automatizado](/es/developers/extend/apps/operations/publishing#automated-cicd-scaffolded-workflows) para ver una guía completa de los tres flujos de trabajo generados (`ci.yml`, la canalización de despliegue `cd.yml` y `publish.yml` para la publicación en npm).
 

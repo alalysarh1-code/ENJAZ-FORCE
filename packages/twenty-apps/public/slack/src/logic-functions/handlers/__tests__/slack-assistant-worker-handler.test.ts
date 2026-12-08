@@ -225,7 +225,7 @@ describe('slackAssistantWorkerHandler', () => {
     );
   });
 
-  it('should link the Slack app settings page in Twenty when declining an unlinked Slack user', async () => {
+  it('should link the Slack app settings page in ENJAZ FORCE when declining an unlinked Slack user', async () => {
     vi.stubEnv('APPLICATION_ID', 'application-1');
     resolveSlackRunAsForRequestMock.mockResolvedValue(undefined);
     resolveSlackAccessDecisionMock.mockResolvedValue({

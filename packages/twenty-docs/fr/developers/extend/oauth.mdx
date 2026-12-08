@@ -3,7 +3,7 @@ title: OAuth
 description: Flux de code d’autorisation avec PKCE et identifiants client pour l’accès serveur à serveur.
 ---
 
-Twenty implémente OAuth 2.0 avec code d’autorisation + PKCE pour les applications destinées aux utilisateurs et des identifiants client pour l’accès serveur à serveur. Les clients sont enregistrés dynamiquement via [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — aucune configuration manuelle dans un tableau de bord.
+ENJAZ FORCE implémente OAuth 2.0 avec code d’autorisation + PKCE pour les applications destinées aux utilisateurs et des identifiants client pour l’accès serveur à serveur. Les clients sont enregistrés dynamiquement via [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — aucune configuration manuelle dans un tableau de bord.
 
 ## Quand utiliser OAuth
 
@@ -12,11 +12,11 @@ Twenty implémente OAuth 2.0 avec code d’autorisation + PKCE pour les applicat
 | Scripts internes, automatisation                               | [Clé API](/fr/developers/extend/api#authentication)                                                     |
 | Application externe agissant au nom d’un utilisateur           | **OAuth — Code d’autorisation**                                                                      |
 | Serveur à serveur, aucun contexte utilisateur                  | **OAuth — Identifiants client**                                                                      |
-| Application Twenty avec des extensions d’interface utilisateur | [Applications](/fr/developers/extend/apps/getting-started/quick-start) (OAuth est géré automatiquement) |
+| Application ENJAZ FORCE avec des extensions d’interface utilisateur | [Applications](/fr/developers/extend/apps/getting-started/quick-start) (OAuth est géré automatiquement) |
 
 ## Enregistrer un client
 
-Twenty prend en charge **l’enregistrement dynamique de clients** conformément à [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Aucune configuration manuelle requise — enregistrez le client par programmation :
+ENJAZ FORCE prend en charge **l’enregistrement dynamique de clients** conformément à [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Aucune configuration manuelle requise — enregistrez le client par programmation :
 
 ```bash
 POST /oauth/register
@@ -56,7 +56,7 @@ Demandez les périmètres sous forme de chaîne séparée par des espaces : `sco
 
 ## Flux de code d’autorisation
 
-Utilisez ce flux lorsque votre application agit au nom d’un utilisateur Twenty.
+Utilisez ce flux lorsque votre application agit au nom d’un utilisateur ENJAZ FORCE.
 
 ### 1. Rediriger l’utilisateur vers l’écran d’autorisation
 
@@ -85,7 +85,7 @@ L’utilisateur voit un écran de consentement et approuve ou refuse l’accès.
 
 ### 2. Gérer la redirection
 
-Après l’autorisation, Twenty redirige vers votre `redirect_uri` :
+Après l’autorisation, ENJAZ FORCE redirige vers votre `redirect_uri` :
 
 ```
 https://myapp.com/callback?code=AUTH_CODE&state=random_state_value
@@ -155,7 +155,7 @@ Le jeton renvoyé dispose d’un accès au niveau de l’espace de travail, non 
 
 ## Découverte du serveur
 
-Twenty publie sa configuration OAuth à un point de découverte standard :
+ENJAZ FORCE publie sa configuration OAuth à un point de découverte standard :
 
 ```
 GET /.well-known/oauth-authorization-server

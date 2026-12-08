@@ -1,13 +1,13 @@
 ---
 title: Targeting System Metadata
-description: Resolve the deterministic universal identifiers of the metadata Twenty provisions automatically on every object, so your app can reference it without hardcoding.
+description: Resolve the deterministic universal identifiers of the metadatan ENJAZ FORCE provisions automatically on every object, so your app can reference it without hardcoding.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Every object in Twenty comes with **system metadata** you never declare yourself, such as a set of fields and a main list view with its columns. The server creates all of it when the object is provisioned, and the set grows as Twenty does.
+Every object in ENJAZ FORCE comes with **system metadata** you never declare yourself, such as a set of fields and a main list view with its columns. The server creates all of it when the object is provisioned, and the set grows as ENJAZ FORCE does.
 
 Because you don't declare it, there's no `universalIdentifier` constant for you to import. Instead, the server **derives** each identifier deterministically, and `twenty-sdk` exposes the same derivation so your manifest can resolve the exact value the server uses.
 
@@ -21,7 +21,7 @@ So how do you reference `createdAt` as a column in a [view](/developers/extend/a
 
 ### The problem
 
-Since Twenty 2.19, a system field's universal identifier is **derived deterministically** by the server from three inputs: the application universal identifier, the object universal identifier, and the field name. Inventing an id and hardcoding it won't work: it matches nothing on the server, and the sync rejects the dangling reference:
+Since ENJAZ FORCE 2.19, a system field's universal identifier is **derived deterministically** by the server from three inputs: the application universal identifier, the object universal identifier, and the field name. Inventing an id and hardcoding it won't work: it matches nothing on the server, and the sync rejects the dangling reference:
 
 ```
 Dev sync failed: viewField: INVALID_VIEW_DATA: Field metadata not found
@@ -99,7 +99,7 @@ The same resolved id works anywhere a `fieldMetadataUniversalIdentifier` is expe
 
 <Note>
   `getSystemRelationFieldUniversalIdentifier` is available from `twenty-sdk`
-  2.23 onward and requires a Twenty server on 2.23 or later.
+  2.23 onward and requires an ENJAZ FORCE server on 2.23 or later.
 </Note>
 
 Besides the scalar system fields above, the server also provisions four **system relation fields** on every object: `timelineActivities`, `attachments`, `noteTargets` and `taskTargets`, each pointing at the matching standard relation object.
@@ -145,7 +145,7 @@ As with scalar system fields, the resolved id works anywhere a `fieldMetadataUni
 
 <Note>
   `getSystemViewUniversalIdentifier` and `getSystemViewFieldUniversalIdentifier`
-  are available from `twenty-sdk` 2.26 onward and require a Twenty server on
+  are available from `twenty-sdk` 2.26 onward and require an ENJAZ FORCE server on
   2.26 or later.
 </Note>
 
@@ -184,7 +184,7 @@ const rocketNameColumnId = getSystemViewFieldUniversalIdentifier({
 });
 ```
 
-Note the first argument: a column is namespaced by the application owning the **field it displays**, not the one owning the view. A field your app adds to a standard object gets its column derived under your application, on a view owned by Twenty.
+Note the first argument: a column is namespaced by the application owning the **field it displays**, not the one owning the view. A field your app adds to a standard object gets its column derived under your application, on a view owned by ENJAZ FORCE.
 
 <Warning>
   System views and their columns are **server-owned**: resolve their identifiers
@@ -195,9 +195,9 @@ Note the first argument: a column is namespaced by the application owning the **
   `defineViewField()` for that same field on a system view conflicts with it.
 </Warning>
 
-## Standard Twenty objects
+## Standard ENJAZ FORCE objects
 
-For a **standard** Twenty object (Person, Company, Opportunity, …), you don't need to derive anything: the identifiers are pre-computed constants you can import directly, for both fields and views.
+For a **standard** ENJAZ FORCE object (Person, Company, Opportunity, …), you don't need to derive anything: the identifiers are pre-computed constants you can import directly, for both fields and views.
 
 ```ts
 import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

@@ -92,7 +92,7 @@ describe('linkedinCallbackHandler', () => {
     expect(mocks.updateAccount).not.toHaveBeenCalled();
   });
 
-  it('leaves the connection name to Twenty when Unipile has no account name', async () => {
+  it('leaves the connection name to ENJAZ FORCE when Unipile has no account name', async () => {
     mocks.getUnipileAccount.mockResolvedValue({
       id: 'acc_1',
       provider: 'linkedin',

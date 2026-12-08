@@ -248,7 +248,7 @@ describe('ingestWhatsappMessages', () => {
     expect(mocks.createWhatsappPerson).not.toHaveBeenCalled();
   });
 
-  it('skips chats with nobody already in Twenty with Contacts only', async () => {
+  it('skips chats with nobody already in ENJAZ FORCE with Contacts only', async () => {
     await expect(
       ingest({
         settings: {
@@ -328,7 +328,7 @@ describe('ingestWhatsappMessages', () => {
     });
   });
 
-  it('skips a group chat where nobody is in Twenty, even with All chats', async () => {
+  it('skips a group chat where nobody is in ENJAZ FORCE, even with All chats', async () => {
     await expect(
       ingest({ chat: GROUP_CHAT, counterparts: [PRIYA, SAM] }),
     ).resolves.toMatchObject({ skippedReason: 'NO_CONTACT' });
@@ -352,7 +352,7 @@ describe('ingestWhatsappMessages', () => {
     expect(mocks.ingestMessages).not.toHaveBeenCalled();
   });
 
-  it('imports a selected group chat even when nobody in it is in Twenty', async () => {
+  it('imports a selected group chat even when nobody in it is in ENJAZ FORCE', async () => {
     await expect(
       ingest({
         chat: GROUP_CHAT,

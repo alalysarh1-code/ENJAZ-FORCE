@@ -48,7 +48,7 @@
 
 ## Best practice
 
-Use the standalone Twenty CLI to generate supported entities:
+Use the standalone ENJAZ FORCE CLI to generate supported entities:
 
 ```bash
 twenty app add object --name invoice --name-plural invoices --create-view --create-navigation-menu-item --create-page-layout --no-input

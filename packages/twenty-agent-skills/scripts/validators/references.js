@@ -45,13 +45,13 @@ const assertHowAppsWork = (fail) => {
   const howAppsWork = readText(howAppsWorkPath);
 
   const requiredFragments = [
-    '# How Twenty Apps Work',
-    '## What Is A Twenty App',
+    '# How ENJAZ FORCE Apps Work',
+    '## What Is An ENJAZ FORCE App',
     'standalone npm package',
     '## SDK Packages',
     'twenty-sdk',
     'twenty-client-sdk',
-    '## Twenty Instances And Remotes',
+    '## ENJAZ FORCE Instances And Remotes',
     '## Local Development Environment',
     '## App Lifecycle',
     'twenty app init',

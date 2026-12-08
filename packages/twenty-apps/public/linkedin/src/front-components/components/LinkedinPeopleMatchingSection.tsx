@@ -18,7 +18,7 @@ export const LinkedinPeopleMatchingSection = ({
   <Section.Root>
     <Section.Header
       title={t('People matching')}
-      description={t('How Twenty finds the person behind a LinkedIn profile')}
+      description={t('How ENJAZ FORCE finds the person behind a LinkedIn profile')}
     />
     <SettingsRadioCard
       value={isNameMatchingEnabled ? 'PROFILE_THEN_NAME' : 'PROFILE'}

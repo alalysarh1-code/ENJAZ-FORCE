@@ -91,7 +91,7 @@ export function FooterBottom() {
   return (
     <BottomGrid>
       <CopyrightRow>
-        <Copyright>{i18n._(msg`© ${year} – Twenty`)}</Copyright>
+        <Copyright>{i18n._(msg`© ${year} – ENJAZ FORCE`)}</Copyright>
         <LocaleSwitcher />
       </CopyrightRow>
       <SocialNav aria-label={i18n._(msg`Social media`)}>

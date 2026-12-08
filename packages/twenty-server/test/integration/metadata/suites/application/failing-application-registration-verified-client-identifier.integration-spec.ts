@@ -25,7 +25,7 @@ const seedCliRegistration = () =>
 describe('Application registration should protect a verified client identifier', () => {
   afterAll(seedCliRegistration);
 
-  it('should refuse createApplicationRegistration with the Twenty CLI identifier before the server seeds it', async () => {
+  it('should refuse createApplicationRegistration with the ENJAZ FORCE CLI identifier before the server seeds it', async () => {
     await globalThis.testDataSource.query(
       `DELETE FROM core."applicationRegistration" WHERE "universalIdentifier" = $1`,
       [CLI_UNIVERSAL_IDENTIFIER],
@@ -45,7 +45,7 @@ describe('Application registration should protect a verified client identifier',
       `,
       variables: {
         input: {
-          name: 'Twenty CLI',
+          name: 'ENJAZ FORCE CLI',
           universalIdentifier: CLI_UNIVERSAL_IDENTIFIER,
         },
       },
@@ -57,7 +57,7 @@ describe('Application registration should protect a verified client identifier',
     expect(await findCliRegistrations()).toEqual([]);
   });
 
-  it('should refuse an ownership claim on the seeded Twenty CLI registration', async () => {
+  it('should refuse an ownership claim on the seeded ENJAZ FORCE CLI registration', async () => {
     await seedCliRegistration();
 
     const [cliRegistration] = await findCliRegistrations();

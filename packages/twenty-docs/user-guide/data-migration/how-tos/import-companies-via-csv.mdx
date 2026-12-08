@@ -1,13 +1,13 @@
 ---
 title: Import Companies via CSV
-description: Complete step-by-step guide to importing companies into Twenty.
+description: Complete step-by-step guide to importing companies into ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-This guide walks you through importing your companies into Twenty. **Companies should be imported first** because People and Opportunities link to Companies.
+This guide walks you through importing your companies into ENJAZ FORCE. **Companies should be imported first** because People and Opportunities link to Companies.
 
 ## Before You Start
 
@@ -66,7 +66,7 @@ Widget Co,widgets.co,New York,USA,50
 ```
 
 <Note>
-**Pro tip:** Click **Download sample** during import to see the exact column names Twenty expects.
+**Pro tip:** Click **Download sample** during import to see the exact column names ENJAZ FORCE expects.
 </Note>
 
 ## Step 2: Access the Import Feature
@@ -85,11 +85,11 @@ Widget Co,widgets.co,New York,USA,50
 
 1. Click **Select file**
 2. Choose your CSV, XLSX, or XLS file
-3. Wait for Twenty to analyze your file
+3. Wait for ENJAZ FORCE to analyze your file
 
 ## Step 4: Map Your Columns
 
-Twenty automatically tries to match your columns to fields. Review and adjust:
+ENJAZ FORCE automatically tries to match your columns to fields. Review and adjust:
 
 1. **Check automatic mappings** — verify they're correct
 2. **Fix incorrect mappings** — click the dropdown to select the right field
@@ -107,8 +107,8 @@ Twenty automatically tries to match your columns to fields. Review and adjust:
 
 If you have Select or Multi-Select fields:
 
-1. Twenty shows your values alongside existing options
-2. Match each value in your file to a Twenty option
+1. ENJAZ FORCE shows your values alongside existing options
+2. Match each value in your file to an ENJAZ FORCE option
 
 <Note>
 Values that match an option's **API name** or exact display label are matched automatically. To see them, open the field in **Settings → Data Model**, then choose **Show API values** from the **⋮** menu next to **Options**.
@@ -116,7 +116,7 @@ Values that match an option's **API name** or exact display label are matched au
 
 ## Step 6: Review and Fix Errors
 
-Before completing the import, Twenty validates your data:
+Before completing the import, ENJAZ FORCE validates your data:
 
 1. Click **Next Steps**
 2. Rows with errors are highlighted in **yellow**
@@ -127,7 +127,7 @@ Before completing the import, Twenty validates your data:
 
 | Error | Cause | Solution |
 |-------|-------|----------|
-| **Duplicate domain** | Domain appears twice in your file | Remove one of the rows. A domain that already exists in Twenty updates that company |
+| **Duplicate domain** | Domain appears twice in your file | Remove one of the rows. A domain that already exists in ENJAZ FORCE updates that company |
 | **Invalid domain format** | Not a valid domain | Use a domain such as `domain.com` |
 | **Missing required field** | Required field is empty | Fill in the value or remove the row |
 
@@ -151,7 +151,7 @@ Now you can import records that link to Companies:
 To update companies instead of creating new ones:
 
 1. Include the `domain` or `id` column in your file
-2. Twenty matches records by this unique identifier
+2. ENJAZ FORCE matches records by this unique identifier
 3. Existing companies are updated; new ones are created
 
 See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-existing-records-via-import) for details.
@@ -160,7 +160,7 @@ See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-e
 
 <AccordionGroup>
   <Accordion title="Why can't two Companies have the same domain?">
-    Domain is a unique identifier in Twenty. This prevents duplicate companies and ensures email sync correctly links emails to the right company.
+    Domain is a unique identifier in ENJAZ FORCE. This prevents duplicate companies and ensures email sync correctly links emails to the right company.
   </Accordion>
 
   <Accordion title="What if I have companies without a domain?">
@@ -172,7 +172,7 @@ See [How to Update Existing Records](/user-guide/data-migration/how-tos/update-e
   </Accordion>
 
   <Accordion title="What happens if I import a domain that already exists?">
-    If you include a unique identifier (domain or id) that matches an existing company, Twenty updates that company instead of creating a duplicate.
+    If you include a unique identifier (domain or id) that matches an existing company, ENJAZ FORCE updates that company instead of creating a duplicate.
   </Accordion>
 
   <Accordion title="How do I fix 'duplicate domain' errors?">

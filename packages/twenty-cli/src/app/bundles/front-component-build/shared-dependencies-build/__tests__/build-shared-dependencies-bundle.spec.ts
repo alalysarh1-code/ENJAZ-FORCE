@@ -136,7 +136,7 @@ it('ships the export map needed to compile another component against the uploade
   }
 });
 
-it('shares React DOM with react-dom/client and leaves an installed Twenty UI to each component', async () => {
+it('shares React DOM with react-dom/client and leaves an installed ENJAZ FORCE UI to each component', async () => {
   const appPath = await mkdtemp(join(tmpdir(), 'app-shared-dependencies-'));
   try {
     await symlink(

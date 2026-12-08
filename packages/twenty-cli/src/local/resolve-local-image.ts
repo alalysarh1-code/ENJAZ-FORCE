@@ -78,7 +78,7 @@ export const resolveLocalImage = async ({
     const reason = error instanceof Error ? error.message : String(error);
     throw new CliError({
       code: 'LOCAL_ENVIRONMENT_FAILED',
-      message: `Could not select a published Twenty image matching ${range}: ${reason}`,
+      message: `Could not select a published ENJAZ FORCE image matching ${range}: ${reason}`,
       hint: 'Check the range and your connection, or pass a version explicitly.',
       cause: error,
     });

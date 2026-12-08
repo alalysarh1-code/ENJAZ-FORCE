@@ -1,25 +1,25 @@
 ---
 name: publish-app
-description: Use when the user wants to prepare or verify a Twenty app for npm or marketplace publication, including README/About copy, package metadata, defineApplication marketplace metadata, logos, screenshots, and public assets.
+description: Use when the user wants to prepare or verify an ENJAZ FORCE app for npm or marketplace publication, including README/About copy, package metadata, defineApplication marketplace metadata, logos, screenshots, and public assets.
 ---
 
 # When To Use
 
-Pick this skill when the user wants to make an existing Twenty app _presentable_ — listing copy, branding, public assets, and publication. Representative triggers:
+Pick this skill when the user wants to make an existing ENJAZ FORCE app _presentable_ — listing copy, branding, public assets, and publication. Representative triggers:
 
-- "prepare my Twenty app for the marketplace"
-- "write the README for my Twenty app"
+- "prepare my ENJAZ FORCE app for the marketplace"
+- "write the README for my ENJAZ FORCE app"
 - "publish my app to npm"
 - "add a logo / screenshots / marketplace metadata"
 - "set up `defineApplication` marketplace fields"
 - "review my app listing before going live"
 - "ship a new version of my published app"
 
-Do not use this skill to scaffold (use `create-app`), to change app entities (use `develop-app`), to deploy a private build to a specific Twenty server (use `manage-app`), or to query workspace records (use `use-twenty-mcp`).
+Do not use this skill to scaffold (use `create-app`), to change app entities (use `develop-app`), to deploy a private build to a specific ENJAZ FORCE server (use `manage-app`), or to query workspace records (use `use-twenty-mcp`).
 
 # Publishing Checklist
 
-For background on how Twenty apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every Twenty app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
+For background on how ENJAZ FORCE apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every ENJAZ FORCE app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
 
 Use `../../references/publish-app/prepare-for-app-store.md` for detailed README, marketplace copy, logo, screenshot, and public asset guidance.
 
@@ -40,4 +40,4 @@ Use `$develop-app` when the app entities themselves need to change before the li
 
 # Docs
 
-If the needed publishing detail is unclear, search the official Twenty docs at `https://docs.twenty.com` before guessing. When a Twenty docs MCP server is configured (`https://docs.twenty.com/mcp`), prefer searching through it. That server is an optional enhancement, not a requirement for this skill.
+If the needed publishing detail is unclear, search the official ENJAZ FORCE docs at `https://docs.twenty.com` before guessing. When an ENJAZ FORCE docs MCP server is configured (`https://docs.twenty.com/mcp`), prefer searching through it. That server is an optional enhancement, not a requirement for this skill.

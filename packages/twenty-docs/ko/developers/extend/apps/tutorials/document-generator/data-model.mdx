@@ -24,7 +24,7 @@ yarn twenty dev:add object
 
 템플릿에는 `name`, `{{placeholders}}`가 포함된 `body`, 그리고 Person 또는 Company 중
 어느 쪽을 대상으로 작성되었는지 나타내는 `target`이 있습니다. `body`는
-`RICH_TEXT` 필드이므로, Twenty는 여기에 완전한 리치 텍스트 에디터를 제공합니다.
+`RICH_TEXT` 필드이므로, ENJAZ FORCE는 여기에 완전한 리치 텍스트 에디터를 제공합니다.
 
 ```ts filename="src/objects/document-template.object.ts"
 import { defineObject, FieldType } from 'twenty-sdk/define';
@@ -100,7 +100,7 @@ export default defineField({
 반대 방향을 가리키는 `documents`라는 이름의 `RelationType.ONE_TO_MANY` 필드입니다.
 전체 패턴은 [Relations](/ko/developers/extend/apps/data/relations)를 참조하세요.
 
-## Twenty에서 확인하기
+## ENJAZ FORCE에서 확인하기
 
 `yarn twenty dev`를 실행한 상태에서 **Settings → Data model**을 엽니다. 두 객체가
 모두 표시되며, 여러분의 앱으로 태깅되어 있습니다.

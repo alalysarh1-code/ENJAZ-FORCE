@@ -10,7 +10,7 @@ const INPUT = {
 };
 
 const LINKED_NOTICE =
-  '_Shortened to fit Teams. [Read the full answer in Twenty](https://acme.twenty.com/object/teamsAssistantRequest/request-1)_';
+  '_Shortened to fit Teams. [Read the full answer in ENJAZ FORCE](https://acme.twenty.com/object/teamsAssistantRequest/request-1)_';
 
 const splitNotice = (answerText: string): [string, string] => {
   const noticeIndex = answerText.lastIndexOf('\n\n_Shortened');
@@ -93,7 +93,7 @@ describe('buildTeamsAssistantAnswerText', () => {
     });
 
     expect(splitNotice(answerText)[1]).toBe(
-      '_Shortened to fit Teams. The full answer is on this request in Twenty._',
+      '_Shortened to fit Teams. The full answer is on this request in ENJAZ FORCE._',
     );
   });
 });

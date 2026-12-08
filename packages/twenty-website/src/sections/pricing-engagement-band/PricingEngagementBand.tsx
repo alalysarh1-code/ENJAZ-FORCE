@@ -10,7 +10,7 @@ export function PricingEngagementBand() {
     <EngagementBand
       heading={i18n._(msg`Need help with customization?`)}
       body={i18n._(
-        msg`Find the right partner to implement, customize, and tailor Twenty to your team.`,
+        msg`Find the right partner to implement, customize, and tailor ENJAZ FORCE to your team.`,
       )}
       actions={<Button href="/partners" label={i18n._(msg`Browse partners`)} />}
     />

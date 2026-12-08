@@ -7,14 +7,14 @@ export const teamsPostChannelMessageInputSchema: InputJsonSchema = {
       type: 'string',
       label: 'Channel link',
       description:
-        'The Teams channel to post in. In Teams, open the channel\'s "More options" menu, choose "Get link to channel", then copy the link and paste it here. The Twenty app must be added to the team that owns the channel.',
+        'The Teams channel to post in. In Teams, open the channel\'s "More options" menu, choose "Get link to channel", then copy the link and paste it here. The ENJAZ FORCE app must be added to the team that owns the channel.',
     },
     messageText: {
       type: 'string',
       label: 'Message',
       multiline: true,
       description:
-        'The message to post. It starts a new post in the channel, sent by the Twenty bot. Supports Markdown by default (bold, lists, links, fenced code).',
+        'The message to post. It starts a new post in the channel, sent by the ENJAZ FORCE bot. Supports Markdown by default (bold, lists, links, fenced code).',
     },
     messageFormat: {
       type: 'string',

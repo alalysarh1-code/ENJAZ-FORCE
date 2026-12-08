@@ -14,4 +14,4 @@
 - Import 31 days automatically, request up to 3650 days manually, and catch up daily.
 - Scope sync to selected folders and descendants.
 - Expose note sync and listing to workflows and AI, plus folder listing to AI.
-- Preserve deleted Twenty records and exclude private scratchpad notes.
+- Preserve deleted ENJAZ FORCE records and exclude private scratchpad notes.

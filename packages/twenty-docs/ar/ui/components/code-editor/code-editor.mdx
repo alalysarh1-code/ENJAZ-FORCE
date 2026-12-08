@@ -1,6 +1,6 @@
 ---
 title: محرر التعليمات البرمجية
-description: حرّر الكود واعرضه في محرر Monaco بتنسيق سمة Twenty.
+description: حرّر الكود واعرضه في محرر Monaco بتنسيق سمة ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -11,7 +11,7 @@ import CodeEditorHeaderReference from '/snippets/ui/generated/components/code-ed
 
 ## نظرة عامة {#overview}
 
-يعرض `CodeEditor` محرر [Monaco](https://microsoft.github.io/monaco-editor/) يتبع سمة Twenty في الوضعين الفاتح والداكن. يضيف `CodeEditorHeader` شريطًا فوقه لعنوان أو علامات تبويب أو إجراءات. كلاهما يأتيان من `twenty-ui/components/code-editor`، وهي نقطة إدخال منفصلة، لذا يعمل باقي Twenty UI دون Monaco.
+يعرض `CodeEditor` محرر [Monaco](https://microsoft.github.io/monaco-editor/) يتبع سمة ENJAZ FORCE في الوضعين الفاتح والداكن. يضيف `CodeEditorHeader` شريطًا فوقه لعنوان أو علامات تبويب أو إجراءات. كلاهما يأتيان من `twenty-ui/components/code-editor`، وهي نقطة إدخال منفصلة، لذا يعمل باقي ENJAZ FORCE UI دون Monaco.
 
 <StoryEmbed storyId="ui-components-codeeditor--display" title="مثال على محرر الكود" height={280} />
 
@@ -76,9 +76,9 @@ export const PayloadEditor = () => {
 
 يتضمن `CodeEditorProps` عقد محرر Monaco React المثبّت. يتلقى `onChange(value, event)` المحتوى (`string | undefined`) و`IModelContentChangedEvent` الأصلي، بما في ذلك النطاقات التي تم تغييرها والإصدار وتفاصيل التراجع/الإعادة. تحقق من قيمة غير معرّفة عند الحد الذي يتطلب تطبيقك فيه سلسلة نصية.
 
-يعمل `beforeMount(monaco)` بعد تعريف سمة Twenty وقبل إنشاء المحرر. يتلقى `onMount(editor, monaco)` مثيل المحرر بعد تطبيق السمة المحددة. تتلقى `onValidate(markers)` تشخيصات Monaco دون تغيير. يمرر `overrideServices` إلى إنشاء المحرر.
+يعمل `beforeMount(monaco)` بعد تعريف سمة ENJAZ FORCE وقبل إنشاء المحرر. يتلقى `onMount(editor, monaco)` مثيل المحرر بعد تطبيق السمة المحددة. تتلقى `onValidate(markers)` تشخيصات Monaco دون تغيير. يمرر `overrideServices` إلى إنشاء المحرر.
 
-يظهر `Loader` من Twenty إلى أن يتم تحميل Monaco. مرر `loading` لتخصيص ذلك المحتوى، أو عيّن `isLoading` لإبقائه مرئيًا أثناء تحميل بياناتك الخاصة. يقوم `isLoading` بإلغاء تحميل محرر موجود ويتبع قواعد التخلص من النماذج في Monaco React.
+يظهر `Loader` من ENJAZ FORCE إلى أن يتم تحميل Monaco. مرر `loading` لتخصيص ذلك المحتوى، أو عيّن `isLoading` لإبقائه مرئيًا أثناء تحميل بياناتك الخاصة. يقوم `isLoading` بإلغاء تحميل محرر موجود ويتبع قواعد التخلص من النماذج في Monaco React.
 
 ## النماذج والقيم {#models-and-values}
 
@@ -101,11 +101,11 @@ export const FileEditor = () => (
 
 ## التكامل الأصلي {#native-integration}
 
-يشير `ref` إلى div الخارجي لمجموعة Twenty، الذي يستخدم `display: contents` افتراضيًا. يحافظ هذا على قسم Monaco ضمن تخطيط التحجيم وflex الخاص بالعنصر الأب. لا يحتوي div الخارجي على مربع تخطيط قابل للقياس.
+يشير `ref` إلى div الخارجي لمجموعة ENJAZ FORCE، الذي يستخدم `display: contents` افتراضيًا. يحافظ هذا على قسم Monaco ضمن تخطيط التحجيم وflex الخاص بالعنصر الأب. لا يحتوي div الخارجي على مربع تخطيط قابل للقياس.
 
 استخدم `containerProps` للسمات الأصلية لمعالج الأحداث والفئة والنمط الخاصة بـ div الخارجي. تتطلب الخلفية والحدود والحشو والأبعاد تجاوز `display` الخاص به. فضّل قسم `wrapperProps` في Monaco React لأنماط التخطيط وref أصلي قابل للقياس. يستهدف `className` div حاوية المحرر داخل ذلك القسم؛ استخدم `onMount` لمثيل محرر Monaco.
 
-يحتوي قسم Monaco React على محتوى التحميل الخاص به إلى أن يصبح المحرر جاهزًا. أثناء تهيئة Monaco المضمّنة الأولية أو `isLoading`، يعرض Twenty أداة تحميل منفصلة دون `wrapperProps` أو `className`. يبقى `containerProps` و`ref` الخارجيان متاحين في هذه الحالات.
+يحتوي قسم Monaco React على محتوى التحميل الخاص به إلى أن يصبح المحرر جاهزًا. أثناء تهيئة Monaco المضمّنة الأولية أو `isLoading`، يعرض ENJAZ FORCE أداة تحميل منفصلة دون `wrapperProps` أو `className`. يبقى `containerProps` و`ref` الخارجيان متاحين في هذه الحالات.
 
 ```tsx
 import { useRef } from 'react';
@@ -169,9 +169,9 @@ export const ScriptEditor = ({ script, onRun }: ScriptEditorProps) => (
 
 مرّر `resizeLabel` مترجمًا لتسمية مقبض تغيير الحجم لقارئات الشاشة.
 
-يوفر Twenty إعدادات افتراضية للخط والتنسيق وشريط التمرير والخريطة المصغرة والحشو. يوسّع `contentPadding="comfortable"` أيضًا الفجوة بين أرقام الأسطر والرمز البرمجي. تستبدل `options` الخاصة بالمستدعي الإعدادات الافتراضية المقابلة، بما في ذلك كائن `padding` بالكامل و`lineDecorationsWidth`.
+يوفر ENJAZ FORCE إعدادات افتراضية للخط والتنسيق وشريط التمرير والخريطة المصغرة والحشو. يوسّع `contentPadding="comfortable"` أيضًا الفجوة بين أرقام الأسطر والرمز البرمجي. تستبدل `options` الخاصة بالمستدعي الإعدادات الافتراضية المقابلة، بما في ذلك كائن `padding` بالكامل و`lineDecorationsWidth`.
 
-تكون لـ `theme` الصريحة الأولوية على `options.theme`؛ وبخلاف ذلك، يتبع المحرر النسق الفاتح أو الداكن لـ Twenty. عرّف سمات Monaco المخصصة في `beforeMount`. سمات Monaco عامة، لذا فإن تغيير إحداها يؤثر في محررات Monaco الأخرى على الصفحة نفسها. يتحكم `transparentBackground` في مظهر غلاف Twenty بشكل مستقل.
+تكون لـ `theme` الصريحة الأولوية على `options.theme`؛ وبخلاف ذلك، يتبع المحرر النسق الفاتح أو الداكن لـ ENJAZ FORCE. عرّف سمات Monaco المخصصة في `beforeMount`. سمات Monaco عامة، لذا فإن تغيير إحداها يؤثر في محررات Monaco الأخرى على الصفحة نفسها. يتحكم `transparentBackground` في مظهر غلاف ENJAZ FORCE بشكل مستقل.
 
 ## التحقق {#validation}
 

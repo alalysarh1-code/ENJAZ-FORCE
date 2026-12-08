@@ -14,7 +14,7 @@ export function MarketplaceBriefPrompt({ cta }: { cta: ReactNode }) {
       rhythm="section"
       heading={i18n._(msg`Didn't find the *right partner*?`)}
       body={i18n._(
-        msg`Tell us what you need and we'll match you with a certified Twenty partner.`,
+        msg`Tell us what you need and we'll match you with a certified ENJAZ FORCE partner.`,
       )}
       actions={cta}
     />

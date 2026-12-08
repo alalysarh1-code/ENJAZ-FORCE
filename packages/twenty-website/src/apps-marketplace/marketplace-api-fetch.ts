@@ -22,7 +22,7 @@ export async function marketplaceGraphqlRequest<TData>(
   if (!response.ok) {
     const body = await response.text();
     throw new Error(
-      `Twenty marketplace API ${response.status}: ${body.slice(0, 300)}`,
+      `ENJAZ FORCE marketplace API ${response.status}: ${body.slice(0, 300)}`,
     );
   }
 
@@ -33,14 +33,14 @@ export async function marketplaceGraphqlRequest<TData>(
 
   if (json.errors !== undefined && json.errors.length > 0) {
     throw new Error(
-      `Twenty marketplace API errors: ${json.errors
+      `ENJAZ FORCE marketplace API errors: ${json.errors
         .map((error) => error.message)
         .join(', ')}`,
     );
   }
 
   if (json.data === undefined) {
-    throw new Error('Twenty marketplace API returned no data');
+    throw new Error('ENJAZ FORCE marketplace API returned no data');
   }
 
   return json.data;

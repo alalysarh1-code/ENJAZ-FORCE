@@ -32,7 +32,7 @@ export const WhatsappImportSection = ({
     <Section.Header
       title={t('Import')}
       description={t(
-        'Choose which conversations Twenty imports. New messages follow as they arrive.',
+        'Choose which conversations ENJAZ FORCE imports. New messages follow as they arrive.',
       )}
     />
     <StyledStack>
@@ -52,7 +52,7 @@ export const WhatsappImportSection = ({
               <WhatsappImportPolicyIcon importPolicy="CONTACTS_ONLY" />
             ),
             title: t('Contacts only'),
-            description: t('Import chats with people already in Twenty'),
+            description: t('Import chats with people already in ENJAZ FORCE'),
           },
           {
             value: 'SELECTED',

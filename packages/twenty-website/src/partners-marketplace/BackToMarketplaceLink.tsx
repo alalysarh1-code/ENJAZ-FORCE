@@ -25,7 +25,7 @@ export function BackToMarketplaceLink() {
 
   return (
     <BackLink href={`/partners#${PARTNER_DIRECTORY_ANCHOR_ID}`}>
-      {i18n._(msg`← Twenty partners`)}
+      {i18n._(msg`← ENJAZ FORCE partners`)}
     </BackLink>
   );
 }

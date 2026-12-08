@@ -1,6 +1,6 @@
 # When to Use
 
-Use this reference when creating, designing, or polishing a Twenty front component UI, including its layout, controls, responsive behavior, and visible states.
+Use this reference when creating, designing, or polishing an ENJAZ FORCE front component UI, including its layout, controls, responsive behavior, and visible states.
 
 # Boundaries
 
@@ -10,7 +10,7 @@ Do not use this reference for source files, registration, runtime imports, data 
 
 # Design Rules
 
-Design front components as compact CRM product UI. Reuse Twenty UI controls before creating custom equivalents or adding another component library. Use local layout styles for app-specific structure and data displays.
+Design front components as compact CRM product UI. Reuse ENJAZ FORCE UI controls before creating custom equivalents or adding another component library. Use local layout styles for app-specific structure and data displays.
 
 Keep the essentials below in mind, then read the relevant official component page for its current props and composition:
 
@@ -19,21 +19,21 @@ Keep the essentials below in mind, then read the relevant official component pag
 - [Theming](https://docs.twenty.com/ui/theming) and [Tokens](https://docs.twenty.com/ui/tokens): semantic styling and token names.
 - [Icons](https://docs.twenty.com/ui/icons): individual icon exports and supported props.
 
-## Twenty UI Defaults
+## ENJAZ FORCE UI Defaults
 
-Prefer Twenty UI primitives and shared components for native-looking controls:
+Prefer ENJAZ FORCE UI primitives and shared components for native-looking controls:
 
 - Use `MainButton` for prominent actions and `LightButton` for lightweight actions, from `twenty-ui/components/input`. Use `Button` from `twenty-ui/primitives/input` when the foundational control is sufficient.
 - Use `Field`, `Input`, `Select`, `Checkbox`, and other controls from `twenty-ui/primitives/input` for forms. Compose their documented parts rather than recreating labels, selection, and focus behavior.
 - Use `Heading` and `Text` from `twenty-ui/primitives/typography`, or `Section.Header` from `twenty-ui/components/layout` for a heading with a description or action.
 - Use `Tag`, `Status`, `Chip`, and `Avatar` from `twenty-ui/primitives/data-display` for metadata, state, people, and small summaries.
 - Use `Callout` from `twenty-ui/components/feedback` for explanatory loading, empty, error, and blocked states; use a loader or progress primitive when progress alone is enough.
-- Use individual icons from `twenty-ui/icon`. Follow Twenty's established icon for the product concept before creating custom SVG.
+- Use individual icons from `twenty-ui/icon`. Follow ENJAZ FORCE's established icon for the product concept before creating custom SVG.
 - Use the host confirmation dialog for confirmation actions. Keep forms inline or in a side panel; follow `../develop-app/front-components.md` for supported overlay APIs.
 
 ## Menus And Pickers
 
-Use `Dropdown` from `twenty-ui/components/navigation` for action menus, searchable pickers, and compact form panels. Compose `Dropdown.Root`, `Dropdown.Trigger`, and `Dropdown.Content`; provide a Twenty button through the trigger's `render` prop and give the content an accessible label.
+Use `Dropdown` from `twenty-ui/components/navigation` for action menus, searchable pickers, and compact form panels. Compose `Dropdown.Root`, `Dropdown.Trigger`, and `Dropdown.Content`; provide an ENJAZ FORCE button through the trigger's `render` prop and give the content an accessible label.
 
 Choose the root's `type` for its interaction:
 
@@ -78,7 +78,7 @@ const ActivitySummary = ({ onRefresh }: { onRefresh: () => void }) => {
 
 Every `themeCssVariables` value is a CSS reference string. In front components, `useTheme()` also returns CSS references by default, including for tokens typed as numbers. Use these references in CSS styles, without arithmetic. Use an explicit numeric value when a component prop requires a number, such as an icon's `size`.
 
-Prefer component `size`, `variant`, and color props before overriding their styles. Keep custom spacing, radii, borders, and typography consistent with nearby Twenty UI controls. Avoid adding a heavy card frame or shadow when the host already provides the surface.
+Prefer component `size`, `variant`, and color props before overriding their styles. Keep custom spacing, radii, borders, and typography consistent with nearby ENJAZ FORCE UI controls. Avoid adding a heavy card frame or shadow when the host already provides the surface.
 
 ## Compact Responsive Layouts
 
@@ -106,7 +106,7 @@ Preserve keyboard navigation, focus handling, and accessible names when composin
 
 Before handing off to the runtime verification in `../develop-app/front-components.md`, check:
 
-- Equivalent Twenty UI controls are reused and their public family entry points are used.
+- Equivalent ENJAZ FORCE UI controls are reused and their public family entry points are used.
 - Tokens and component props provide consistent spacing, typography, colors, and radii in light and dark themes.
 - Long values, empty values, narrow widths, and multiple records keep actions reachable.
 - Ready, loading, empty, error, disabled, and saving states are understandable.

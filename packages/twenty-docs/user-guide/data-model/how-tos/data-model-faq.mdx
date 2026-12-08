@@ -1,6 +1,6 @@
 ---
 title: Data Model FAQ
-description: Frequently asked questions about Twenty's data model.
+description: Frequently asked questions about ENJAZ FORCE's data model.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -21,7 +21,7 @@ You can create as many custom objects and fields as you need — the price doesn
 </Accordion>
 
 <Accordion title="Can I rename a standard object?">
-You can rename the label of standard objects (People, Companies, Opportunities), but not their API names. The API names are fixed for consistency across all Twenty workspaces.
+You can rename the label of standard objects (People, Companies, Opportunities), but not their API names. The API names are fixed for consistency across all ENJAZ FORCE workspaces.
 </Accordion>
 
 <Accordion title="Can I change an object's icon?">
@@ -98,7 +98,7 @@ Yes! Self-referencing relations are supported and recommended for use cases like
 </Accordion>
 
 <Accordion title="Can I create many-to-many relationships?">
-Yes, with a junction object: an intermediate object with two one-to-many relationships. Twenty can then show the linked records directly. See [How to Create Many-to-Many Relations](/user-guide/data-model/how-tos/create-many-to-many-relations).
+Yes, with a junction object: an intermediate object with two one-to-many relationships. ENJAZ FORCE can then show the linked records directly. See [How to Create Many-to-Many Relations](/user-guide/data-model/how-tos/create-many-to-many-relations).
 
 For example, to link People and Projects (many-to-many), create a "Project Assignments" object with:
 - A relation to People (many assignments → one person)
@@ -154,7 +154,7 @@ Currently, there's no built-in export for data model configuration. Contact supp
 </Accordion>
 
 <Accordion title="How many fields can a single object have?">
-The maximum number of fields a single object can have is 1600 fields as per Postgres limits, including both existing and deleted fields. Be aware that Twenty won't fix your workspace if the limit of 1600 fields is reached as it falls under our Fair Usage policy.
+The maximum number of fields a single object can have is 1600 fields as per Postgres limits, including both existing and deleted fields. Be aware that ENJAZ FORCE won't fix your workspace if the limit of 1600 fields is reached as it falls under our Fair Usage policy.
 </Accordion>
 </AccordionGroup>
 

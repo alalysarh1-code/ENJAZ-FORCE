@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Обзор {#overview}
 
-Twenty реализует OAuth 2.0 с потоком авторизационного кода + PKCE для пользовательских приложений и с учётными данными клиента для доступа между серверами. Клиенты регистрируются динамически по [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — никакой ручной настройки в панели управления.
+ENJAZ FORCE реализует OAuth 2.0 с потоком авторизационного кода + PKCE для пользовательских приложений и с учётными данными клиента для доступа между серверами. Клиенты регистрируются динамически по [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — никакой ручной настройки в панели управления.
 
 ## Когда использовать OAuth {#when-to-use-oauth}
 
@@ -16,11 +16,11 @@ Twenty реализует OAuth 2.0 с потоком авторизационн
 | Внутренние скрипты, автоматизация                                  | [Ключ API](/ru/developers/extend/api#authentication)                                                      |
 | Внешнее приложение, действующее от имени пользователя              | **OAuth — авторизационный код**                                                                        |
 | Между серверами, без контекста пользователя                        | **OAuth — клиентские учётные данные**                                                                  |
-| Приложение Twenty с расширениями пользовательского интерфейса (UI) | [Приложения](/ru/developers/extend/apps/getting-started/quick-start) (OAuth обрабатывается автоматически) |
+| Приложение ENJAZ FORCE с расширениями пользовательского интерфейса (UI) | [Приложения](/ru/developers/extend/apps/getting-started/quick-start) (OAuth обрабатывается автоматически) |
 
 ## Зарегистрировать клиента {#register-a-client}
 
-Twenty поддерживает **динамическую регистрацию клиентов** по [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Ручная настройка не требуется — регистрируйте программно:
+ENJAZ FORCE поддерживает **динамическую регистрацию клиентов** по [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591). Ручная настройка не требуется — регистрируйте программно:
 
 ```bash
 POST /oauth/register
@@ -60,7 +60,7 @@ Content-Type: application/json
 
 ## Поток авторизационного кода {#authorization-code-flow}
 
-Используйте этот поток, когда ваше приложение действует от имени пользователя Twenty.
+Используйте этот поток, когда ваше приложение действует от имени пользователя ENJAZ FORCE.
 
 ### 1. Перенаправьте пользователя для авторизации {#1-redirect-the-user-to-authorize}
 
@@ -89,7 +89,7 @@ GET /oauth/authorize?
 
 ### 2. Обработайте обратный вызов {#2-handle-the-callback}
 
-После авторизации Twenty перенаправляет обратно на ваш `redirect_uri`:
+После авторизации ENJAZ FORCE перенаправляет обратно на ваш `redirect_uri`:
 
 ```
 https://myapp.com/callback?code=AUTH_CODE&state=random_state_value
@@ -159,7 +159,7 @@ scope=api
 
 ## Обнаружение сервера {#server-discovery}
 
-Twenty публикует свою конфигурацию OAuth на стандартной конечной точке обнаружения:
+ENJAZ FORCE публикует свою конфигурацию OAuth на стандартной конечной точке обнаружения:
 
 ```
 GET /.well-known/oauth-authorization-server

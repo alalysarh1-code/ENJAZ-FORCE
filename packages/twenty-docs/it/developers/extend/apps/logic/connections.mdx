@@ -9,7 +9,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 Le connessioni sono credenziali che un utente detiene per un servizio esterno (Linear, GitHub, Slack, ...). La tua app dichiara **come** vengono ottenute tali credenziali — un **provider di connessione** — e le utilizza in fase di esecuzione per effettuare chiamate autenticate all'API di terze parti.
 
-OAuth 2.0 è integrato, sia con un client registrato dall'utente (`oauth`) sia individuato dal servizio (`oauth-discovery`). I servizi che effettuano l'autenticazione con un token copiato dall'utente dalle proprie impostazioni utilizzano un provider `api-key`. I servizi con un proprio flusso di connessione — una pagina di accesso ospitata, un ID dell'account recapitato tramite webhook — usano un provider `custom`, in cui la tua app gestisce il flusso e Twenty conserva l'utente, lo spazio di lavoro e la connessione salvata. I futuri tipi di credenziali (autenticazione di base) si integreranno nella stessa interfaccia — le app che già usano `defineConnectionProvider({ type: 'oauth', ... })` non dovranno migrare.
+OAuth 2.0 è integrato, sia con un client registrato dall'utente (`oauth`) sia individuato dal servizio (`oauth-discovery`). I servizi che effettuano l'autenticazione con un token copiato dall'utente dalle proprie impostazioni utilizzano un provider `api-key`. I servizi con un proprio flusso di connessione — una pagina di accesso ospitata, un ID dell'account recapitato tramite webhook — usano un provider `custom`, in cui la tua app gestisce il flusso e ENJAZ FORCE conserva l'utente, lo spazio di lavoro e la connessione salvata. I futuri tipi di credenziali (autenticazione di base) si integreranno nella stessa interfaccia — le app che già usano `defineConnectionProvider({ type: 'oauth', ... })` non dovranno migrare.
 
 <AccordionGroup>
 
@@ -71,9 +71,9 @@ import { defineApplication } from 'twenty-sdk/define';
 export default defineApplication({
   universalIdentifier: '...',
   displayName: 'Linear',
-  description: 'Connect Linear to Twenty.',
+  description: 'Connect Linear to ENJAZ FORCE.',
   // OAuth client credentials live on the app registration (one OAuth app per
-  // Twenty server, configured by the admin) — not per-workspace. Declare them
+  // ENJAZ FORCE server, configured by the admin) — not per-workspace. Declare them
   // as serverVariables so the admin can fill them in once for all installs.
   serverVariables: {
     LINEAR_CLIENT_ID: {
@@ -97,12 +97,12 @@ Punti chiave:
 * `scope` stabilisce chi si connette: `'WORKSPACE'` (il valore predefinito) per le connessioni condivise con l'intero spazio di lavoro, `'USER'` per le connessioni che ciascun membro crea per sé. Consulta "Connessioni dello spazio di lavoro o personali" qui sotto.
 * `logo` è un percorso a una risorsa inclusa nella cartella `public/` della tua app, fornita tramite le risorse pubbliche dell'app. Viene mostrato nella riga "Connetti con"; se omesso, la riga non mostra alcun logo.
 * `clientIdVariable` / `clientSecretVariable` sono **nomi**, non valori — devono corrispondere alle chiavi dichiarate in `defineApplication.serverVariables`. I `client_id` e `client_secret` effettivi vengono inseriti dall'amministratore del server tramite l'interfaccia di registrazione dell'app e non vengono mai aggiunti al tuo repository.
-* Il segreto del client viene utilizzato solo da Twenty per scambiare e aggiornare i token: non viene mai passato alle tue funzioni logiche e `process.env[clientSecretVariable]` non è definito lì. L'ID client è ancora disponibile.
-* Usa `serverVariables` (non `applicationVariables`) — le credenziali OAuth sono a livello di server e c'è una sola app OAuth per ogni server Twenty.
+* Il segreto del client viene utilizzato solo dan ENJAZ FORCE per scambiare e aggiornare i token: non viene mai passato alle tue funzioni logiche e `process.env[clientSecretVariable]` non è definito lì. L'ID client è ancora disponibile.
+* Usa `serverVariables` (non `applicationVariables`) — le credenziali OAuth sono a livello di server e c'è una sola app OAuth per ogni server ENJAZ FORCE.
 * Finché entrambi i file `serverVariables` non saranno completati, la scheda Panoramica dell'app mostra un suggerimento "needs server admin" e il pulsante "Add connection" è disabilitato.
 * `type` è `'oauth'` (con un blocco `oauth`), `'oauth-discovery'` (con un blocco `oauthDiscovery`, vedi di seguito), `'custom'` (con un blocco `custom`, vedi "Flussi di connessione personalizzati") o `'api-key'` (nessun blocco, vedi "Connessioni con chiave API"). Il discriminatore è compatibile con le versioni future: i tipi futuri aggiungeranno nuovi blocchi di sottoconfigurazione accanto a questi.
 
-Per un servizio che pubblica le proprie impostazioni OAuth, come un server MCP remoto, dichiara `type: 'oauth-discovery'` con `oauthDiscovery: { resourceUrl }`, un URL HTTP o HTTPS. Al momento della connessione, Twenty rileva il server di autorizzazione dalla risorsa (RFC 9728), si identifica con il proprio documento di metadati del client quando il server lo supporta, altrimenti registra dinamicamente un client e aggiorna i token come qualsiasi connessione OAuth. Non sono necessarie variabili `serverVariables`. Il rilevamento è incluso in Twenty 2.59.0: se la tua app dichiara un provider `oauth-discovery`, dichiara `"engines": { "twenty": ">=2.59.0" }` nel relativo `package.json`.
+Per un servizio che pubblica le proprie impostazioni OAuth, come un server MCP remoto, dichiara `type: 'oauth-discovery'` con `oauthDiscovery: { resourceUrl }`, un URL HTTP o HTTPS. Al momento della connessione, ENJAZ FORCE rileva il server di autorizzazione dalla risorsa (RFC 9728), si identifica con il proprio documento di metadati del client quando il server lo supporta, altrimenti registra dinamicamente un client e aggiorna i token come qualsiasi connessione OAuth. Non sono necessarie variabili `serverVariables`. Il rilevamento è incluso in ENJAZ FORCE 2.59.0: se la tua app dichiara un provider `oauth-discovery`, dichiara `"engines": { "twenty": ">=2.59.0" }` nel relativo `package.json`.
 
 L'URL di callback OAuth che il tuo provider deve inserire nella whitelist è:
 
@@ -130,11 +130,11 @@ export default defineConnectionProvider({
 });
 ```
 
-**Aggiungi connessione** e **Riconnetti** aprono una pagina delle impostazioni in cui il membro incolla la chiave. Twenty la archivia crittografata nella connessione e `getConnection` la restituisce come `accessToken`, con `providerType: 'api-key'`. Twenty non la aggiorna né la revoca mai: quando il servizio la rifiuta, chiama `reportConnectionAuthFailure` affinché al membro venga chiesto di riconnettersi con una nuova chiave.
+**Aggiungi connessione** e **Riconnetti** aprono una pagina delle impostazioni in cui il membro incolla la chiave. ENJAZ FORCE la archivia crittografata nella connessione e `getConnection` la restituisce come `accessToken`, con `providerType: 'api-key'`. ENJAZ FORCE non la aggiorna né la revoca mai: quando il servizio la rifiuta, chiama `reportConnectionAuthFailure` affinché al membro venga chiesto di riconnettersi con una nuova chiave.
 
 Dichiara un `identifyAccountLogicFunctionUniversalIdentifier` (vedi "Identificare l'account connesso"). Viene eseguita con la chiave incollata come `accessToken` prima che venga salvato qualsiasi elemento, quindi una chiamata all'endpoint "chi sono" del servizio verifica sia la chiave sia il nome della connessione. Se genera un errore, la chiave viene rifiutata e il membro visualizza l'errore. Senza di essa, viene salvata qualsiasi chiave non vuota e alla connessione viene assegnato il nome dell'email del membro.
 
-I provider di chiavi API sono disponibili con Twenty 2.59.0: dichiara `"engines": { "twenty": ">=2.59.0" }` nel `package.json` della tua app.
+I provider di chiavi API sono disponibili con ENJAZ FORCE 2.59.0: dichiara `"engines": { "twenty": ">=2.59.0" }` nel `package.json` della tua app.
 
 </Accordion>
 
@@ -163,7 +163,7 @@ export default defineConnectionProvider({
 I riferimenti a una funzione logica o a un provider di connessione vengono scritti come `...UniversalIdentifier: '\<uuid>'`. La precedente forma dell'oggetto `{ universalIdentifier: '\<uuid>' }` (ad esempio `onConnectLogicFunction: { universalIdentifier }`) è deprecata: è ancora accettata, ma verrà rimossa in una versione futura.
 </Note>
 
-**Aggiungi connessione** e **Riconnetti** funzionano come per OAuth. Twenty verifica che il membro possa connettersi, firma uno stato di breve durata per il tentativo ed esegue la funzione logica di autorizzazione con un `callbackUrl` che lo contiene. Restituisci dove inviare l'utente:
+**Aggiungi connessione** e **Riconnetti** funzionano come per OAuth. ENJAZ FORCE verifica che il membro possa connettersi, firma uno stato di breve durata per il tentativo ed esegue la funzione logica di autorizzazione con un `callbackUrl` che lo contiene. Restituisci dove inviare l'utente:
 
 ```ts src/logic-functions/handlers/linkedin-authorize-handler.ts
 import { type AuthorizeConnectionPayload } from 'twenty-sdk/logic-function';
@@ -198,7 +198,7 @@ export const linkedinAuthorizeHandler = async ({
 };
 ```
 
-Passa `callbackUrl` al servizio senza modificarlo. Twenty lo accetta come reindirizzamento del browser (`GET`) e come notifica del server (`POST`) ed esegue la funzione logica di callback per ogni richiesta con il relativo metodo, parametri di query (senza `state`), intestazioni, corpo analizzato e `rawBody` (i byte esatti della richiesta, `null` per `GET`). Restituisce l'account dimostrato dalla richiesta oppure `null` quando non ne contiene alcuno — in genere, il browser che torna mentre l'ID dell'account viene trasmesso tramite notifica:
+Passa `callbackUrl` al servizio senza modificarlo. ENJAZ FORCE lo accetta come reindirizzamento del browser (`GET`) e come notifica del server (`POST`) ed esegue la funzione logica di callback per ogni richiesta con il relativo metodo, parametri di query (senza `state`), intestazioni, corpo analizzato e `rawBody` (i byte esatti della richiesta, `null` per `GET`). Restituisce l'account dimostrato dalla richiesta oppure `null` quando non ne contiene alcuno — in genere, il browser che torna mentre l'ID dell'account viene trasmesso tramite notifica:
 
 ```ts src/logic-functions/handlers/linkedin-callback-handler.ts
 import { type ConnectionCallbackPayload } from 'twenty-sdk/logic-function';
@@ -262,17 +262,17 @@ Il callback restituisce:
 
 Entrambe le funzioni vengono eseguite mentre il membro attende un reindirizzamento, quindi il loro timeout è limitato a 10 secondi. Un errore o un valore restituito non valido interrompe la connessione: non viene salvato nulla e la funzione logica on-connect non viene eseguita. La funzione logica on-connect viene eseguita quando una connessione viene creata, ricollegata o ripristinata, ma non nuovamente quando il servizio segnala un account già connesso. Lo stato scade dopo un'ora, quindi una notifica che arriva più tardi viene rifiutata. I servizi spesso ritentano le notifiche: una ripetizione per un account già connesso aggiorna quella connessione, quindi restituire di nuovo lo stesso account è sicuro.
 
-Twenty non aggiorna né revoca le connessioni personalizzate. Rilascia ciò che il servizio detiene per l'account nella funzione logica impostata come `onDisconnectLogicFunctionUniversalIdentifier`.
+ENJAZ FORCE non aggiorna né revoca le connessioni personalizzate. Rilascia ciò che il servizio detiene per l'account nella funzione logica impostata come `onDisconnectLogicFunctionUniversalIdentifier`.
 
 Il `type` di un provider, come il suo `scope`, non può cambiare una volta sincronizzato: per spostare un servizio tra `oauth`, `oauth-discovery`, `custom` e `api-key`, dichiara un nuovo provider con un nuovo `universalIdentifier`.
 
-I provider personalizzati sono disponibili con Twenty 2.52.0.
+I provider personalizzati sono disponibili con ENJAZ FORCE 2.52.0.
 
 </Accordion>
 
 <Accordion title="Identifica l'account collegato" description="Impedisci che una riconnessione cambi silenziosamente gli account upstream">
 
-Quando un utente fa clic su **Riconnetti**, nulla gli impedisce di autorizzare un account upstream diverso da quello con cui è stata effettuata la connessione: lo spazio di lavoro Slack B invece dello spazio di lavoro A, un'altra organizzazione GitHub, un altro account Google. Senza un modo per distinguere i due account, Twenty sovrascriverebbe i token di A con quelli di B e tutto ciò che la tua app ha creato su quella connessione inizierebbe silenziosamente a comunicare con B.
+Quando un utente fa clic su **Riconnetti**, nulla gli impedisce di autorizzare un account upstream diverso da quello con cui è stata effettuata la connessione: lo spazio di lavoro Slack B invece dello spazio di lavoro A, un'altra organizzazione GitHub, un altro account Google. Senza un modo per distinguere i due account, ENJAZ FORCE sovrascriverebbe i token di A con quelli di B e tutto ciò che la tua app ha creato su quella connessione inizierebbe silenziosamente a comunicare con B.
 
 Imposta `identifyAccountLogicFunctionUniversalIdentifier` su una funzione logica nella stessa app che restituisce un ID stabile per l'account associato al token appena emesso:
 
@@ -293,7 +293,7 @@ export default defineConnectionProvider({
 });
 ```
 
-**Quando viene eseguita.** In modo sincrono all'interno del callback OAuth, subito dopo che il codice di autorizzazione viene scambiato con token e **prima** che venga salvato qualsiasi elemento. L'utente è in attesa del reindirizzamento, quindi, quando l'app viene installata o sincronizzata, Twenty limita `timeoutSeconds` della funzione a 10, indipendentemente da quanto dichiarato dal manifest; limita la richiesta a una sola chiamata all'endpoint "chi sono" del provider. L'hook on-connect, se presente, viene comunque eseguito successivamente, una volta salvata la connessione.
+**Quando viene eseguita.** In modo sincrono all'interno del callback OAuth, subito dopo che il codice di autorizzazione viene scambiato con token e **prima** che venga salvato qualsiasi elemento. L'utente è in attesa del reindirizzamento, quindi, quando l'app viene installata o sincronizzata, ENJAZ FORCE limita `timeoutSeconds` della funzione a 10, indipendentemente da quanto dichiarato dal manifest; limita la richiesta a una sola chiamata all'endpoint "chi sono" del provider. L'hook on-connect, se presente, viene comunque eseguito successivamente, una volta salvata la connessione.
 
 **Payload.** Il gestore riceve il token di accesso provvisorio. Non è ancora stato reso persistente, quindi `getConnection` non può restituirlo; usalo direttamente e non registrarlo nei log.
 
@@ -306,7 +306,7 @@ type IdentifyAccountPayload = {
 };
 ```
 
-`idToken` è il valore non elaborato di `id_token` di un provider OpenID Connect, per i provider che identificano l'account nelle relative attestazioni anziché tramite un endpoint "chi sono io". Twenty lo riceve direttamente dall'endpoint del token del provider tramite TLS, il caso in cui OpenID Connect consente a un client di fare affidamento sulla connessione anziché sulla firma; pertanto Twenty non verifica la firma e non invia alcun `nonce`. Decodificalo e verifica `iss` e `aud` prima di considerare attendibile un'attestazione. È incluso in Twenty 2.67.0: se la tua funzione lo legge, dichiara `"engines": { "twenty": ">=2.67.0" }` nel `package.json` dell'app.
+`idToken` è il valore non elaborato di `id_token` di un provider OpenID Connect, per i provider che identificano l'account nelle relative attestazioni anziché tramite un endpoint "chi sono io". ENJAZ FORCE lo riceve direttamente dall'endpoint del token del provider tramite TLS, il caso in cui OpenID Connect consente a un client di fare affidamento sulla connessione anziché sulla firma; pertanto ENJAZ FORCE non verifica la firma e non invia alcun `nonce`. Decodificalo e verifica `iss` e `aud` prima di considerare attendibile un'attestazione. È incluso in ENJAZ FORCE 2.67.0: se la tua funzione lo legge, dichiara `"engines": { "twenty": ">=2.67.0" }` nel `package.json` dell'app.
 
 **Risultato.** Restituisci l'id dell'account e, facoltativamente, un handle da visualizzare:
 
@@ -318,15 +318,15 @@ type IdentifyAccountResult = {
 };
 ```
 
-* `externalAccountId` deve essere stabile per tutta la durata dell'account upstream (un id del team, un id dell'organizzazione, un id dell'utente), mai un nome che l'utente può modificare. Twenty lo rimuove e lo memorizza nella connessione al primo collegamento.
-* `handle`, quando restituito, sostituisce l'handle che Twenty altrimenti deriverebbe (l'email OIDC di `id_token` o l'email dell'utente che si collega). Restituisci qualcosa che un utente riconosca, ad esempio il nome dello spazio di lavoro Slack.
-* `name`, quando viene restituito, assegna un nome alla connessione al momento della sua creazione, anziché `\<displayName> #\<n>`. Una riconnessione mantiene il nome esistente. `name`, qui e nel risultato del callback personalizzato, è disponibile a partire da Twenty 2.66.0: se la tua app lo restituisce, dichiara `"engines": { "twenty": ">=2.66.0" }` nel relativo `package.json`.
-* Restituisci `{ externalAccountId: null }` quando il provider non dispone di un id stabile da offrire. Twenty si comporta quindi come se non fosse stata dichiarata alcuna funzione di identificazione: non viene memorizzato alcun id, una riconnessione cancella qualsiasi id memorizzato in precedenza e le riconnessioni non vengono verificate. Un semplice `null` o un return mancante viene trattato come errore, quindi un gestore che dimentica di restituire un valore non può disabilitare silenziosamente il controllo.
+* `externalAccountId` deve essere stabile per tutta la durata dell'account upstream (un id del team, un id dell'organizzazione, un id dell'utente), mai un nome che l'utente può modificare. ENJAZ FORCE lo rimuove e lo memorizza nella connessione al primo collegamento.
+* `handle`, quando restituito, sostituisce l'handle che ENJAZ FORCE altrimenti deriverebbe (l'email OIDC di `id_token` o l'email dell'utente che si collega). Restituisci qualcosa che un utente riconosca, ad esempio il nome dello spazio di lavoro Slack.
+* `name`, quando viene restituito, assegna un nome alla connessione al momento della sua creazione, anziché `\<displayName> #\<n>`. Una riconnessione mantiene il nome esistente. `name`, qui e nel risultato del callback personalizzato, è disponibile a partire dan ENJAZ FORCE 2.66.0: se la tua app lo restituisce, dichiara `"engines": { "twenty": ">=2.66.0" }` nel relativo `package.json`.
+* Restituisci `{ externalAccountId: null }` quando il provider non dispone di un id stabile da offrire. ENJAZ FORCE si comporta quindi come se non fosse stata dichiarata alcuna funzione di identificazione: non viene memorizzato alcun id, una riconnessione cancella qualsiasi id memorizzato in precedenza e le riconnessioni non vengono verificate. Un semplice `null` o un return mancante viene trattato come errore, quindi un gestore che dimentica di restituire un valore non può disabilitare silenziosamente il controllo.
 * Se la funzione genera un'eccezione, supera il timeout o restituisce qualsiasi altra cosa, la connessione **non** viene salvata e l'utente torna alla pagina delle impostazioni con un errore. Genera un'eccezione solo quando non puoi effettivamente identificare l'account.
 
-**Rifiuto della riconnessione.** Durante una riconnessione, Twenty confronta l'`externalAccountId` restituito con quello memorizzato nella connessione. Se differiscono, il callback viene rifiutato prima che venga scritto alcunché: i token esistenti, l'handle e l'ambito restano invariati, l'hook on-connect non viene eseguito e l'utente vede quale account ha autorizzato e a quale account appartiene la connessione. Le connessioni create prima che l'app dichiarasse la funzione non hanno ancora alcun id memorizzato; la loro successiva riconnessione lo memorizza.
+**Rifiuto della riconnessione.** Durante una riconnessione, ENJAZ FORCE confronta l'`externalAccountId` restituito con quello memorizzato nella connessione. Se differiscono, il callback viene rifiutato prima che venga scritto alcunché: i token esistenti, l'handle e l'ambito restano invariati, l'hook on-connect non viene eseguito e l'utente vede quale account ha autorizzato e a quale account appartiene la connessione. Le connessioni create prima che l'app dichiarasse la funzione non hanno ancora alcun id memorizzato; la loro successiva riconnessione lo memorizza.
 
-Twenty non rimuove i duplicati in base a `externalAccountId`: collegare due volte lo stesso account upstream tramite **Aggiungi connessione** crea due connessioni. L'id è esposto in `listConnections` e `getConnection`, quindi un'app che desidera una connessione per account upstream può rilevare autonomamente i duplicati (ad esempio nel proprio hook on-connect).
+ENJAZ FORCE non rimuove i duplicati in base a `externalAccountId`: collegare due volte lo stesso account upstream tramite **Aggiungi connessione** crea due connessioni. L'id è esposto in `listConnections` e `getConnection`, quindi un'app che desidera una connessione per account upstream può rilevare autonomamente i duplicati (ad esempio nel proprio hook on-connect).
 
 **Scrittura della funzione.** La maggior parte dei provider espone un singolo endpoint che descrive il token corrente. Per Slack si tratta di `auth.test`, che restituisce lo spazio di lavoro (`team_id`, `team`) e l'utente associato al token:
 
@@ -363,7 +363,7 @@ export default defineLogicFunction({
 
 Altri provider seguono lo stesso schema, indipendentemente dal fatto che il loro endpoint "chi sono" sia REST o GraphQL. Lancia un'eccezione quando il provider rifiuta il token e restituisci l'id come stringa: converti gli id numerici, come gli id utente GitHub, con `String(id)`.
 
-L'identificazione è disponibile con Twenty 2.48.0. Se la tua app dipende da questa funzionalità, dichiara `"engines": { "twenty": ">=2.48.0" }` nel relativo `package.json`.
+L'identificazione è disponibile con ENJAZ FORCE 2.48.0. Se la tua app dipende da questa funzionalità, dichiara `"engines": { "twenty": ">=2.48.0" }` nel relativo `package.json`.
 
 </Accordion>
 
@@ -408,9 +408,9 @@ type CheckConnectionResult =
     };
 ```
 
-Un `WARNING` o `ERROR` contrassegna la riga della connessione come richiedente un'azione e mostra il titolo, la descrizione e l'azione come banner sopra le connessioni. `action.location` può essere un percorso all'interno di Twenty o un URL https sugli host del provider (i relativi endpoint OAuth o il relativo URL della risorsa per `oauth-discovery`), quindi puoi inviare il membro a installare la tua app o a concedere il consenso presso il provider; qualsiasi altro link viene eliminato. Se il controllo genera un'eccezione o restituisce qualsiasi altra cosa, non viene mostrato nulla; quindi genera un'eccezione anziché fare supposizioni quando il provider non può rispondere.
+Un `WARNING` o `ERROR` contrassegna la riga della connessione come richiedente un'azione e mostra il titolo, la descrizione e l'azione come banner sopra le connessioni. `action.location` può essere un percorso all'interno di ENJAZ FORCE o un URL https sugli host del provider (i relativi endpoint OAuth o il relativo URL della risorsa per `oauth-discovery`), quindi puoi inviare il membro a installare la tua app o a concedere il consenso presso il provider; qualsiasi altro link viene eliminato. Se il controllo genera un'eccezione o restituisce qualsiasi altra cosa, non viene mostrato nulla; quindi genera un'eccezione anziché fare supposizioni quando il provider non può rispondere.
 
-Il campo è disponibile in Twenty 2.66.0: dichiara `"engines": { "twenty": ">=2.66.0" }` nel `package.json` della tua app quando lo utilizzi.
+Il campo è disponibile in ENJAZ FORCE 2.66.0: dichiara `"engines": { "twenty": ">=2.66.0" }` nel `package.json` della tua app quando lo utilizzi.
 
 </Accordion>
 
@@ -540,7 +540,7 @@ Ogni connessione ha:
 | `providerType`      | `'oauth'`, `'custom'` o `'api-key'`, il tipo del provider di connessione (le connessioni `oauth-discovery` riportano `'oauth'`). Verificalo per restringere `accessToken`                                                                                                                  |
 | `accessToken`       | Token di accesso OAuth aggiornato (aggiornato automaticamente se scaduto), sempre impostato quando `providerType` è `'oauth'`. Per `'custom'`, `null` a meno che il callback non ne abbia restituito uno. Per `'api-key'`, la chiave inserita dal membro                                   |
 | `name`              | Il nome visualizzato della connessione (derivato automaticamente al callback OAuth, rinominabile dall'utente)                                                                                                                                                                              |
-| `handle`            | L'etichetta dell'account upstream collegato, aggiornata a ogni riconnessione: l'`handle` restituito dalla funzione di identificazione quando presente, altrimenti l'email dall'OIDC `id_token` restituito allo scambio del token, con fallback all'email dell'utente Twenty che si collega |
+| `handle`            | L'etichetta dell'account upstream collegato, aggiornata a ogni riconnessione: l'`handle` restituito dalla funzione di identificazione quando presente, altrimenti l'email dall'OIDC `id_token` restituito allo scambio del token, con fallback all'email dell'utente ENJAZ FORCE che si collega |
 | `externalAccountId` | Id stabile dell'account upstream restituito dalla funzione di identificazione, oppure `null` quando il provider non ne dichiara alcuno o la connessione è precedente a essa. Non univoco: usalo per rimuovere autonomamente i duplicati delle connessioni                                  |
 | `authFailedAt`      | Impostato quando l'aggiornamento più recente non è riuscito o quando l'app ha segnalato la credenziale come non valida tramite `reportConnectionAuthFailure`; l'utente deve riconnettersi                                                                                                  |
 | `authFailedReason`  | Spiegazione leggibile per l'utente di `authFailedAt`, quando il segnalante ne ha fornita una; visualizzata nella pagina dei dettagli della connessione nelle impostazioni                                                                                                                  |
@@ -571,7 +571,7 @@ Ciò imposta `authFailedAt` e il motivo facoltativo sulla connessione. La riga n
 
 Segnala solo gli errori che una riconnessione risolverebbe effettivamente (un rifiuto della classe `invalid_auth` dal provider), mai errori di rete transitori. Un'app può indicare solo le proprie connessioni e un utente della richiesta può indicare solo le proprie credenziali personali.
 
-La mutazione alla base di questo helper è disponibile con Twenty 2.40.0, quindi chiamarla su un server meno recente non riesce. Se l'app la usa, dichiara la dipendenza nel tuo `package.json`: `"engines": { "twenty": ">=2.40.0" }`.
+La mutazione alla base di questo helper è disponibile con ENJAZ FORCE 2.40.0, quindi chiamarla su un server meno recente non riesce. Se l'app la usa, dichiara la dipendenza nel tuo `package.json`: `"engines": { "twenty": ">=2.40.0" }`.
 
 </Accordion>
 
@@ -613,7 +613,7 @@ const conn = connections.find((c) => c.scope === 'WORKSPACE');
 
 Sono consentite più connessioni per (utente, provider), quindi lo stesso utente può avere affiancate "Linear personale" e "Linear di lavoro".
 
-L'ambito del provider è disponibile a partire da Twenty 2.49.0. Se la tua app dichiara `scope`, dichiara `"engines": { "twenty": ">=2.49.0" }` nel relativo `package.json`. Nella stessa versione, il `scope` di una connessione sostituisce la relativa `visibility`, che rimane disponibile come alias minuscolo deprecato. `listConnections` e `getConnection` di `twenty-sdk` 2.49.0 leggono `scope`, pertanto le app sviluppate con esso richiedono un server 2.49.0.
+L'ambito del provider è disponibile a partire dan ENJAZ FORCE 2.49.0. Se la tua app dichiara `scope`, dichiara `"engines": { "twenty": ">=2.49.0" }` nel relativo `package.json`. Nella stessa versione, il `scope` di una connessione sostituisce la relativa `visibility`, che rimane disponibile come alias minuscolo deprecato. `listConnections` e `getConnection` di `twenty-sdk` 2.49.0 leggono `scope`, pertanto le app sviluppate con esso richiedono un server 2.49.0.
 
 </Accordion>
 
@@ -624,7 +624,7 @@ Per ciascun provider di connessione, l'amministratore del server deve prima regi
 1. Vai alle impostazioni sviluppatore del provider (ad es. https://linear.app/settings/api/applications/new).
 2. Imposta la **Redirect URI** su `\<SERVER_URL>/auth/apps/callback`.
 3. Copia il **Client ID** e il **Client Secret** generati.
-4. Apri l'app installata in Twenty come amministratore del server → imposta i valori nelle corrispondenti `serverVariables`.
+4. Apri l'app installata in ENJAZ FORCE come amministratore del server → imposta i valori nelle corrispondenti `serverVariables`.
 5. I membri dello spazio di lavoro possono quindi aggiungere connessioni ai provider `WORKSPACE` dalla sezione **Connessioni** dell'app.
 
 </Accordion>

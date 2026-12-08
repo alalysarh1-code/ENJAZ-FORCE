@@ -1,13 +1,13 @@
 ---
 title: Testing
-description: Configurazione di Vitest, test di integrazione contro un server Twenty reale, controllo dei tipi e CI con GitHub Actions.
+description: Configurazione di Vitest, test di integrazione contro un server ENJAZ FORCE reale, controllo dei tipi e CI con GitHub Actions.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Usa la CLI autonoma con `--json` per compilare, pubblicare, installare e disinstallare la tua app dal codice di test. Installala globalmente con `npm install -g twenty`. In combinazione con [Vitest](https://vitest.dev/) e i client API tipizzati, puoi scrivere test di integrazione che verificano che la tua app funzioni end-to-end contro un server Twenty reale.
+Usa la CLI autonoma con `--json` per compilare, pubblicare, installare e disinstallare la tua app dal codice di test. Installala globalmente con `npm install -g twenty`. In combinazione con [Vitest](https://vitest.dev/) e i client API tipizzati, puoi scrivere test di integrazione che verificano che la tua app funzioni end-to-end contro un server ENJAZ FORCE reale.
 
 ## Uso dei pacchetti npm {#using-npm-packages}
 
@@ -156,7 +156,7 @@ Per un manifest, leggi `data.manifest` da `twenty app build --json`. Per i test 
 
 ## Esecuzione dei test {#running-tests}
 
-Assicurati che il tuo server Twenty locale sia in esecuzione, quindi:
+Assicurati che il tuo server ENJAZ FORCE locale sia in esecuzione, quindi:
 
 ```bash filename="Terminal"
 yarn test
@@ -180,7 +180,7 @@ Questo controlla il file `tsconfig.json` della tua app con il compilatore TypeSc
 
 ## CI con GitHub Actions {#ci-with-github-actions}
 
-Lo strumento di scaffolding genera un workflow pronto all'uso in `.github/workflows/ci.yml`. A ogni push su `main` e a ogni pull request, avvia un server Twenty effimero nel runner (tramite l'azione `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), quindi esegue `yarn lint`, `yarn typecheck`, `yarn test:unit` e `yarn test` con `TWENTY_API_URL` / `TWENTY_API_KEY` che puntano a quel server. Non sono necessari segreti e puoi fissare la versione del server tramite la variabile di ambiente `TWENTY_VERSION` all'inizio del workflow.
+Lo strumento di scaffolding genera un workflow pronto all'uso in `.github/workflows/ci.yml`. A ogni push su `main` e a ogni pull request, avvia un server ENJAZ FORCE effimero nel runner (tramite l'azione `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), quindi esegue `yarn lint`, `yarn typecheck`, `yarn test:unit` e `yarn test` con `TWENTY_API_URL` / `TWENTY_API_KEY` che puntano a quel server. Non sono necessari segreti e puoi fissare la versione del server tramite la variabile di ambiente `TWENTY_VERSION` all'inizio del workflow.
 
 Vedi [Pubblicazione → CI/CD automatizzato](/it/developers/extend/apps/operations/publishing#automated-cicd-scaffolded-workflows) per una spiegazione completa dei tre workflow generati dallo scaffolder (`ci.yml`, la pipeline di deploy `cd.yml` e `publish.yml` per la pubblicazione su npm).
 

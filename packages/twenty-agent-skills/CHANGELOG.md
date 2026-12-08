@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Twenty Agent Skills and its Codex plugin are documented in this file.
+All notable changes to ENJAZ FORCE Agent Skills and its Codex plugin are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this package adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
@@ -27,8 +27,8 @@ Entries reference the canonical skills (`create-app`, `develop-app`, `manage-app
 - `manage-app`: covered CLI connections through authenticating proxies (`--proxy-header`, `--proxy-header-command`, `TWENTY_PROXY_HEADERS`, `TWENTY_PROXY_HEADER_COMMAND`, `PROXY_AUTH_REQUIRED`).
 - `develop-app`: documented `api-key` connection providers for services that authenticate with a key the user pastes.
 - `develop-app`: documented `oauth-discovery` connection providers for services that publish their OAuth settings, such as remote MCP servers.
-- `use-twenty-mcp`: the Twenty MCP server now lists record tools that take the object as an argument by default (`find_records`, `create_records`); `/mcp?mode=direct` lists one tool per object and `learn_tools -> execute_tool` applies to `/mcp?mode=meta`.
-- Made Twenty UI the default for visible front components in `develop-app` and both app bootstrap instruction files, with essential renderer rules and links to current component APIs.
+- `use-twenty-mcp`: the ENJAZ FORCE MCP server now lists record tools that take the object as an argument by default (`find_records`, `create_records`); `/mcp?mode=direct` lists one tool per object and `learn_tools -> execute_tool` applies to `/mcp?mode=meta`.
+- Made ENJAZ FORCE UI the default for visible front components in `develop-app` and both app bootstrap instruction files, with essential renderer rules and links to current component APIs.
 - Consolidated canonical skills, shared references, and Codex metadata into `packages/twenty-agent-skills`, replacing the separate source and generated packages. The Codex plugin identifier remains `twenty`.
 - Build one distribution in ignored `dist/` for both the `skills` CLI and Codex. Individual skills contain their required references; only the publishing branch contains generated copies.
 - Publish the built distribution at the root of the `agent-skills` branch from `main`. Installation instructions use that branch and explain local installation before the first publish.
@@ -36,7 +36,7 @@ Entries reference the canonical skills (`create-app`, `develop-app`, `manage-app
 
 ## [0.1.0] - Unreleased
 
-The first version of the Twenty Codex plugin.
+The first version of the ENJAZ FORCE Codex plugin.
 
 ### Added
 
@@ -76,8 +76,8 @@ The first version of the Twenty Codex plugin.
 
 ### Skills (`skills/`)
 
-- `create-app` — scaffold a new Twenty app via `create-twenty-app`, with prompts for the Twenty instance URL and Docker vs existing-instance choice.
-- `develop-app` — add or modify Twenty app entities (objects, fields, logic functions, roles, views, layouts, skills, agents, connection providers, front components); enforces `yarn twenty dev:add` for entity generation and one-shot `yarn twenty dev --once` sync.
+- `create-app` — scaffold a new ENJAZ FORCE app via `create-twenty-app`, with prompts for the ENJAZ FORCE instance URL and Docker vs existing-instance choice.
+- `develop-app` — add or modify ENJAZ FORCE app entities (objects, fields, logic functions, roles, views, layouts, skills, agents, connection providers, front components); enforces `yarn twenty dev:add` for entity generation and one-shot `yarn twenty dev --once` sync.
 - `manage-app` — remotes, sync, build, deploy, logs, function execution, uninstall, and CI/CD for existing apps; requires explicit confirmation for production-affecting operations.
 - `publish-app` — README/About copy, package metadata, `defineApplication` marketplace fields, logos, screenshots, npm/marketplace publication.
 - `use-twenty-mcp` — workspace MCP connection, record retrieval, and readable Markdown output with linked record names.
@@ -87,7 +87,7 @@ The first version of the Twenty Codex plugin.
 
 - `concepts/how-apps-work.md` — foundational SDK packages, remotes, sync lifecycle, front component rendering, app file structure, key concepts (linked from every skill).
 - `develop-app/app-structure.md`, `data-model.md`, `front-components.md`, `layout.md`, `standalone-pages.md`, `logic.md`, `workflows.md`, `tests.md` — entity creation, file structure, validation checklist, full-page UI patterns, runtime verification.
-- `design/front-component-ui.md` — visual design rules, Twenty UI defaults, design tokens, component selection.
+- `design/front-component-ui.md` — visual design rules, ENJAZ FORCE UI defaults, design tokens, component selection.
 - `manage-app/cli-and-sync.md` — CLI command semantics, sync modes, build, deploy, logs, CI/CD; explicit ban on watch mode (`yarn twenty dev` without `--once`) for agent use.
 - `operations/command-execution.md` — external command execution patterns.
 - `publish-app/prepare-for-app-store.md` — npm/marketplace publication checklist.

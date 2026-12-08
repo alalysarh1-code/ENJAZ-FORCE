@@ -598,24 +598,24 @@ describe('OAuth (integration)', () => {
       return response.body.data.findApplicationRegistrationByClientId;
     };
 
-    it('should verify the Twenty CLI', async () => {
+    it('should verify the ENJAZ FORCE CLI', async () => {
       const metadata = await request(baseUrl)
         .get('/.well-known/oauth-authorization-server')
         .expect(200);
 
       expect(await lookUp(metadata.body.cli_client_id)).toEqual({
-        name: 'Twenty CLI',
+        name: 'ENJAZ FORCE CLI',
         logoUrl: '/images/oauth-clients/twenty-cli.svg',
         isVerified: true,
         isClaimingVerifiedClientName: false,
       });
     });
 
-    it('should flag a self-registered client that calls itself the Twenty CLI', async () => {
+    it('should flag a self-registered client that calls itself the ENJAZ FORCE CLI', async () => {
       const registration = await request(baseUrl)
         .post('/oauth/register')
         .send({
-          client_name: 'Twenty CLI',
+          client_name: 'ENJAZ FORCE CLI',
           redirect_uris: ['https://cli.example.com/callback'],
         })
         .expect(201);
@@ -628,7 +628,7 @@ describe('OAuth (integration)', () => {
       createdEntityIds.registrations.push(createdRegistration.id);
 
       expect(await lookUp(registration.body.client_id)).toEqual({
-        name: 'Twenty CLI',
+        name: 'ENJAZ FORCE CLI',
         logoUrl: null,
         isVerified: false,
         isClaimingVerifiedClientName: true,

@@ -17,7 +17,7 @@ export const PARTNER_SERVICES: readonly PartnerService[] = [
   },
   {
     title: msg`Self-hosted operations`,
-    body: msg`Deploy, upgrade and operate Twenty on your own infrastructure.`,
+    body: msg`Deploy, upgrade and operate ENJAZ FORCE on your own infrastructure.`,
   },
   {
     title: msg`Training & RevOps`,

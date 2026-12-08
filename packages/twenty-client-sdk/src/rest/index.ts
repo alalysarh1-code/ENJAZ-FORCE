@@ -259,7 +259,7 @@ export class RestApiClient {
         })
         .catch((refreshError: unknown) => {
           console.error(
-            'Twenty REST client: token refresh failed',
+            'ENJAZ FORCE REST client: token refresh failed',
             refreshError,
           );
 

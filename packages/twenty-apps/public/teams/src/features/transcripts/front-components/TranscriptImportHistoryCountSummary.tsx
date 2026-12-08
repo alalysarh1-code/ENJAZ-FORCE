@@ -32,10 +32,10 @@ export const TranscriptImportHistoryCountSummary = ({
             {t('Transcripts found')}
           </MetricRow>
           <MetricRow value={view.alreadyImportedCount}>
-            {t('Already in Twenty')}
+            {t('Already in ENJAZ FORCE')}
           </MetricRow>
           <MetricRow value={view.deletedCount}>
-            {t('Deleted in Twenty')}
+            {t('Deleted in ENJAZ FORCE')}
           </MetricRow>
           <MetricRow value={view.toImportCount}>{t('To import')}</MetricRow>
         </Card.Content>

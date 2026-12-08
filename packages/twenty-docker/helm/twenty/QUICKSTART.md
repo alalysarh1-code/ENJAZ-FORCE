@@ -1,4 +1,4 @@
-# Twenty Helm Chart - Quick Install
+# ENJAZ FORCE Helm Chart - Quick Install
 
 ## Simple Install
 

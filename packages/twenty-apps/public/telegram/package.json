@@ -1,8 +1,8 @@
 {
   "name": "@twentyhq/telegram",
   "version": "0.3.0",
-  "description": "Connect Telegram accounts to Twenty workspace members so they can use Twenty from Telegram.",
-  "author": "Twenty",
+  "description": "Connect Telegram accounts to ENJAZ FORCE workspace members so they can use ENJAZ FORCE from Telegram.",
+  "author": "ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "twenty": ">=2.62.0",

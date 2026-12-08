@@ -13,12 +13,12 @@ export const CODE_EDITOR_PROP_DESCRIPTIONS = {
   width: 'Width of the Monaco React section, in pixels or as a CSS length.',
   path: 'URI of the current model. Changing it selects or creates a model using Monaco React behavior.',
   theme:
-    'Monaco theme name. Takes precedence over `options.theme`, which takes precedence over the Twenty theme. Define custom themes in `beforeMount`.',
+    'Monaco theme name. Takes precedence over `options.theme`, which takes precedence over the ENJAZ FORCE theme. Define custom themes in `beforeMount`.',
   loading:
-    'Content shown while Monaco loads or `isLoading` is true. Defaults to the Twenty Loader.',
+    'Content shown while Monaco loads or `isLoading` is true. Defaults to the ENJAZ FORCE Loader.',
   line: 'Line revealed when the editor mounts or this prop changes.',
   options:
-    'Monaco editor options merged over Twenty defaults. Explicit values, including padding, replace the corresponding defaults. The `theme` prop takes precedence over `options.theme`.',
+    'Monaco editor options merged over ENJAZ FORCE defaults. Explicit values, including padding, replace the corresponding defaults. The `theme` prop takes precedence over `options.theme`.',
   overrideServices:
     'Monaco services passed through when the editor is created.',
   saveViewState:
@@ -27,12 +27,12 @@ export const CODE_EDITOR_PROP_DESCRIPTIONS = {
     'Keeps the current model when the editor unmounts. Defaults to false. The caller owns disposal of retained models.',
   className: 'Class applied to the Monaco editor-container div.',
   wrapperProps:
-    'Native props passed unchanged to the Monaco React section around the editor and Monaco React loading content. Use this section for layout styles and a measurable native ref. Not applied to the separate Twenty loader during initial Monaco configuration or `isLoading`. Native styles can override the section sizing.',
+    'Native props passed unchanged to the Monaco React section around the editor and Monaco React loading content. Use this section for layout styles and a measurable native ref. Not applied to the separate ENJAZ FORCE loader during initial Monaco configuration or `isLoading`. Native styles can override the section sizing.',
   containerProps:
-    "Native props, className and style for the outer Twenty group div. Its default `display: contents` preserves the Monaco section's parent sizing and flex layout without creating a layout box. Background, border, padding and dimensions require overriding `display`. Prefer `wrapperProps` for section layout styles. Its keyboard handler runs before focused editor keystrokes stop propagating.",
-  ref: 'Ref to the outer Twenty group div, which has no measurable layout box with its default `display: contents`. Use `wrapperProps` for a measurable section ref or `onMount` for the Monaco editor instance.',
+    "Native props, className and style for the outer ENJAZ FORCE group div. Its default `display: contents` preserves the Monaco section's parent sizing and flex layout without creating a layout box. Background, border, padding and dimensions require overriding `display`. Prefer `wrapperProps` for section layout styles. Its keyboard handler runs before focused editor keystrokes stop propagating.",
+  ref: 'Ref to the outer ENJAZ FORCE group div, which has no measurable layout box with its default `display: contents`. Use `wrapperProps` for a measurable section ref or `onMount` for the Monaco editor instance.',
   beforeMount:
-    'Called with Monaco before editor creation, after the Twenty theme has been defined. Use it to register custom themes or languages.',
+    'Called with Monaco before editor creation, after the ENJAZ FORCE theme has been defined. Use it to register custom themes or languages.',
   onMount:
     'Called when the editor is ready, with the editor instance and the Monaco namespace. The selected theme is already applied.',
   onValidate:

@@ -56,8 +56,8 @@ try {
   const paths = await packager({
     dir: stagingDirectory,
     out: process.env.TWENTY_COMPANION_OUTPUT_DIR ?? 'release',
-    name: 'Twenty',
-    executableName: 'Twenty',
+    name: 'ENJAZ FORCE',
+    executableName: 'ENJAZ FORCE',
     appBundleId: 'com.twenty.companion',
     icon: join(process.cwd(), 'assets/twenty.icns'),
     platform: 'darwin',
@@ -72,18 +72,18 @@ try {
       LSUIElement: false,
       LSMinimumSystemVersion: '14.2',
       NSMicrophoneUsageDescription:
-        'Twenty records your voice during calls you choose to capture.',
+        'ENJAZ FORCE records your voice during calls you choose to capture.',
       NSAudioCaptureUsageDescription:
-        'Twenty records call audio so it can be saved to your Twenty workspace.',
+        'ENJAZ FORCE records call audio so it can be saved to your ENJAZ FORCE workspace.',
       NSAccessibilityUsageDescription:
-        'Twenty detects meetings and shows recording controls.',
+        'ENJAZ FORCE detects meetings and shows recording controls.',
     },
   });
   for (const directory of paths)
     await access(
       join(
         directory,
-        'Twenty.app/Contents/Resources/app.asar.unpacked/node_modules/@recallai/desktop-sdk/desktop_sdk_macos_exe',
+        'ENJAZ FORCE.app/Contents/Resources/app.asar.unpacked/node_modules/@recallai/desktop-sdk/desktop_sdk_macos_exe',
       ),
     );
   console.log(paths.join('\n'));

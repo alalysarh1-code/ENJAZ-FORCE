@@ -16,7 +16,7 @@ export const GranolaDangerZoneSection = ({
     const confirmationResult = await openCommandConfirmationModal({
       title: t('Disconnect Granola'),
       subtitle: t(
-        'This removes the API key and stops live sync. Recordings already in Twenty are kept.',
+        'This removes the API key and stops live sync. Recordings already in ENJAZ FORCE are kept.',
       ),
       confirmButtonText: t('Disconnect'),
       confirmButtonAccent: 'danger',

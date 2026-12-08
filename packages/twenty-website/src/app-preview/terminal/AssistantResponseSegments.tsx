@@ -125,7 +125,7 @@ const buildCustomerParagraph = (
     onObjectCreated ? () => onObjectCreated(COMPANIES_ID) : undefined,
   ),
   text(
-    ' object that ships with Twenty, so accounts, domain favicons, and the People relation work for free. ',
+    ' object that ships with ENJAZ FORCE, so accounts, domain favicons, and the People relation work for free. ',
   ),
   node('customer-file', <FileLink>payload.object.ts</FileLink>),
   text(' points its '),
@@ -212,7 +212,7 @@ const WRAPUP_PARAGRAPH: StreamingSegment[] = [
       href="https://twenty.com/developers"
       onClick={(event) => event.preventDefault()}
     >
-      Twenty app-building docs
+      ENJAZ FORCE app-building docs
     </ReferenceLink>,
   ),
   text('.'),

@@ -110,7 +110,7 @@ Le parti sottoposte a rendering mantengono attributi nativi, gestori, ref, `clas
 
 ## Elementi oggetto e raggruppati {#object-and-grouped-items}
 
-Gli elementi possono essere stringhe o oggetti arbitrari. Usa `itemToStringValue` per fornire il testo utilizzato per il filtraggio, il completamento e l'invio del modulo. Gli oggetti con la forma `{ value, label }` utilizzano automaticamente la relativa etichetta. Esegui il rendering dello stesso valore dell'elemento fornito tramite Root; non sono richieste forme di elemento specifiche di Twenty né props per l'uguaglianza di selezione. Autocomplete gestisce l'input di testo anziché un valore oggetto selezionato separato.
+Gli elementi possono essere stringhe o oggetti arbitrari. Usa `itemToStringValue` per fornire il testo utilizzato per il filtraggio, il completamento e l'invio del modulo. Gli oggetti con la forma `{ value, label }` utilizzano automaticamente la relativa etichetta. Esegui il rendering dello stesso valore dell'elemento fornito tramite Root; non sono richieste forme di elemento specifiche di ENJAZ FORCE né props per l'uguaglianza di selezione. Autocomplete gestisce l'input di testo anziché un valore oggetto selezionato separato.
 
 Per i dati raggruppati, passa gruppi con un array `items`. Root preserva il tipo di elemento per `itemToStringValue` e `onItemHighlighted`. Esegui il rendering degli elementi figlio filtrati di ciascun gruppo tramite `Group` e `Collection`:
 
@@ -178,7 +178,7 @@ export const GroupedCityInput = () => (
 
 <StoryEmbed storyId="ui-input-autocomplete-collections--grouped-objects" title="Suggerimenti di oggetti raggruppati" height={440} />
 
-`Item.startIcon`, `Item.endIcon` e `Item.description` forniscono contenuto di supporto. Componi `Trigger` e `Clear` con il [Button](/it/ui/primitives/input/button) di Twenty UI tramite `render`. `Icon` può contenere un'icona da `twenty-ui/icon`. Mantieni `Status` e `Empty` montati durante l'aggiornamento dei relativi elementi figlio affinché gli screen reader possano annunciare le modifiche.
+`Item.startIcon`, `Item.endIcon` e `Item.description` forniscono contenuto di supporto. Componi `Trigger` e `Clear` con il [Button](/it/ui/primitives/input/button) di ENJAZ FORCE UI tramite `render`. `Icon` può contenere un'icona da `twenty-ui/icon`. Mantieni `Status` e `Empty` montati durante l'aggiornamento dei relativi elementi figlio affinché gli screen reader possano annunciare le modifiche.
 
 ## Filtraggio esterno e suggerimenti del server {#external-filtering-and-server-suggestions}
 
@@ -229,7 +229,7 @@ Mantieni Root montato quando i risultati arrivano in modo asincrono. Controlla `
 
 ## Composizione dell'input e moduli nativi {#input-composition-and-native-forms}
 
-`Input` accetta `size="sm"` o `size="md"` e utilizza gli stessi stili di [Input](/it/ui/primitives/input/input). Componilo con un input esistente usando `render`. Il controllo composto gestisce quindi il proprio aspetto: `Input` non aggiunge stili di Input e ignora `size`, ma passa comunque `className`, attributi nativi, gestori, ref e attributi di stato. Inoltrali all'elemento di input effettivo. Esegui il rendering di `Input` di Twenty UI per mantenere l'aspetto standard.
+`Input` accetta `size="sm"` o `size="md"` e utilizza gli stessi stili di [Input](/it/ui/primitives/input/input). Componilo con un input esistente usando `render`. Il controllo composto gestisce quindi il proprio aspetto: `Input` non aggiunge stili di Input e ignora `size`, ma passa comunque `className`, attributi nativi, gestori, ref e attributi di stato. Inoltrali all'elemento di input effettivo. Esegui il rendering di `Input` di ENJAZ FORCE UI per mantenere l'aspetto standard.
 
 `InputGroup` fornisce layout e un'ancora senza aggiungere bordi all'input. Può contenere chip o eseguire il rendering di un wrapper esistente. Usa [InputGroup](/it/ui/primitives/input/input-group) tramite la relativa prop `render` quando l'intero gruppo richiede lo stile di input, come nella story dei suggerimenti di oggetti raggruppati. Un `Input` senza `render` al suo interno perde il proprio bordo. Assegna all'input un'etichetta accessibile oppure componilo con [Field](/it/ui/primitives/input/field).
 

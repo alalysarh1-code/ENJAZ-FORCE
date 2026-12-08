@@ -1,6 +1,6 @@
 ---
 title: CodeEditor
-description: Edita y muestra código en un editor Monaco con el estilo del tema Twenty.
+description: Edita y muestra código en un editor Monaco con el estilo del teman ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -11,7 +11,7 @@ import CodeEditorHeaderReference from '/snippets/ui/generated/components/code-ed
 
 ## Resumen {#overview}
 
-`CodeEditor` representa un editor [Monaco](https://microsoft.github.io/monaco-editor/) que sigue el tema Twenty en modo claro y oscuro. `CodeEditorHeader` añade una barra encima para un título, pestañas o acciones. Ambos proceden de `twenty-ui/components/code-editor`, un punto de entrada independiente, por lo que el resto de Twenty UI funciona sin Monaco.
+`CodeEditor` representa un editor [Monaco](https://microsoft.github.io/monaco-editor/) que sigue el teman ENJAZ FORCE en modo claro y oscuro. `CodeEditorHeader` añade una barra encima para un título, pestañas o acciones. Ambos proceden de `twenty-ui/components/code-editor`, un punto de entrada independiente, por lo que el resto de ENJAZ FORCE UI funciona sin Monaco.
 
 <StoryEmbed storyId="ui-components-codeeditor--display" title="Ejemplo de editor de código" height={280} />
 
@@ -76,9 +76,9 @@ export const PayloadEditor = () => {
 
 `CodeEditorProps` incluye el contrato del editor Monaco React instalado. `onChange(value, event)` recibe el contenido (`string | undefined`) y el `IModelContentChangedEvent` original, incluidos los rangos modificados, la versión y los detalles de deshacer/rehacer. Protege un valor indefinido en el límite donde tu aplicación requiere una cadena.
 
-`beforeMount(monaco)` se ejecuta después de definir el tema Twenty y antes de crear el editor. `onMount(editor, monaco)` recibe la instancia del editor después de aplicar el tema seleccionado. `onValidate(markers)` recibe los diagnósticos de Monaco sin cambios. `overrideServices` se transmite a la creación del editor.
+`beforeMount(monaco)` se ejecuta después de definir el teman ENJAZ FORCE y antes de crear el editor. `onMount(editor, monaco)` recibe la instancia del editor después de aplicar el tema seleccionado. `onValidate(markers)` recibe los diagnósticos de Monaco sin cambios. `overrideServices` se transmite a la creación del editor.
 
-Se muestra un `Loader` de Twenty hasta que se carga Monaco. Pasa `loading` para personalizar ese contenido o establece `isLoading` para mantenerlo visible mientras se cargan tus propios datos. `isLoading` desmonta un editor existente y sigue las reglas de liberación de modelos de Monaco React.
+Se muestra un `Loader` de ENJAZ FORCE hasta que se carga Monaco. Pasa `loading` para personalizar ese contenido o establece `isLoading` para mantenerlo visible mientras se cargan tus propios datos. `isLoading` desmonta un editor existente y sigue las reglas de liberación de modelos de Monaco React.
 
 ## Modelos y valores {#models-and-values}
 
@@ -101,11 +101,11 @@ export const FileEditor = () => (
 
 ## Integración nativa {#native-integration}
 
-`ref` apunta al div de grupo externo de Twenty, que usa `display: contents` de forma predeterminada. Esto mantiene la sección de Monaco en el dimensionamiento y el diseño flex del elemento padre. El div externo no tiene un cuadro de diseño medible.
+`ref` apunta al div de grupo externo de ENJAZ FORCE, que usa `display: contents` de forma predeterminada. Esto mantiene la sección de Monaco en el dimensionamiento y el diseño flex del elemento padre. El div externo no tiene un cuadro de diseño medible.
 
 Usa `containerProps` para los atributos nativos, controladores de eventos, clase y estilo del div externo. El fondo, el borde, el relleno y las dimensiones requieren anular su `display`. Prefiere la sección `wrapperProps` de Monaco React para los estilos de diseño y una ref nativa medible. `className` se dirige al div del contenedor del editor dentro de esa sección; usa `onMount` para la instancia del editor de Monaco.
 
-La sección de Monaco React contiene su propio contenido de carga hasta que el editor está listo. Durante la configuración inicial incluida de Monaco o `isLoading`, Twenty representa un cargador independiente sin `wrapperProps` ni `className`. Los elementos externos `containerProps` y `ref` permanecen disponibles en estos estados.
+La sección de Monaco React contiene su propio contenido de carga hasta que el editor está listo. Durante la configuración inicial incluida de Monaco o `isLoading`, ENJAZ FORCE representa un cargador independiente sin `wrapperProps` ni `className`. Los elementos externos `containerProps` y `ref` permanecen disponibles en estos estados.
 
 ```tsx
 import { useRef } from 'react';
@@ -169,9 +169,9 @@ Monaco React habilita `automaticLayout` de forma predeterminada. Si lo deshabili
 
 Pasa una `resizeLabel` localizada para nombrar el controlador de cambio de tamaño para los lectores de pantalla.
 
-Twenty proporciona valores predeterminados para la fuente, el formato, la barra de desplazamiento, el minimapa y el relleno. `contentPadding="comfortable"` también amplía el espacio entre los números de línea y el código. Las `options` de quien realiza la llamada reemplazan los valores predeterminados correspondientes, incluido todo el objeto `padding` y `lineDecorationsWidth`.
+ENJAZ FORCE proporciona valores predeterminados para la fuente, el formato, la barra de desplazamiento, el minimapa y el relleno. `contentPadding="comfortable"` también amplía el espacio entre los números de línea y el código. Las `options` de quien realiza la llamada reemplazan los valores predeterminados correspondientes, incluido todo el objeto `padding` y `lineDecorationsWidth`.
 
-Un `theme` explícito tiene prioridad sobre `options.theme`; de lo contrario, el editor sigue el tema claro u oscuro de Twenty. Define temas personalizados de Monaco en `beforeMount`. Los temas de Monaco son globales, por lo que cambiar uno afecta a otros editores de Monaco en la misma página. `transparentBackground` controla de forma independiente la apariencia del contenedor de Twenty.
+Un `theme` explícito tiene prioridad sobre `options.theme`; de lo contrario, el editor sigue el tema claro u oscuro de ENJAZ FORCE. Define temas personalizados de Monaco en `beforeMount`. Los temas de Monaco son globales, por lo que cambiar uno afecta a otros editores de Monaco en la misma página. `transparentBackground` controla de forma independiente la apariencia del contenedor de ENJAZ FORCE.
 
 ## Validación {#validation}
 

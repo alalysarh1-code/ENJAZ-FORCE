@@ -1,6 +1,6 @@
 ---
 title: Estrutura do projeto
-description: O que há dentro de um app Twenty criado com scaffold — arquivos, pastas e o que cada um faz.
+description: O que há dentro de um app ENJAZ FORCE criado com scaffold — arquivos, pastas e o que cada um faz.
 ---
 
 Um novo app gerado por `npx create-twenty-app` se parece com isto:
@@ -55,7 +55,7 @@ my-twenty-app/
 
 ## Dependências
 
-Ambos os pacotes Twenty SDK pertencem a `devDependencies`, não a `dependencies`:
+Ambos os pacotes ENJAZ FORCE SDK pertencem a `devDependencies`, não a `dependencies`:
 
 ```json filename="package.json"
 {
@@ -71,7 +71,7 @@ Ambos os pacotes Twenty SDK pertencem a `devDependencies`, não a `dependencies`
 O scaffolder fixa `twenty-sdk` e `twenty-client-sdk` para a sua própria versão — mantenha os dois sincronizados ao atualizar.
 
 * **`twenty-sdk`** inclui a CLI `twenty` e as ferramentas de build/scaffolding. Ele é executado apenas durante o desenvolvimento e o build e nunca é importado pelo runtime do aplicativo publicado.
-* **`twenty-client-sdk`** *é* importado pelo código do seu aplicativo (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), mas a Twenty o fornece em tempo de execução — as funções de lógica o obtêm de uma camada SDK gerada, e os componentes de front o resolvem a partir de módulos servidos pelo servidor. A cópia instalada é usada apenas para verificação de tipos e para o build no momento do deploy, então ela nunca precisa ser incluída no bundle implantado.
+* **`twenty-client-sdk`** *é* importado pelo código do seu aplicativo (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), mas an ENJAZ FORCE o fornece em tempo de execução — as funções de lógica o obtêm de uma camada SDK gerada, e os componentes de front o resolvem a partir de módulos servidos pelo servidor. A cópia instalada é usada apenas para verificação de tipos e para o build no momento do deploy, então ela nunca precisa ser incluída no bundle implantado.
 
 Manter qualquer um dos pacotes em `dependencies` o inclui no bundle de runtime do aplicativo instalado, onde ele é peso morto. `twenty dev:build` emite um aviso quando qualquer um deles ainda está listado em `dependencies`.
 

@@ -1,13 +1,13 @@
 ---
 title: Тестирование
-description: Настройка Vitest, интеграционные тесты с использованием реального сервера Twenty, проверка типов и CI с GitHub Actions.
+description: Настройка Vitest, интеграционные тесты с использованием реального сервера ENJAZ FORCE, проверка типов и CI с GitHub Actions.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Обзор {#overview}
 
-Используйте автономный CLI с `--json`, чтобы собирать, публиковать, устанавливать и удалять приложение из тестового кода. Установите его глобально с помощью `npm install -g twenty`. В сочетании с [Vitest](https://vitest.dev/) и типизированными клиентами API вы можете писать интеграционные тесты, которые проверяют, что ваше приложение работает сквозным образом на реальном сервере Twenty.
+Используйте автономный CLI с `--json`, чтобы собирать, публиковать, устанавливать и удалять приложение из тестового кода. Установите его глобально с помощью `npm install -g twenty`. В сочетании с [Vitest](https://vitest.dev/) и типизированными клиентами API вы можете писать интеграционные тесты, которые проверяют, что ваше приложение работает сквозным образом на реальном сервере ENJAZ FORCE.
 
 ## Использование пакетов npm {#using-npm-packages}
 
@@ -156,7 +156,7 @@ it('installs the app', async () => {
 
 ## Запуск тестов {#running-tests}
 
-Убедитесь, что ваш локальный сервер Twenty запущен, затем:
+Убедитесь, что ваш локальный сервер ENJAZ FORCE запущен, затем:
 
 ```bash filename="Terminal"
 yarn test
@@ -180,7 +180,7 @@ twenty app typecheck
 
 ## CI с GitHub Actions {#ci-with-github-actions}
 
-Скэффолдер генерирует готовый к использованию рабочий процесс в `.github/workflows/ci.yml`. При каждом пуше в `main` и каждом pull request он запускает эфемерный сервер Twenty в раннере (через экшен `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), затем выполняет `yarn lint`, `yarn typecheck`, `yarn test:unit` и `yarn test` с `TWENTY_API_URL` / `TWENTY_API_KEY`, указывающими на этот сервер. Секреты не требуются, и вы можете зафиксировать версию сервера через переменную окружения `TWENTY_VERSION` в начале рабочего процесса.
+Скэффолдер генерирует готовый к использованию рабочий процесс в `.github/workflows/ci.yml`. При каждом пуше в `main` и каждом pull request он запускает эфемерный сервер ENJAZ FORCE в раннере (через экшен `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test`), затем выполняет `yarn lint`, `yarn typecheck`, `yarn test:unit` и `yarn test` с `TWENTY_API_URL` / `TWENTY_API_KEY`, указывающими на этот сервер. Секреты не требуются, и вы можете зафиксировать версию сервера через переменную окружения `TWENTY_VERSION` в начале рабочего процесса.
 
 См. раздел [Публикация → Автоматизированный CI/CD](/ru/developers/extend/apps/operations/publishing#automated-cicd-scaffolded-workflows) для полного пошагового руководства по трем сгенерированным рабочим процессам (`ci.yml`, конвейер деплоя `cd.yml` и `publish.yml` для публикации в npm).
 

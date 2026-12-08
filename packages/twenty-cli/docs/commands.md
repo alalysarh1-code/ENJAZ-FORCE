@@ -35,7 +35,7 @@ twenty local logs --no-follow
 twenty local stop
 ```
 
-`local` runs the full Twenty development environment, including the web UI, API,
+`local` runs the full ENJAZ FORCE development environment, including the web UI, API,
 worker and databases. Docker must be installed and running with a local socket
 context; remote Docker endpoints are rejected. These commands need neither an
 app directory nor a saved workspace connection. They do not sign in, change
@@ -218,7 +218,7 @@ stays enabled.
 
 When an identity-aware proxy such as Cloudflare Access, Google IAP, Pomerium or
 oauth2-proxy sits in front of the server, the CLI's requests reach the proxy's
-sign-in page instead of Twenty and fail with `PROXY_AUTH_REQUIRED` (exit 3).
+sign-in page instead of ENJAZ FORCE and fail with `PROXY_AUTH_REQUIRED` (exit 3).
 Give the CLI the proxy's credentials as HTTP headers, either fixed values or a
 command that prints fresh ones:
 
@@ -240,8 +240,8 @@ URL, saved proxy settings are not carried over unless you pass them again.
 The command runs through your shell when a request first needs it, at most once
 per CLI invocation, and must print one `Name: value` line per header within 60
 seconds. If the proxy rejects the headers (a redirect to its sign-in page, or a
-401/403 that is not a Twenty JSON response), the CLI runs the command again and
-retries the request once; the proxy rejected it before Twenty received it.
+401/403 that is not an ENJAZ FORCE JSON response), the CLI runs the command again and
+retries the request once; the proxy rejected it before ENJAZ FORCE received it.
 Command headers take precedence over fixed headers of the same name.
 
 For CI and other environments without a saved remote, set `TWENTY_PROXY_HEADERS`
@@ -512,7 +512,7 @@ rest, and name the remote when you pass `--remote`.
 
 The name must be a valid npm package name, otherwise the command fails with
 `INVALID_APP_NAME` (exit 2). The app is created in `./<name>` unless `--path`
-says otherwise; `--display-name` and `--description` set what Twenty shows.
+says otherwise; `--display-name` and `--description` set what ENJAZ FORCE shows.
 
 The target must not exist yet or be an empty directory; anything else fails with
 `APP_PATH_UNAVAILABLE` (exit 6) and nothing is written. The template is rendered
@@ -1289,7 +1289,7 @@ twenty app publish --path ./apps/billing --tag beta --json
 ```
 
 Builds and typechecks the app, packs that exact build, then publishes the
-package with public access. No Twenty remote or workspace authentication is
+package with public access. No ENJAZ FORCE remote or workspace authentication is
 required. Publishing to npm does not sync or install the app in a workspace.
 
 ### Registry and provenance
@@ -1308,7 +1308,7 @@ the app. npm's package-file selection still applies.
 If `package.json` has a `files` field, it must include `manifest.json` and the
 generated app files; the command rejects an incomplete package before
 publication. npm excludes the root `yarn.lock` from packages, so the CLI also
-packs it as `dependencies/yarn.lock`, where Twenty reads it at install.
+packs it as `dependencies/yarn.lock`, where ENJAZ FORCE reads it at install.
 
 Temporary packages and build snapshots are removed after completion or failure.
 
@@ -1323,14 +1323,14 @@ subprocess exit code and captured output.
 If publication is interrupted after sending the package, check the registry
 before retrying, since the version may already have been published.
 
-### Publish to a private Twenty registry
+### Publish to a private ENJAZ FORCE registry
 
 ```sh
 twenty app publish --private --remote staging
 twenty app publish --private --path ./apps/billing --json
 ```
 
-`--private` publishes the same built package to the selected Twenty server
+`--private` publishes the same built package to the selected ENJAZ FORCE server
 registry instead of npm.
 
 It uses the normal saved remote or environment credentials, requests a tarball

@@ -58,7 +58,7 @@ export const recallWebhookRouteHandler = (
 
   if (!isNonEmptyString(workspaceId)) {
     throw new Error(
-      'Webhook payload is missing the Twenty workspace id in the Recall bot metadata',
+      'Webhook payload is missing the ENJAZ FORCE workspace id in the Recall bot metadata',
     );
   }
 

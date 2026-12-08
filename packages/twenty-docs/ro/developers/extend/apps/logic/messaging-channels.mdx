@@ -1,18 +1,18 @@
 ---
 title: Canale de mesagerie
-description: Aduceți conversațiile de la orice furnizor în înregistrările Message și Message Thread ale Twenty.
+description: Aduceți conversațiile de la orice furnizor în înregistrările Message și Message Thread ale ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Un **canal de mesagerie** permite aplicației dvs. să introducă conversații de la un furnizor extern — LinkedIn, WhatsApp, SMS, o căsuță de primire din aplicație — în aceleași înregistrări `Message` și `Message Thread` pe care Twenty le folosește pentru e-mail. Firele de conversație pe care le ingerați apar în înregistrările Persoană, Companie și Oportunitate ale persoanelor din acestea, în cronologie și în căutare, fără interfață personalizată.
+Un **canal de mesagerie** permite aplicației dvs. să introducă conversații de la un furnizor extern — LinkedIn, WhatsApp, SMS, o căsuță de primire din aplicație — în aceleași înregistrări `Message` și `Message Thread` pe care ENJAZ FORCE le folosește pentru e-mail. Firele de conversație pe care le ingerați apar în înregistrările Persoană, Companie și Oportunitate ale persoanelor din acestea, în cronologie și în căutare, fără interfață personalizată.
 
-Modelul de mesaje al Twenty este intenționat neutru față de canal: un mesaj are participanți, text, un marcaj temporal și un fir de conversație; un participant are un `handle` și un link opțional către o Persoană. Nimic din acesta nu este specific e-mailului. Un canal este cel care leagă un flux al acestor mesaje de un cont de la un furnizor.
+Modelul de mesaje al ENJAZ FORCE este intenționat neutru față de canal: un mesaj are participanți, text, un marcaj temporal și un fir de conversație; un participant are un `handle` și un link opțional către o Persoană. Nimic din acesta nu este specific e-mailului. Un canal este cel care leagă un flux al acestor mesaje de un cont de la un furnizor.
 
 <Note>
-**Beta — și este posibil să nu fie încă disponibil în instanța dvs.** Canalele de mesaje deținute de aplicație sunt noi; API-ul descris aici se poate modifica și este posibil să nu fie disponibil în versiunea de Twenty pe care o utilizați. Verificați dacă `createMessageChannel` există în SDK-ul dvs. înainte de a construi pe baza acestuia.
+**Beta — și este posibil să nu fie încă disponibil în instanța dvs.** Canalele de mesaje deținute de aplicație sunt noi; API-ul descris aici se poate modifica și este posibil să nu fie disponibil în versiunea de ENJAZ FORCE pe care o utilizați. Verificați dacă `createMessageChannel` există în SDK-ul dvs. înainte de a construi pe baza acestuia.
 </Note>
 
 ## Cerințe {#prerequisites}
@@ -47,7 +47,7 @@ export const linkedinRegisterConnectionHandler = async (payload: {
 
 ### `identificator` {#handle}
 
-Identitatea contului **așa cum o denumește furnizorul** — un URN de membru LinkedIn, un număr de telefon E.164, un ID de utilizator limitat la spațiul de lucru. Twenty îl tratează ca opac. Este valoarea cu care comparați încărcăturile utile primite și cea care decide dacă un mesaj ingerat este de intrare sau de ieșire.
+Identitatea contului **așa cum o denumește furnizorul** — un URN de membru LinkedIn, un număr de telefon E.164, un ID de utilizator limitat la spațiul de lucru. ENJAZ FORCE îl tratează ca opac. Este valoarea cu care comparați încărcăturile utile primite și cea care decide dacă un mesaj ingerat este de intrare sau de ieșire.
 
 Alegeți cel mai stabil identificator oferit de furnizor. Un handle care se modifică atunci când utilizatorul își schimbă numele îi va împărți istoricul între două canale.
 
@@ -66,12 +66,12 @@ Membrul care deține conexiunea de bază își poate citi întotdeauna integral 
 Alegeți în funcție de cât de private sunt mesajele furnizorului, nu în funcție de ceea ce este convenabil de afișat. Căsuțele de primire personale (mesajele directe LinkedIn, WhatsApp personal) necesită `METADATA`; cele partajate (o căsuță de primire pentru asistență, un număr de echipă) necesită `SHARE_EVERYTHING`.
 
 <Warning>
-`visibility` este singurul lucru care stă între conversațiile private ale unui membru și restul spațiului de lucru. Twenty vă obligă în mod intenționat să îl specificați, în loc să moșteniți o valoare implicită care ar putea partaja excesiv.
+`visibility` este singurul lucru care stă între conversațiile private ale unui membru și restul spațiului de lucru. ENJAZ FORCE vă obligă în mod intenționat să îl specificați, în loc să moșteniți o valoare implicită care ar putea partaja excesiv.
 </Warning>
 
 ## Ingerarea mesajelor {#ingesting-messages}
 
-După ce canalul există, `ingestMessages` scrie conversațiile în acesta. Gruparea în fire, eliminarea duplicatelor, asocierea canalelor și confidențialitatea per mesaj sunt gestionate pe server — aceeași cale pe care o folosește importul de e-mail propriu al Twenty.
+După ce canalul există, `ingestMessages` scrie conversațiile în acesta. Gruparea în fire, eliminarea duplicatelor, asocierea canalelor și confidențialitatea per mesaj sunt gestionate pe server — aceeași cale pe care o folosește importul de e-mail propriu al ENJAZ FORCE.
 
 ```ts src/logic-functions/handlers/linkedin-inbound-handler.ts
 import { ingestMessages } from 'twenty-sdk/logic-function';
@@ -156,7 +156,7 @@ Atașamentele urmează `visibility` al canalului, la fel ca corpul mesajului: cu
 
 ### Asocierea participanților cu Persoane {#linking-participants-to-people}
 
-Un participant neasociat mută conversația pe pagina fără înregistrare, astfel încât fiecare participant ar trebui să ajungă asociat unei Persoane. Există două moduri de a ajunge acolo: lasă Twenty să potrivească identificatorii cu un câmp de persoană sau rezolvă tu însuți persoana.
+Un participant neasociat mută conversația pe pagina fără înregistrare, astfel încât fiecare participant ar trebui să ajungă asociat unei Persoane. Există două moduri de a ajunge acolo: lasă ENJAZ FORCE să potrivească identificatorii cu un câmp de persoană sau rezolvă tu însuți persoana.
 
 #### Potrivește după un câmp de persoană {#match-on-a-person-field}
 
@@ -174,13 +174,13 @@ await createMessageChannel({
 });
 ```
 
-Funcționează orice câmp de persoană activ de tip e-mailuri, telefoane, linkuri sau text, inclusiv unul pe care aplicația ta l-a adăugat cu [`defineField`](/ro/developers/extend/apps/data/extending-objects) (de exemplu, un nume de utilizator Instagram). Așadar, Twenty:
+Funcționează orice câmp de persoană activ de tip e-mailuri, telefoane, linkuri sau text, inclusiv unul pe care aplicația ta l-a adăugat cu [`defineField`](/ro/developers/extend/apps/data/extending-objects) (de exemplu, un nume de utilizator Instagram). Așadar, ENJAZ FORCE:
 
 * **stochează identificatorii în forma canonică a câmpului**: numerele de telefon ca `+` și cifre (trimiteți numere E.164), linkurile cu litere mici, fără schemă, `www`, fragment sau bară oblică finală, păstrând șirul de interogare așa cum a fost trimis, deoarece poate identifica profilul (`linkedin.com/in/ada`, `facebook.com/profile.php?id=111`), iar e-mailurile și textul cu litere mici. Identificatorul propriu al canalului este stocat în același mod, iar un identificator fără valoare utilizabilă este respins.
 * **asociază fiecare participant pe care îl lăsați neasociat** cu persoana al cărei câmp conține acea valoare, mai întâi valorile principale, apoi cea mai veche persoană.
 * **realizează din nou potrivirea când se schimbă persoanele**: adăugarea valorii la o persoană îi asociază conversațiile anterioare, iar eliminarea ei le eliberează.
 
-Un `personId` pe care îl transmiteți are în continuare prioritate, inclusiv când altcineva dobândește sau pierde ulterior acea valoare. Câmpul este setat o singură dată, la creare; dacă este șters sau dezactivat, importarea datelor în canal este refuzată în loc să fie stocați identificatori pe care Twenty nu îi mai poate normaliza.
+Un `personId` pe care îl transmiteți are în continuare prioritate, inclusiv când altcineva dobândește sau pierde ulterior acea valoare. Câmpul este setat o singură dată, la creare; dacă este șters sau dezactivat, importarea datelor în canal este refuzată în loc să fie stocați identificatori pe care ENJAZ FORCE nu îi mai poate normaliza.
 
 Alegeți identificatori care sunt atât stabili, cât și stocați în contacte. Pentru LinkedIn, aceasta înseamnă URL-ul profilului public, nu URN-ul de membru; păstrați propria mapare dacă aveți nevoie de URN pentru a apela furnizorul.
 
@@ -201,7 +201,7 @@ participants: [
 
 Determinați id-ul în funcție de modul în care este stocată identitatea furnizorului dvs. — folosind `Person.linkedinLink` sau un câmp de identitate pe care l-a adăugat aplicația dvs. cu [`defineField`](/ro/developers/extend/apps/data/extending-objects). ID-urile necunoscute sunt respinse de la început, în loc să fie stocate ca legături orfane.
 
-După ce un participant este asociat, Twenty construiește țintele firului, iar conversația apare pe pagina de înregistrare a acelei Persoane și pe cea a companiei sale, exact așa cum apare un fir de e-mail.
+După ce un participant este asociat, ENJAZ FORCE construiește țintele firului, iar conversația apare pe pagina de înregistrare a acelei Persoane și pe cea a companiei sale, exact așa cum apare un fir de e-mail.
 
 Este acceptat și `workspaceMemberId`, pentru un participant care este membru al acestui spațiu de lucru, nu un contact. Este **numai pentru atribuire**: țintele firului sunt construite exclusiv din `personId` — la fel ca pentru e-mail — astfel încât un participant asociat numai unui membru al spațiului de lucru apare în fir, dar nu asociază conversația cu nicio pagină de înregistrare. Transmiteți `personId` când doriți ca firul să apară undeva.
 
@@ -230,7 +230,7 @@ export default defineMessagingProvider({
 });
 ```
 
-`conversationStyle` stabilește modul în care Twenty afișează conversațiile furnizorului: `'chat'` afișează bule de mesaje grupate după expeditor, ca într-o aplicație de mesagerie, iar `'email'` afișează aspectul firului de e-mail. Fără aceasta, canalele aplicației păstrează aspectul de chat. Necesită `"engines": { "twenty": ">=2.58.0" }`.
+`conversationStyle` stabilește modul în care ENJAZ FORCE afișează conversațiile furnizorului: `'chat'` afișează bule de mesaje grupate după expeditor, ca într-o aplicație de mesagerie, iar `'email'` afișează aspectul firului de e-mail. Fără aceasta, canalele aplicației păstrează aspectul de chat. Necesită `"engines": { "twenty": ">=2.58.0" }`.
 
 Asociați un canal cu acesta atunci când creați canalul sau ulterior cu `updateMessageChannel` (transmiterea valorii `null` anulează asocierea):
 
@@ -271,7 +271,7 @@ export const linkedinSendMessageHandler = async ({
 
 Sarcina utilă conține `messagingProviderName`, `threadExternalId` al conversației, așa cum a fost ingerat, `text`, `idempotencyKey` și `recipients`: participanții la cel mai recent mesaj al firului de discuție, în afară de identificatorul propriu al canalului, astfel încât o persoană care a participat doar la un schimb anterior de mesaje nu primește un mesaj. Preferați conversația proprie a furnizorului în locul `recipients` atunci când API-ul său trimite către un ID de conversație. returnează ID-ul furnizorului pentru mesajul trimis ca `externalId`.
 
-`conversationStyle` al încărcăturii utile corespunde celui al furnizorului (`'chat'` atunci când acesta nu declară niciunul). Cu `'email'` (de exemplu, o aplicație care sincronizează Outlook sau Gmail), membrii răspund în schimb cu editorul de e-mail, iar încărcătura utilă include și un bloc `email`: `subject`, corpul cu text îmbogățit compilat în `html`, destinatarii `cc` și `bcc` și `inReplyToExternalId`, `externalId` al mesajului la care se răspunde atunci când Twenty îl cunoaște. `recipients` sunt apoi adresele `To` selectate de membru, iar `text` este versiunea în text simplu a corpului. Necesită `"engines": { "twenty": ">=2.58.0" }`.
+`conversationStyle` al încărcăturii utile corespunde celui al furnizorului (`'chat'` atunci când acesta nu declară niciunul). Cu `'email'` (de exemplu, o aplicație care sincronizează Outlook sau Gmail), membrii răspund în schimb cu editorul de e-mail, iar încărcătura utilă include și un bloc `email`: `subject`, corpul cu text îmbogățit compilat în `html`, destinatarii `cc` și `bcc` și `inReplyToExternalId`, `externalId` al mesajului la care se răspunde atunci când ENJAZ FORCE îl cunoaște. `recipients` sunt apoi adresele `To` selectate de membru, iar `text` este versiunea în text simplu a corpului. Necesită `"engines": { "twenty": ">=2.58.0" }`.
 
 Când spațiul de lucru are atașamentele de mesaje activate, un membru poate atașa fișiere la un răspuns, iar răspunsul poate avea apoi un câmp `text` gol. Mutația acceptă apoi și `attachments`, cel mult 20, fiecare cu `id` al unui fișier încărcat ca atașament de e-mail și cu `name` al acestuia. `attachments` din payload le enumeră și este un array gol pentru un răspuns care conține doar text. Fiecare are un `filename`, un `contentType`, un `size` în octeți și un `downloadUrl`: un link semnat pe care funcția ta îl accesează pentru a obține fișierul, astfel încât octeții să nu circule niciodată în payload. Verifică `size` în raport cu limita furnizorului tău înainte de descărcare și generează o eroare atunci când furnizorul nu poate livra un fișier, în loc să trimiți doar textul, astfel încât membrul să vadă că răspunsul eșuează:
 
@@ -287,15 +287,15 @@ const files = await Promise.all(
 
 `attachments` necesită `"engines": { "twenty": ">=2.59.0" }`.
 
-Twenty înregistrează apoi răspunsul în fir ca mesaj trimis de la canal, cu aceiași destinatari și atașamentele sale, astfel încât să fie afișat imediat. Când webhook-ul dvs. livrează ulterior același mesaj, ingerarea acestuia cu acel `externalId` nu modifică nimic.
+ENJAZ FORCE înregistrează apoi răspunsul în fir ca mesaj trimis de la canal, cu aceiași destinatari și atașamentele sale, astfel încât să fie afișat imediat. Când webhook-ul dvs. livrează ulterior același mesaj, ingerarea acestuia cu acel `externalId` nu modifică nimic.
 
 Funcția rulează în cadrul cererii `sendAppChannelMessage`. Dacă generează o excepție sau nu returnează niciun `externalId`, mutația eșuează și nu se înregistrează nimic.
 
-După ce funcția dvs. returnează, Twenty păstrează livrarea timp de 24 de ore pentru membru, canal, firul de discuție și `idempotencyKey`. Dacă înregistrarea răspunsului eșuează apoi, mutația eșuează, iar reîncercarea cu aceeași cheie înregistrează răspunsul livrat fără a apela din nou funcția dvs.; o reîncercare a unui răspuns deja înregistrat îl returnează. O reîncercare în timp ce primul apel încă trimite așteaptă finalizarea acestuia. O cheie nouă reprezintă un răspuns nou. Funcția dvs. poate fi totuși apelată de două ori pentru un răspuns dacă clientul reîncearcă cu o cheie nouă sau după cele 24 de ore ori dacă funcția dvs. eșuează după ce furnizorul a acceptat mesajul, așadar transmiteți `idempotencyKey` către furnizor atunci când API-ul acestuia acceptă trimiteri idempotente. Un canal cu `isSyncEnabled: false` refuză răspunsurile fără a apela funcția dvs. Un canal fără furnizor de mesagerie sau al cărui furnizor nu are `sendMessageLogicFunctionUniversalIdentifier` sau nu mai există nu poate trimite mesaje; conversațiile sale rămân neschimbate. Necesită `"engines": { "twenty": ">=2.52.0" }`.
+După ce funcția dvs. returnează, ENJAZ FORCE păstrează livrarea timp de 24 de ore pentru membru, canal, firul de discuție și `idempotencyKey`. Dacă înregistrarea răspunsului eșuează apoi, mutația eșuează, iar reîncercarea cu aceeași cheie înregistrează răspunsul livrat fără a apela din nou funcția dvs.; o reîncercare a unui răspuns deja înregistrat îl returnează. O reîncercare în timp ce primul apel încă trimite așteaptă finalizarea acestuia. O cheie nouă reprezintă un răspuns nou. Funcția dvs. poate fi totuși apelată de două ori pentru un răspuns dacă clientul reîncearcă cu o cheie nouă sau după cele 24 de ore ori dacă funcția dvs. eșuează după ce furnizorul a acceptat mesajul, așadar transmiteți `idempotencyKey` către furnizor atunci când API-ul acestuia acceptă trimiteri idempotente. Un canal cu `isSyncEnabled: false` refuză răspunsurile fără a apela funcția dvs. Un canal fără furnizor de mesagerie sau al cărui furnizor nu are `sendMessageLogicFunctionUniversalIdentifier` sau nu mai există nu poate trimite mesaje; conversațiile sale rămân neschimbate. Necesită `"engines": { "twenty": ">=2.52.0" }`.
 
 ## Marcarea firelor de discuție ca citite {#marking-threads-as-read}
 
-Twenty nu păstrează nicio stare de citire pentru mesajele aplicației, dar îi poate indica furnizorului dvs. când un membru citește o conversație în Twenty, astfel încât furnizorul să o marcheze ca citită în sursă. Declarați un `markThreadAsReadLogicFunctionUniversalIdentifier` la furnizorul de mesagerie:
+ENJAZ FORCE nu păstrează nicio stare de citire pentru mesajele aplicației, dar îi poate indica furnizorului dvs. când un membru citește o conversație în ENJAZ FORCE, astfel încât furnizorul să o marcheze ca citită în sursă. Declarați un `markThreadAsReadLogicFunctionUniversalIdentifier` la furnizorul de mesagerie:
 
 ```ts src/messaging-providers/linkedin-messaging.ts
 export default defineMessagingProvider({
@@ -318,7 +318,7 @@ export const linkedinMarkThreadAsReadHandler = async ({
 };
 ```
 
-Când proprietarul contului canalului deschide unul dintre firele sale de discuție, Twenty apelează mutația `markAppChannelThreadAsRead`, care rulează funcția dvs. cu `messagingProviderName`, `connectedAccountId`, `messageChannelId` și `threadExternalId` al conversației. Valoarea sa returnată este ignorată. Membrii cu care este partajat doar contul nu îl declanșează niciodată, iar apelurile pentru același membru și același fir sunt omise timp de 30 de secunde, astfel încât redeschiderea unei conversații nu vă apelează din nou furnizorul. Apelul este efectuat cu cele mai bune eforturi: firul se deschide indiferent de ce face funcția dvs. Un furnizor fără `markThreadAsReadLogicFunctionUniversalIdentifier` nu este apelat niciodată. Necesită `"engines": { "twenty": ">=2.59.0" }`.
+Când proprietarul contului canalului deschide unul dintre firele sale de discuție, ENJAZ FORCE apelează mutația `markAppChannelThreadAsRead`, care rulează funcția dvs. cu `messagingProviderName`, `connectedAccountId`, `messageChannelId` și `threadExternalId` al conversației. Valoarea sa returnată este ignorată. Membrii cu care este partajat doar contul nu îl declanșează niciodată, iar apelurile pentru același membru și același fir sunt omise timp de 30 de secunde, astfel încât redeschiderea unei conversații nu vă apelează din nou furnizorul. Apelul este efectuat cu cele mai bune eforturi: firul se deschide indiferent de ce face funcția dvs. Un furnizor fără `markThreadAsReadLogicFunctionUniversalIdentifier` nu este apelat niciodată. Necesită `"engines": { "twenty": ">=2.59.0" }`.
 
 ## Inițierea conversațiilor {#starting-conversations}
 
@@ -360,9 +360,9 @@ export const linkedinStartConversationHandler = async ({
 };
 ```
 
-Fiecare destinatar include `personId`, `displayName` și `handle` pe care persoana îl are deja pe acest canal atunci când Twenty cunoaște unul din mesajele anterioare sau `null`. Identificați dvs. persoana la furnizor atunci când este `null`, de exemplu dintr-un câmp al înregistrării Persoană.
+Fiecare destinatar include `personId`, `displayName` și `handle` pe care persoana îl are deja pe acest canal atunci când ENJAZ FORCE cunoaște unul din mesajele anterioare sau `null`. Identificați dvs. persoana la furnizor atunci când este `null`, de exemplu dintr-un câmp al înregistrării Persoană.
 
-Returnați `externalId` al mesajului trimis și `threadExternalId` al noii conversații, folosind același ID de fir pe care îl utilizează ingestia, astfel încât mesajele ulterioare să ajungă în același fir. Returnați `handle` al fiecărui destinatar în `recipients`, cu excepția cazului în care payload-ul îl conținea deja: Twenty înregistrează mesajul ca mesaj trimis de la canal către acel handle, îl asociază cu Persoana și deschide noul fir. Răspunsurile sunt apoi trimise prin funcția dvs. `sendMessageLogicFunctionUniversalIdentifier`, ca de obicei.
+Returnați `externalId` al mesajului trimis și `threadExternalId` al noii conversații, folosind același ID de fir pe care îl utilizează ingestia, astfel încât mesajele ulterioare să ajungă în același fir. Returnați `handle` al fiecărui destinatar în `recipients`, cu excepția cazului în care payload-ul îl conținea deja: ENJAZ FORCE înregistrează mesajul ca mesaj trimis de la canal către acel handle, îl asociază cu Persoana și deschide noul fir. Răspunsurile sunt apoi trimise prin funcția dvs. `sendMessageLogicFunctionUniversalIdentifier`, ca de obicei.
 
 Reîncercările, idempotența și eșecurile se comportă la fel ca pentru [răspunsuri](#sending-replies), fiind asociate persoanei în locul firului. Un canal al cărui furnizor nu are `startConversationLogicFunctionUniversalIdentifier` sau care folosește stilul de conversație `'email'` respinge mutația, iar intrarea "Mesaj nou" listează numai canalele care pot iniția conversații. Necesită `"engines": { "twenty": ">=2.66.0" }`.
 
@@ -389,13 +389,13 @@ await updateMessageChannel({ id: channel.id, isSyncEnabled: false });
 
 Modificarea valorii `visibility` prin `updateMessageChannel` redefinește domeniul fiecărui mesaj deja ingerat în canal, nu doar al celor care urmează. Ingerarea într-un canal cu `isSyncEnabled: false` este respinsă, astfel încât întreruperea unui canal oprește fluxul fără a șterge nimic.
 
-Aplicația dvs. vede doar canalele create pentru propriile sale conexiuni. Canalele care aparțin altor aplicații și propriile canale de e-mail ale Twenty nu îi sunt vizibile.
+Aplicația dvs. vede doar canalele create pentru propriile sale conexiuni. Canalele care aparțin altor aplicații și propriile canale de e-mail ale ENJAZ FORCE nu îi sunt vizibile.
 
 Un canal poate fi accesat doar de persoana prin a cărei conexiune comunică, atunci când conexiunea respectivă este privată pentru acea persoană. O execuție declanșată de un alt membru al spațiului de lucru nu îl poate vedea, modifica sau ingera în acesta; o execuție fără nicio persoană în spate — un cron, un webhook, un hook de instalare — acționează ca aplicația și accesează fiecare canal deținut de aplicație.
 
 ## Foldere {#folders}
 
-Unii furnizori împart un cont în subfluxuri: căsuțe de primire într-un serviciu de asistență partajat, numere într-un cont WhatsApp, canale într-un spațiu de lucru Slack. Declarați-le ca **dosare** pe canal, aceleași înregistrări pe care Twenty le utilizează pentru dosarele de căsuțe poștale și etichetele Gmail, și etichetați fiecare mesaj cu dosarele cărora le aparține.
+Unii furnizori împart un cont în subfluxuri: căsuțe de primire într-un serviciu de asistență partajat, numere într-un cont WhatsApp, canale într-un spațiu de lucru Slack. Declarați-le ca **dosare** pe canal, aceleași înregistrări pe care ENJAZ FORCE le utilizează pentru dosarele de căsuțe poștale și etichetele Gmail, și etichetați fiecare mesaj cu dosarele cărora le aparține.
 
 Dosarele sunt opționale. Un canal fără dosare funcționează exact cum este descris mai sus.
 
@@ -501,7 +501,7 @@ Fiecare dosar are un flag `isSynced`. Membrii activează și dezactivează dosar
 Un dosar nou începe ca sincronizat, cu excepția cazului în care transmiteți `isSynced: false`. Omiterea lui `isSynced` la o sincronizare ulterioară păstrează valoarea stocată, astfel încât o reîmprospătare a furnizorului nu resetează niciodată ce a ales un membru. Aplicația dvs. poate seta în continuare flag-ul prin transmiterea acestuia către `syncMessageFolders`.
 
 <Note>
-`isSynced` este **orientativ** pentru canalele aplicației: Twenty îl stochează, dar nu filtrează ingerarea pe baza lui, iar nimic nu completează retrospectiv un dosar atunci când este activat. Aplicația dvs. îl citește cu `listMessageFolders` (filtrat după `messageChannelId` sau din toate canalele sale atunci când este apelat fără filtru), omite mesajele din dosarele nesincronizate și completează retrospectiv un dosar atunci când devine sincronizat.
+`isSynced` este **orientativ** pentru canalele aplicației: ENJAZ FORCE îl stochează, dar nu filtrează ingerarea pe baza lui, iar nimic nu completează retrospectiv un dosar atunci când este activat. Aplicația dvs. îl citește cu `listMessageFolders` (filtrat după `messageChannelId` sau din toate canalele sale atunci când este apelat fără filtru), omite mesajele din dosarele nesincronizate și completează retrospectiv un dosar atunci când devine sincronizat.
 </Note>
 
 ```ts
@@ -563,9 +563,9 @@ export const linkedinDisconnectHandler = async (payload: {
 
 ## Ce nu face un canal {#what-a-channel-does-not-do}
 
-* **Nu este interogat.** Conducta de import a Twenty interoghează furnizorii de căsuțe poștale printr-un cron. Canalele aplicației acceptă doar push: nimic nu preia date în numele dvs., așadar aplicația dvs. este responsabilă pentru introducerea mesajelor, printr-o rută webhook sau o funcție logică cron.
+* **Nu este interogat.** Conducta de import an ENJAZ FORCE interoghează furnizorii de căsuțe poștale printr-un cron. Canalele aplicației acceptă doar push: nimic nu preia date în numele dvs., așadar aplicația dvs. este responsabilă pentru introducerea mesajelor, printr-o rută webhook sau o funcție logică cron.
 * **Nu inițiază conversații de unul singur.** Răspunsurile merg către un fir existent prin intermediul unui [furnizor de mesagerie](#sending-replies); un prim mesaj către o persoană nouă necesită un [`startConversationLogicFunctionUniversalIdentifier`](#starting-conversations) la furnizor.
-* **Rezolvă contacte numai printr-un câmp declarat.** Fără unul, Twenty nu poate determina cui aparține un URN LinkedIn, așadar canalele aplicației [asociază participanții explicit la importare](#resolve-the-person-yourself).
-* **Nu creează contacte.** Crearea automată a Twenty derivă persoane și companii din domenii de e-mail, ceea ce nu are sens pentru majoritatea furnizorilor, astfel încât este dezactivată pentru canalele aplicațiilor. Creați chiar dvs. Persoana, apoi transmiteți `personId`.
+* **Rezolvă contacte numai printr-un câmp declarat.** Fără unul, ENJAZ FORCE nu poate determina cui aparține un URN LinkedIn, așadar canalele aplicației [asociază participanții explicit la importare](#resolve-the-person-yourself).
+* **Nu creează contacte.** Crearea automată an ENJAZ FORCE derivă persoane și companii din domenii de e-mail, ceea ce nu are sens pentru majoritatea furnizorilor, astfel încât este dezactivată pentru canalele aplicațiilor. Creați chiar dvs. Persoana, apoi transmiteți `personId`.
 
 <PageBanner illustration="card-page-messaging-channels" />

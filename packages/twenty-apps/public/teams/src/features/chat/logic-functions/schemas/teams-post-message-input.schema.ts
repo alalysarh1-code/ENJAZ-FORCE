@@ -1,7 +1,7 @@
 import { type InputJsonSchema } from 'twenty-sdk/logic-function';
 
 const SUGGESTED_REPLY_DESCRIPTION =
-  'Optional. Shown as a button under the message. Tapping it sends this text to the Twenty bot as if the member typed it, and the bot answers it like any other question. The bot does not see this message when it answers, so make the reply self-contained, for example "Summarize recent activity on Acme" rather than "Summarize this". Teams removes the buttons once another message arrives in the chat.';
+  'Optional. Shown as a button under the message. Tapping it sends this text to the ENJAZ FORCE bot as if the member typed it, and the bot answers it like any other question. The bot does not see this message when it answers, so make the reply self-contained, for example "Summarize recent activity on Acme" rather than "Summarize this". Teams removes the buttons once another message arrives in the chat.';
 
 export const teamsPostMessageInputSchema: InputJsonSchema = {
   type: 'object',
@@ -10,7 +10,7 @@ export const teamsPostMessageInputSchema: InputJsonSchema = {
       type: 'string',
       label: 'Workspace member',
       description:
-        'The workspace member to notify. The bot sends a direct ("personal") Teams chat message to this member, branded as Twenty. The member must have added the Twenty bot to their personal Teams chat or messaged it at least once, otherwise there is no personal chat the bot can reach them in. Use this to notify the owner or assignee of a record from a workflow.',
+        'The workspace member to notify. The bot sends a direct ("personal") Teams chat message to this member, branded as ENJAZ FORCE. The member must have added the ENJAZ FORCE bot to their personal Teams chat or messaged it at least once, otherwise there is no personal chat the bot can reach them in. Use this to notify the owner or assignee of a record from a workflow.',
     },
     messageText: {
       type: 'string',

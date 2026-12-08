@@ -21,7 +21,7 @@ export async function partnersApiFetch(path: string): Promise<unknown> {
   if (!response.ok) {
     const body = await response.text();
     throw new Error(
-      `Twenty partners API ${response.status} ${path}: ${body.slice(0, 300)}`,
+      `ENJAZ FORCE partners API ${response.status} ${path}: ${body.slice(0, 300)}`,
     );
   }
 

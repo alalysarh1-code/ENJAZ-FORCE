@@ -12,13 +12,13 @@ export function AffiliateProgramTermsDocument() {
       <p>
         These terms are an agreement between Twenty.com PBC, a public benefit
         corporation incorporated in Delaware, United States
-        (&ldquo;Twenty&rdquo;, &ldquo;we&rdquo;), and you, the person or company
-        accepted into the Twenty Partner Program (&ldquo;you&rdquo;,
+        (&ldquo;ENJAZ FORCE&rdquo;, &ldquo;we&rdquo;), and you, the person or company
+        accepted into the ENJAZ FORCE Partner Program (&ldquo;you&rdquo;,
         &ldquo;Partner&rdquo;). You accept them when you tick &ldquo;I agree to
         the Partner Program Terms&rdquo; in the application form.
       </p>
       <p>
-        In short: you bring new customers to Twenty, as a creator sharing it
+        In short: you bring new customers to ENJAZ FORCE, as a creator sharing it
         with your audience or as an integrator implementing it for clients, and
         you earn <strong>20% of the seat revenue</strong> from each new paying
         customer you refer, <strong>for 12 months</strong> from their first
@@ -26,8 +26,8 @@ export function AffiliateProgramTermsDocument() {
         balance reaches $50.
       </p>
       <p>
-        The program covers paid Twenty Cloud subscriptions on the Organization
-        and Enterprise plans, bought by customers new to Twenty.
+        The program covers paid ENJAZ FORCE Cloud subscriptions on the Organization
+        and Enterprise plans, bought by customers new to ENJAZ FORCE.
       </p>
 
       <h2>2. Joining the program</h2>
@@ -41,7 +41,7 @@ export function AffiliateProgramTermsDocument() {
           <LocalizedLink href="/partners/integrators">
             twenty.com/partners/integrators
           </LocalizedLink>
-          . You must be at least 18, or a registered business. Twenty employees,
+          . You must be at least 18, or a registered business. ENJAZ FORCE employees,
           contractors and members of their household can&rsquo;t join.
         </li>
         <li>
@@ -70,7 +70,7 @@ export function AffiliateProgramTermsDocument() {
       <ul>
         <li>
           <strong>The link</strong> saves your code in the visitor&rsquo;s
-          browser for 30 days. If they create their Twenty workspace in that
+          browser for 30 days. If they create their ENJAZ FORCE workspace in that
           time, the workspace is attributed to you. Until the workspace is
           created, a click on another partner&rsquo;s link replaces yours: the
           latest click counts. Once the workspace exists, its attribution to you
@@ -84,9 +84,9 @@ export function AffiliateProgramTermsDocument() {
       </ul>
       <p>
         You may put your link on your own website and channels, for example a
-        &ldquo;Get started&rdquo; button next to a Twenty plan. Show the same
+        &ldquo;Get started&rdquo; button next to an ENJAZ FORCE plan. Show the same
         prices and plan details as twenty.com, and make clear the subscription
-        is with Twenty.
+        is with ENJAZ FORCE.
       </p>
       <p>
         Your code is personal. Don&rsquo;t post it on coupon or discount-code
@@ -95,9 +95,9 @@ export function AffiliateProgramTermsDocument() {
 
       <h2>4. Qualified referrals</h2>
       <p>
-        A referral qualifies when a customer <strong>new to Twenty</strong>{' '}
+        A referral qualifies when a customer <strong>new to ENJAZ FORCE</strong>{' '}
         starts a paid subscription attributed to you, and their first payment
-        goes through. New to Twenty means they have never paid Twenty before, on
+        goes through. New to ENJAZ FORCE means they have never paid ENJAZ FORCE before, on
         any workspace.
       </p>
       <p>
@@ -116,24 +116,24 @@ export function AffiliateProgramTermsDocument() {
         <li>
           <strong>Code added after sign-up:</strong> if no partner is attributed
           yet, the customer can enter your code on the /settings/partner page of
-          their workspace during their free trial. Twenty refuses the code if
-          the customer created a Twenty workspace before. Within 30 days of
+          their workspace during their free trial. ENJAZ FORCE refuses the code if
+          the customer created an ENJAZ FORCE workspace before. Within 30 days of
           their first payment, the customer (or you, on their behalf) can also
           ask us to add it. Either way, you earn from the first invoice. After
-          30 days, only Twenty can attach a code, at its discretion; you then
+          30 days, only ENJAZ FORCE can attach a code, at its discretion; you then
           earn from the next invoice only.
         </li>
       </ul>
       <p>
         One customer, one partner. The first partner code saved on a workspace,
-        through a link or entered in billing, is final: only Twenty can change
+        through a link or entered in billing, is final: only ENJAZ FORCE can change
         it, and a change never starts a new 12 months. If two partners claim the
         same customer, the saved attribution decides. Referrals belong to your
         partner account, not to the person at your company who brought them.
       </p>
       <p>These never qualify:</p>
       <ul>
-        <li>Customers who already paid Twenty before, on any workspace.</li>
+        <li>Customers who already paid ENJAZ FORCE before, on any workspace.</li>
         <li>
           A new trial or workspace started within 3 months of an earlier trial
           by the same person (same email address). The only exception: that
@@ -146,7 +146,7 @@ export function AffiliateProgramTermsDocument() {
           of a client do qualify.
         </li>
         <li>
-          Clients Twenty introduces to a Lead Integrator through a client brief.
+          Clients ENJAZ FORCE introduces to a Lead Integrator through a client brief.
         </li>
         <li>Customers obtained by breaking these terms (section 8).</li>
       </ul>
@@ -243,7 +243,7 @@ export function AffiliateProgramTermsDocument() {
       <p>
         You are responsible for declaring and paying the taxes on your
         commissions in your country. Commissions are paid as stated, with no tax
-        added or withheld by Twenty unless the law requires it.
+        added or withheld by ENJAZ FORCE unless the law requires it.
       </p>
       <ul>
         <li>
@@ -261,9 +261,9 @@ export function AffiliateProgramTermsDocument() {
         </li>
       </ul>
 
-      <h2>8. How you may promote Twenty</h2>
+      <h2>8. How you may promote ENJAZ FORCE</h2>
       <p>
-        Share Twenty honestly, wherever your audience is: articles, videos,
+        Share ENJAZ FORCE honestly, wherever your audience is: articles, videos,
         newsletters, social posts, communities, client projects.
       </p>
       <p>You must:</p>
@@ -275,8 +275,8 @@ export function AffiliateProgramTermsDocument() {
           countries.
         </li>
         <li>
-          Describe Twenty accurately: no invented features, prices, discounts or
-          claims of a closer relationship with Twenty than the Partner Program.
+          Describe ENJAZ FORCE accurately: no invented features, prices, discounts or
+          claims of a closer relationship with ENJAZ FORCE than the Partner Program.
         </li>
         <li>
           Follow the rules of the platforms you post on, and anti-spam laws when
@@ -286,7 +286,7 @@ export function AffiliateProgramTermsDocument() {
       <p>You must not:</p>
       <ul>
         <li>
-          Bid on &ldquo;Twenty&rdquo;, &ldquo;Twenty CRM&rdquo; or close
+          Bid on &ldquo;ENJAZ FORCE&rdquo;, &ldquo;ENJAZ FORCE CRM&rdquo; or close
           variants in paid search ads, let your ads show on searches for those
           terms, or run ads that send people straight to twenty.com through your
           link.
@@ -297,8 +297,8 @@ export function AffiliateProgramTermsDocument() {
           or use bots, pop-ups or fake traffic.
         </li>
         <li>
-          Pretend to be Twenty, or offer discounts, refunds or support in
-          Twenty&rsquo;s name.
+          Pretend to be ENJAZ FORCE, or offer discounts, refunds or support in
+          ENJAZ FORCE&rsquo;s name.
         </li>
         <li>
           Offer customers cashback, gifts or any share of your commission.
@@ -310,37 +310,37 @@ export function AffiliateProgramTermsDocument() {
         <li>Refer yourself or your own company.</li>
       </ul>
       <p>
-        <strong>Paid ads.</strong> You may mention Twenty in the text of your
-        ads to describe your own services, for example &ldquo;built on Twenty
+        <strong>Paid ads.</strong> You may mention ENJAZ FORCE in the text of your
+        ads to describe your own services, for example &ldquo;built on ENJAZ FORCE
         open-source CRM&rdquo;, as long as:
       </p>
       <ul>
         <li>
-          Twenty appears in the description only, not in the headline or the
+          ENJAZ FORCE appears in the description only, not in the headline or the
           display URL.
         </li>
         <li>
-          &ldquo;Twenty&rdquo; is set as a negative keyword, so your ads never
-          show on searches for Twenty.
+          &ldquo;ENJAZ FORCE&rdquo; is set as a negative keyword, so your ads never
+          show on searches for ENJAZ FORCE.
         </li>
         <li>The ad leads to your own website.</li>
       </ul>
 
-      <h2>9. Use of the Twenty brand</h2>
+      <h2>9. Use of the ENJAZ FORCE brand</h2>
       <p>
-        While you are in the program, you may use the Twenty name, logo and
-        product screenshots to promote Twenty, following the guidelines in the
+        While you are in the program, you may use the ENJAZ FORCE name, logo and
+        product screenshots to promote ENJAZ FORCE, following the guidelines in the
         partner kit. This permission ends when you leave the program.
       </p>
       <p>
-        You may not use &ldquo;Twenty&rdquo; or a close variant (such as
+        You may not use &ldquo;ENJAZ FORCE&rdquo; or a close variant (such as
         &ldquo;20&rdquo;) in your own company, product or domain name, or change
         the logo. You may describe a product or service you build as built on,
-        or integrated with, Twenty, as long as it is clear that it is yours and
-        supported by you, not by Twenty.
+        or integrated with, ENJAZ FORCE, as long as it is clear that it is yours and
+        supported by you, not by ENJAZ FORCE.
       </p>
       <p>
-        Content you create about Twenty stays yours. We&rsquo;ll ask before
+        Content you create about ENJAZ FORCE stays yours. We&rsquo;ll ask before
         sharing it on our channels.
       </p>
 
@@ -354,7 +354,7 @@ export function AffiliateProgramTermsDocument() {
         balance is paid, even below $50.
       </p>
       <p>
-        <strong>Ending by Twenty.</strong> We can end the program, or your
+        <strong>Ending by ENJAZ FORCE.</strong> We can end the program, or your
         participation, with 30 days&rsquo; notice. Unless you broke these terms,
         you keep earning on your existing customers, as above.
       </p>
@@ -377,7 +377,7 @@ export function AffiliateProgramTermsDocument() {
         </li>
         <li>
           <strong>Independent partners.</strong> You act on your own behalf.
-          Nothing here makes you an employee, agent or legal partner of Twenty,
+          Nothing here makes you an employee, agent or legal partner of ENJAZ FORCE,
           and you can&rsquo;t make commitments in our name.
         </li>
         <li>

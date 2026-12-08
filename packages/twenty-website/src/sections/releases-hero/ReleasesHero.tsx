@@ -77,7 +77,7 @@ export function ReleasesHero() {
           <BodyMeasure>
             <Body muted size="sm">
               {i18n._(
-                msg`Discover the newest features and improvements in Twenty, the #1 Open Source CRM.`,
+                msg`Discover the newest features and improvements in ENJAZ FORCE, the #1 Open Source CRM.`,
               )}
             </Body>
           </BodyMeasure>

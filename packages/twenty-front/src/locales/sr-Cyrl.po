@@ -2121,10 +2121,10 @@ msgstr "Приступ за {objectLabelPlural} одређује се улога
 msgid "Access to specific features"
 msgstr "Приступ одређеним функцијама"
 
-#. js-lingui-id: rkbqAv
 #: src/modules/settings/mcp/utils/mcpSetup.ts
-msgid "Access your Twenty workspace through MCP"
-msgstr "Приступите свом Twenty радном простору путем MCP-а"
+#. js-lingui-id: kFM5ym
+msgid "Access your ENJAZ FORCE workspace through MCP"
+msgstr "Приступите свом ENJAZ FORCE радном простору путем MCP-а"
 
 #. js-lingui-id: CrjDqe
 #: src/modules/applications/constants/OAuthScopeLabels.ts
@@ -2941,40 +2941,40 @@ msgstr "Додајте колоне табеле које приказују п�
 msgid "Add teammates"
 msgstr "Додај колеге из тима"
 
-#. js-lingui-id: FKGcEL
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty MCP server as a remote context server in Zed."
-msgstr "Додај Twenty MCP сервер као удаљени контекст сервер у Zed."
+#. js-lingui-id: 5Awtfk
+msgid "Add the ENJAZ FORCE MCP server as a remote context server in Zed."
+msgstr "Додај ENJAZ FORCE MCP сервер као удаљени контекст сервер у Zed."
 
-#. js-lingui-id: iA2nHX
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty MCP server from Augment Code settings."
-msgstr "Додај Twenty MCP сервер из подешавања Augment Code."
+#. js-lingui-id: 3i9gg/
+msgid "Add the ENJAZ FORCE MCP server from Augment Code settings."
+msgstr "Додај ENJAZ FORCE MCP сервер из подешавања Augment Code."
 
-#. js-lingui-id: l+NzAk
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty MCP server from Raycast's MCP commands or settings."
-msgstr "Додај Twenty MCP сервер из Raycast MCP команди или подешавања."
+#. js-lingui-id: zopQWn
+msgid "Add the ENJAZ FORCE MCP server from Raycast's MCP commands or settings."
+msgstr "Додај ENJAZ FORCE MCP сервер из Raycast MCP команди или подешавања."
 
-#. js-lingui-id: j6G/yI
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty MCP server in Gemini CLI settings."
-msgstr "Додај Twenty MCP сервер у подешавањима Gemini CLI."
+#. js-lingui-id: FBYRHN
+msgid "Add the ENJAZ FORCE MCP server in Gemini CLI settings."
+msgstr "Додај ENJAZ FORCE MCP сервер у подешавањима Gemini CLI."
 
-#. js-lingui-id: /OyhlM
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty MCP server to your LibreChat configuration file."
-msgstr "Додај Twenty MCP сервер у своју LibreChat конфигурациону датотеку."
+#. js-lingui-id: 8/95iL
+msgid "Add the ENJAZ FORCE MCP server to your LibreChat configuration file."
+msgstr "Додај ENJAZ FORCE MCP сервер у своју LibreChat конфигурациону датотеку."
 
-#. js-lingui-id: K0DXoj
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add the Twenty remote server with LM Studio's install link."
-msgstr "Додај Twenty удаљени сервер помоћу LM Studio линка за инсталацију."
+#. js-lingui-id: eBjDjz
+msgid "Add the ENJAZ FORCE remote server with LM Studio's install link."
+msgstr "Додај ENJAZ FORCE удаљени сервер помоћу LM Studio линка за инсталацију."
 
-#. js-lingui-id: BTFMKE
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Додајте ове записе код свог DNS провајдера. Twenty их аутоматски проверава."
+#. js-lingui-id: CSxwlJ
+msgid "Add these records at your DNS provider. ENJAZ FORCE checks them automatically."
+msgstr "Додајте ове записе код свог DNS провајдера. ENJAZ FORCE их аутоматски проверава."
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -3008,10 +3008,10 @@ msgstr "Додај тему"
 msgid "Add trigger"
 msgstr "Додај окидач"
 
-#. js-lingui-id: 4D/zWv
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add Twenty as a Streamable HTTP extension in Goose."
-msgstr "Додај Twenty као Streamable HTTP екстензију у Goose."
+#. js-lingui-id: OQrlSl
+msgid "Add ENJAZ FORCE as a Streamable HTTP extension in Goose."
+msgstr "Додај ENJAZ FORCE као Streamable HTTP екстензију у Goose."
 
 #. js-lingui-id: XnwceV
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsInput.tsx
@@ -4561,10 +4561,10 @@ msgstr "променљива апликације"
 msgid "Applications"
 msgstr "Апликације"
 
-#. js-lingui-id: q7rlQw
 #: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
-msgid "Applications below have not been reviewed by Twenty. Use at your own risk."
-msgstr "Апликације у наставку није прегледао Twenty. Користите их на сопствени ризик."
+#. js-lingui-id: duA3ZG
+msgid "Applications below have not been reviewed by ENJAZ FORCE. Use at your own risk."
+msgstr "Апликације у наставку није прегледао ENJAZ FORCE. Користите их на сопствени ризик."
 
 #. js-lingui-id: p98xmP
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceUsageLimitsSection.tsx
@@ -5346,10 +5346,10 @@ msgstr "Аутоматски креирај записе о људима при�
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Аутоматски инсталирај ову апликацију на сваки новокреирани радни простор"
 
-#. js-lingui-id: MHsVk5
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty аутоматски бира за овај режим."
+#. js-lingui-id: 1ZErEs
+msgid "Automatically selected by ENJAZ FORCE for this mode."
+msgstr "ENJAZ FORCE аутоматски бира за овај режим."
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5671,10 +5671,10 @@ msgstr "Интервал наплате"
 msgid "Billing period"
 msgstr "Период наплате"
 
-#. js-lingui-id: xF/NXI
 #: src/modules/settings/billing/hooks/useBillingPortalSession.ts
-msgid "Billing portal session error. Please retry or contact Twenty team"
-msgstr "Грешка сесије портала за наплату. Покушајте поново или контактирајте Twenty тим"
+#. js-lingui-id: kCGw9A
+msgid "Billing portal session error. Please retry or contact ENJAZ FORCE team"
+msgstr "Грешка сесије портала за наплату. Покушајте поново или контактирајте ENJAZ FORCE тим"
 
 #. js-lingui-id: H++SIW
 #: src/modules/settings/billing/hooks/useBillingSubscriptionChangeWording.ts
@@ -5983,10 +5983,10 @@ msgstr ""
 msgid "by {trimmedAuthor}"
 msgstr "од {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Коришћењем Twenty, слажете се са <0>Условима коришћења</0> и <1>Политиком приватности</1>."
+#. js-lingui-id: z1tXRt
+msgid "By using ENJAZ FORCE, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr "Коришћењем ENJAZ FORCE, слажете се са <0>Условима коришћења</0> и <1>Политиком приватности</1>."
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6626,10 +6626,10 @@ msgstr "Дневник промена"
 msgid "Changes"
 msgstr "Промене"
 
-#. js-lingui-id: OhVo1W
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Измене су сачуване. Поново учитајте отворене картице Twenty да бисте применили ажуриране дозволе. Поновно учитавање прекида активне позиве и снимања."
+#. js-lingui-id: 8of9sh
+msgid "Changes saved. Reload open ENJAZ FORCE tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "Измене су сачуване. Поново учитајте отворене картице ENJAZ FORCE да бисте применили ажуриране дозволе. Поновно учитавање прекида активне позиве и снимања."
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -6828,11 +6828,11 @@ msgstr "Проверава се само када се сачува запис �
 msgid "Checking calendar availability…"
 msgstr "Провера доступности календара…"
 
-#. js-lingui-id: SxwQE8
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
-msgid "Checkout session error. Please retry or contact Twenty team"
-msgstr "Грешка у сесији наплате. Молимо да покушате поново или контактирајте Twenty тим"
+#. js-lingui-id: qACbGx
+msgid "Checkout session error. Please retry or contact ENJAZ FORCE team"
+msgstr "Грешка у сесији наплате. Молимо да покушате поново или контактирајте ENJAZ FORCE тим"
 
 #. js-lingui-id: SviKkE
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -7020,10 +7020,10 @@ msgstr "Изаберите шта се дешава када кликнете н
 msgid "Choose what happens when you click an email"
 msgstr "Изаберите шта се дешава када кликнете на адресу е-поште"
 
-#. js-lingui-id: XDg9PA
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Choose what Twenty can access to support you and improve the product."
-msgstr "Изаберите чему Twenty може да приступи како би вам пружио подршку и унапредио производ."
+#. js-lingui-id: nE/qKA
+msgid "Choose what ENJAZ FORCE can access to support you and improve the product."
+msgstr "Изаберите чему ENJAZ FORCE може да приступи како би вам пружио подршку и унапредио производ."
 
 #. js-lingui-id: Fi1ujk
 #: src/pages/settings/ai/components/SettingsAiBehaviorSection.tsx
@@ -7943,15 +7943,15 @@ msgstr "Конфигуришите удаљени MCP сервер преко Wa
 msgid "Configure the remote server in Amazon Q Developer's MCP settings."
 msgstr "Конфигуришите удаљени сервер у Amazon Q Developer MCP подешавањима."
 
-#. js-lingui-id: g1/8jH
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Twenty MCP server manually in Cascade."
-msgstr "Ручно конфигуришите Twenty MCP сервер у Cascade."
+#. js-lingui-id: fb/+kB
+msgid "Configure the ENJAZ FORCE MCP server manually in Cascade."
+msgstr "Ручно конфигуришите ENJAZ FORCE MCP сервер у Cascade."
 
-#. js-lingui-id: XiyvRh
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Twenty MCP server manually in Cline."
-msgstr "Ручно конфигуришите Twenty MCP сервер у Cline."
+#. js-lingui-id: qSmhgY
+msgid "Configure the ENJAZ FORCE MCP server manually in Cline."
+msgstr "Ручно конфигуришите ENJAZ FORCE MCP сервер у Cline."
 
 #. js-lingui-id: qA9AGQ
 #: src/modules/settings/domains/components/SettingsDomainRecords.tsx
@@ -8900,10 +8900,10 @@ msgstr "Број све"
 msgid "Count by"
 msgstr "Бројање по"
 
-#. js-lingui-id: EEqRLn
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Бројте кликове усмеравањем веза кампање кроз Twenty пре оригиналне странице."
+#. js-lingui-id: 4xAMPb
+msgid "Count clicks by routing campaign links through ENJAZ FORCE before the original page."
+msgstr "Бројте кликове усмеравањем веза кампање кроз ENJAZ FORCE пре оригиналне странице."
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -13162,10 +13162,10 @@ msgstr "Грешка при отказивању промене интервал
 msgid "Error while cancelling plan switching."
 msgstr "Грешка при отказивању промене плана."
 
-#. js-lingui-id: QmR+2U
 #: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
-msgid "Error while ending trial period. Please contact Twenty team."
-msgstr "Грешка приликом завршетка пробног периода. Молимо вас контактирајте Twenty тим."
+#. js-lingui-id: BtiXgK
+msgid "Error while ending trial period. Please contact ENJAZ FORCE team."
+msgstr "Грешка приликом завршетка пробног периода. Молимо вас контактирајте ENJAZ FORCE тим."
 
 #. js-lingui-id: 5g78zo
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
@@ -13364,48 +13364,10 @@ msgstr "Сваки објекат овог радног простора као 
 msgid "Every provider that handles your data"
 msgstr "Сваки добављач који обрађује ваше податке"
 
-#. js-lingui-id: SpXUci
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
-msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
-"\n"
-"## ✨ What you get\n"
-"\n"
-"- **People & Companies**: your contacts and the accounts they belong to\n"
-"- **Opportunities**: your sales pipeline, stage by stage\n"
-"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
-"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
-"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
-"\n"
-"## 📌 Good to know\n"
-"\n"
-"- Installed on every workspace and maintained by Twenty\n"
-"- Cannot be uninstalled: the rest of the workspace is built on it\n"
-"- Your own objects, fields and layouts live in the **Custom** app\n"
-"\n"
-"## 💳 Billing\n"
-"\n"
-"**Free**: no credits, no metering."
-msgstr ""
-"Сваки Twenty радни простор почиње са овом апликацијом. Она одређује структуру вашег CRM-а: основне објекте, начин на који су међусобно повезани и приказе и странице записа у којима ваш тим ради. Апликације Marketplace, AI агенти и ваша прилагођавања се надовезују на њу.\n"
-"\n"
-"## ✨ Шта добијате\n"
-"\n"
-"- **Људи и компаније**: ваши контакти и налози којима припадају\n"
-"- **Прилике**: ваш продајни ток, корак по корак\n"
-"- **Белешке и задаци**: активности и накнадне радње приложене било ком запису\n"
-"- **Е-поруке и догађаји календара**: синхронизовани са повезаних налога и повезани са одговарајућим записима\n"
-"- **Радни токови и контролне табле**: аутоматизација и извештавање на основу ваших података\n"
-"\n"
-"## 📌 Добро је знати\n"
-"\n"
-"- Инсталирана је у сваком радном простору и одржава је Twenty\n"
-"- Не може се деинсталирати: остатак радног простора је изграђен на њој\n"
-"- Ваши објекти, поља и распореди налазе се у апликацији **Прилагођено**\n"
-"\n"
-"## 💳 Наплата\n"
-"\n"
-"**Бесплатно**: без кредита, без мерења потрошње."
+#. js-lingui-id: GQJA13
+msgid "\"\"Every ENJAZ FORCE workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n\"\"\n\"\"## ✨ What you get\n\"\"\n\"\"- **People & Companies**: your contacts and the accounts they belong to\n\"\"- **Opportunities**: your sales pipeline, stage by stage\n\"\"- **Notes & Tasks**: activity and follow-ups attached to any record\n\"\"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n\"\"- **Workflows & Dashboards**: automation and reporting on top of your data\n\"\"\n\"\"## 📌 Good to know\n\"\"\n\"\"- Installed on every workspace and maintained by ENJAZ FORCE\n\"\"- Cannot be uninstalled: the rest of the workspace is built on it\n\"\"- Your own objects, fields and layouts live in the **Custom** app\n\"\"\n\"\"## 💳 Billing\n\"\"\n\"\"**Free**: no credits, no metering."
+msgstr "\"\"Сваки ENJAZ FORCE радни простор почиње са овом апликацијом. Она одређује структуру вашег CRM-а: основне објекте, начин на који су међусобно повезани и приказе и странице записа у којима ваш тим ради. Апликације Marketplace, AI агенти и ваша прилагођавања се надовезују на њу.\n\"\"\n\"\"## ✨ Шта добијате\n\"\"\n\"\"- **Људи и компаније**: ваши контакти и налози којима припадају\n\"\"- **Прилике**: ваш продајни ток, корак по корак\n\"\"- **Белешке и задаци**: активности и накнадне радње приложене било ком запису\n\"\"- **Е-поруке и догађаји календара**: синхронизовани са повезаних налога и повезани са одговарајућим записима\n\"\"- **Радни токови и контролне табле**: аутоматизација и извештавање на основу ваших података\n\"\"\n\"\"## 📌 Добро је знати\n\"\"\n\"\"- Инсталирана је у сваком радном простору и одржава је ENJAZ FORCE\n\"\"- Не може се деинсталирати: остатак радног простора је изграђен на њој\n\"\"- Ваши објекти, поља и распореди налазе се у апликацији **Прилагођено**\n\"\"\n\"\"## 💳 Наплата\n\"\"\n\"\"**Бесплатно**: без кредита, без мерења потрошње."
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -13429,44 +13391,10 @@ msgstr "Сви који имају приступ за {objectLabelPlural}"
 msgid "Everything"
 msgstr "Све"
 
-#. js-lingui-id: BnV3Mw
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
-msgid ""
-"Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
-"\n"
-"## ✨ What you get\n"
-"\n"
-"- **Custom objects and fields**: your own data model, next to the standard objects\n"
-"- **Views, navigation items and record layouts**: the screens that shape how your team works\n"
-"- **Logic functions, front components and agents**: automation and extensions specific to this workspace\n"
-"\n"
-"## 📌 Good to know\n"
-"\n"
-"- Created with your workspace and unique to it\n"
-"- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
-"\n"
-"## 💳 Billing\n"
-"\n"
-"**Free**: no credits, no metering."
-msgstr ""
-"Све што направите директно у овом радном простору налази се овде. Сви објекти, поља, прикази и аутоматизације које додате поврх апликације Standard груписани су у оквиру Custom, тако да измене шеме, измене интерфејса и логика специфична за радни простор остају на једном месту.\n"
-"\n"
-"## ✨ Шта добијате\n"
-"\n"
-"- **Прилагођени објекти и поља**: ваш сопствени модел података, поред стандардних објеката\n"
-"- **Прикази, ставке навигације и распореди записа**: екрани који обликују начин на који ваш тим ради\n"
-"- **Функције логике, компоненте корисничког интерфејса и агенти**: аутоматизација и проширења специфична за овај радни простор\n"
-"\n"
-"## 📌 Добро је знати\n"
-"\n"
-"- Креирано заједно са вашим радним простором и јединствено за њега\n"
-"- Не може се деинсталирати: садржи прилагођавања вашег радног простора\n"
-"- Прилагођавања која направите у интерфејсу Twenty овде се аутоматски чувају\n"
-"\n"
-"## 💳 Наплата\n"
-"\n"
-"**Бесплатно**: без кредита и мерења употребе."
+#. js-lingui-id: gDpGXh
+msgid "\"\"Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n\"\"\n\"\"## ✨ What you get\n\"\"\n\"\"- **Custom objects and fields**: your own data model, next to the standard objects\n\"\"- **Views, navigation items and record layouts**: the screens that shape how your team works\n\"\"- **Logic functions, front components and agents**: automation and extensions specific to this workspace\n\"\"\n\"\"## 📌 Good to know\n\"\"\n\"\"- Created with your workspace and unique to it\n\"\"- Cannot be uninstalled: it holds your workspace's customizations\n\"\"- Customizations you make from the ENJAZ FORCE interface are saved here automatically\n\"\"\n\"\"## 💳 Billing\n\"\"\n\"\"**Free**: no credits, no metering."
+msgstr "\"\"Све што направите директно у овом радном простору налази се овде. Сви објекти, поља, прикази и аутоматизације које додате поврх апликације Standard груписани су у оквиру Custom, тако да измене шеме, измене интерфејса и логика специфична за радни простор остају на једном месту.\n\"\"\n\"\"## ✨ Шта добијате\n\"\"\n\"\"- **Прилагођени објекти и поља**: ваш сопствени модел података, поред стандардних објеката\n\"\"- **Прикази, ставке навигације и распореди записа**: екрани који обликују начин на који ваш тим ради\n\"\"- **Функције логике, компоненте корисничког интерфејса и агенти**: аутоматизација и проширења специфична за овај радни простор\n\"\"\n\"\"## 📌 Добро је знати\n\"\"\n\"\"- Креирано заједно са вашим радним простором и јединствено за њега\n\"\"- Не може се деинсталирати: садржи прилагођавања вашег радног простора\n\"\"- Прилагођавања која направите у интерфејсу ENJAZ FORCE овде се аутоматски чувају\n\"\"\n\"\"## 💳 Наплата\n\"\"\n\"\"**Бесплатно**: без кредита и мерења употребе."
 
 #. js-lingui-id: LG6l5T
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UserTableColumn.tsx
@@ -15582,10 +15510,10 @@ msgstr "Затражите помоћ"
 msgid "Get more credits"
 msgstr "Купите још кредита"
 
-#. js-lingui-id: LBG67E
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsSection.tsx
-msgid "Get notified of new inbox messages on this device when you are not looking at Twenty. Your choices below apply to every device"
-msgstr "Примајте обавештења о новим порукама у пријемном сандучету на овом уређају када не гледате Twenty. Ваши избори у наставку важе за сваки уређај"
+#. js-lingui-id: mRqzgp
+msgid "Get notified of new inbox messages on this device when you are not looking at ENJAZ FORCE. Your choices below apply to every device"
+msgstr "Примајте обавештења о новим порукама у пријемном сандучету на овом уређају када не гледате ENJAZ FORCE. Ваши избори у наставку важе за сваки уређај"
 
 #. js-lingui-id: AvbPI1
 #: src/modules/settings/enterprise/components/EnterprisePlanModal.tsx
@@ -16129,10 +16057,10 @@ msgstr "Помоћ"
 msgid "Help center"
 msgstr "Центар за помоћ"
 
-#. js-lingui-id: GY8MUv
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Help improve Twenty"
-msgstr "Помозите да Twenty буде бољи"
+#. js-lingui-id: a5KVjs
+msgid "Help improve ENJAZ FORCE"
+msgstr "Помозите да ENJAZ FORCE буде бољи"
 
 #. js-lingui-id: tIb8bD
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
@@ -16265,10 +16193,10 @@ msgstr "Високо"
 msgid "Highlighted quotation"
 msgstr "Истакнути цитат"
 
-#. js-lingui-id: 1ETc0T
 #: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Hire a partner to help you implement and customize Twenty."
-msgstr "Ангажујте партнера који ће вам помоћи да примените и прилагодите Twenty."
+#. js-lingui-id: aXoBah
+msgid "Hire a partner to help you implement and customize ENJAZ FORCE."
+msgstr "Ангажујте партнера који ће вам помоћи да примените и прилагодите ENJAZ FORCE."
 
 #. js-lingui-id: tzpoU2
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
@@ -16768,10 +16696,10 @@ msgstr "Увези само изабране фасцикле/ознаке"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Увезите или додајте MCP конфигурацију из JetBrains подешавања."
 
-#. js-lingui-id: LHHO6e
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Увезите приложене датотеке у Twenty. Утврдите које записе садрже и обликујте радни простор око њих: поново употребите објекте и поља који одговарају, додајте оне који недостају, а затим креирајте записе и повежите их међусобно."
+#. js-lingui-id: BYK0M4
+msgid "Import the attached files into ENJAZ FORCE. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "Увезите приложене датотеке у ENJAZ FORCE. Утврдите које записе садрже и обликујте радни простор око њих: поново употребите објекте и поља који одговарају, додајте оне који недостају, а затим креирајте записе и повежите их међусобно."
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -17836,11 +17764,11 @@ msgstr "Настави да пратиш моја отварања"
 msgid "Keep tracking my opens and clicks"
 msgstr "Настави да пратиш моја отварања и кликове"
 
-#. js-lingui-id: TOIQKe
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Задржи Twenty"
+#. js-lingui-id: i8fUAl
+msgid "Keep ENJAZ FORCE"
+msgstr "Задржи ENJAZ FORCE"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -19222,9 +19150,9 @@ msgstr "Најниже прво"
 msgid "M"
 msgstr "мил."
 
-#. js-lingui-id: PcJKDa
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+#. js-lingui-id: I9msvy
+msgid "macOS can block notifications even when {browserLabel} allows ENJAZ FORCE. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
 msgstr "macOS може да блокира обавештења чак и када их {browserLabel} дозвољава. Отворите Обавештења, изаберите {settingsEntryLabel} и укључите Дозволи обавештења. Ако је Фокус укључен, искључите га. Затим пошаљите пробно обавештење."
 
 #. js-lingui-id: MsaCqr
@@ -20103,10 +20031,10 @@ msgstr "Модел је обавезан"
 msgid "Model tier · switches to an allowed model"
 msgstr "Ниво модела · прелази на дозвољени модел"
 
-#. js-lingui-id: iaurWj
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Модел који се користи када ћаскате са Twenty"
+#. js-lingui-id: vVPzxG
+msgid "Model used when you chat with ENJAZ FORCE"
+msgstr "Модел који се користи када ћаскате са ENJAZ FORCE"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -20707,10 +20635,10 @@ msgstr "Никад не искључује {assistantName}. Само када ј
 msgid "Never shown at sign-in. Members use the workspace URL."
 msgstr "Никада се не приказује приликом пријаве. Чланови користе URL радног простора."
 
-#. js-lingui-id: 3JnA+j
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Never, by Twenty or providers"
-msgstr "Никада, ни Twenty ни добављачи"
+#. js-lingui-id: Tpp157
+msgid "Never, by ENJAZ FORCE or providers"
+msgstr "Никада, ни ENJAZ FORCE ни добављачи"
 
 #. js-lingui-id: isRobC
 #: src/modules/ai-chat/messages/components/AiChatMessage.tsx
@@ -22898,10 +22826,10 @@ msgstr "Један део датума као број, у UTC: YEAR, QUARTER, M
 msgid "One per run"
 msgstr "Једно по покретању"
 
-#. js-lingui-id: 1WZTTl
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
-msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install Twenty on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
-msgstr "Једна претплата обезбеђује један кључ организације који покреће једну продукциону инстанцу и једну могућу припремну или тестну инстанцу. Да бисте покренули припремно или тестно окружење, инсталирајте Twenty на други сервер, активирајте га истим кључем организације, а затим региструјте тај сервер као развојну инстанцу. Развојне инстанце откључавају премијум функције без додатне наплате и не рачунају се у ваша продукциона места."
+#. js-lingui-id: bl5Bn6
+msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install ENJAZ FORCE on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
+msgstr "Једна претплата обезбеђује један кључ организације који покреће једну продукциону инстанцу и једну могућу припремну или тестну инстанцу. Да бисте покренули припремно или тестно окружење, инсталирајте ENJAZ FORCE на други сервер, активирајте га истим кључем организације, а затим региструјте тај сервер као развојну инстанцу. Развојне инстанце откључавају премијум функције без додатне наплате и не рачунају се у ваша продукциона места."
 
 #. js-lingui-id: YO4da4
 #: src/modules/settings/admin-panel/constants/BillingArrangementStatusTags.ts
@@ -22969,10 +22897,10 @@ msgstr "Омогућите само за кораке које је безбед
 msgid "Only for a formula that reads its own record"
 msgstr "Само за формулу која чита сопствени запис"
 
-#. js-lingui-id: KsHGCA
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
-msgid "Only if a Twenty partner referred you. Once applied, it can't be changed."
-msgstr "Само ако вас је упутио Twenty партнер. Када се примени, не може се променити."
+#. js-lingui-id: lmqxsf
+msgid "Only if an ENJAZ FORCE partner referred you. Once applied, it can't be changed."
+msgstr "Само ако вас је упутио ENJAZ FORCE партнер. Када се примени, не може се променити."
 
 #. js-lingui-id: aluwJP
 #: src/modules/settings/data-model/object-details/components/SettingsUpdateDataModelObjectAboutForm.tsx
@@ -23120,10 +23048,10 @@ msgstr "Отвори чет"
 msgid "Open chats in"
 msgstr "Отвори ћаскања у"
 
-#. js-lingui-id: n0vVgf
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Claude with the Twenty connector name and MCP URL prefilled."
-msgstr "Отворите Claude са унапред попуњеним Twenty именом конектора и MCP URL-ом."
+#. js-lingui-id: cf+wzr
+msgid "Open Claude with the ENJAZ FORCE connector name and MCP URL prefilled."
+msgstr "Отворите Claude са унапред попуњеним ENJAZ FORCE именом конектора и MCP URL-ом."
 
 #. js-lingui-id: N4OQXf
 #: src/modules/advanced-text-editor/components/AdvancedTextEditorTableHandleMenu.tsx
@@ -23135,10 +23063,10 @@ msgstr "Отвори мени колоне"
 msgid "Open conversation"
 msgstr "Отвори разговор"
 
-#. js-lingui-id: +n2jpB
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Cursor's MCP installer with the Twenty remote server config."
-msgstr "Отворите Cursor MCP инсталатор са Twenty конфигурацијом удаљеног сервера."
+#. js-lingui-id: UqHk+o
+msgid "Open Cursor's MCP installer with the ENJAZ FORCE remote server config."
+msgstr "Отворите Cursor MCP инсталатор са ENJAZ FORCE конфигурацијом удаљеног сервера."
 
 #. js-lingui-id: JvSHIq
 #: src/modules/getting-started/components/GettingStartedSidebarCard.tsx
@@ -23217,10 +23145,10 @@ msgstr "Отвори записе у"
 msgid "Open records on a dedicated page"
 msgstr "Отварајте записе на посебној страници"
 
-#. js-lingui-id: q170S2
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Replit with the Twenty remote server config."
-msgstr "Отворите Replit са Twenty конфигурацијом удаљеног сервера."
+#. js-lingui-id: hcWwRY
+msgid "Open Replit with the ENJAZ FORCE remote server config."
+msgstr "Отворите Replit са ENJAZ FORCE конфигурацијом удаљеног сервера."
 
 #. js-lingui-id: iMBVhp
 #: src/modules/advanced-text-editor/components/AdvancedTextEditorTableHandleMenu.tsx
@@ -23252,10 +23180,10 @@ msgstr "Отвори бочни панел"
 msgid "Open system settings"
 msgstr "Отворите подешавања система"
 
-#. js-lingui-id: sBd/cl
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Twenty's official ChatGPT integration for your workspace."
-msgstr "Отворите званичну Twenty ChatGPT интеграцију за свој радни простор."
+#. js-lingui-id: BIz58Y
+msgid "Open ENJAZ FORCE's official ChatGPT integration for your workspace."
+msgstr "Отворите званичну ENJAZ FORCE ChatGPT интеграцију за свој радни простор."
 
 #. js-lingui-id: tirDue
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23824,10 +23752,10 @@ msgstr "Распореди страница"
 msgid "Page name"
 msgstr "Назив странице"
 
-#. js-lingui-id: NRvxzv
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Страница није пронађена | Twenty"
+#. js-lingui-id: RphkOW
+msgid "Page Not Found | ENJAZ FORCE"
+msgstr "Страница није пронађена | ENJAZ FORCE"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -25840,10 +25768,10 @@ msgstr "Региструјте спољне MCP сервере у подешав
 msgid "Registered as a development instance. This instance will not be billed."
 msgstr "Регистровано као развојна инстанца. Ова инстанца неће бити наплаћена."
 
-#. js-lingui-id: 5k0oOn
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
-msgid "Registered with Twenty as the official {appName}"
-msgstr "Регистровано у Twenty као званични {appName}"
+#. js-lingui-id: C0uIUj
+msgid "Registered with ENJAZ FORCE as the official {appName}"
+msgstr "Регистровано у ENJAZ FORCE као званични {appName}"
 
 #. js-lingui-id: 1t/NnN
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
@@ -29013,10 +28941,10 @@ msgstr "Дели"
 msgid "Share record"
 msgstr "Подели запис"
 
-#. js-lingui-id: S1jlER
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Share session replays and AI conversations to help us improve Twenty"
-msgstr "Делите снимке поновљених сесија и AI разговоре да бисте нам помогли да унапредимо Twenty"
+#. js-lingui-id: lAPjIk
+msgid "Share session replays and AI conversations to help us improve ENJAZ FORCE"
+msgstr "Делите снимке поновљених сесија и AI разговоре да бисте нам помогли да унапредимо ENJAZ FORCE"
 
 #. js-lingui-id: w+9mVo
 #: src/modules/settings/two-factor-authentication/components/TwoFactorAuthenticationRecoveryCodeDisplay.tsx
@@ -29073,10 +29001,10 @@ msgstr "Дељење записа"
 msgid "Sharing settings could not be loaded."
 msgstr "Подешавања дељења није могуће учитати."
 
-#. js-lingui-id: K8Q+iX
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Sharing with Twenty"
-msgstr "Дељење са Twenty"
+#. js-lingui-id: jD89Vd
+msgid "Sharing with ENJAZ FORCE"
+msgstr "Дељење са ENJAZ FORCE"
 
 #. js-lingui-id: PGetcZ
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
@@ -30404,13 +30332,13 @@ msgstr "Претплата"
 msgid "Subscription activated."
 msgstr "Претплата је активирана."
 
-#. js-lingui-id: 0okvpx
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
 #: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
-msgid "Subscription error. Please retry or contact Twenty team"
-msgstr "Грешка претплате. Покушајте поново или контактирајте Twenty тим"
+#. js-lingui-id: WP1whT
+msgid "Subscription error. Please retry or contact ENJAZ FORCE team"
+msgstr "Грешка претплате. Покушајте поново или контактирајте ENJAZ FORCE тим"
 
 #. js-lingui-id: kSY/ji
 #: src/modules/settings/billing/hooks/useApplyBillingSubscriptionChange.ts
@@ -31131,10 +31059,10 @@ msgstr "Просек нумеричког поља у повезаним зап�
 msgid "The AWS region for Bedrock"
 msgstr "AWS регион за Bedrock"
 
-#. js-lingui-id: bEyeZg
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Основни модел података на којем ради сваки Twenty радни простор."
+#. js-lingui-id: TShgLw
+msgid "The base data model every ENJAZ FORCE workspace runs on."
+msgstr "Основни модел података на којем ради сваки ENJAZ FORCE радни простор."
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -31161,10 +31089,10 @@ msgstr "Снимак позива се обрађује…"
 msgid "The code lets {memberName} sign in to this workspace once without their authenticator app. Using it removes their current authenticator and signs them out of their other sessions here. They will be notified by email."
 msgstr "Код омогућава кориснику {memberName} да се једном пријави у овај радни простор без апликације за аутентификацију. Његово коришћење уклања тренутни аутентификатор корисника и одјављује га из других сесија овде. Корисник ће бити обавештен е-поштом."
 
-#. js-lingui-id: G3XY+D
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
-msgid "The code of the Twenty partner who referred you"
-msgstr "Код Twenty партнера који вас је препоручио"
+#. js-lingui-id: UuzSyL
+msgid "The code of the ENJAZ FORCE partner who referred you"
+msgstr "Код ENJAZ FORCE партнера који вас је препоручио"
 
 #. js-lingui-id: h7Af0y
 #: src/modules/validation-rules/utils/getValidationRuleErrorMessage.ts
@@ -31393,10 +31321,10 @@ msgstr "Опције није могуће учитати"
 msgid "The page you're seeking is either gone or never was. Let's get you back on track"
 msgstr "Страница коју тражите је или уклоњена или никад није постојала. Вратимо вас на прави пут"
 
-#. js-lingui-id: Ya1wb4
 #: src/pages/settings/legal/SettingsLegalDpaNew.tsx
-msgid "The PDF is pre-signed by Twenty and executed with your legal entity and authorized signatory."
-msgstr "PDF је унапред потписан од стране Twenty и закључује се са вашим правним лицем и овлашћеним потписником."
+#. js-lingui-id: nTq+qN
+msgid "The PDF is pre-signed by ENJAZ FORCE and executed with your legal entity and authorized signatory."
+msgstr "PDF је унапред потписан од стране ENJAZ FORCE и закључује се са вашим правним лицем и овлашћеним потписником."
 
 #. js-lingui-id: iz994T
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalMergeReview.tsx
@@ -31797,10 +31725,10 @@ msgstr "Овај агент дели своју улогу са другим ч�
 msgid "This agent shares its role with other members or agents. Change its tools in Settings > Roles."
 msgstr "Овај агент дели своју улогу са другим члановима или агентима. Промените његове алате у Подешавања > Улоге."
 
-#. js-lingui-id: Debhph
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
-msgid "This app calls itself {appName}, but Twenty could not confirm it is. Only continue if you started this connection from {appName}."
-msgstr "Ова апликација се представља као {appName}, али Twenty није могао да потврди да то јесте. Наставите само ако сте ову везу покренули из {appName}."
+#. js-lingui-id: +Hr7mb
+msgid "This app calls itself {appName}, but ENJAZ FORCE could not confirm it is. Only continue if you started this connection from {appName}."
+msgstr "Ова апликација се представља као {appName}, али ENJAZ FORCE није могао да потврди да то јесте. Наставите само ако сте ову везу покренули из {appName}."
 
 #. js-lingui-id: 3jroCi
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationMonitoring.tsx
@@ -31853,11 +31781,11 @@ msgstr "Ова апликација није доступна на маркет�
 msgid "This application is not installed on this workspace. It may have been uninstalled or the link is incorrect."
 msgstr "Ова апликација није инсталирана у овом радном простору. Можда је деинсталирана или је веза нетачна."
 
-#. js-lingui-id: +EhakQ
 #: src/modules/marketplace/components/SettingsApplicationInstallPermissionValidationModal.tsx
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
-msgid "This application is not listed on the marketplace and has not been reviewed by Twenty. Use at your own risk."
-msgstr "Ова апликација није листирана на маркетплејсу и није прегледана од стране Twenty. Користите је на сопствени ризик."
+#. js-lingui-id: 2ACKot
+msgid "This application is not listed on the marketplace and has not been reviewed by ENJAZ FORCE. Use at your own risk."
+msgstr "Ова апликација није листирана на маркетплејсу и није прегледана од стране ENJAZ FORCE. Користите је на сопствени ризик."
 
 #. js-lingui-id: X7w5n6
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationDistributionTab.tsx
@@ -33068,36 +32996,36 @@ msgstr "Претвара true у false и false у true."
 msgid "Turquoise"
 msgstr "Тиркиз"
 
-#. js-lingui-id: 8pmRvi
 #: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty додаје особе којима шаљете е-пошту и са којима се састајете и ажурира њихове податке без ручног уноса."
+#. js-lingui-id: qrvVnV
+msgid "ENJAZ FORCE adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "ENJAZ FORCE додаје особе којима шаљете е-пошту и са којима се састајете и ажурира њихове податке без ручног уноса."
 
-#. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Twenty Cloud"
-msgstr "Twenty Cloud"
+#. js-lingui-id: cYhfXJ
+msgid "ENJAZ FORCE Cloud"
+msgstr "ENJAZ FORCE Cloud"
 
-#. js-lingui-id: JnaRPe
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty поља"
+#. js-lingui-id: ffzTJw
+msgid "ENJAZ FORCE fields"
+msgstr "ENJAZ FORCE поља"
 
-#. js-lingui-id: pNo8xt
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty попуњава сваки ниво најбољим моделом који испуњава ваше захтеве"
+#. js-lingui-id: zLBD7Z
+msgid "ENJAZ FORCE fills each level with the best model that meets your requirements"
+msgstr "ENJAZ FORCE попуњава сваки ниво најбољим моделом који испуњава ваше захтеве"
 
-#. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Twenty team"
-msgstr "Тим Twenty"
+#. js-lingui-id: OikQB6
+msgid "ENJAZ FORCE team"
+msgstr "Тим ENJAZ FORCE"
 
-#. js-lingui-id: qUadjH
 #: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty боље функционише са вашим тимом"
+#. js-lingui-id: qN9VaF
+msgid "ENJAZ FORCE works better with your team"
+msgstr "ENJAZ FORCE боље функционише са вашим тимом"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -35391,10 +35319,10 @@ msgstr "Достигнуто је недељно ограничење личне
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Добродошли у Twenty"
+#. js-lingui-id: w8aglc
+msgid "Welcome to ENJAZ FORCE"
+msgstr "Добродошли у ENJAZ FORCE"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -35653,10 +35581,10 @@ msgstr "Неће успети"
 msgid "Will get this email"
 msgstr "Примиће ову е-пошту"
 
-#. js-lingui-id: BQiUZ6
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "Windows може да блокира {browserLabel} чак и када је Twenty дозвољен. Отворите Обавештења, укључите {settingsEntryLabel} и искључите Не узнемиравај. Затим пошаљите пробно обавештење."
+#. js-lingui-id: DJhxDw
+msgid "Windows can block {browserLabel} even when ENJAZ FORCE is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr "Windows може да блокира {browserLabel} чак и када је ENJAZ FORCE дозвољен. Отворите Обавештења, укључите {settingsEntryLabel} и искључите Не узнемиравај. Затим пошаљите пробно обавештење."
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -36444,10 +36372,10 @@ msgstr "ваш прегледач"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Прегледач је затворио захтев или га је приказао као икону на траци за адресу. Кликните на ту икону и изаберите Дозволи, а затим наставите."
 
-#. js-lingui-id: o3PWYJ
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "Прегледач ће затражити да приказује обавештења из Twenty. Изаберите Дозволи."
+#. js-lingui-id: 09NR9a
+msgid "Your browser will ask to show notifications from ENJAZ FORCE. Choose Allow."
+msgstr "Прегледач ће затражити да приказује обавештења из ENJAZ FORCE. Изаберите Дозволи."
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -36636,10 +36564,10 @@ msgstr "Подешавање претплате није завршено."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Статус ваше претплате је: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "Систем може да блокира {browserLabel} чак и када је Twenty дозвољен. Дозволите обавештења за {browserLabel} у подешавањима система, а затим пошаљите пробно обавештење."
+#. js-lingui-id: VvsBNa
+msgid "Your system can block {browserLabel} even when ENJAZ FORCE is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr "Систем може да блокира {browserLabel} чак и када је ENJAZ FORCE дозвољен. Дозволите обавештења за {browserLabel} у подешавањима система, а затим пошаљите пробно обавештење."
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts

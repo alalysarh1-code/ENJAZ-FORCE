@@ -1,13 +1,13 @@
 ---
 title: Per iniziare
-description: Installa Twenty UI in un'applicazione React e utilizza i relativi componenti e temi.
+description: Installan ENJAZ FORCE UI in un'applicazione React e utilizza i relativi componenti e temi.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Twenty UI è la libreria UI React open source di Twenty. Fornisce primitive fondamentali, componenti condivisi, icone e token del tema con CSS predefinito, quindi l'applicazione non necessita di un compilatore CSS-in-JS.
+ENJAZ FORCE UI è la libreria UI React open source di ENJAZ FORCE. Fornisce primitive fondamentali, componenti condivisi, icone e token del tema con CSS predefinito, quindi l'applicazione non necessita di un compilatore CSS-in-JS.
 
 ## Installa {#install}
 
@@ -23,7 +23,7 @@ L'[editor di codice](/it/ui/components/code-editor/code-editor) ha un punto di i
 yarn add @monaco-editor/react monaco-editor
 ```
 
-Se stai creando un'app Twenty, segui [Utilizzo dei componenti Twenty UI](/it/developers/extend/apps/layout/front-components#using-twenty-ui-components). Il renderer dei componenti front fornisce il tema dell'area di lavoro e ha una configurazione diversa da quella di un'applicazione browser autonoma. Mantieni `twenty-ui`, `twenty-sdk` e `twenty-client-sdk` alla stessa versione.
+Se stai creando un'app ENJAZ FORCE, segui [Utilizzo dei componenti ENJAZ FORCE UI](/it/developers/extend/apps/layout/front-components#using-twenty-ui-components). Il renderer dei componenti front fornisce il tema dell'area di lavoro e ha una configurazione diversa da quella di un'applicazione browser autonoma. Mantieni `twenty-ui`, `twenty-sdk` e `twenty-client-sdk` alla stessa versione.
 
 ## Carica gli stili e fornisci un tema {#load-styles-and-provide-a-theme}
 
@@ -47,13 +47,13 @@ export const App = () => (
 );
 ```
 
-Il foglio di stile dei componenti include un reset globale. Verifica il suo effetto quando aggiungi Twenty UI a un'applicazione esistente.
+Il foglio di stile dei componenti include un reset globale. Verifica il suo effetto quando aggiungi ENJAZ FORCE UI a un'applicazione esistente.
 
 ## Sostituisci gli stili {#override-styles}
 
-Twenty UI inserisce gli stili dei componenti e il reset nel livello di cascata `twenty-ui`. Gli stili che scrivi al di fuori di un livello, come un `className`, un modulo CSS o una regola CSS-in-JS, sovrascrivono tali regole a livelli indipendentemente dalla specificità del selettore o dall'ordine di importazione. I fogli di stile del tema dichiarano le loro variabili nello stesso livello `twenty-ui`. Le regole globali dell'editore opzionali di Monaco rimangono invariate.
+ENJAZ FORCE UI inserisce gli stili dei componenti e il reset nel livello di cascata `twenty-ui`. Gli stili che scrivi al di fuori di un livello, come un `className`, un modulo CSS o una regola CSS-in-JS, sovrascrivono tali regole a livelli indipendentemente dalla specificità del selettore o dall'ordine di importazione. I fogli di stile del tema dichiarano le loro variabili nello stesso livello `twenty-ui`. Le regole globali dell'editore opzionali di Monaco rimangono invariate.
 
-Anche i reset globali degli elementi nella tua applicazione non hanno livelli, quindi sovrascriverebbero i componenti di Twenty UI. Dichiara un livello per essi prima che venga caricato il foglio di stile di Twenty UI:
+Anche i reset globali degli elementi nella tua applicazione non hanno livelli, quindi sovrascriverebbero i componenti di ENJAZ FORCE UI. Dichiara un livello per essi prima che venga caricato il foglio di stile di ENJAZ FORCE UI:
 
 ```css
 @layer reset, twenty-ui;
@@ -65,7 +65,7 @@ Anche i reset globali degli elementi nella tua applicazione non hanno livelli, q
 }
 ```
 
-Con Tailwind CSS v4, posiziona Twenty UI tra i livelli base e di utilità di Tailwind:
+Con Tailwind CSS v4, posizionan ENJAZ FORCE UI tra i livelli base e di utilità di Tailwind:
 
 ```css
 @layer theme, base, twenty-ui, components, utilities;
@@ -131,7 +131,7 @@ Importa `useIsMobile`, `useIsTouchDevice` e `useMediaQuery` da `twenty-ui/utilit
 
 Le costanti delle query provengono da `twenty-ui/utilities`; `MOBILE_VIEWPORT` proviene da `twenty-ui/theme`. Le sottoscrizioni condividono un `MediaQueryList` per query e si aggiornano quando cambia la relativa corrispondenza. Gli hook restituiscono `false` durante il rendering del server, il primo rendering di idratazione e quando `window.matchMedia` non è disponibile.
 
-In un [componente front di Twenty](/it/developers/extend/apps/layout/front-components#current-limitations), le query di larghezza seguono il riquadro del widget. `useIsMobile` segue quindi la larghezza del widget, mentre `useIsTouchDevice` segue l'input principale del dispositivo. Usa gli [override delle storie](/it/ui/testing#media-query-overrides) per provare questi stati in Storybook.
+In un [componente front di ENJAZ FORCE](/it/developers/extend/apps/layout/front-components#current-limitations), le query di larghezza seguono il riquadro del widget. `useIsMobile` segue quindi la larghezza del widget, mentre `useIsTouchDevice` segue l'input principale del dispositivo. Usa gli [override delle storie](/it/ui/testing#media-query-overrides) per provare questi stati in Storybook.
 
 ## Continua {#continue}
 

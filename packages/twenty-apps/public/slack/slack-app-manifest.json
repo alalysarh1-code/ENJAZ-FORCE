@@ -1,12 +1,12 @@
 {
   "display_information": {
-    "name": "Twenty",
-    "description": "Conversational CRM assistant for Twenty",
-    "long_description": "Ask Twenty about your CRM from Slack: look up people, companies and opportunities, create and update records, and capture notes and tasks. Mention the bot in a channel or message it directly."
+    "name": "ENJAZ FORCE",
+    "description": "Conversational CRM assistant for ENJAZ FORCE",
+    "long_description": "Ask ENJAZ FORCE about your CRM from Slack: look up people, companies and opportunities, create and update records, and capture notes and tasks. Mention the bot in a channel or message it directly."
   },
   "features": {
     "bot_user": {
-      "display_name": "Twenty",
+      "display_name": "ENJAZ FORCE",
       "always_online": true
     },
     "app_home": {

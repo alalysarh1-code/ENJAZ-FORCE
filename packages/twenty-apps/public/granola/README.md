@@ -27,8 +27,8 @@ credits on the model's token usage.
   Once a note syncs, members with access to Call Recordings can see it.
 - **Summaries and transcripts only.** Granola shares no audio or video, and
   private scratchpad notes are never imported.
-- **Deletes don't sync.** Deleting a note in Granola keeps its Twenty recording,
-  and a recording you delete in Twenty stays deleted.
+- **Deletes don't sync.** Deleting a note in Granola keeps its ENJAZ FORCE recording,
+  and a recording you delete in ENJAZ FORCE stays deleted.
 
 **Self-hosting?** Live sync needs a public HTTPS server URL: see the
 [setup guide](https://github.com/twentyhq/twenty/blob/main/packages/twenty-apps/public/granola/SETUP.md).

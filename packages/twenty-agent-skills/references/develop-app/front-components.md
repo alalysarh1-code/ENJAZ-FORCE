@@ -1,12 +1,12 @@
 # Front Components
 
-Use this reference for Twenty app front component source files, registration, data access, Twenty UI imports, runtime imports, and browser verification.
+Use this reference for ENJAZ FORCE app front component source files, registration, data access, ENJAZ FORCE UI imports, runtime imports, and browser verification.
 
 Use `layout.md` for placing a front component in a page layout. Use `standalone-pages.md` for full-page custom UI rendered through a front component widget. Use `../design/front-component-ui.md` for visual design, spacing, states, and polish. Use `app-structure.md` for the develop-app validation checklist and `../manage-app/cli-and-sync.md` for command behavior or troubleshooting.
 
 ## Documentation
 
-Use these instructions for essential app defaults and the official docs for detailed APIs. Start with the [front component guide](https://docs.twenty.com/developers/extend/apps/layout/front-components.md) for app-specific setup and runtime limitations. [Twenty UI getting started](https://docs.twenty.com/ui/getting-started.md) describes the library; its standalone React setup does not apply inside a front component.
+Use these instructions for essential app defaults and the official docs for detailed APIs. Start with the [front component guide](https://docs.twenty.com/developers/extend/apps/layout/front-components.md) for app-specific setup and runtime limitations. [ENJAZ FORCE UI getting started](https://docs.twenty.com/ui/getting-started.md) describes the library; its standalone React setup does not apply inside a front component.
 
 Find the relevant component page through the [components](https://docs.twenty.com/ui/components/overview.md) or [primitives](https://docs.twenty.com/ui/primitives/overview.md) index, then read its current props and composition before implementation. Use [theming](https://docs.twenty.com/ui/theming.md) for semantic tokens. When the app pins an older version, check its installed public types before using an API from the latest docs.
 
@@ -42,23 +42,23 @@ Keep imports narrow:
 - Use `twenty-sdk/front-component` for front component hooks and host APIs.
 - Use `twenty-client-sdk/core` or `twenty-client-sdk/metadata` for data access.
 - Use `sendInboxMessage` and the inbox mention helpers from `twenty-sdk/front-component` to post in members' inbox (see `logic.md`). Open the conversation with `navigate(AppPath.AiChatInbox, { threadId })`: the route is main-page only, and it opens only for the conversation's participants.
-- Install `twenty-ui` from npm at the same version as `twenty-sdk` and `twenty-client-sdk` and import Twenty UI components, icons, and theme tokens from its subpaths (`twenty-ui/primitives/input`, `twenty-ui/primitives/data-display`, `twenty-ui/icon`, `twenty-ui/primitives/typography`, `twenty-ui/theme`, and others) before adding external UI libraries.
+- Install `twenty-ui` from npm at the same version as `twenty-sdk` and `twenty-client-sdk` and import ENJAZ FORCE UI components, icons, and theme tokens from its subpaths (`twenty-ui/primitives/input`, `twenty-ui/primitives/data-display`, `twenty-ui/icon`, `twenty-ui/primitives/typography`, `twenty-ui/theme`, and others) before adding external UI libraries.
 
 Keep the SDK packages and `twenty-ui` in `devDependencies`. Import shared components from their family entry point, such as `twenty-ui/components/input` for `MainButton` and `LightButton`, `twenty-ui/components/feedback` for `Callout`, `twenty-ui/components/layout` for `Section`, and `twenty-ui/components/navigation` for `Dropdown`. Use `twenty-ui/primitives/input` for foundational controls such as `Button`, `Field` and `Input`.
 
-Twenty loads the UI stylesheets and applies the workspace color scheme on the host. In the app, inherit the workspace color scheme without adding another root provider, forcing light or dark mode, or importing the standalone stylesheets. For isolated examples or local story-style verification, wrapping the component in `ThemeProvider` from `twenty-ui/theme` is also acceptable.
+ENJAZ FORCE loads the UI stylesheets and applies the workspace color scheme on the host. In the app, inherit the workspace color scheme without adding another root provider, forcing light or dark mode, or importing the standalone stylesheets. For isolated examples or local story-style verification, wrapping the component in `ThemeProvider` from `twenty-ui/theme` is also acceptable.
 
-The canonical Twenty UI front component example is `packages/twenty-front-component-renderer/src/__stories__/showcase/twenty-ui-example.front-component.tsx`. It imports `Button` from `twenty-ui/primitives/input`; `Chip`, `Status`, and `Tag` from `twenty-ui/primitives/data-display`; `Section` from `twenty-ui/components/layout`; and `ThemeProvider` from `twenty-ui/theme`. Its explicit provider is for the isolated showcase.
+The canonical ENJAZ FORCE UI front component example is `packages/twenty-front-component-renderer/src/__stories__/showcase/twenty-ui-example.front-component.tsx`. It imports `Button` from `twenty-ui/primitives/input`; `Chip`, `Status`, and `Tag` from `twenty-ui/primitives/data-display`; `Section` from `twenty-ui/components/layout`; and `ThemeProvider` from `twenty-ui/theme`. Its explicit provider is for the isolated showcase.
 
 Read theme tokens with the `useTheme()` hook from `twenty-ui/theme` inside the component body. The same tokens are also exported as the `themeCssVariables` constant, but the SDK mocks `twenty-ui` during manifest extraction, so a module-level constant that dereferences `themeCssVariables` can fail before the component renders — prefer `useTheme()`.
 
-Prefer Twenty UI icons from `twenty-ui/icon` when one exists. Use inline SVG only for app-specific marks or icons that are not available from `twenty-ui/icon`.
+Prefer ENJAZ FORCE UI icons from `twenty-ui/icon` when one exists. Use inline SVG only for app-specific marks or icons that are not available from `twenty-ui/icon`.
 
 Import individual icons, not `twenty-ui/icon/provider` (`IconsProvider`, `useIcons`, by-name `Icon`), which bundles the dynamic icon catalog. Use `themeCssVariables` only for CSS values inside render-time code. In front components, `useTheme()` also returns CSS reference strings by default, including for tokens typed as numbers. Do not perform arithmetic on those references or pass them to APIs requiring resolved numbers.
 
 ## Host UI And Runtime Constraints
 
-Use `openCommandConfirmationModal` from `twenty-sdk/front-component` for confirmation dialogs, or `CommandModal` for a headless confirmation action. Use `enqueueSnackbar` for notifications. Do not render Twenty UI `Dialog` or `AlertDialog`, native `dialog` elements or native browser popovers directly. Use Twenty UI `Dropdown` for menus, pickers and nonmodal form panels.
+Use `openCommandConfirmationModal` from `twenty-sdk/front-component` for confirmation dialogs, or `CommandModal` for a headless confirmation action. Use `enqueueSnackbar` for notifications. Do not render ENJAZ FORCE UI `Dialog` or `AlertDialog`, native `dialog` elements or native browser popovers directly. Use ENJAZ FORCE UI `Dropdown` for menus, pickers and nonmodal form panels.
 
 The component runs in a Web Worker with a partial DOM. Prefer CSS flexbox, grid and width-based container queries for layout. Avoid height-based breakpoints, which can oscillate when content determines widget height. `canvas`, `scrollIntoView` and native top-layer APIs are unsupported. Check the current limitations in the front component guide before depending on other browser APIs.
 
@@ -74,7 +74,7 @@ For record-page components, read selection from front component context:
 
 Object metadata belongs to the front component's own context, so a side panel can expose a different object from the main page. It can be available even when no records are selected and updates when that context changes. The hook returns `null` when no object context is supplied, when the object cannot be resolved, or when an older host does not provide object metadata. Use it to select object-specific templates or configuration without searching every object for a record ID.
 
-Use the generated or core Twenty client for reads and writes. Keep loading, empty, error, disabled, and saving states explicit so runtime failures are visible and recoverable.
+Use the generated or core ENJAZ FORCE client for reads and writes. Keep loading, empty, error, disabled, and saving states explicit so runtime failures are visible and recoverable.
 
 ## Headless Actions And DRY Helpers
 
@@ -115,7 +115,7 @@ Default payload shape:
 }
 ```
 
-Inside `records`, prefer `id` for the Twenty record ID because the array name already establishes record context. Do not add flat `recordId` payloads unless the user explicitly asks for a single-record action.
+Inside `records`, prefer `id` for the ENJAZ FORCE record ID because the array name already establishes record context. Do not add flat `recordId` payloads unless the user explicitly asks for a single-record action.
 
 Logic functions that return per-record outcomes should mirror the same naming:
 
@@ -137,7 +137,7 @@ If an existing logic function accepts only a flat record ID, prefer upgrading it
 
 ## Runtime Verification
 
-A clean typecheck and sync is not runtime verification. After the standard validation in `app-structure.md`, open the relevant Twenty surface and confirm:
+A clean typecheck and sync is not runtime verification. After the standard validation in `app-structure.md`, open the relevant ENJAZ FORCE surface and confirm:
 
 - The widget mounts without a `FrontComponent error` in the widget body or toast.
 - The component renders loading, empty, and error states correctly.

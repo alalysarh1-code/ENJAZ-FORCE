@@ -505,7 +505,7 @@ export const getPageLayoutWidgetDataSeeds = (
         workspaceId,
         PAGE_LAYOUT_TAB_SEEDS.DOCUMENTATION,
       ),
-      title: 'Twenty Star History',
+      title: 'ENJAZ FORCE Star History',
       type: WidgetType.IFRAME,
       position: {
         layoutMode: PageLayoutTabLayoutMode.GRID,

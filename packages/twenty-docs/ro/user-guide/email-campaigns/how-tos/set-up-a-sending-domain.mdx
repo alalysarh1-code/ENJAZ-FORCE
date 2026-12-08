@@ -7,17 +7,17 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Campaniile provin de la o adresă din domeniul dvs., cum ar fi `news@yourcompany.com`. Înainte ca Twenty să poată trimite de pe acesta, Gmail, Outlook și alți furnizori trebuie să aibă dovada că dețineți domeniul. Adăugați această dovadă ca înregistrări DNS acolo unde este gestionat domeniul dvs.
+Campaniile provin de la o adresă din domeniul dvs., cum ar fi `news@yourcompany.com`. Înainte can ENJAZ FORCE să poată trimite de pe acesta, Gmail, Outlook și alți furnizori trebuie să aibă dovada că dețineți domeniul. Adăugați această dovadă ca înregistrări DNS acolo unde este gestionat domeniul dvs.
 
-Veți crea adresa în Twenty, veți adăuga înregistrările DNS, apoi le veți verifica.
+Veți crea adresa în ENJAZ FORCE, veți adăuga înregistrările DNS, apoi le veți verifica.
 
 Răspundeți doar de la o căsuță poștală partajată, nu trimiteți campanii? Puteți sări peste înregistrările de dezabonare. Vezi [Canale de E-mail](/ro/user-guide/calendar-emails/capabilities/email-channels).
 
 <Note>
-  Înregistrările Twenty utilizează propriile nume de gazdă, cum ar fi
+  Înregistrările ENJAZ FORCE utilizează propriile nume de gazdă, cum ar fi
   `twenty-bounce.yourcompany.com` și `links.yourcompany.com`. Acestea nu
   modifică înregistrările de care depinde e-mailul dvs. de zi cu zi, astfel încât puteți folosi domeniul principal. Singura excepție este DMARC, care se aplică întregului domeniu.
-  Twenty îl sugerează numai dacă nu aveți deja unul.
+  ENJAZ FORCE îl sugerează numai dacă nu aveți deja unul.
 </Note>
 
 ## Înainte de a începe {#before-you-start}
@@ -25,29 +25,29 @@ Răspundeți doar de la o căsuță poștală partajată, nu trimiteți campanii
 Înainte de a începe, asigurați-vă că aveți:
 
 * **Acces la furnizorul dvs. DNS**: compania la care gestionați înregistrările domeniului dvs., cum ar fi Cloudflare, GoDaddy sau Namecheap. Nu este întotdeauna compania de la care ați cumpărat domeniul.
-* **Permisiunea Spațiului de lucru** cu privire la rolul tău în Twenty.
+* **Permisiunea Spațiului de lucru** cu privire la rolul tău în ENJAZ FORCE.
 
-## Partea 1: Creați adresa în Twenty {#part-1-create-the-address-in-twenty}
+## Partea 1: Creați adresa în ENJAZ FORCE {#part-1-create-the-address-in-twenty}
 
-Domeniul de expediere provine dintr-un canal de e-mail. Dacă ați configurat deja o căsuță de e-mail partajată în Twenty, domeniul este deja acolo. Treceți la Partea 2.
+Domeniul de expediere provine dintr-un canal de e-mail. Dacă ați configurat deja o căsuță de e-mail partajată în ENJAZ FORCE, domeniul este deja acolo. Treceți la Partea 2.
 
 1. Accesați **Setări → Comunicare**.
 2. Faceți clic pe **Adăugați canal de e-mail**.
 
 <img src="/images/user-guide/email-campaigns/channels-list.png" style={{ width: '100%' }} />
 
-3. În **Source Email Address**, introduceți adresa pe care doriți să o utilizați, de exemplu `news@yourcompany.com`. Twenty utilizează partea de după `@` ca domeniu de expediere.
+3. În **Source Email Address**, introduceți adresa pe care doriți să o utilizați, de exemplu `news@yourcompany.com`. ENJAZ FORCE utilizează partea de după `@` ca domeniu de expediere.
 4. În **Display Name**, introduceți numele pe care îl văd oamenii în căsuța lor de e-mail, de exemplu `Acme Newsletter`.
 5. Faceți clic pe **Salvează**.
 
 <img src="/images/user-guide/email-campaigns/new-channel-form.png" style={{ width: '100%' }} />
 
-Twenty deschide canalul. Derulați la **Domeniu de expediere**. Acolo sunt listate înregistrările DNS de care aveți nevoie, cu un buton de copiere lângă fiecare valoare.
+ENJAZ FORCE deschide canalul. Derulați la **Domeniu de expediere**. Acolo sunt listate înregistrările DNS de care aveți nevoie, cu un buton de copiere lângă fiecare valoare.
 
 <img src="/images/user-guide/email-campaigns/sending-domain-records.png" style={{ width: '100%' }} />
 
 <Note>
-  Un domeniu poate fi verificat într-un singur spațiu de lucru Twenty. Twenty vă informează dacă
+  Un domeniu poate fi verificat într-un singur spațiu de lucru ENJAZ FORCE. ENJAZ FORCE vă informează dacă
   este deja utilizat în altă parte.
 </Note>
 
@@ -55,11 +55,11 @@ Twenty deschide canalul. Derulați la **Domeniu de expediere**. Acolo sunt lista
 
 | Grup                          | Înregistrări                                                                                                         | Ce face                                                                                                                                                                          |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Autentificarea domeniului** | Trei înregistrări `CNAME` care se termină în `._domainkey`, plus o înregistrare `MX` și una `TXT` la `twenty-bounce` | Arată că Twenty poate trimite pentru domeniul dvs. (DKIM și SPF). Înregistrările `twenty-bounce` trimit, de asemenea, rapoarte de respingere înapoi către Twenty.                |
-| **Politica DMARC**            | O înregistrare `TXT` la `_dmarc`                                                                                     | Indică furnizorilor ce să facă cu e-mailurile care nu trec verificările. Twenty o listează numai dacă nu aveți o înregistrare DMARC.                                             |
+| **Autentificarea domeniului** | Trei înregistrări `CNAME` care se termină în `._domainkey`, plus o înregistrare `MX` și una `TXT` la `twenty-bounce` | Arată că ENJAZ FORCE poate trimite pentru domeniul dvs. (DKIM și SPF). Înregistrările `twenty-bounce` trimit, de asemenea, rapoarte de respingere înapoi către ENJAZ FORCE.                |
+| **Politica DMARC**            | O înregistrare `TXT` la `_dmarc`                                                                                     | Indică furnizorilor ce să facă cu e-mailurile care nu trec verificările. ENJAZ FORCE o listează numai dacă nu aveți o înregistrare DMARC.                                             |
 | **Link de dezabonare**        | Două înregistrări `CNAME`, pentru `links` și `_acme-challenge.links`                                                 | Găzduiește pagina de dezabonare și linkurile monitorizate pe domeniul dvs., de exemplu `links.yourcompany.com`. Nu puteți trimite campanii până când aceasta nu este verificată. |
 
-Adăugați fiecare înregistrare afișată de Twenty. Gmail, Yahoo și Outlook resping e-mailurile în masă care nu sunt autentificate.
+Adăugați fiecare înregistrare afișată de ENJAZ FORCE. Gmail, Yahoo și Outlook resping e-mailurile în masă care nu sunt autentificate.
 
 <Warning>
   Dacă domeniul dvs. are deja o înregistrare DMARC, păstrați-o. Nu adăugați alta:
@@ -68,13 +68,13 @@ Adăugați fiecare înregistrare afișată de Twenty. Gmail, Yahoo și Outlook r
 
 ## Partea 3: Adăugați înregistrările la furnizorul dvs. DNS {#part-3-add-the-records-at-your-dns-provider}
 
-Pentru fiecare înregistrare, adăugați o intrare nouă la furnizorul dvs. DNS și copiați aceste valori din Twenty:
+Pentru fiecare înregistrare, adăugați o intrare nouă la furnizorul dvs. DNS și copiați aceste valori din ENJAZ FORCE:
 
 * **Tip**: `CNAME`, `MX` sau `TXT`.
 * **Nume**: uneori denumit **Gazdă**.
 * **Valoare**: uneori denumită **Țintă**, **Indică spre**, **Conținut** sau **Răspuns**.
 
-Pentru înregistrarea `MX`, Twenty afișează prioritatea înaintea valorii, cum ar fi `10 feedback-smtp.eu-central-1.amazonses.com`. Majoritatea furnizorilor au un câmp separat **Prioritate**. Introduceți `10` acolo și restul în valoare.
+Pentru înregistrarea `MX`, ENJAZ FORCE afișează prioritatea înaintea valorii, cum ar fi `10 feedback-smtp.eu-central-1.amazonses.com`. Majoritatea furnizorilor au un câmp separat **Prioritate**. Introduceți `10` acolo și restul în valoare.
 
 <Warning>
   Mulți furnizori adaugă automat domeniul dvs. la sfârșitul **Numelui**. Dacă al dvs.
@@ -83,7 +83,7 @@ Pentru înregistrarea `MX`, Twenty afișează prioritatea înaintea valorii, cum
   devine `twenty-bounce.yourcompany.com.yourcompany.com` și nu va fi verificată.
 </Warning>
 
-Urmați instrucțiunile furnizorului dvs., utilizând valorile din Twenty:
+Urmați instrucțiunile furnizorului dvs., utilizând valorile din ENJAZ FORCE:
 
 | Furnizor            | Ghidul acestuia                                                                                                                                                            | Atenție la                                                                                                                                        |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,18 +112,18 @@ Dacă furnizorul dvs. nu este listat, căutați **DNS**, **înregistrări DNS**,
 
 ## Partea 4: Verificare {#part-4-verify}
 
-Twenty verifică înregistrările dvs. în fiecare oră. Pentru a verifica acum, faceți clic pe **Verificați validarea** în **Domeniu de expediere**.
+ENJAZ FORCE verifică înregistrările dvs. în fiecare oră. Pentru a verifica acum, faceți clic pe **Verificați validarea** în **Domeniu de expediere**.
 
-Modificările DNS funcționează de obicei în decurs de o oră, dar unii furnizori au nevoie de până la 48 de ore. Domeniul trece de la **În așteptare** la **Verificat** când Twenty găsește înregistrările de autentificare. Și **Linkul de dezabonare** trebuie să afișeze **Verificat** înainte de a putea trimite campanii.
+Modificările DNS funcționează de obicei în decurs de o oră, dar unii furnizori au nevoie de până la 48 de ore. Domeniul trece de la **În așteptare** la **Verificat** când ENJAZ FORCE găsește înregistrările de autentificare. Și **Linkul de dezabonare** trebuie să afișeze **Verificat** înainte de a putea trimite campanii.
 
 <img src="/images/user-guide/email-campaigns/sending-domain-verified.png" style={{ width: '100%' }} />
 
-Rândul **Politică DMARC** afișează întotdeauna **Nesetat**. Acest lucru este de așteptat: Twenty sugerează înregistrarea, dar nu o verifică.
+Rândul **Politică DMARC** afișează întotdeauna **Nesetat**. Acest lucru este de așteptat: ENJAZ FORCE sugerează înregistrarea, dar nu o verifică.
 
 ## Depanare {#troubleshooting}
 
 <Accordion title="Domeniul rămâne în așteptare timp de ore">
-  Deschideți furnizorul dvs. DNS și comparați fiecare **Nume** cu valoarea din Twenty.
+  Deschideți furnizorul dvs. DNS și comparați fiecare **Nume** cu valoarea din ENJAZ FORCE.
   Problema obișnuită este că furnizorul a adăugat domeniul dvs. a doua oară, așa cum
   este descris în Partea 3. Verificați, de asemenea, că ați adăugat înregistrările acolo unde DNS-ul dvs. este
   găzduit efectiv. Înregistrările din panoul registratorului dvs. nu au niciun efect dacă serverele dvs. de
@@ -132,7 +132,7 @@ Rândul **Politică DMARC** afișează întotdeauna **Nesetat**. Acest lucru est
 
 <Accordion title="Cloudflare: înregistrările sunt acolo, dar nu se verifică niciodată">
   Setați fiecare `CNAME` la **Numai DNS**. Cu norul portocaliu activat, Cloudflare
-  returnează propriile servere în locul valorii oferite de Twenty.
+  returnează propriile servere în locul valorii oferite de ENJAZ FORCE.
 </Accordion>
 
 <Accordion title="Domeniul afișează Eșuat">
@@ -141,13 +141,13 @@ Rândul **Politică DMARC** afișează întotdeauna **Nesetat**. Acest lucru est
 </Accordion>
 
 <Accordion title="Domeniul afișează Eroare temporară">
-  Furnizorul dvs. DNS nu a răspuns când Twenty a verificat. Twenty continuă să verifice
+  Furnizorul dvs. DNS nu a răspuns când ENJAZ FORCE a verificat. ENJAZ FORCE continuă să verifice
   în fiecare oră, astfel încât problema se rezolvă de obicei singură.
 </Accordion>
 
 <Accordion title="Autentificarea este verificată, dar linkul de dezabonare rămâne în așteptare">
   Cele două înregistrări de dezabonare sunt verificate separat și pot dura mai mult deoarece
-  Twenty creează și un certificat securizat pentru ele. Verificați dacă există ambele înregistrări `CNAME`
+  ENJAZ FORCE creează și un certificat securizat pentru ele. Verificați dacă există ambele înregistrări `CNAME`
   — pentru `links` și `_acme-challenge.links` — apoi așteptați până
   la o oră.
 </Accordion>

@@ -11,7 +11,7 @@ export const linkedinHealthCheckHandler =
       status: 'INFO',
       title: 'Each member connects their own LinkedIn account',
       description:
-        'Connect LinkedIn from your app preferences to bring your LinkedIn conversations into Twenty.',
+        'Connect LinkedIn from your app preferences to bring your LinkedIn conversations into ENJAZ FORCE.',
       action: {
         label: 'Open app preferences',
         location: `/settings/app-preferences/${process.env.APPLICATION_ID}`,

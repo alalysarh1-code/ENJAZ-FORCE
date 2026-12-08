@@ -1,6 +1,6 @@
 ---
 title: Configurare locală
-description: Ghidul pentru contribuitori (sau dezvoltatori curioși) care doresc să ruleze Twenty local.
+description: Ghidul pentru contribuitori (sau dezvoltatori curioși) care doresc să ruleze ENJAZ FORCE local.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -10,7 +10,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 <Tabs>
 <Tab title="Linux și macOS">
 
-Înainte de a instala și utiliza Twenty, asigurați-vă că instalați următoarele pe computerul dvs:
+Înainte de a instala și utilizan ENJAZ FORCE, asigurați-vă că instalați următoarele pe computerul dvs:
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Node v26](https://nodejs.org/en/download)
 * [yarn v4](https://yarnpkg.com/getting-started/install)
@@ -197,7 +197,7 @@ Dacă ați folosit opțiunea Docker de mai sus, datele implicite de autentificar
 
 ## Pasul 4: Configurați o bază de date Redis (cache) {#step-4-set-up-a-redis-database-cache}
 
-Twenty necesită un cache Redis pentru a oferi cea mai bună performanță.
+ENJAZ FORCE necesită un cache Redis pentru a oferi cea mai bună performanță.
 
 <Tabs>
   <Tab title="Linux">
@@ -249,7 +249,7 @@ cp ./packages/twenty-server/.env.example ./packages/twenty-server/.env
 ```
 
 <Info>
-**Modul Multi-Workspace:** În mod implicit, Twenty rulează în modul cu un singur spațiu de lucru, în care poate fi creat un singur spațiu de lucru. Pentru a activa suportul multi-spațiu de lucru (util pentru testarea funcționalităților bazate pe subdomenii), setați `IS_MULTIWORKSPACE_ENABLED=true` în fișierul `.env` al serverului. Consultați [Modul Multi-Workspace](/ro/developers/self-host/capabilities/setup#multi-workspace-mode) pentru detalii.
+**Modul Multi-Workspace:** În mod implicit, ENJAZ FORCE rulează în modul cu un singur spațiu de lucru, în care poate fi creat un singur spațiu de lucru. Pentru a activa suportul multi-spațiu de lucru (util pentru testarea funcționalităților bazate pe subdomenii), setați `IS_MULTIWORKSPACE_ENABLED=true` în fișierul `.env` al serverului. Consultați [Modul Multi-Workspace](/ro/developers/self-host/capabilities/setup#multi-workspace-mode) pentru detalii.
 </Info>
 
 ## Pasul 6: Instalarea dependențelor {#step-6-installing-dependencies}
@@ -301,16 +301,16 @@ Alternativ, puteți porni toate serviciile odată:
 npx nx start
 ```
 
-## Pasul 8: Utilizați Twenty {#step-8-use-twenty}
+## Pasul 8: Utilizați ENJAZ FORCE {#step-8-use-twenty}
 
 **Front-end**
 
-Frontend-ul Twenty va rula la [http://localhost:3001](http://localhost:3001).
+Frontend-ul ENJAZ FORCE va rula la [http://localhost:3001](http://localhost:3001).
 Vă puteți loga folosind contul demo implicit: `tim@apple.dev` (parolă: `tim@apple.dev`)
 
 **Back-end**
 
-* Serverul Twenty va fi operativ la [http://localhost:3000](http://localhost:3000)
+* Serverul ENJAZ FORCE va fi operativ la [http://localhost:3000](http://localhost:3000)
 * API-ul GraphQL poate fi accesat la [http://localhost:3000/graphql](http://localhost:3000/graphql)
 * API-ul REST poate fi accesat la [http://localhost:3000/rest](http://localhost:3000/rest)
 

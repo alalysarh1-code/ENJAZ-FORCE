@@ -11,7 +11,7 @@ export const getDiscordBotToken = ():
     return {
       success: false,
       error:
-        'Discord is not configured. Open the Twenty Discord app settings and set the DISCORD_BOT_TOKEN application variable (Developer Portal → Bot tab → Reset Token).',
+        'Discord is not configured. Open the ENJAZ FORCE Discord app settings and set the DISCORD_BOT_TOKEN application variable (Developer Portal → Bot tab → Reset Token).',
     };
   }
 

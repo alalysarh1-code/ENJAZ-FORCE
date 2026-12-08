@@ -8,7 +8,7 @@ export const buildSlackAppConnection = (
 ): AppConnection => ({
   id: SLACK_TEST_CONNECTED_ACCOUNT_ID,
   providerName: 'slack',
-  name: 'Twenty Test workspace',
+  name: 'ENJAZ FORCE Test workspace',
   handle: 'twenty-test',
   externalAccountId: null,
   scope: 'WORKSPACE',

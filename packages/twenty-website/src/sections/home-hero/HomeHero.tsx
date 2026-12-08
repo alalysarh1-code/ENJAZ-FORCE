@@ -93,7 +93,7 @@ export function HomeHero() {
           <BodyMeasure>
             <Body muted size="sm">
               {i18n._(
-                msg`Twenty gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves.`,
+                msg`ENJAZ FORCE gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves.`,
               )}
             </Body>
           </BodyMeasure>

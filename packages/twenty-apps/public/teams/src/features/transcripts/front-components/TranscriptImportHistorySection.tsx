@@ -185,7 +185,7 @@ export const TranscriptImportHistorySection = () => {
       <Section.Header
         title={t('Import history')}
         description={t(
-          'Import the transcripts of your past Teams meetings into Call Recordings. Recordings deleted in Twenty stay deleted.',
+          'Import the transcripts of your past Teams meetings into Call Recordings. Recordings deleted in ENJAZ FORCE stay deleted.',
         )}
       />
       <StyledContent>

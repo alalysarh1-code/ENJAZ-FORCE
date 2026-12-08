@@ -1,13 +1,13 @@
 ---
 title: 고유성 제약 조건
-description: Twenty가 가져오기 중 데이터 고유성을 강제하는 방법.
+description: ENJAZ FORCE가 가져오기 중 데이터 고유성을 강제하는 방법.
 ---
 
 import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## 개요 {#overview}
 
-Twenty는 중복 레코드를 방지하고 데이터 무결성을 보장하기 위해 일부 필드에 고유성을 강제합니다. 이러한 제약 조건을 이해하는 것은 성공적인 가져오기에 필수적입니다.
+ENJAZ FORCE는 중복 레코드를 방지하고 데이터 무결성을 보장하기 위해 일부 필드에 고유성을 강제합니다. 이러한 제약 조건을 이해하는 것은 성공적인 가져오기에 필수적입니다.
 
 ## 기본 고유 필드 {#default-unique-fields}
 
@@ -17,7 +17,7 @@ Twenty는 중복 레코드를 방지하고 데이터 무결성을 보장하기 �
 | **회사**        | `id`, `domain` |
 | **사용자 지정 개체** | `id`만 (기본값)    |
 
-<Note>`id` 필드는 Twenty의 내부 식별자로, 각 레코드에 대해 자동 생성됩니다. UUID 형식을 사용합니다(예: `c776ee49-f608-4a77-8cc8-6fe96ae1e43f`).</Note>
+<Note>`id` 필드는 ENJAZ FORCE의 내부 식별자로, 각 레코드에 대해 자동 생성됩니다. UUID 형식을 사용합니다(예: `c776ee49-f608-4a77-8cc8-6fe96ae1e43f`).</Note>
 
 ## 사용자 지정 고유 필드 {#custom-unique-fields}
 
@@ -34,7 +34,7 @@ Twenty는 중복 레코드를 방지하고 데이터 무결성을 보장하기 �
 * **비즈니스 식별자**: 사번, 고객 코드
 * **대체 연락처 정보**: LinkedIn 프로필, 전화번호
 
-<Note>필드 이름 `id`는 Twenty의 내부 ID로 예약되어 있습니다. 외부 식별자에는 `externalId` 또는 `legacyId`와 같은 다른 이름을 사용하세요.</Note>
+<Note>필드 이름 `id`는 ENJAZ FORCE의 내부 ID로 예약되어 있습니다. 외부 식별자에는 `externalId` 또는 `legacyId`와 같은 다른 이름을 사용하세요.</Note>
 
 ## 가져오기 동작 방식 {#import-behavior}
 
@@ -67,6 +67,6 @@ Twenty는 중복 레코드를 방지하고 데이터 무결성을 보장하기 �
 ## 모범 사례 {#best-practices}
 
 1. 가져오기 전에 파일에서 **중복 항목을 제거**하세요
-2. 가져오기 전에 Twenty에서 **기존 레코드가 있는지 확인**하세요
+2. 가져오기 전에 ENJAZ FORCE에서 **기존 레코드가 있는지 확인**하세요
 3. 다른 시스템에서 마이그레이션할 때 **외부 ID를 사용**하세요
 4. 기존 레코드를 업데이트하려면 **고유 필드를 포함**하세요

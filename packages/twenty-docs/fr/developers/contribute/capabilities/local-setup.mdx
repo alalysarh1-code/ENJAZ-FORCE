@@ -1,6 +1,6 @@
 ---
 title: Configuration Locale
-description: Le guide pour les contributeurs (ou les développeurs curieux) qui souhaitent exécuter Twenty localement.
+description: Le guide pour les contributeurs (ou les développeurs curieux) qui souhaitent exécuter ENJAZ FORCE localement.
 ---
 
 ## Prérequis {#prerequisites}
@@ -8,7 +8,7 @@ description: Le guide pour les contributeurs (ou les développeurs curieux) qui 
 <Tabs>
 <Tab title="Linux et macOS">
 
-Avant de pouvoir installer et utiliser Twenty, assurez-vous d'installer ce qui suit sur votre ordinateur :
+Avant de pouvoir installer et utiliser ENJAZ FORCE, assurez-vous d'installer ce qui suit sur votre ordinateur :
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Node v24.5.0](https://nodejs.org/en/download)
 * [yarn v4](https://yarnpkg.com/getting-started/install)
@@ -195,7 +195,7 @@ Si vous avez utilisé l'option Docker ci-dessus, les identifiants par défaut so
 
 ## Étape 4 : Configuration d'une base de données Redis (cache) {#step-4-set-up-a-redis-database-cache}
 
-Twenty nécessite un cache Redis pour offrir les meilleures performances.
+ENJAZ FORCE nécessite un cache Redis pour offrir les meilleures performances.
 
 <Tabs>
   <Tab title="Linux">
@@ -247,12 +247,12 @@ cp ./packages/twenty-server/.env.example ./packages/twenty-server/.env
 ```
 
 <Info>
-**Mode multi-espaces de travail:** Par défaut, Twenty s'exécute en mode mono-espace de travail, où un seul espace de travail peut être créé. Pour activer la prise en charge multi-espaces de travail (utile pour tester des fonctionnalités basées sur des sous-domaines), définissez `IS_MULTIWORKSPACE_ENABLED=true` dans le fichier `.env` de votre serveur. Voir [Mode multi-espaces de travail](/fr/developers/self-host/capabilities/setup#multi-workspace-mode) pour plus de détails.
+**Mode multi-espaces de travail:** Par défaut, ENJAZ FORCE s'exécute en mode mono-espace de travail, où un seul espace de travail peut être créé. Pour activer la prise en charge multi-espaces de travail (utile pour tester des fonctionnalités basées sur des sous-domaines), définissez `IS_MULTIWORKSPACE_ENABLED=true` dans le fichier `.env` de votre serveur. Voir [Mode multi-espaces de travail](/fr/developers/self-host/capabilities/setup#multi-workspace-mode) pour plus de détails.
 </Info>
 
 ## Étape 6 : Installation des dépendances {#step-6-installing-dependencies}
 
-Pour construire le serveur Twenty et injecter des données dans votre base de données, exécutez la commande suivante :
+Pour construire le serveur ENJAZ FORCE et injecter des données dans votre base de données, exécutez la commande suivante :
 
 ```bash
 yarn
@@ -299,16 +299,16 @@ Alternativement, vous pouvez démarrer tous les services en même temps :
 npx nx start
 ```
 
-## Étape 8 : Utiliser Twenty {#step-8-use-twenty}
+## Étape 8 : Utiliser ENJAZ FORCE {#step-8-use-twenty}
 
 **Frontend**
 
-Le frontend de Twenty sera en cours d'exécution à [http://localhost:3001](http://localhost:3001).
+Le frontend de ENJAZ FORCE sera en cours d'exécution à [http://localhost:3001](http://localhost:3001).
 Vous pouvez vous connecter en utilisant le compte démo par défaut : `tim@apple.dev` (mot de passe : `tim@apple.dev`)
 
 **Backend**
 
-* Le serveur de Twenty sera en fonctionnement à [http://localhost:3000](http://localhost:3000)
+* Le serveur de ENJAZ FORCE sera en fonctionnement à [http://localhost:3000](http://localhost:3000)
 * L'API GraphQL est accessible à [http://localhost:3000/graphql](http://localhost:3000/graphql)
 * L'API REST est joignable à [http://localhost:3000/rest](http://localhost:3000/rest)
 

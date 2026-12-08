@@ -32,7 +32,7 @@ const createUnipileWorkspaceScope = async ({
   try {
     const { data } = await new UnipileScopes().createScope({
       ...requestOptions,
-      body: { name: `Twenty workspace ${workspaceId}`, reference: workspaceId },
+      body: { name: `ENJAZ FORCE workspace ${workspaceId}`, reference: workspaceId },
     });
 
     return data.id;

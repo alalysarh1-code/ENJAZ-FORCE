@@ -11,7 +11,7 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   websiteUrl: 'https://www.fathom.ai',
   termsUrl: 'https://www.twenty.com/terms',
@@ -23,12 +23,12 @@ export default defineApplication({
   ],
   serverVariables: {
     FATHOM_CLIENT_ID: {
-      description: 'OAuth client ID from the Twenty Fathom application.',
+      description: 'OAuth client ID from the ENJAZ FORCE Fathom application.',
       isSecret: false,
       isRequired: true,
     },
     FATHOM_CLIENT_SECRET: {
-      description: 'OAuth client secret from the Twenty Fathom application.',
+      description: 'OAuth client secret from the ENJAZ FORCE Fathom application.',
       isSecret: true,
       isRequired: true,
     },

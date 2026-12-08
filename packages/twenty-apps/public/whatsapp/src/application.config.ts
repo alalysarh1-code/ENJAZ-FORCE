@@ -11,7 +11,7 @@ export default defineApplication({
   description:
     'Your WhatsApp conversations, on the people and companies they are about.',
   logo: 'public/whatsapp-logomark.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   emailSupport: 'contact@twenty.com',
   termsUrl: 'https://github.com/twentyhq/twenty?tab=License-1-ov-file#readme',

@@ -15,8 +15,8 @@ const buildTruncationNotice = ({
   workspaceBaseUrl: string | undefined;
 }): string =>
   isNonEmptyString(workspaceBaseUrl)
-    ? `\n\n_Shortened to fit Slack. [Read the full answer in Twenty](${workspaceBaseUrl}/object/${SLACK_ASSISTANT_REQUEST_OBJECT_NAME}/${requestId})_`
-    : '\n\n_Shortened to fit Slack. The full answer is on this request in Twenty._';
+    ? `\n\n_Shortened to fit Slack. [Read the full answer in ENJAZ FORCE](${workspaceBaseUrl}/object/${SLACK_ASSISTANT_REQUEST_OBJECT_NAME}/${requestId})_`
+    : '\n\n_Shortened to fit Slack. The full answer is on this request in ENJAZ FORCE._';
 
 const buildAnswerMarkdown = ({
   responseText,

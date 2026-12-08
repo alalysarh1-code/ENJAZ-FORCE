@@ -16,7 +16,7 @@ export default defineApplication({
   description:
     'Sync Microsoft Teams meeting transcripts into Call Recordings, including an initial import of the last 31 days. Optionally generate AI summaries using your workspace AI credits.',
   logo: 'public/teams.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   websiteUrl:
     'https://github.com/twentyhq/twenty/tree/main/packages/twenty-apps/public/teams',

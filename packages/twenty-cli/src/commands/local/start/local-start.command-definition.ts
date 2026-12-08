@@ -2,7 +2,7 @@ import { type LocalCommandDefinition } from '@/catalog/types/command-definition.
 
 export const LOCAL_START_COMMAND_DEFINITION: LocalCommandDefinition = {
   path: ['local', 'start'],
-  description: 'Start the local Twenty development environment',
+  description: 'Start the local ENJAZ FORCE development environment',
   options: [
     {
       flags: '-p, --port <port>',
@@ -18,7 +18,7 @@ export const LOCAL_START_COMMAND_DEFINITION: LocalCommandDefinition = {
     {
       name: 'version',
       description:
-        'Twenty version or image tag (new instances: engines.twenty, then latest)',
+        'ENJAZ FORCE version or image tag (new instances: engines.twenty, then latest)',
       required: false,
     },
   ],

@@ -1,13 +1,13 @@
 ---
 title: Reenvía una bandeja de entrada compartida desde cualquier proveedor de correo electrónico
-description: Conecta una bandeja de entrada compartida a un canal de correo electrónico de Twenty, independientemente del proveedor de correo que utilices.
+description: Conecta una bandeja de entrada compartida a un canal de correo electrónico de ENJAZ FORCE, independientemente del proveedor de correo que utilices.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen {#overview}
 
-Twenty recibe correo de bandejas de entrada compartidas haciendo que tu proveedor envíe una copia de cada mensaje entrante a una dirección privada que Twenty genera para ti. Una vez configurado, la bandeja de entrada aparece en tu espacio de trabajo.
+ENJAZ FORCE recibe correo de bandejas de entrada compartidas haciendo que tu proveedor envíe una copia de cada mensaje entrante a una dirección privada que ENJAZ FORCE genera para ti. Una vez configurado, la bandeja de entrada aparece en tu espacio de trabajo.
 
 El reenvío es la primera parte de un canal de correo electrónico. Para también responder o enviar campañas desde él, consulta [Canales de correo electrónico](/es/user-guide/calendar-emails/capabilities/email-channels).
 
@@ -18,7 +18,7 @@ Microsoft 365 y Google Workspace tienen cada uno su propia guía:
 
 Esta página cubre todos los demás proveedores.
 
-## Parte 1: Crear el canal en Twenty {#part-1-create-the-channel-in-twenty}
+## Parte 1: Crear el canal en ENJAZ FORCE {#part-1-create-the-channel-in-twenty}
 
 1. Ve a **Ajustes → Comunicación**.
 2. Haz clic en **Agregar canal de correo electrónico**.
@@ -31,7 +31,7 @@ Esta página cubre todos los demás proveedores.
 
 <img src="/images/user-guide/emails/inbound-channels/04-twenty-new-channel-form.png" style={{ width: '100%' }} />
 
-6. Twenty ahora muestra una **Dirección de reenvío**. Termina en `@inbound.twenty.com`. Haz clic en **Copiar**.
+6. ENJAZ FORCE ahora muestra una **Dirección de reenvío**. Termina en `@inbound.twenty.com`. Haz clic en **Copiar**.
 
 <img src="/images/user-guide/emails/inbound-channels/05-twenty-forwarding-address.png" style={{ width: '100%' }} />
 
@@ -44,7 +44,7 @@ Esta página cubre todos los demás proveedores.
 
 La mayoría de los proveedores ofrecen más de una forma de reenviar correo, y solo una funciona aquí.
 
-Twenty lee el encabezado `From` de cada mensaje que recibe para determinar quién lo escribió. Así es como un mensaje se vincula con la persona y la empresa correctas.
+ENJAZ FORCE lee el encabezado `From` de cada mensaje que recibe para determinar quién lo escribió. Así es como un mensaje se vincula con la persona y la empresa correctas.
 
 * El **reenvío automático en el servidor de correo** mantiene al remitente original. Tu cliente sigue siendo el remitente, el mensaje se vincula con su registro y las respuestas se le envían de vuelta. Algunos proveedores lo llaman **Redirigir** y otros lo llaman **Reenvío**. Esta es la opción que debes usar.
 * El **reenvío como archivo adjunto**, o cualquier regla que redacte un mensaje nuevo, reemplaza al remitente por tu propia dirección. Entonces, todas las conversaciones parecen provenir de ti y ningún mensaje se asocia con un contacto.
@@ -53,7 +53,7 @@ Usa la configuración de reenvío automático de tu cuenta de correo o de tu ser
 
 <Warning>
   Evita también las reglas que eliminen archivos adjuntos o conviertan los mensajes en texto sin formato.
-  Twenty almacena cada mensaje exactamente como llega.
+  ENJAZ FORCE almacena cada mensaje exactamente como llega.
 </Warning>
 
 Cuando exista la opción, elige la que **conserva una copia** en el buzón de correo original, para que tu equipo pueda seguir usando la bandeja de entrada como antes.
@@ -81,12 +81,12 @@ Si tu proveedor no aparece en la lista, aún puedes conectarlo. En casi todos lo
 
 ## Parte 4: Probarlo {#part-4-test-it}
 
-Envía un correo electrónico desde una dirección externa (puede ser un Gmail personal) a `contact@yourcompany.com`. Debería aparecer en Twenty en uno o dos minutos.
+Envía un correo electrónico desde una dirección externa (puede ser un Gmail personal) a `contact@yourcompany.com`. Debería aparecer en ENJAZ FORCE en uno o dos minutos.
 
 ## Solución de Problemas {#troubleshooting}
 
 <Accordion title="No llega nada">
-  Compara la dirección de reenvío carácter por carácter con la de Twenty.
+  Compara la dirección de reenvío carácter por carácter con la de ENJAZ FORCE.
   Un solo carácter incorrecto significa que el correo no llega a ningún sitio y se descarta sin avisar.
 </Accordion>
 
@@ -111,7 +111,7 @@ Envía un correo electrónico desde una dirección externa (puede ser un Gmail p
 <Accordion title="El canal recibe correo, pero no puede enviar">
   La recepción y el envío son independientes. El envío requiere que tu dominio se
   verifique en la sección **Dominio de envío** del canal, lo que significa añadir
-  allí los registros de **Autenticación de dominio** que Twenty indica. Consulta Canales de correo
+  allí los registros de **Autenticación de dominio** que ENJAZ FORCE indica. Consulta Canales de correo
   electrónico para saber qué
   registros necesita cada uso.
 </Accordion>

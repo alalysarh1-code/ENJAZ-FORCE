@@ -92,7 +92,7 @@ describe('Slack assistant worker', () => {
 
     const createdRequest = requireDefinedOrThrow(
       mutationResult.createSlackAssistantRequest,
-      'The created Slack Assistant Request was not returned by the Twenty API',
+      'The created Slack Assistant Request was not returned by the ENJAZ FORCE API',
     );
 
     createdRequestIds.push(createdRequest.id);
@@ -117,7 +117,7 @@ describe('Slack assistant worker', () => {
 
     return requireDefinedOrThrow(
       queryResult.slackAssistantRequest,
-      'The Slack Assistant Request was not returned by the Twenty API',
+      'The Slack Assistant Request was not returned by the ENJAZ FORCE API',
     );
   };
 

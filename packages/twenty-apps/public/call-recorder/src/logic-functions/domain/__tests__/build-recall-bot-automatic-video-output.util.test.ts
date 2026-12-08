@@ -113,7 +113,7 @@ describe('buildRecallBotAutomaticVideoOutput', () => {
     },
   );
 
-  it('defaults to the Twenty style when the variable is unset', async () => {
+  it('defaults to the ENJAZ FORCE style when the variable is unset', async () => {
     expect(await buildOutput()).toBeDefined();
     expect(requestedAssetPaths()).toContain(
       CAMERA_TILE_PREBUILT_FRAME_ASSET_PATHS.TWENTY.notRecording,
@@ -195,7 +195,7 @@ describe('buildRecallBotAutomaticVideoOutput', () => {
     );
   });
 
-  it('falls back to the Twenty style when the workspace has neither a logo nor a drawable name', async () => {
+  it('falls back to the ENJAZ FORCE style when the workspace has neither a logo nor a drawable name', async () => {
     vi.stubEnv('CALL_RECORDER_STYLE', 'WORKSPACE');
     metadataQueryMock.mockResolvedValue({
       currentWorkspace: { logo: null, displayName: '日本商事' },
@@ -210,7 +210,7 @@ describe('buildRecallBotAutomaticVideoOutput', () => {
     );
   });
 
-  it('falls back to the Twenty frames when the workspace tile fails', async () => {
+  it('falls back to the ENJAZ FORCE frames when the workspace tile fails', async () => {
     vi.stubEnv('CALL_RECORDER_STYLE', 'WORKSPACE');
     const assetFetch = fetchMock.getMockImplementation();
 

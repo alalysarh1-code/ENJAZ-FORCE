@@ -14,10 +14,10 @@ import { updateSlackMessageViaResponseUrl } from 'src/logic-functions/utils/upda
 import { toErrorMessage } from 'src/logic-functions/utils/to-error-message.util';
 
 const APPROVED_MESSAGE =
-  'Thanks, you approved the link. The Twenty assistant can now act with that member access when you message it.';
+  'Thanks, you approved the link. The ENJAZ FORCE assistant can now act with that member access when you message it.';
 
 const DECLINED_MESSAGE =
-  'No problem, you declined the link. The Twenty assistant will keep answering with its own access.';
+  'No problem, you declined the link. The ENJAZ FORCE assistant will keep answering with its own access.';
 
 const FAILURE_MESSAGE =
   'Something went wrong saving your choice. Please try the button again in a moment.';

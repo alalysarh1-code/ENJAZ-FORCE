@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## How relations work
 
-Relations connect two objects together. In Twenty, relations are always **bidirectional** — every relation has two sides, and each side is declared as a field that references the other.
+Relations connect two objects together. In ENJAZ FORCE, relations are always **bidirectional** — every relation has two sides, and each side is declared as a field that references the other.
 
 | Relation type | Description | Has foreign key? |
 |---------------|-------------|------------------|
@@ -105,11 +105,11 @@ export default defineField({
 });
 ```
 
-`RECIPIENT_FIELD_ID` must identify a `MANY_TO_ONE` or morph relation on the junction object. It tells Twenty which related record is the target when a feature such as [timeline activity fan-out](/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) traverses the junction.
+`RECIPIENT_FIELD_ID` must identify a `MANY_TO_ONE` or morph relation on the junction object. It tells ENJAZ FORCE which related record is the target when a feature such as [timeline activity fan-out](/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) traverses the junction.
 
 ## Relating to standard objects
 
-To create a relation with a built-in Twenty object (Person, Company, etc.), use `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
+To create a relation with a built-in ENJAZ FORCE object (Person, Company, etc.), use `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
 
 A relation is always declared on both objects, and this does not change when one side is a standard object: the manifest must also define the reverse field on the standard object, with the standard object's `universalIdentifier` as `objectUniversalIdentifier`. If the reverse field is missing, the app fails to sync with `Relation field target metadata not found`.
 

@@ -2,12 +2,12 @@ import { type LocalCommandDefinition } from '@/catalog/types/command-definition.
 
 export const APP_PUBLISH_COMMAND_DEFINITION: LocalCommandDefinition = {
   path: ['app', 'publish'],
-  description: 'Build and publish the app to npm or a private Twenty registry',
+  description: 'Build and publish the app to npm or a private ENJAZ FORCE registry',
   options: [
     {
       flags: '--private',
       description:
-        'Publish to a Twenty server registry using --remote or the active target',
+        'Publish to an ENJAZ FORCE server registry using --remote or the active target',
     },
     {
       flags: '--path <directory>',

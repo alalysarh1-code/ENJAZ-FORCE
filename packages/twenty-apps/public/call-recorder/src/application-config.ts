@@ -72,12 +72,12 @@ export default defineApplication({
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
   category: 'Productivity',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   galleryImages: ['public/gallery/call-recorder-cover.png'],
   allowedOutboundHosts: RECALL_ALLOWED_OUTBOUND_HOSTS,
   billing: {
     description:
-      '$1.00 per recorded hour, prorated by duration. Billed to your Twenty credits.',
+      '$1.00 per recorded hour, prorated by duration. Billed to your ENJAZ FORCE credits.',
     operations: {
       [CALL_RECORDING_BILLABLE_OPERATION_NAME]: {
         operationType: 'CALL_RECORDING',
@@ -233,7 +233,7 @@ export default defineApplication({
         CALL_RECORDER_STYLE_APP_VARIABLE_UNIVERSAL_IDENTIFIER,
       label: 'Recorder style',
       description:
-        'What the bot shows on its camera tile: Twenty branding, the workspace logo and name, the word Twenty alone, or no image.',
+        'What the bot shows on its camera tile: ENJAZ FORCE branding, the workspace logo and name, the word ENJAZ FORCE alone, or no image.',
       isSecret: false,
       type: FieldType.SELECT,
       options: CALL_RECORDER_STYLE_OPTIONS,

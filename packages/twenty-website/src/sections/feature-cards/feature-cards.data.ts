@@ -17,7 +17,7 @@ export type FeatureCardRecord = {
 export const FEATURE_CARDS: readonly FeatureCardRecord[] = [
   {
     heading: msg`Familiar, modern interface`,
-    body: msg`Twenty makes it simple. It's clean, intuitive, and built to feel like Notion.`,
+    body: msg`ENJAZ FORCE makes it simple. It's clean, intuitive, and built to feel like Notion.`,
     backgroundImageSrc:
       '/images/home/three-cards-feature/familiar-interface-gradient.webp',
     icon: 'users-group',

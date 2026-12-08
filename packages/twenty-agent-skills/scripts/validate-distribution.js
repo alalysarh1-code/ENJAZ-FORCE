@@ -339,7 +339,7 @@ if (isEntryPoint) {
   );
 
   if (failures.length > 0) {
-    console.error('Twenty agent skills validation failed:');
+    console.error('ENJAZ FORCE agent skills validation failed:');
 
     for (const failure of failures) {
       console.error(`- ${failure}`);
@@ -348,7 +348,7 @@ if (isEntryPoint) {
     process.exit(1);
   }
 
-  console.log('Twenty agent skills validation passed.');
+  console.log('ENJAZ FORCE agent skills validation passed.');
 }
 
 export {

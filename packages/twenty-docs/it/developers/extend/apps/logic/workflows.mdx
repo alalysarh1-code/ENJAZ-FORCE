@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Definisci un workflow {#define-a-workflow}
 
-Le app possono includere workflow. Ogni chiamata a `defineWorkflow()` descrive un workflow: un trigger e i passaggi che esegue. Al momento dell'installazione, Twenty lo crea come workflow attivo nello spazio di lavoro, pronto per essere eseguito.
+Le app possono includere workflow. Ogni chiamata a `defineWorkflow()` descrive un workflow: un trigger e i passaggi che esegue. Al momento dell'installazione, ENJAZ FORCE lo crea come workflow attivo nello spazio di lavoro, pronto per essere eseguito.
 
 Questo workflow viene eseguito quando viene creata un'azienda. Chiama una delle funzioni logiche dell'app, quindi scrive il risultato nell'azienda:
 
@@ -68,7 +68,7 @@ export default defineWorkflow({
 
 Punti chiave:
 
-* Il flusso di lavoro e ogni passaggio necessitano del proprio `universalIdentifier`, e il trigger può averne uno. Mantienili stabili tra le release: è così che Twenty trova una corrispondenza con il workflow installato all'installazione successiva.
+* Il flusso di lavoro e ogni passaggio necessitano del proprio `universalIdentifier`, e il trigger può averne uno. Mantienili stabili tra le release: è così che ENJAZ FORCE trova una corrispondenza con il workflow installato all'installazione successiva.
 * `nextStepIds` collega il grafo. Il trigger punta ai primi passaggi e ogni passaggio punta ai passaggi eseguiti dopo di esso.
 * Un passaggio legge l'output precedente con `{{trigger.\<path>}}` o `{{\<step universalIdentifier>.\<path>}}`.
 * La build convalida l'intera definizione: tipi di trigger o passaggio non supportati, collegamenti tra passaggi non validi e riferimenti a passaggi sconosciuti causano l'errore.
@@ -82,7 +82,7 @@ I passaggi e i trigger puntano ai metadati tramite identificatore universale, ma
 * **Funzioni logiche**: quelle dell'app, esposte come [azione del workflow](/it/developers/extend/apps/logic/logic-functions#exposing-a-function-as-an-ai-tool-or-workflow-action) con `workflowActionTriggerSettings`. L'applicazione Custom dello spazio di lavoro può anche fare riferimento alle azioni dei workflow delle altre app installate nello spazio di lavoro, come possono fare i workflow creati nell'app.
 * **Agenti**: quelli dell'app, da [`defineAgent()`](/it/developers/extend/apps/logic/skills-and-agents).
 
-Un riferimento che Twenty non riesce a risolvere causa l'errore di installazione.
+Un riferimento che ENJAZ FORCE non riesce a risolvere causa l'errore di installazione.
 
 ## Trigger {#triggers}
 
@@ -96,7 +96,7 @@ Un riferimento che Twenty non riesce a risolvere causa l'errore di installazione
 
 Un workflow manuale senza `availability` non ottiene alcuna voce nel menu dei comandi.
 
-Ogni trigger accetta anche `name`, `position` e `outputSchema` facoltativi, che definiscono solo l'aspetto del flusso di lavoro nel builder. Senza di essi, Twenty usa un nome come `Manual trigger`, posiziona il trigger nella parte superiore dell'area di lavoro e calcola lo schema di output dalle impostazioni.
+Ogni trigger accetta anche `name`, `position` e `outputSchema` facoltativi, che definiscono solo l'aspetto del flusso di lavoro nel builder. Senza di essi, ENJAZ FORCE usa un nome come `Manual trigger`, posiziona il trigger nella parte superiore dell'area di lavoro e calcola lo schema di output dalle impostazioni.
 
 Un workflow webhook resta in ascolto su `https://\<your-twenty-domain>/webhooks/workflows/\<workspaceId>/\<workflowId>`, dove `workflowId` è l'id del workflow installato. Il corpo della richiesta è disponibile come `{{trigger.\<path>}}`.
 

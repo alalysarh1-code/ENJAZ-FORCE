@@ -1,6 +1,6 @@
-# Twenty Emails
+# ENJAZ FORCE Emails
 
-This package contains the email templates used by Twenty.
+This package contains the email templates used by ENJAZ FORCE.
 
 ## Features
 

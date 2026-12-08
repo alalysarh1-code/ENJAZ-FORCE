@@ -1,6 +1,6 @@
 ---
 title: Pubblicazione
-description: Distribuisci la tua app Twenty nel marketplace oppure distribuiscila internamente.
+description: Distribuisci la tua app ENJAZ FORCE nel marketplace oppure distribuiscila internamente.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,8 +9,8 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 Una volta che la tua app è stata [compilata e testata localmente](/it/developers/extend/apps/getting-started/concepts), hai due modalità per distribuirla:
 
-* **Distribuisci un tarball** — carica la tua app direttamente su un server Twenty specifico per uso interno o privato.
-* **Pubblica su npm** — pubblica il tuo pacchetto, [rivendicalo in Twenty](#claiming-your-app) e completa la configurazione affinché altri spazi di lavoro possano scoprirlo e installarlo.
+* **Distribuisci un tarball** — carica la tua app direttamente su un server ENJAZ FORCE specifico per uso interno o privato.
+* **Pubblica su npm** — pubblica il tuo pacchetto, [rivendicalo in ENJAZ FORCE](#claiming-your-app) e completa la configurazione affinché altri spazi di lavoro possano scoprirlo e installarlo.
 
 Entrambi i percorsi partono dalla stessa fase di **build**.
 
@@ -30,7 +30,7 @@ Sincronizzare il codice e un manifest con un identificatore equivale a rivendica
 Due situazioni portano a questo rifiuto:
 
 * **L'identificatore appartiene a un altro workspace.** Modifica `universalIdentifier` nella configurazione della tua app: è la soluzione usuale quando hai effettuato il fork dell'app di qualcun altro. Se devi mantenere l'identificatore, il workspace proprietario deve trasferire la registrazione al tuo.
-* **L'identificatore non appartiene ad alcun workspace.** Le app importate dalla sincronizzazione del catalogo del marketplace inizialmente non hanno un proprietario. [Rivendica il tuo con GitHub](#claiming-your-app) prima di svilupparci sopra. La pubblicazione con provenienza fornisce una prova della paternità; non assegna automaticamente uno spazio di lavoro proprietario in Twenty.
+* **L'identificatore non appartiene ad alcun workspace.** Le app importate dalla sincronizzazione del catalogo del marketplace inizialmente non hanno un proprietario. [Rivendica il tuo con GitHub](#claiming-your-app) prima di svilupparci sopra. La pubblicazione con provenienza fornisce una prova della paternità; non assegna automaticamente uno spazio di lavoro proprietario in ENJAZ FORCE.
 
 ## Compilazione della tua app {#building-your-app}
 
@@ -46,7 +46,7 @@ Le build mantengono i file di ingresso del frontend e delle funzioni logiche, i 
 
 ### Compatibilità dell'inventario dei sorgenti {#source-inventory-compatibility}
 
-Il caricamento dell'inventario completo dei sorgenti richiede Twenty server **2.59.0 o versione successiva**. Aggiorna il server prima di utilizzare `twenty app apply` o `twenty app dev` con CSS, JavaScript, immagini o font importati. I server meno recenti accettano solo `.ts`, `.tsx` e `.json` nella cartella dei sorgenti e rifiutano i tipi di file aggiuntivi. Le build locali funzionano comunque senza un server; questa CLI non omette automaticamente i sorgenti per i server meno recenti.
+Il caricamento dell'inventario completo dei sorgenti richiede ENJAZ FORCE server **2.59.0 o versione successiva**. Aggiorna il server prima di utilizzare `twenty app apply` o `twenty app dev` con CSS, JavaScript, immagini o font importati. I server meno recenti accettano solo `.ts`, `.tsx` e `.json` nella cartella dei sorgenti e rifiutano i tipi di file aggiuntivi. Le build locali funzionano comunque senza un server; questa CLI non omette automaticamente i sorgenti per i server meno recenti.
 
 ### Conflitti tra percorsi dei sorgenti e dei bundle {#source-and-bundle-path-conflicts}
 
@@ -54,7 +54,7 @@ Se una build segnala `Application source \<path> collides with a built applicati
 
 ## Distribuzione su un server (tarball) {#deploying-to-a-server-tarball}
 
-Per le app che non vuoi rendere pubbliche — strumenti proprietari, integrazioni solo aziendali o build sperimentali — puoi distribuire un tarball direttamente su un server Twenty.
+Per le app che non vuoi rendere pubbliche — strumenti proprietari, integrazioni solo aziendali o build sperimentali — puoi distribuire un tarball direttamente su un server ENJAZ FORCE.
 
 ### Prerequisiti {#prerequisites}
 
@@ -107,7 +107,7 @@ Per rilasciare un aggiornamento:
 
 ### Compatibilità della versione del server {#server-version-compatibility}
 
-Se la tua app utilizza una funzionalità introdotta in una specifica versione del server Twenty (ad esempio, i provider OAuth aggiunti nella v2.3.0), dovresti dichiarare la versione minima del server richiesta dalla tua app utilizzando il campo `engines.twenty` in `package.json`:
+Se la tua app utilizza una funzionalità introdotta in una specifica versione del server ENJAZ FORCE (ad esempio, i provider OAuth aggiunti nella v2.3.0), dovresti dichiarare la versione minima del server richiesta dalla tua app utilizzando il campo `engines.twenty` in `package.json`:
 
 ```json filename="package.json"
 {
@@ -152,22 +152,22 @@ Esegue automaticamente i test di integrazione a ogni push su `main` e sulle pull
 **Cosa fa:**
 
 1. Esegue il checkout del codice sorgente della tua app.
-2. Avvia un'istanza di test isolata di Twenty utilizzando l'azione composita `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test@main`.
+2. Avvia un'istanza di test isolata di ENJAZ FORCE utilizzando l'azione composita `twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test@main`.
 3. Abilita Corepack e configura Node.js in base al tuo `.nvmrc`.
-4. Installa la CLI standalone con versione fissata nel passaggio **Install Twenty CLI**.
+4. Installa la CLI standalone con versione fissata nel passaggio **Install ENJAZ FORCE CLI**.
 5. Installa le dipendenze con `yarn install --immutable`, quindi esegue lint, controllo dei tipi e test unitari.
 6. Esegue `yarn test`, passando `TWENTY_API_URL` e `TWENTY_API_KEY` dall'istanza avviata affinché i tuoi test possano comunicare con un server reale.
 
 **Opzioni di configurazione:**
 
-* `TWENTY_VERSION` (variabile di ambiente, predefinito `latest`) — fissa la versione del server Twenty usata nella CI modificando questo valore in `ci.yml`.
+* `TWENTY_VERSION` (variabile di ambiente, predefinito `latest`) — fissa la versione del server ENJAZ FORCE usata nella CI modificando questo valore in `ci.yml`.
 * La concorrenza è raggruppata per `github.ref` e annulla le esecuzioni in corso in caso di nuovi push.
 
 Non sono necessari Secrets — l'istanza di test è effimera ed esiste solo per la durata del job.
 
 ### CD — `cd.yml`
 
-Esegue il deploy della tua app su un server Twenty configurato a ogni push su `main` e, facoltativamente, da una pull request quando viene applicata l'etichetta `deploy`.
+Esegue il deploy della tua app su un server ENJAZ FORCE configurato a ogni push su `main` e, facoltativamente, da una pull request quando viene applicata l'etichetta `deploy`.
 
 **Cosa fa:**
 
@@ -179,7 +179,7 @@ Esegue il deploy della tua app su un server Twenty configurato a ogni push su `m
 
 | Impostazione            | Dove                                                             | Scopo                                                                                                             |
 | ----------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `TWENTY_DEPLOY_URL`     | `env` in `cd.yml` (predefinito `http://localhost:2020`)          | Il server Twenty su cui effettuare il deploy. Modificalo con l'URL reale del tuo server prima del primo utilizzo. |
+| `TWENTY_DEPLOY_URL`     | `env` in `cd.yml` (predefinito `http://localhost:2020`)          | Il server ENJAZ FORCE su cui effettuare il deploy. Modificalo con l'URL reale del tuo server prima del primo utilizzo. |
 | `TWENTY_DEPLOY_API_KEY` | Repository GitHub **Settings → Secrets and variables → Actions** | Chiave API con autorizzazione di deploy sul server di destinazione.                                               |
 
 <Note>
@@ -200,12 +200,12 @@ Pubblica la tua app su npm con attestazione di provenienza quando esegui il push
 **Cosa fa:**
 
 1. Clona la tua app, configura Node.js e aggiorna npm (la pubblicazione attendibile richiede npm 11.5.1 o versioni successive).
-2. Installa la CLI standalone con versione fissata nel passaggio **Install Twenty CLI**, quindi installa le dipendenze dell'app con `yarn install --immutable`.
+2. Installa la CLI standalone con versione fissata nel passaggio **Install ENJAZ FORCE CLI**, quindi installa le dipendenze dell'app con `yarn install --immutable`.
 3. Esegue `twenty app publish`, che compila e crea un pacchetto di uno snapshot isolato dell'app, quindi lo pubblica su npm. In CI aggiunge automaticamente `--provenance` e `--access public`, quindi non sono necessari flag nel workflow.
 
 **Impostazione una tantum:**
 
-Su npmjs.com apri il tuo pacchetto > **Settings → Trusted Publisher** e registra questo repository con il workflow `publish.yml` (consulta la [documentazione su npm trusted publishing](https://docs.npmjs.com/trusted-publishers)). La pubblicazione con provenienza certifica quale repository GitHub ha compilato il pacchetto. Dopo la pubblicazione, [rivendica la proprietà in Twenty](#claiming-your-app).
+Su npmjs.com apri il tuo pacchetto > **Settings → Trusted Publisher** e registra questo repository con il workflow `publish.yml` (consulta la [documentazione su npm trusted publishing](https://docs.npmjs.com/trusted-publishers)). La pubblicazione con provenienza certifica quale repository GitHub ha compilato il pacchetto. Dopo la pubblicazione, [rivendica la proprietà in ENJAZ FORCE](#claiming-your-app).
 
 <Note>
 npm accetta la provenienza solo da repository di origine **pubblici**. Se esegui la pubblicazione da un repository privato, npm rifiuta il bundle di provenienza OIDC con un `E422 ... Errore "Unsupported GitHub Actions source repository visibility: \"private\"`." Per pubblicare da un repository privato, escludi la provenienza impostando `TWENTY_APP_PUBLISH_DISABLE_PROVENANCE: 'true'` nella `env` dello step di pubblicazione (nel `publish.yml` generato è incluso un suggerimento commentato):
@@ -223,7 +223,7 @@ Senza la provenienza GitHub, il pacchetto non può essere rivendicato tramite **
 
 ### Fissare la versione della CLI {#pinning-the-cli-version}
 
-Tutti e tre i workflow generati fissano la CLI standalone alla versione di `twenty` che ha eseguito `twenty app init`. I passaggi **Install Twenty CLI** in `ci.yml` e `publish.yml` usano `npm install -g twenty@\<version>`. In `cd.yml`, sia l'azione di deploy sia quella di installazione ricevono la stessa versione tramite il loro input `cli-version`.
+Tutti e tre i workflow generati fissano la CLI standalone alla versione di `twenty` che ha eseguito `twenty app init`. I passaggi **Install ENJAZ FORCE CLI** in `ci.yml` e `publish.yml` usano `npm install -g twenty@\<version>`. In `cd.yml`, sia l'azione di deploy sia quella di installazione ricevono la stessa versione tramite il loro input `cli-version`.
 
 Per aggiornare, aggiorna insieme i due comandi di installazione ed entrambi gli input `cli-version`. Questi vincoli sono separati dalla versione del server `TWENTY_VERSION` usata nella CI e dai riferimenti alle azioni riutilizzabili riportati di seguito.
 
@@ -233,7 +233,7 @@ I workflow `ci.yml` e `cd.yml` fanno riferimento ad azioni riutilizzabili a `@ma
 
 ## Pubblicazione su npm {#publishing-to-npm}
 
-La pubblicazione su npm rende la tua app idonea per il marketplace di Twenty. Dopo la sincronizzazione del catalogo e qualsiasi [configurazione delle route del server](#setting-up-server-routes) richiesta, gli spazi di lavoro possono visualizzarla, installarla e aggiornarla dall'interfaccia utente una volta superata la [revisione del marketplace](/it/developers/extend/apps/operations/marketplace-review).
+La pubblicazione su npm rende la tua app idonea per il marketplace di ENJAZ FORCE. Dopo la sincronizzazione del catalogo e qualsiasi [configurazione delle route del server](#setting-up-server-routes) richiesta, gli spazi di lavoro possono visualizzarla, installarla e aggiornarla dall'interfaccia utente una volta superata la [revisione del marketplace](/it/developers/extend/apps/operations/marketplace-review).
 
 ### Requisiti {#requirements}
 
@@ -294,7 +294,7 @@ twenty app publish --tag beta
 
 ### Come funziona l'individuazione nel marketplace {#how-marketplace-discovery-works}
 
-Il server Twenty sincronizza il proprio catalogo del marketplace dal registro npm **ogni ora**.
+Il server ENJAZ FORCE sincronizza il proprio catalogo del marketplace dal registro npm **ogni ora**.
 
 La CLI standalone non dispone di un comando di sincronizzazione del catalogo. Attendi la sincronizzazione del catalogo del server oppure usa gli strumenti di amministrazione del server.
 
@@ -316,7 +316,7 @@ Per altri sistemi CI (GitLab CI, CircleCI, ecc.), esegui `yarn install` e poi `t
 <Note>
   **npm provenance** aggiunge un badge di attendibilità alla tua scheda npm, consentendo agli utenti
   di verificare che il pacchetto sia stato creato a partire da uno specifico commit in una pipeline CI pubblica.
-  È anche ciò che ti permette di dichiarare la proprietà della tua app in un marketplace Twenty.
+  È anche ciò che ti permette di dichiarare la proprietà della tua app in un marketplace ENJAZ FORCE.
   Consulta la documentazione su npm provenance
   &#x20;per maggiori dettagli.
 </Note>
@@ -325,13 +325,13 @@ Dopo che il pacchetto è stato sincronizzato nel catalogo, continua con [Rivendi
 
 ## Rivendicare la tua app {#claiming-your-app}
 
-La rivendicazione assegna la registrazione della tua app allo spazio di lavoro Twenty che la gestirà. La rivendicazione dell'app è disponibile per tutti gli spazi di lavoro. Il tuo ruolo richiede le autorizzazioni **App dello spazio di lavoro** e **Sviluppatori** per rivendicare tramite la scheda **App** di **Impostazioni > Sviluppatori**.
+La rivendicazione assegna la registrazione della tua app allo spazio di lavoro ENJAZ FORCE che la gestirà. La rivendicazione dell'app è disponibile per tutti gli spazi di lavoro. Il tuo ruolo richiede le autorizzazioni **App dello spazio di lavoro** e **Sviluppatori** per rivendicare tramite la scheda **App** di **Impostazioni > Sviluppatori**.
 
-La proprietà è per istanza di Twenty: la rivendicazione su Twenty Cloud non rivendica l'app su un server self-hosted separato. Gli altri spazi di lavoro sulla stessa istanza installano la tua app senza doverla rivendicare personalmente.
+La proprietà è per istanza di ENJAZ FORCE: la rivendicazione su ENJAZ FORCE Cloud non rivendica l'app su un server self-hosted separato. Gli altri spazi di lavoro sulla stessa istanza installano la tua app senza doverla rivendicare personalmente.
 
 ### Prima di rivendicare {#before-you-claim}
 
-* Pubblica il tuo pacchetto da un **repository GitHub pubblico** usando GitHub Actions e la [pubblicazione attendibile npm con provenienza](#ci-publishing). La versione importata nel catalogo di Twenty deve includere l'attestazione di provenienza.
+* Pubblica il tuo pacchetto da un **repository GitHub pubblico** usando GitHub Actions e la [pubblicazione attendibile npm con provenienza](#ci-publishing). La versione importata nel catalogo di ENJAZ FORCE deve includere l'attestazione di provenienza.
 * Includi la parola chiave `twenty-app` in `package.json` e attendi la [sincronizzazione del catalogo](#how-marketplace-discovery-works).
 * Scegli lo spazio di lavoro che sarà proprietario dell'app. Per le app con route del server, questo spazio di lavoro esegue e paga anche il resolver condiviso.
 * Accedi a GitHub come **account personale proprietario del repository di origine** oppure come **proprietario dell'organizzazione** che ne è proprietaria. Il solo accesso come collaboratore al repository o come manutentore del pacchetto npm non è sufficiente.
@@ -341,8 +341,8 @@ La proprietà è per istanza di Twenty: la rivendicazione su Twenty Cloud non ri
 1. Nello spazio di lavoro del proprietario previsto, vai a **Impostazioni > Sviluppatori > App** (`/settings/developers#apps`).
 2. In **Rivendica un'applicazione**, inserisci il nome esatto del pacchetto npm, incluso il relativo ambito (ad esempio, `@your-org/twenty-app`), oppure l'`universalIdentifier` dell'app.
 3. Fai clic su **Cerca** e verifica che il risultato sia la tua app. Se non viene trovata, fai clic su **Sincronizza catalogo** se disponibile, attendi il completamento della sincronizzazione, quindi cercala di nuovo.
-4. Fai clic su **Rivendica con GitHub** e autorizza Twenty. Per un repository di proprietà di un'organizzazione, concedi l'accesso a tale organizzazione nella sezione **Accesso all'organizzazione** di GitHub. I repository personali non richiedono un'autorizzazione dell'organizzazione.
-5. Quando torni in Twenty, verifica che l'app appaia in **Le mie app** con tipo **NPM**. Aprila e verifica **Distribuzione > Proprietà** per **Rivendicata da questo spazio di lavoro**.
+4. Fai clic su **Rivendica con GitHub** e autorizzan ENJAZ FORCE. Per un repository di proprietà di un'organizzazione, concedi l'accesso a tale organizzazione nella sezione **Accesso all'organizzazione** di GitHub. I repository personali non richiedono un'autorizzazione dell'organizzazione.
+5. Quando torni in ENJAZ FORCE, verifica che l'app appaia in **Le mie app** con tipo **NPM**. Aprila e verifica **Distribuzione > Proprietà** per **Rivendicata da questo spazio di lavoro**.
 
 La rivendicazione non installa l'app. Se espone route del server, completa la configurazione seguente prima che altri spazi di lavoro dipendano dai relativi webhook.
 
@@ -370,7 +370,7 @@ La disinstallazione dell'app dallo spazio di lavoro proprietario o l'eliminazion
 
 ### Proprietà dopo lo spostamento di un repository {#ownership-after-a-repository-move}
 
-Lo spostamento del repository GitHub a un altro account personale o a un'altra organizzazione non trasferisce né rimuove una rivendicazione Twenty esistente. La registrazione rimane associata al proprio spazio di lavoro proprietario. Mantieni lo stesso pacchetto npm e l'`universalIdentifier` dell'app; per modificare lo spazio di lavoro proprietario di Twenty è necessario un trasferimento di proprietà separato.
+Lo spostamento del repository GitHub a un altro account personale o a un'altra organizzazione non trasferisce né rimuove una rivendicazione ENJAZ FORCE esistente. La registrazione rimane associata al proprio spazio di lavoro proprietario. Mantieni lo stesso pacchetto npm e l'`universalIdentifier` dell'app; per modificare lo spazio di lavoro proprietario di ENJAZ FORCE è necessario un trasferimento di proprietà separato.
 
 ### Risoluzione dei problemi relativi a una rivendicazione {#troubleshooting-a-claim}
 
@@ -382,14 +382,14 @@ Se riscontri problemi nel rivendicare la tua app, contattaci su [Discord](https:
   URL di callback per l'autorizzazione sul tuo `SERVER_URL` seguito da
   `/application-registration-claim/github/callback`, ad esempio
   `https://twenty.example.com/application-registration-claim/github/callback`.
-  Questa configurazione è già gestita per te su Twenty Cloud.
+  Questa configurazione è già gestita per te su ENJAZ FORCE Cloud.
 </Accordion>
 
 ## Visibilità e revisione del Marketplace {#marketplace-visibility-and-review}
 
-Ogni app elencata nel marketplace ha superato la revisione di sicurezza e qualità di Twenty. Un'app appena pubblicata resta non elencata finché non supera la [revisione del marketplace](/it/developers/extend/apps/operations/marketplace-review); rivendicarla ne stabilisce la proprietà, ma non la inserisce nell'elenco.
+Ogni app elencata nel marketplace ha superato la revisione di sicurezza e qualità di ENJAZ FORCE. Un'app appena pubblicata resta non elencata finché non supera la [revisione del marketplace](/it/developers/extend/apps/operations/marketplace-review); rivendicarla ne stabilisce la proprietà, ma non la inserisce nell'elenco.
 
-Un'app non elencata può comunque essere installata. In **Impostazioni > Applicazioni > Marketplace**, apri il filtro e attiva **Mostra le app non elencate**, o condividi la pagina di installazione diretta dell'app usando **Le mie applicazioni > la tua app > Distribuzione > Copia link di condivisione**. Gli spazi di lavoro visualizzano un avviso che indica che l'app non è stata revisionata da Twenty.
+Un'app non elencata può comunque essere installata. In **Impostazioni > Applicazioni > Marketplace**, apri il filtro e attiva **Mostra le app non elencate**, o condividi la pagina di installazione diretta dell'app usando **Le mie applicazioni > la tua app > Distribuzione > Copia link di condivisione**. Gli spazi di lavoro visualizzano un avviso che indica che l'app non è stata revisionata dan ENJAZ FORCE.
 
 Se la tua app è elencata ma non è ancora presente nel marketplace, verifica che la sincronizzazione del catalogo sia stata completata, che tutte le variabili del server richieste siano compilate e che qualsiasi configurazione delle route del server sia completata.
 
@@ -397,7 +397,7 @@ Se la tua app è elencata ma non è ancora presente nel marketplace, verifica ch
 
 Una volta che un'app è stata pubblicata (npm) o distribuita (tarball), gli spazi di lavoro possono installarla tramite l'interfaccia utente.
 
-Vai alla pagina **Impostazioni > Applicazioni** in Twenty, dove sia il marketplace che le app tarball distribuite possono essere esplorate e installate.
+Vai alla pagina **Impostazioni > Applicazioni** in ENJAZ FORCE, dove sia il marketplace che le app tarball distribuite possono essere esplorate e installate.
 
 {/* TODO: add screenshot of the UI when the app is registered */}
 

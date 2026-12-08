@@ -414,7 +414,7 @@ export class RecordingController {
       )
         this.events.notify(
           i18n._('Call detected'),
-          i18n._('Open Twenty to record this conversation.'),
+          i18n._('Open ENJAZ FORCE to record this conversation.'),
         );
     };
     listen('meeting-detected', ({ window }) => handleDetection(window, true));

@@ -7,15 +7,15 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Objects are structures that allow you to store data (records, attributes, and values) specific to an organization. Twenty provides both standard and custom objects.
+Objects are structures that allow you to store data (records, attributes, and values) specific to an organization. ENJAZ FORCE provides both standard and custom objects.
 
-Standard objects are in-built objects with a set of attributes available for all users. Examples of standard objects in Twenty include Company and Person. Standard objects have standard fields that are also available for all Twenty users, like Company.name.
+Standard objects are in-built objects with a set of attributes available for all users. Examples of standard objects in ENJAZ FORCE include Company and Person. Standard objects have standard fields that are also available for all ENJAZ FORCE users, like Company.name.
 
 Custom objects are objects that you can create to store information that is unique to your organization. They are not built-in; members of your workspace can create and customize custom objects to hold information that standard objects aren't suitable for. Apps can also define their own objects.
 
 ## Metadata and data
 
-Twenty keeps the description of objects separate from their records:
+ENJAZ FORCE keeps the description of objects separate from their records:
 
 - **Metadata** lives in the `core` schema, shared by all workspaces. The main tables are `objectMetadata` and `fieldMetadata`, alongside views, indexes, roles and the other metadata entities. Every metadata row belongs to a workspace and to an application: the standard application, the workspace's custom application, or an installed app.
 - **Records** live in a dedicated Postgres schema per workspace (`workspace_<id>`). Each object has its own table, with one column per field (composite fields such as `ADDRESS` use several columns). Custom object tables are prefixed with `_`, for example `_rocket`.

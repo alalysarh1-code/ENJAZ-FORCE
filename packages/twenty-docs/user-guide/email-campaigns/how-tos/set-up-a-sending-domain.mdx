@@ -7,18 +7,18 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Campaigns come from an address on your domain, such as `news@yourcompany.com`. Before Twenty can send from it, Gmail, Outlook, and other providers need proof that you own the domain. You add that proof as DNS records where your domain is managed.
+Campaigns come from an address on your domain, such as `news@yourcompany.com`. Before ENJAZ FORCE can send from it, Gmail, Outlook, and other providers need proof that you own the domain. You add that proof as DNS records where your domain is managed.
 
-You will create the address in Twenty, add the DNS records, then verify them.
+You will create the address in ENJAZ FORCE, add the DNS records, then verify them.
 
 Only replying from a shared inbox, not sending campaigns? You can skip the unsubscribe records. See [Email Channels](/user-guide/calendar-emails/capabilities/email-channels).
 
 <Note>
-  Twenty's records use their own host names, such as
+  ENJAZ FORCE's records use their own host names, such as
   `twenty-bounce.yourcompany.com` and `links.yourcompany.com`. They do not
   change the records your day-to-day email relies on, so you can use your main
   domain. The only exception is DMARC, which applies to the whole domain.
-  Twenty suggests it only when you do not already have one.
+  ENJAZ FORCE suggests it only when you do not already have one.
 </Note>
 
 ## Before you start
@@ -26,11 +26,11 @@ Only replying from a shared inbox, not sending campaigns? You can skip the unsub
 Before you start, make sure you have:
 
 - **Access to your DNS provider**: the company where you manage your domain records, such as Cloudflare, GoDaddy, or Namecheap. This is not always the company you bought the domain from.
-- **The Workspace permission** on your role in Twenty.
+- **The Workspace permission** on your role in ENJAZ FORCE.
 
-## Part 1: Create the address in Twenty
+## Part 1: Create the address in ENJAZ FORCE
 
-The sending domain comes from an email channel. If you already set up a shared inbox in Twenty, the domain is already there. Skip to Part 2.
+The sending domain comes from an email channel. If you already set up a shared inbox in ENJAZ FORCE, the domain is already there. Skip to Part 2.
 
 1. Go to **Settings → Communication**.
 2. Click **Add email channel**.
@@ -40,7 +40,7 @@ The sending domain comes from an email channel. If you already set up a shared i
   style={{ width: '100%' }}
 />
 
-3. In **Source Email Address**, enter the address you want to use, for example `news@yourcompany.com`. Twenty uses the part after `@` as the sending domain.
+3. In **Source Email Address**, enter the address you want to use, for example `news@yourcompany.com`. ENJAZ FORCE uses the part after `@` as the sending domain.
 4. In **Display Name**, enter the name people see in their inbox, for example `Acme Newsletter`.
 5. Click **Save**.
 
@@ -49,7 +49,7 @@ The sending domain comes from an email channel. If you already set up a shared i
   style={{ width: '100%' }}
 />
 
-Twenty opens the channel. Scroll to **Sending domain**. It lists the DNS records you need, with a copy button next to each value.
+ENJAZ FORCE opens the channel. Scroll to **Sending domain**. It lists the DNS records you need, with a copy button next to each value.
 
 <img
   src="/images/user-guide/email-campaigns/sending-domain-records.png"
@@ -57,7 +57,7 @@ Twenty opens the channel. Scroll to **Sending domain**. It lists the DNS records
 />
 
 <Note>
-  A domain can only be verified in one Twenty workspace. Twenty tells you if it
+  A domain can only be verified in one ENJAZ FORCE workspace. ENJAZ FORCE tells you if it
   is already being used elsewhere.
 </Note>
 
@@ -65,11 +65,11 @@ Twenty opens the channel. Scroll to **Sending domain**. It lists the DNS records
 
 | Group                     | Records                                                                                           | What it does                                                                                                                               |
 | ------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Domain authentication** | Three `CNAME` records ending in `._domainkey`, plus an `MX` and a `TXT` record on `twenty-bounce` | Shows that Twenty can send for your domain (DKIM and SPF). The `twenty-bounce` records also send bounce reports back to Twenty.            |
-| **DMARC policy**          | One `TXT` record on `_dmarc`                                                                      | Tells providers what to do with mail that fails the checks. Twenty only lists it if you do not have a DMARC record.                       |
+| **Domain authentication** | Three `CNAME` records ending in `._domainkey`, plus an `MX` and a `TXT` record on `twenty-bounce` | Shows that ENJAZ FORCE can send for your domain (DKIM and SPF). The `twenty-bounce` records also send bounce reports back to ENJAZ FORCE.            |
+| **DMARC policy**          | One `TXT` record on `_dmarc`                                                                      | Tells providers what to do with mail that fails the checks. ENJAZ FORCE only lists it if you do not have a DMARC record.                       |
 | **Unsubscribe link**      | Two `CNAME` records, on `links` and `_acme-challenge.links`                                       | Hosts the unsubscribe page and tracked links on your domain, for example `links.yourcompany.com`. You cannot send campaigns until this is verified. |
 
-Add every record Twenty shows. Gmail, Yahoo, and Outlook reject bulk email that is not authenticated.
+Add every record ENJAZ FORCE shows. Gmail, Yahoo, and Outlook reject bulk email that is not authenticated.
 
 <Warning>
   If your domain already has a DMARC record, keep it. Do not add another one:
@@ -78,13 +78,13 @@ Add every record Twenty shows. Gmail, Yahoo, and Outlook reject bulk email that 
 
 ## Part 3: Add the records at your DNS provider
 
-For each record, add a new entry at your DNS provider and copy these values from Twenty:
+For each record, add a new entry at your DNS provider and copy these values from ENJAZ FORCE:
 
 - **Type**: `CNAME`, `MX` or `TXT`.
 - **Name**: sometimes called **Host**.
 - **Value**: sometimes called **Target**, **Points to**, **Content**, or **Answer**.
 
-For the `MX` record, Twenty shows the priority before the value, such as `10 feedback-smtp.eu-central-1.amazonses.com`. Most providers have a separate **Priority** field. Put `10` there and the rest in the value.
+For the `MX` record, ENJAZ FORCE shows the priority before the value, such as `10 feedback-smtp.eu-central-1.amazonses.com`. Most providers have a separate **Priority** field. Put `10` there and the rest in the value.
 
 <Warning>
   Many providers add your domain to the end of **Name** automatically. If yours
@@ -93,7 +93,7 @@ For the `MX` record, Twenty shows the priority before the value, such as `10 fee
   becomes `twenty-bounce.yourcompany.com.yourcompany.com` and will not verify.
 </Warning>
 
-Follow your provider's instructions, using the values from Twenty:
+Follow your provider's instructions, using the values from ENJAZ FORCE:
 
 | Provider            | Their guide                                                                                                                                                       | Watch out for                                                                                             |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -122,21 +122,21 @@ If your provider is not listed, look for **DNS**, **DNS records**, **Zone editor
 
 ## Part 4: Verify
 
-Twenty checks your records every hour. To check now, click **Check verification** in **Sending domain**.
+ENJAZ FORCE checks your records every hour. To check now, click **Check verification** in **Sending domain**.
 
-DNS changes usually work within an hour, but some providers take up to 48 hours. The domain moves from **Pending** to **Verified** when Twenty finds the authentication records. The **Unsubscribe link** also needs to show **Verified** before you can send campaigns.
+DNS changes usually work within an hour, but some providers take up to 48 hours. The domain moves from **Pending** to **Verified** when ENJAZ FORCE finds the authentication records. The **Unsubscribe link** also needs to show **Verified** before you can send campaigns.
 
 <img
   src="/images/user-guide/email-campaigns/sending-domain-verified.png"
   style={{ width: '100%' }}
 />
 
-The **DMARC policy** row always shows **Not set**. That is expected: Twenty suggests the record but does not check it.
+The **DMARC policy** row always shows **Not set**. That is expected: ENJAZ FORCE suggests the record but does not check it.
 
 ## Troubleshooting
 
 <Accordion title="The domain stays Pending for hours">
-  Open your DNS provider and compare each **Name** with the value in Twenty.
+  Open your DNS provider and compare each **Name** with the value in ENJAZ FORCE.
   The usual problem is that the provider added your domain a second time, as
   described in Part 3. Also check that you added the records where your DNS is
   actually hosted. Records in your registrar's panel do nothing if your name
@@ -145,22 +145,22 @@ The **DMARC policy** row always shows **Not set**. That is expected: Twenty sugg
 
 <Accordion title="Cloudflare: the records are there but never verify">
   Set every `CNAME` to **DNS only**. With the orange cloud on, Cloudflare
-  returns its own servers instead of the value Twenty gave you.
+  returns its own servers instead of the value ENJAZ FORCE gave you.
 </Accordion>
 
 <Accordion title="The domain shows Failed">
   Fix the records, then click **Check verification** to check right away.
-  Twenty also retries failed domains every hour.
+  ENJAZ FORCE also retries failed domains every hour.
 </Accordion>
 
 <Accordion title="The domain shows Temporary Failure">
-  Your DNS provider did not answer when Twenty checked. Twenty keeps checking
+  Your DNS provider did not answer when ENJAZ FORCE checked. ENJAZ FORCE keeps checking
   every hour, so this usually fixes itself.
 </Accordion>
 
 <Accordion title="Authentication is verified but the Unsubscribe link stays Pending">
   The two unsubscribe records are checked separately and can take longer because
-  Twenty also creates a secure certificate for them. Check that both `CNAME`
+  ENJAZ FORCE also creates a secure certificate for them. Check that both `CNAME`
   records exist—on `links` and `_acme-challenge.links`—then wait up
   to an hour.
 </Accordion>

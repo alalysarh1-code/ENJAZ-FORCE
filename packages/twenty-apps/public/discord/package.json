@@ -1,7 +1,7 @@
 {
   "name": "@twentyhq/discord",
   "version": "0.2.1",
-  "description": "Discord workflow connector for Twenty",
+  "description": "Discord workflow connector for ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "node": "^26.5.1",

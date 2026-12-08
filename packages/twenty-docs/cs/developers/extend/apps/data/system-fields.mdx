@@ -1,11 +1,11 @@
 ---
 title: Cílení na systémová metadata
-description: Vyřešte deterministické univerzální identifikátory metadat, která Twenty automaticky zřizuje u každého objektu, aby se na ně vaše aplikace mohla odkazovat bez hardcodování.
+description: Vyřešte deterministické univerzální identifikátory metadat, která ENJAZ FORCE automaticky zřizuje u každého objektu, aby se na ně vaše aplikace mohla odkazovat bez hardcodování.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
-Každý objekt v Twenty má **systémová metadata**, která sami nedefinujete, například sadu polí a hlavní zobrazení seznamu s jeho sloupci. Server všechno vytvoří při zřízení objektu a tato sada roste spolu s tím, jak roste Twenty.
+Každý objekt v ENJAZ FORCE má **systémová metadata**, která sami nedefinujete, například sadu polí a hlavní zobrazení seznamu s jeho sloupci. Server všechno vytvoří při zřízení objektu a tato sada roste spolu s tím, jak roste ENJAZ FORCE.
 
 Protože je nedefinujete, neexistuje žádná konstanta `universalIdentifier`, kterou byste mohli importovat. Místo toho server každý identifikátor **odvozuje** deterministicky a `twenty-sdk` zpřístupňuje stejné odvozování, takže váš manifest může zjistit přesnou hodnotu, kterou server používá.
 
@@ -19,7 +19,7 @@ Jak tedy odkážete na `createdAt` jako na sloupec ve [zobrazení](/cs/developer
 
 ### Problém
 
-Od Twenty 2.19 je univerzální identifikátor systémového pole **deterministicky odvozován** serverem ze tří vstupů: univerzálního identifikátoru aplikace, univerzálního identifikátoru objektu a názvu pole. Vymyslet si id a natvrdo ho zapsat nebude fungovat: neshoduje se s ničím na serveru a synchronizace zamítne osiřelý odkaz:
+Od ENJAZ FORCE 2.19 je univerzální identifikátor systémového pole **deterministicky odvozován** serverem ze tří vstupů: univerzálního identifikátoru aplikace, univerzálního identifikátoru objektu a názvu pole. Vymyslet si id a natvrdo ho zapsat nebude fungovat: neshoduje se s ničím na serveru a synchronizace zamítne osiřelý odkaz:
 
 ```
 Dev sync failed: viewField: INVALID_VIEW_DATA: Field metadata not found
@@ -97,7 +97,7 @@ Tentýž odvozený identifikátor funguje všude tam, kde se očekává `fieldMe
 
 <Note>
   `getSystemRelationFieldUniversalIdentifier` je k dispozici od verze `twenty-sdk`
-  2.23 a vyžaduje server Twenty ve verzi 2.23 nebo novější.
+  2.23 a vyžaduje server ENJAZ FORCE ve verzi 2.23 nebo novější.
 </Note>
 
 Kromě výše uvedených skalárních systémových polí server také na každém objektu poskytuje čtyři **systémová relační pole**: `timelineActivities`, `attachments`, `noteTargets` a `taskTargets`, z nichž každé ukazuje na odpovídající standardní relační objekt.
@@ -143,7 +143,7 @@ Stejně jako u skalárních systémových polí funguje vyřešené ID všude ta
 
 <Note>
   `getSystemViewUniversalIdentifier` a `getSystemViewFieldUniversalIdentifier`
-  jsou k dispozici od verze `twenty-sdk` 2.26 a vyžadují server Twenty ve
+  jsou k dispozici od verze `twenty-sdk` 2.26 a vyžadují server ENJAZ FORCE ve
   verzi 2.26 nebo novější.
 </Note>
 
@@ -182,7 +182,7 @@ const rocketNameColumnId = getSystemViewFieldUniversalIdentifier({
 });
 ```
 
-Všimněte si prvního argumentu: sloupec je namespacován podle aplikace, která vlastní **pole, které zobrazuje**, nikoli podle aplikace, která vlastní zobrazení. Pole, které vaše aplikace přidá ke standardnímu objektu, má svůj sloupec odvozený pod vaší aplikací, a to v rámci zobrazení vlastněného Twenty.
+Všimněte si prvního argumentu: sloupec je namespacován podle aplikace, která vlastní **pole, které zobrazuje**, nikoli podle aplikace, která vlastní zobrazení. Pole, které vaše aplikace přidá ke standardnímu objektu, má svůj sloupec odvozený pod vaší aplikací, a to v rámci zobrazení vlastněného ENJAZ FORCE.
 
 <Warning>
   Systémová zobrazení a jejich sloupce jsou **vlastněna serverem**: vyhodnocujte jejich identifikátory pro účely odkazování, nikdy pro jejich deklaraci. `key` u
@@ -191,9 +191,9 @@ Všimněte si prvního argumentu: sloupec je namespacován podle aplikace, kter�
   `defineViewField()` pro stejné pole v systémovém zobrazení s tím bude v konfliktu.
 </Warning>
 
-## Standardní objekty Twenty
+## Standardní objekty ENJAZ FORCE
 
-U **standardního** objektu Twenty (Person, Company, Opportunity, …) nemusíte nic odvozovat: identifikátory jsou předpočítané konstanty, které můžete přímo importovat, a to jak pro pole, tak pro zobrazení.
+U **standardního** objektu ENJAZ FORCE (Person, Company, Opportunity, …) nemusíte nic odvozovat: identifikátory jsou předpočítané konstanty, které můžete přímo importovat, a to jak pro pole, tak pro zobrazení.
 
 ```ts
 import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

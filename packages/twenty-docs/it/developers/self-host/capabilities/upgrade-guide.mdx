@@ -20,9 +20,9 @@ cat databases_backup.sql | docker exec -i {db_container_name_or_id} psql -U {pos
 
 Se utilizzi Docker Compose, segui questi passaggi:
 
-1. Arresta Twenty: `docker compose down`
+1. Arrestan ENJAZ FORCE: `docker compose down`
 2. Modifica il valore di `TAG` nel file `.env` nella stessa directory di `docker-compose.yml`
-3. Avvia Twenty: `docker compose up -d`
+3. Avvian ENJAZ FORCE: `docker compose up -d`
 
 All'avvio, il server esegue automaticamente tutte le migrazioni di aggiornamento necessarie. Non è necessario alcun comando manuale.
 
@@ -34,21 +34,21 @@ Per le distribuzioni Redis Enterprise o Azure Managed Redis che segnalano errori
 
 Ad esempio, `engine:workspace:flatObjectMetadataMaps:123:hash` diventa `{twenty-cache}:engine:workspace:flatObjectMetadataMaps:123:hash` solo quando quel prefisso è configurato. `cache:flush` utilizza automaticamente il prefisso configurato.
 
-La modifica del prefisso passa a uno spazio dei nomi della cache separato. Arresta tutti i server e i worker di Twenty prima di modificarlo, quindi riavviali con lo stesso valore. Le voci esistenti con il prefisso precedente rimangono inalterate. Se riutilizzi un prefisso usato in precedenza, esegui `yarn command:prod cache:flush` con tale valore prima del riavvio per rimuovere le voci obsolete. Le distribuzioni rolling con valori di prefisso diversi non sono supportate.
+La modifica del prefisso passa a uno spazio dei nomi della cache separato. Arresta tutti i server e i worker di ENJAZ FORCE prima di modificarlo, quindi riavviali con lo stesso valore. Le voci esistenti con il prefisso precedente rimangono inalterate. Se riutilizzi un prefisso usato in precedenza, esegui `yarn command:prod cache:flush` con tale valore prima del riavvio per rimuovere le voci obsolete. Le distribuzioni rolling con valori di prefisso diversi non sono supportate.
 
 ## Aggiornamento alla v2.34+ — PostgreSQL 15 minimo {#upgrading-to-v2-34+-—-postgresql-15-minimum}
 
-Twenty v2.34 richiede PostgreSQL 15 o una versione successiva. La configurazione ufficiale di Docker Compose utilizza PostgreSQL 16. Se la tua istanza si connette a un database gestito esternamente, aggiornalo prima di avviare il server v2.34.
+ENJAZ FORCE v2.34 richiede PostgreSQL 15 o una versione successiva. La configurazione ufficiale di Docker Compose utilizza PostgreSQL 16. Se la tua istanza si connette a un database gestito esternamente, aggiornalo prima di avviare il server v2.34.
 
 ## Aggiornamenti tra versioni (v1.23+) {#cross-version-upgrades-v1-23+}
 
-A partire da **v1.23**, Twenty supporta gli aggiornamenti tra versioni. Puoi passare direttamente da qualsiasi versione supportata all'ultima versione senza dover attraversare ogni versione intermedia.
+A partire da **v1.23**, ENJAZ FORCE supporta gli aggiornamenti tra versioni. Puoi passare direttamente da qualsiasi versione supportata all'ultima versione senza dover attraversare ogni versione intermedia.
 
 Ad esempio, l'aggiornamento da v1.23 direttamente a v2.0 è pienamente supportato.
 
 ## Aggiornamento alla v2.5+ — envelope di crittografia dei dati a riposo {#upgrading-to-v2-5+-—-at-rest-encryption-envelope}
 
-A partire dalla **v2.5**, Twenty memorizza i segreti a riposo (token OAuth, variabili dell'applicazione, chiavi private di firma, valori di configurazione sensibili, segreti TOTP) all'interno di un envelope versionato `enc:v2:` crittografato con `ENCRYPTION_KEY` (o `APP_SECRET` se `ENCRYPTION_KEY` non è impostata).
+A partire dalla **v2.5**, ENJAZ FORCE memorizza i segreti a riposo (token OAuth, variabili dell'applicazione, chiavi private di firma, valori di configurazione sensibili, segreti TOTP) all'interno di un envelope versionato `enc:v2:` crittografato con `ENCRYPTION_KEY` (o `APP_SECRET` se `ENCRYPTION_KEY` non è impostata).
 
 Il primo avvio su v2.5 esegue comandi di aggiornamento lenti che popolano retroattivamente le righe esistenti nel nuovo envelope. Sono idempotenti — se si interrompe e si riavvia il server, riprende da dove si era interrotto — ma possono richiedere tempo su database di grandi dimensioni. Puoi monitorare l'avanzamento con `upgrade:status`.
 

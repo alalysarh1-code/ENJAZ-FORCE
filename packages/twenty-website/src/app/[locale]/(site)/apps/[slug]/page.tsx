@@ -25,11 +25,11 @@ export async function generateMetadata({
   const app = await fetchMarketplaceAppDetailBySlug(slug);
 
   if (app === null) {
-    return { title: i18n._(msg`App not found — Twenty`) };
+    return { title: i18n._(msg`App not found — ENJAZ FORCE`) };
   }
 
   return {
-    title: i18n._(msg`${app.name} — Twenty Apps`),
+    title: i18n._(msg`${app.name} — ENJAZ FORCE Apps`),
     description: app.tagline,
   };
 }

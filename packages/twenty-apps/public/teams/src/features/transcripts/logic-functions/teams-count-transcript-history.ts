@@ -13,7 +13,7 @@ export default defineLogicFunction({
   universalIdentifier: TEAMS_COUNT_TRANSCRIPT_HISTORY_UNIVERSAL_IDENTIFIER,
   name: 'teams-count-transcript-history',
   description:
-    'Counts the Teams transcripts on one calendar page of a history import window, and how many are already in Twenty, then queues the next page.',
+    'Counts the Teams transcripts on one calendar page of a history import window, and how many are already in ENJAZ FORCE, then queues the next page.',
   timeoutSeconds: TEAMS_IMPORT_TRANSCRIPT_HISTORY_TIMEOUT_SECONDS,
   handler: teamsCountTranscriptHistoryHandler,
 });

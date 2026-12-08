@@ -335,7 +335,7 @@ describe('Slack agent tools', () => {
         {
           id: 'connected-account-slack-1',
           providerName: 'slack',
-          name: 'Twenty Test workspace',
+          name: 'ENJAZ FORCE Test workspace',
           handle: 'twenty-test',
           externalAccountId: null,
           scope: 'WORKSPACE',

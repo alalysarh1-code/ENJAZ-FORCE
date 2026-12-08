@@ -19,11 +19,11 @@ export const connectOAuth = async (
     { signal },
   );
   if (discovery.issuer !== serverUrl)
-    throw new Error(i18n._('Twenty returned a different OAuth issuer.'));
+    throw new Error(i18n._('ENJAZ FORCE returned a different OAuth issuer.'));
   if (!discovery.cli_client_id)
     throw new Error(
       i18n._(
-        'This Twenty server does not support CLI sign-in. Update Twenty to connect.',
+        'This ENJAZ FORCE server does not support CLI sign-in. Update ENJAZ FORCE to connect.',
       ),
     );
   const clientId = discovery.cli_client_id;
@@ -62,7 +62,7 @@ export const connectOAuth = async (
     ) {
       response.writeHead(400).end(i18n._('Invalid authorization issuer.'));
       rejectCode(
-        new Error(i18n._('Twenty returned a different OAuth issuer.')),
+        new Error(i18n._('ENJAZ FORCE returned a different OAuth issuer.')),
       );
       return;
     }
@@ -74,11 +74,11 @@ export const connectOAuth = async (
       })
       .end(
         code
-          ? i18n._('Returning to Twenty… You can close this tab.')
-          : i18n._('Connection canceled. Return to Twenty.'),
+          ? i18n._('Returning to ENJAZ FORCE… You can close this tab.')
+          : i18n._('Connection canceled. Return to ENJAZ FORCE.'),
       );
     if (code) resolveCode(code);
-    else rejectCode(new Error(i18n._('Twenty connection was canceled.')));
+    else rejectCode(new Error(i18n._('ENJAZ FORCE connection was canceled.')));
   });
   await new Promise<void>((resolve, reject) => {
     server.once('error', reject);

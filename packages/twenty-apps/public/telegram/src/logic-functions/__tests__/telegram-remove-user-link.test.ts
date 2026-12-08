@@ -36,7 +36,7 @@ const LINKS = [
   { id: 'link-2', telegramUserId: '43', workspaceMemberId: 'member-2' },
 ];
 
-describe('disconnecting Telegram accounts from Twenty', () => {
+describe('disconnecting Telegram accounts from ENJAZ FORCE', () => {
   let kvFake: ReturnType<typeof createKvFake>;
   let coreFake: ReturnType<typeof createCoreClientFake>;
 

@@ -73,7 +73,7 @@ Key points:
 - `roleUniversalIdentifier` (optional) binds the agent to a role your app defines. That role must not grant more than the application role, or the build fails; see [Agent roles](/developers/extend/apps/config/roles#agent-roles).
 - `modelConfiguration` (optional) turns on the model's native tools, as the agent settings page does: `{ webSearch: { enabled: true }, twitterSearch: { enabled: true } }`. Each tool only works on models that support it. Leave it out to keep them off.
 - `triggers` (optional) runs the agent by itself: on a schedule, when records change, or when your app emits one of its [events](/developers/extend/apps/logic/events#triggering-an-agent). See [Agent triggers](#agent-triggers).
-- `isSystem` (optional, defaults to `false`) hides the agent from agent lists, like the agents Twenty creates for workflow AI steps. It only changes what is displayed: an app's agents can only be changed through the app, whatever this flag says.
+- `isSystem` (optional, defaults to `false`) hides the agent from agent lists, like the agents ENJAZ FORCE creates for workflow AI steps. It only changes what is displayed: an app's agents can only be changed through the app, whatever this flag says.
 
 #### Agent triggers
 
@@ -151,7 +151,7 @@ Schema notes:
   MCP servers are in beta and not live yet: you can declare them, but workspaces cannot use their tools until the feature ships.
 </Warning>
 
-Use `defineMcpServer()` to ship a remote MCP server (Streamable HTTP) with your app, so the workspace's AI can use its tools without syncing that data into Twenty:
+Use `defineMcpServer()` to ship a remote MCP server (Streamable HTTP) with your app, so the workspace's AI can use its tools without syncing that data into ENJAZ FORCE:
 
 ```ts src/mcp-servers/github.ts
 import { defineMcpServer } from 'twenty-sdk/define';
@@ -170,7 +170,7 @@ export default defineMcpServer({
 Key points:
 - `name` is snake_case (lowercase letters, digits and underscores, starting with a letter, at most 32 characters) and unique in the workspace. It prefixes the server's tool names.
 - `url` must be an HTTP or HTTPS URL.
-- `connectionProviderUniversalIdentifier` (optional) references a [connection provider](/developers/extend/apps/logic/connections) declared by the same app. Calls send that connection's access token as a Bearer token. Omit it for a public server. A server that publishes its own OAuth settings takes an `oauth-discovery` provider whose `resourceUrl` is the server URL (Twenty 2.59.0 or later).
+- `connectionProviderUniversalIdentifier` (optional) references a [connection provider](/developers/extend/apps/logic/connections) declared by the same app. Calls send that connection's access token as a Bearer token. Omit it for a public server. A server that publishes its own OAuth settings takes an `oauth-discovery` provider whose `resourceUrl` is the server URL (ENJAZ FORCE 2.59.0 or later).
 - The URL cannot change in a later version while the same connection provider stays linked. Changing the URL means linking a different provider at the same time, so tokens are never sent to another host.
 - Workspaces can deactivate the server; a later app version keeps that choice.
 - Requires `"engines": { "twenty": ">=2.53.0" }`.
@@ -296,7 +296,7 @@ const { result } = await runAgent({
 
 ### Continuing a conversation
 
-Pass a `thread` and Twenty keeps the conversation for you: each call sends only
+Pass a `thread` and ENJAZ FORCE keeps the conversation for you: each call sends only
 the new input, and the agent sees the earlier turns, including what its tools
 returned. Use any stable identifier from your side as the key, such as a Slack
 channel and thread timestamp:
@@ -557,7 +557,7 @@ const { text } = await ai.generate({
 
 `sendInboxMessage()` posts a message from your app in the chats of one or more
 workspace members. It can end on a tool call the member answers from the chat,
-after which the conversation continues with Twenty's assistant. See
+after which the conversation continues with ENJAZ FORCE's assistant. See
 [Inbox](/developers/extend/apps/logic/inbox) for its options, the mention
 helpers, and how to post from a front component.
 

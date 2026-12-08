@@ -36,7 +36,7 @@ export function AffiliateProgramFaq() {
           <Eyebrow>{i18n._(msg`Questions`)}</Eyebrow>
           <HeadingMeasure>
             <Heading as="h2" size="lg" weight="light">
-              {i18n._(msg`Becoming *a Twenty creator*`)}
+              {i18n._(msg`Becoming *an ENJAZ FORCE creator*`)}
             </Heading>
           </HeadingMeasure>
         </SectionIntro>

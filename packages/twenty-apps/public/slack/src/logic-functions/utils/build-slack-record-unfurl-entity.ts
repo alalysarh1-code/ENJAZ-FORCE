@@ -48,10 +48,10 @@ export const buildSlackRecordUnfurlEntity = ({
       attributes: {
         title: { text: content.title },
         display_type: DISPLAY_TYPE_BY_OBJECT[recordLink.objectNameSingular],
-        product_name: 'Twenty',
+        product_name: 'ENJAZ FORCE',
         product_icon: isDefined(content.iconUrl)
           ? { alt_text: content.title, url: content.iconUrl }
-          : { alt_text: 'Twenty', url: TWENTY_PRODUCT_ICON_URL },
+          : { alt_text: 'ENJAZ FORCE', url: TWENTY_PRODUCT_ICON_URL },
         ...(isDefined(metadataLastModified)
           ? { metadata_last_modified: metadataLastModified }
           : {}),

@@ -48,7 +48,7 @@ Operațiunile sunt înregistrate în contorul de credite al spațiului de lucru 
   Facturarea prețurilor este implementată treptat și este dezactivată în mod implicit: până când este activată pentru un spațiu de lucru, compilarea validează `billing.prices`, dar spațiul de lucru nu este taxat.
 </Warning>
 
-Un preț este perceput în monedă reală în loc de credite. Este facturat ca o poziție din propriul abonament Twenty al spațiului de lucru, astfel încât spațiul de lucru păstrează o singură factură. Prețurile sunt momentan doar în dolari americani.
+Un preț este perceput în monedă reală în loc de credite. Este facturat ca o poziție din propriul abonament ENJAZ FORCE al spațiului de lucru, astfel încât spațiul de lucru păstrează o singură factură. Prețurile sunt momentan doar în dolari americani.
 
 ```ts src/application-config.ts
 billing: {
@@ -85,7 +85,7 @@ billing: {
 | `monedă`              | Opțional. `USD` este momentan singura monedă acceptată și cea implicită                                                                                                                                                                                                                               |
 | `per`                 | Omiteți pentru o taxă fixă. `WORKSPACE_MEMBER` face ca suma să fie o rată per membru al spațiului de lucru. `CONNECTED_ACCOUNT` face ca aceasta să fie o rată per cont conectat prin intermediul unuia dintre [furnizorii de conexiuni](/ro/developers/extend/apps/logic/connections) ai aplicației tale |
 
-Un preț urmează intervalul de facturare al spațiului de lucru: un spațiu de lucru cu un plan Twenty lunar plătește suma lunară, iar un spațiu de lucru cu un plan anual plătește o dată pe an de 12 ori suma lunară.
+Un preț urmează intervalul de facturare al spațiului de lucru: un spațiu de lucru cu un plan ENJAZ FORCE lunar plătește suma lunară, iar un spațiu de lucru cu un plan anual plătește o dată pe an de 12 ori suma lunară.
 
 Facturarea începe când instalarea este finalizată și se oprește la dezinstalare, calculată proporțional cu zilele rămase din perioada de facturare. Un preț `per: 'WORKSPACE_MEMBER'` urmărește numărul de membri ai spațiului de lucru. Un tarif `per: 'CONNECTED_ACCOUNT'` se bazează pe numărul de conturi conectate la aplicația dvs. din spațiul de lucru. Toate conturile furnizorilor de conexiune ai aplicației dvs. sunt luate împreună în calcul: cu un furnizor Google și unul Microsoft, un spațiu de lucru cu două conturi Google și un cont Microsoft plătește pentru trei. Tariful nu este facturat atâta timp cât nu este conectat niciun cont, iar un cont deconectat nu mai este facturat. Un spațiu de lucru aflat în perioada de probă nu este taxat înainte de încheierea perioadei de probă.
 
@@ -116,7 +116,7 @@ billing: {
 },
 ```
 
-`icon` este opțional: un nume de pictogramă Twenty (de exemplu, `IconUserSearch`) afișat lângă etichetă în defalcarea creditelor aplicației voastre, pe pagina sa de setări.
+`icon` este opțional: un nume de pictogramă ENJAZ FORCE (de exemplu, `IconUserSearch`) afișat lângă etichetă în defalcarea creditelor aplicației voastre, pe pagina sa de setări.
 
 `operationType` este opțional și are ca valoare implicită `APP_OPERATION`, categoria dedicată pentru taxele aplicației. Setați-l numai atunci când cheltuiala aparține într-adevăr uneia dintre categoriile platformei: `AI_CHAT_TOKEN`, `AI_WORKFLOW_TOKEN`, `WORKFLOW_EXECUTION`, `CODE_EXECUTION`, `WEB_SEARCH`, `CALL_RECORDING`, `EMAIL_SEND`, `APP_OPERATION`. Aceasta decide cum este contorizată cheltuiala și ce unitate de numărare se aplică (tokenuri, invocări, minute) — nu este ceea ce citesc administratorii. `label` este.
 
@@ -179,7 +179,7 @@ Declararea taxelor îi spune platformei cum să *contorizeze* aplicația dvs.; n
 
 ```ts src/application-config.ts
 billing: {
-  description: '$0.02 per minute recorded, billed to your Twenty credits',
+  description: '$0.02 per minute recorded, billed to your ENJAZ FORCE credits',
 },
 ```
 

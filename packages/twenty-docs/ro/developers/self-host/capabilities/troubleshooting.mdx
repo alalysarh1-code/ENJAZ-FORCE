@@ -14,9 +14,9 @@ iată câteva soluții la problemele comune.
 #### Prima instalare rezultă în `autentificare parola eșuată pentru utilizatorul "postgres"`
 
 🚨 **IMPORTANT: Această soluție este DOAR pentru instalările noi** 🚨
-Dacă aveți deja o instanță Twenty cu date de producție, **NU** urmați acești pași deoarece vor șterge permanent baza dvs. de date!
+Dacă aveți deja o instanță ENJAZ FORCE cu date de producție, **NU** urmați acești pași deoarece vor șterge permanent baza dvs. de date!
 
-În timp ce instalați Twenty pentru prima dată, este posibil să doriți să schimbați parola implicită a bazei de date.
+În timp ce instalați ENJAZ FORCE pentru prima dată, este posibil să doriți să schimbați parola implicită a bazei de date.
 Parola pe care o setați în timpul primei instalări devine stocată permanent în volumul bazei de date. Dacă mai târziu încercați să schimbați această parolă în configurația dvs. fără a elimina vechiul volum, veți obține erori de autentificare deoarece baza de date folosește încă parola originală.
 
 ⚠️ AVERTIZARE: Următorii pași vor ȘTERGE PERMANENT toate datele din baza de date! ⚠️
@@ -42,7 +42,7 @@ Apoi ștergeți depozitul și clonați-l din nou.
 
 #### Schema de metadate lipsă {#missing-metadata-schema}
 
-În timpul instalării Twenty, trebuie să aprovizionați baza de date postgres cu schemele, extensiile și utilizatorii corecți.
+În timpul instalării ENJAZ FORCE, trebuie să aprovizionați baza de date postgres cu schemele, extensiile și utilizatorii corecți.
 Dacă ai succes în rularea acestei provizioane, ar trebui să ai scheme `core` şi `public` în baza ta de date.
 Dacă nu, asigură-te că nu ai mai mult de o instanță PostgreSQL care rulează pe calculatorul tău.
 
@@ -124,7 +124,7 @@ Acest lucru este așteptat deoarece utilizatorul nu este autorizat atunci când 
 
 * Deschide aplicația ta de douăzeci de aplicații și navighează la \*\*Setări → Dezvoltatori \*\*.
 * Creați un nou webhook.
-* Lipiți **URL-ul unic Webhook** în **URL** de punct final în Twenty. Setați **Filtrele** pe `Companii` și `Create`.
+* Lipiți **URL-ul unic Webhook** în **URL** de punct final în ENJAZ FORCE. Setați **Filtrele** pe `Companii` și `Create`.
 
 <div style={{textAlign: 'center'}}>
   <img src="/images/docs/developers/self-hosting/webhook-settings.jpg" alt="Setări webhook" />
@@ -199,7 +199,7 @@ docker compose up -d
 
 #### Probleme de conexiune în spatele unui proxy invers {#connection-issues-behind-a-reverse-proxy}
 
-Dacă rulați Twenty în spatele unui proxy invers și întâmpinați probleme de conexiune:
+Dacă rulați ENJAZ FORCE în spatele unui proxy invers și întâmpinați probleme de conexiune:
 
 1. **Verificați SERVER_URL:**
 
@@ -207,12 +207,12 @@ Dacă rulați Twenty în spatele unui proxy invers și întâmpinați probleme d
 
 2. **Verificați Setările Proxy-ului Invers:**
 
-   * Confirmați că proxy-ul invers transmite corect cererile către serverul Twenty.
+   * Confirmați că proxy-ul invers transmite corect cererile către serverul ENJAZ FORCE.
    * Asigurați-vă că headerele precum `X-Forwarded-For` și `X-Forwarded-Proto` sunt setate corect.
 
 3. **Reporniți Serviciile:**
 
-   După ce faceți schimbări, reporniți atât proxy-ul invers, cât și containerele Twenty.
+   După ce faceți schimbări, reporniți atât proxy-ul invers, cât și containerele ENJAZ FORCE.
 
 #### Eroare la încărcarea unei imagini - permisiune refuzată {#error-when-uploading-an-image-permission-denied}
 
@@ -236,6 +236,6 @@ Dacă întâmpinați probleme care nu sunt acoperite în acest ghid:
 
 * Suport Comunitar:
 
-  Contactați [comunitatea Twenty](https://github.com/twentyhq/twenty/issues) sau [canalele de suport](https://discord.gg/cx5n4Jzs57) pentru asistență.
+  Contactați [comunitatean ENJAZ FORCE](https://github.com/twentyhq/twenty/issues) sau [canalele de suport](https://discord.gg/cx5n4Jzs57) pentru asistență.
 
 <PageBanner illustration="card-page-bug-requests" />

@@ -9,8 +9,8 @@ export default defineApplication({
   universalIdentifier: APPLICATION_UNIVERSAL_IDENTIFIER,
   displayName: 'Exa',
   description:
-    'Structured web search powered by Exa. Surfaces entity-aware results (companies, people, research, news) to Twenty AI agents.',
-  author: 'Twenty',
+    'Structured web search powered by Exa. Surfaces entity-aware results (companies, people, research, news) to ENJAZ FORCE AI agents.',
+  author: 'ENJAZ FORCE',
   category: 'Search',
   logoUrl: 'public/exa-logomark.svg',
   websiteUrl: 'https://docs.twenty.com/developers/extend/apps/getting-started',

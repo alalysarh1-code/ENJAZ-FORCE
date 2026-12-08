@@ -1,6 +1,6 @@
-# Twenty CLI
+# ENJAZ FORCE CLI
 
-Work with [Twenty](https://twenty.com) from your terminal: connect to
+Work with [ENJAZ FORCE](https://twenty.com) from your terminal: connect to
 workspaces, inspect metadata and records, send API requests, and develop
 applications.
 
@@ -29,7 +29,7 @@ connection the default, even when another saved connection already is one. Use
 `--remote <name>` to select another saved connection and `--json` for a
 structured result. Saved connections live in `~/.twenty/config.json`.
 
-Browser sign-in is supported on Twenty 2.42 and later. On older servers, sign in
+Browser sign-in is supported on ENJAZ FORCE 2.42 and later. On older servers, sign in
 with an [API key](docs/commands.md#connections-and-authentication) instead.
 
 ## Develop an application
@@ -68,10 +68,10 @@ twenty app dev
 
 ### Version and authentication requirements
 
-Apps created with `app init` declare the oldest Twenty version they support in
+Apps created with `app init` declare the oldest ENJAZ FORCE version they support in
 `engines.twenty`. `app exec` runs functions as the signed-in user, so it needs a
-browser sign-in and Twenty 2.46 or later. With a browser sign-in,
-`app uninstall` also needs Twenty 2.46 or later; on earlier versions, use an API
+browser sign-in and ENJAZ FORCE 2.46 or later. With a browser sign-in,
+`app uninstall` also needs ENJAZ FORCE 2.46 or later; on earlier versions, use an API
 key for it.
 
 ## CLI and app dependencies

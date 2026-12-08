@@ -232,7 +232,7 @@ describe('local commands', () => {
       expect(getConfigPath).toHaveBeenCalledExactlyOnceWith();
       expect(result.exitCode).toBe(0);
       expect(result.stdout).toBe(
-        `Local Twenty is ready at http://localhost:${port}\n` +
+        `Local ENJAZ FORCE is ready at http://localhost:${port}\n` +
           `Saved remote "${remoteName}" currently points to http://localhost:3000.\n` +
           `To sign in at http://localhost:${port} and update saved remote "${remoteName}", run:\n` +
           `  twenty auth login --url http://localhost:${port} --name ${remoteName} --replace\n`,
@@ -261,7 +261,7 @@ describe('local commands', () => {
       expect(getConfigPath).toHaveBeenCalledExactlyOnceWith();
       expect(result.exitCode).toBe(0);
       expect(result.stdout).toBe(
-        'Local Twenty is ready at http://localhost:12021\n' +
+        'Local ENJAZ FORCE is ready at http://localhost:12021\n' +
           'Sign in: twenty auth login --url http://localhost:12021 --name local-test\n',
       );
       expect(mutations()).toEqual([]);
@@ -284,7 +284,7 @@ describe('local commands', () => {
       expect(getConfigPath).toHaveBeenCalledExactlyOnceWith();
       expect(result.exitCode).toBe(0);
       expect(result.stdout).toContain(
-        'Local Twenty is ready at http://localhost:12021',
+        'Local ENJAZ FORCE is ready at http://localhost:12021',
       );
       expect(result.stdout).not.toContain('--replace');
       expect(await readFile(configPath, 'utf8')).toBe(config);

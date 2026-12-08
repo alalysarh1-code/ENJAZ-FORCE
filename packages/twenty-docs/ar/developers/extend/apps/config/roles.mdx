@@ -59,7 +59,7 @@ export default defineRole({
 يعمل تطبيق مثبّت من المتجر، أو من أرشيف tarball، أو باستخدام `twenty app dev` داخل مساحات عمل أشخاص
 آخرين، لذا لا تصف أدواره إلا ما يمكن للتطبيق ووكلائه القيام به:
 
-* **لا يحملها إلا الوكلاء.** يخزّن Twenty [دور الدالة الافتراضي](#the-default-function-role)
+* **لا يحملها إلا الوكلاء.** يخزّن ENJAZ FORCE [دور الدالة الافتراضي](#the-default-function-role)
   وأدوار [وكلائك](#agent-roles) مع ضبط `canBeAssignedToUsers` و
   `canBeAssignedToApiKeys` على `false`، بغض النظر عما يقوله المصدر. يجب أن يضبط أي `defineRole()` آخر
   كليهما على `false` بنفسه.
@@ -231,7 +231,7 @@ export default defineRole({
 ```
 
 <Note>
-  لا تقرأ الخوادم الأقدم من Twenty 2.59 `recordsPermissions`: عرّف `engines.twenty` على أنه
+  لا تقرأ الخوادم الأقدم من ENJAZ FORCE 2.59 `recordsPermissions`: عرّف `engines.twenty` على أنه
   `>=2.59.0` في `package.json` عندما يجب ألا يُثبَّت تطبيقك عليها.
 </Note>
 
@@ -239,7 +239,7 @@ export default defineRole({
 
 قبل `recordsPermissions`، كان الدور يعرّف الأذونات نفسها باستخدام خصائص منفصلة. ما
 زالت تعمل، ويعرض `defineRole` تحذير إهمال يسمّي الخصائص التي يستخدمها الدور. يرسل الإصدار
-هذه الخصائص كما كُتبت، ويحوّلها Twenty عند مزامنة التطبيق. لا يمكن للدور الجمع بين
+هذه الخصائص كما كُتبت، ويحوّلها ENJAZ FORCE عند مزامنة التطبيق. لا يمكن للدور الجمع بين
 `recordsPermissions` وخصائص المنح المهملة:
 
 | مهمل                                                                                                                  | اكتب بدلًا من ذلك                                                                  |
@@ -258,7 +258,7 @@ export default defineRole({
 
 * امنح كل قاعدة ومحدد ومجموعة قيمة `universalIdentifier` ثابتة (أي uuid) — فهي المفتاح الذي يعرّف الكيان
   عبر الترقيات.
-* يمكن للمحددات الإشارة إلى الحقول التي يملكها تطبيقك أو كائنات Twenty القياسية.
+* يمكن للمحددات الإشارة إلى الحقول التي يملكها تطبيقك أو كائنات ENJAZ FORCE القياسية.
 * يُفرض الأمان على مستوى الصف لمساحات العمل في **خطة Organization أو أعلى**. في الخطط الأخرى،
   تظل القواعد المعرّفة في ملف manifest للتطبيق متزامنة، لكنها لا تُطبَّق ببساطة.
 * تتصرف واجهة برمجة تطبيقات البيانات الوصفية بشكل مختلف عن ملف البيان هنا: بدون الاستحقاق،
@@ -281,7 +281,7 @@ export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
   label: 'Default function role',
-  description: 'Default role for function Twenty client',
+  description: 'Default role for function ENJAZ FORCE client',
   canUpdateAllSettings: false,
   canBeAssignedToAgents: false,
   canBeAssignedToUsers: false,

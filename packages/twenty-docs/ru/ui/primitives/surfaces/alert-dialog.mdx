@@ -12,7 +12,7 @@ import AlertDialogReference from '/snippets/ui/generated/surfaces/alert-dialog.m
 
 Используйте `AlertDialog` для решения, которое прерывает текущий рабочий процесс, например для подтверждения удаления. Он предоставляет семантику `alertdialog`, управление фокусом и явное подтверждение или отмену.
 
-Этот примитив предназначен для автономных интерфейсов Twenty UI и интерфейсов, принадлежащих хосту. Компоненты Front должны запрашивать подтверждение через [API диалогового окна хоста SDK](/ru/developers/extend/apps/layout/front-components#host-communication-api). Прямое использование `Dialog`, `AlertDialog` и нативных диалоговых окон браузера запрещено внутри рендерера фронтового компонента.
+Этот примитив предназначен для автономных интерфейсов ENJAZ FORCE UI и интерфейсов, принадлежащих хосту. Компоненты Front должны запрашивать подтверждение через [API диалогового окна хоста SDK](/ru/developers/extend/apps/layout/front-components#host-communication-api). Прямое использование `Dialog`, `AlertDialog` и нативных диалоговых окон браузера запрещено внутри рендерера фронтового компонента.
 
 <StoryEmbed storyId="ui-surfaces-alertdialog--display" title="Пример AlertDialog" height={440} />
 
@@ -146,7 +146,7 @@ export const DeleteConfirmation = ({ onDelete }: DeleteConfirmationProps) => {
 
 ## Композиция с кнопками {#compose-with-buttons}
 
-Используйте `render`, чтобы придать триггеру и элементам управления закрытием стиль кнопок Twenty UI. Части диалога предоставляют обработчики взаимодействия и ссылки для кнопок.
+Используйте `render`, чтобы придать триггеру и элементам управления закрытием стиль кнопок ENJAZ FORCE UI. Части диалога предоставляют обработчики взаимодействия и ссылки для кнопок.
 
 ```tsx
 import { Button } from 'twenty-ui/primitives/input';

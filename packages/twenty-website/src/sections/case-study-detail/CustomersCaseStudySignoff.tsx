@@ -10,9 +10,9 @@ export function CustomersCaseStudySignoff() {
   return (
     <Signoff
       body={i18n._(
-        msg`Join the teams that chose to own their CRM. Start building with Twenty today.`,
+        msg`Join the teams that chose to own their CRM. Start building with ENJAZ FORCE today.`,
       )}
-      heading={i18n._(msg`Ready to grow *with Twenty?*`)}
+      heading={i18n._(msg`Ready to grow *with ENJAZ FORCE?*`)}
       scheme="muted"
     >
       <Button

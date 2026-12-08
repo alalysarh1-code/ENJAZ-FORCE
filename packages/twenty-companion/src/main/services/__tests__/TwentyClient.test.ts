@@ -70,7 +70,7 @@ describe('cloud custom-domain connection', () => {
       }),
     );
   });
-  it('resolves the workspace logo using Twenty image URLs', async () => {
+  it('resolves the workspace logo using ENJAZ FORCE image URLs', async () => {
     discovery('workspace-logo.png?token=signed-image-token');
     const client = new TwentyClient(store);
     await client.restore();
@@ -137,7 +137,7 @@ describe('cloud custom-domain connection', () => {
     await client.restore();
     await expect(
       client.companion<Agenda>({ action: 'agenda' }),
-    ).rejects.toThrow('Twenty could not load your workspace');
+    ).rejects.toThrow('ENJAZ FORCE could not load your workspace');
     expect(fetchMock).toHaveBeenCalledTimes(2);
   });
   it('returns the personal agenda once the backend is available', async () => {
@@ -197,7 +197,7 @@ it('does not restore a signed-out session when a token refresh finishes late', a
   expect(await request).toBeInstanceOf(Error);
   expect(store.writeCredentials).not.toHaveBeenCalled();
   await expect(client.companion<Agenda>({ action: 'agenda' })).rejects.toThrow(
-    'Connect your Twenty workspace',
+    'Connect your ENJAZ FORCE workspace',
   );
 });
 
@@ -279,7 +279,7 @@ it.each([401, 403, 500, 503])(
     );
     const client = new TwentyClient(store);
     await expect(client.connect(credentials)).rejects.toThrow(
-      `Twenty returned ${status}`,
+      `ENJAZ FORCE returned ${status}`,
     );
     expect(store.writeCredentials).not.toHaveBeenCalled();
   },

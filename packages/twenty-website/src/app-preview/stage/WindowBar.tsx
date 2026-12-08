@@ -40,7 +40,7 @@ const RightSpacer = styled.div`
 export function WindowBar({
   isDragging = false,
   onDragStart,
-  title = 'Twenty',
+  title = 'ENJAZ FORCE',
 }: {
   isDragging?: boolean;
   onDragStart?: (event: React.PointerEvent<HTMLDivElement>) => void;

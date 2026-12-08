@@ -217,7 +217,7 @@ describe('whatsappPlanHistoryImportHandler', () => {
     expect(mocks.enqueueJobs).not.toHaveBeenCalled();
   });
 
-  it('records a listing error Twenty will not retry', async () => {
+  it('records a listing error ENJAZ FORCE will not retry', async () => {
     mocks.listUnipileChats.mockRejectedValue({
       status: 400,
       title: 'Invalid querystring',

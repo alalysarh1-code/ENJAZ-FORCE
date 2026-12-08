@@ -75,7 +75,7 @@ describe('runTwenty in the app template', () => {
     vi.stubEnv('TWENTY_CLI', join(root, 'missing', 'twenty'));
 
     await expect(runTwenty(['app', 'build'])).rejects.toThrow(
-      'was not found. Install the Twenty CLI globally, or set TWENTY_CLI to its path.',
+      'was not found. Install the ENJAZ FORCE CLI globally, or set TWENTY_CLI to its path.',
     );
   });
 

@@ -54,7 +54,7 @@ export const FOOTER: {
         { label: msg`Partners`, href: '/partners' },
         { label: msg`Become an integrator`, href: '/partners/integrators' },
         { label: msg`Become a creator`, href: '/partners/creators' },
-        { label: msg`Why Twenty`, href: '/why-twenty' },
+        { label: msg`Why ENJAZ FORCE`, href: '/why-twenty' },
       ],
     },
     {

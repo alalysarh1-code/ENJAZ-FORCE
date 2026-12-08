@@ -19,7 +19,7 @@ export const renderCallbackPage = ({
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${title} | Twenty CLI</title>
+  <title>${title} | ENJAZ FORCE CLI</title>
   <style>
     :root {
       --bg-body: #fafafa;

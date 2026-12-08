@@ -17,6 +17,6 @@ export const STEPPER_STEPS: readonly StepperStep[] = [
   },
   {
     heading: msg`Stay in control with our *open-source software*`,
-    body: msg`Don't get locked into someone else's ecosystem. Twenty's developer experience looks like normal software, with local setup, real data, live testing, and no proprietary tooling.`,
+    body: msg`Don't get locked into someone else's ecosystem. ENJAZ FORCE's developer experience looks like normal software, with local setup, real data, live testing, and no proprietary tooling.`,
   },
 ];

@@ -44,7 +44,7 @@ export function ImportVisual({ active: _active }: { active: boolean }) {
     <Root>
       <HeaderRow>
         <HeaderCell>{i18n._(msg`Imported data`)}</HeaderCell>
-        <HeaderCell>{i18n._(msg`Twenty fields`)}</HeaderCell>
+        <HeaderCell>{i18n._(msg`ENJAZ FORCE fields`)}</HeaderCell>
       </HeaderRow>
       {MAPPINGS.map((mapping) => (
         <MappingRow key={mapping.header} mapping={mapping} />

@@ -1,6 +1,6 @@
 # Contributing
 
-This package is the canonical source for Twenty app skills and the Codex plugin. Agents using the plugin should read [`AGENTS.md`](./AGENTS.md).
+This package is the canonical source for ENJAZ FORCE app skills and the Codex plugin. Agents using the plugin should read [`AGENTS.md`](./AGENTS.md).
 
 ## Source and Distribution
 

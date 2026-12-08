@@ -34,7 +34,7 @@ export function PartnerFaq() {
           <Eyebrow>{i18n._(msg`Questions`)}</Eyebrow>
           <HeadingMeasure>
             <Heading as="h2" size="lg" weight="light">
-              {i18n._(msg`Working with *a Twenty partner*`)}
+              {i18n._(msg`Working with *an ENJAZ FORCE partner*`)}
             </Heading>
           </HeadingMeasure>
         </SectionIntro>

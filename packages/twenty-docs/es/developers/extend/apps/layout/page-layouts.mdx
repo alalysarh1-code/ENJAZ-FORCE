@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen
 
-Un **page layout** controla cómo se organiza la página de detalle de un registro: qué pestañas aparecen y qué widgets contienen. Usa `definePageLayout()` para declarar un diseño para un objeto de tu propiedad, `definePageLayoutTab()` para añadir una sola pestaña a un diseño que ya existe (tuyo o uno estándar de Twenty), o `definePageLayoutWidget()` para añadir un solo widget a una pestaña que ya existe.
+Un **page layout** controla cómo se organiza la página de detalle de un registro: qué pestañas aparecen y qué widgets contienen. Usa `definePageLayout()` para declarar un diseño para un objeto de tu propiedad, `definePageLayoutTab()` para añadir una sola pestaña a un diseño que ya existe (tuyo o uno estándar de ENJAZ FORCE), o `definePageLayoutWidget()` para añadir un solo widget a una pestaña que ya existe.
 
 | Caso de uso                                                                                                            | Entidad                  |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -56,7 +56,7 @@ export default definePageLayout({
 
 ### Puntos clave
 
-* `type` es uno de `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` o `'RECORD_FORM'`. Use `'RECORD_PAGE'` para personalizar la vista de detalles de un objeto específico. `'RECORD_FORM'` describe el formulario de creación de un objeto y contiene widgets `FORM_FIELD`, cada uno de los cuales representa un único campo. Twenty proporciona un diseño `'RECORD_FORM'` por objeto con un widget por campo que se puede crear, por lo que rara vez necesita crear uno; aún no representa formularios de registros.
+* `type` es uno de `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` o `'RECORD_FORM'`. Use `'RECORD_PAGE'` para personalizar la vista de detalles de un objeto específico. `'RECORD_FORM'` describe el formulario de creación de un objeto y contiene widgets `FORM_FIELD`, cada uno de los cuales representa un único campo. ENJAZ FORCE proporciona un diseño `'RECORD_FORM'` por objeto con un widget por campo que se puede crear, por lo que rara vez necesita crear uno; aún no representa formularios de registros.
 * `objectUniversalIdentifier` especifica a qué objeto se aplica este diseño.
 * Cada `tab` define una sección de la página con un `title`, `position` y `layoutMode`: use `VERTICAL_LIST` para páginas de registros y páginas independientes, y `GRID` para paneles. Una pestaña `VERTICAL_LIST` apila los widgets verticalmente. Los widgets integrados que gestionan su propio desplazamiento, como líneas de tiempo, archivos, notas, tareas, flujos de trabajo y conversaciones, ocupan una ventana gráfica de forma predeterminada; los campos, los componentes frontales, los gráficos y otros widgets de ajuste al contenido se representan con la altura de su contenido o la configurada. Una pestaña `GRID` siempre distribuye sus widgets como tarjetas en una cuadrícula de 12 columnas.
 * Los widgets de una pestaña `VERTICAL_LIST` heredan el modo de diseño de la pestaña, y su orden proviene de la matriz `widgets`. No establezca `position`; establezca el `heightBehavior` opcional de nivel superior en `'TAB_VIEWPORT'` cuando un widget deba ocupar una ventana gráfica completa de la pestaña y gestionar su propio desplazamiento, o en `'FIT_CONTENT'` para anular un valor predeterminado integrado de altura completa. Los widgets anteriores no reducen esa altura. Solo se permite un widget `TAB_VIEWPORT` activo por pestaña, y debe ir después de los widgets de ajuste al contenido.
@@ -157,9 +157,9 @@ export default definePageLayoutTab({
 
 ### Puntos clave
 
-* `pageLayoutUniversalIdentifier` es **obligatorio** y debe apuntar a un page layout que ya exista en el momento de la instalación, ya sea un layout estándar de Twenty o uno definido por tu propia app. Las referencias entre apps a layouts que pertenecen a otra app instalada no son compatibles hoy en día. Cuando falta el layout padre, la instalación falla con un error de validación claro.
+* `pageLayoutUniversalIdentifier` es **obligatorio** y debe apuntar a un page layout que ya exista en el momento de la instalación, ya sea un layout estándar de ENJAZ FORCE o uno definido por tu propia app. Las referencias entre apps a layouts que pertenecen a otra app instalada no son compatibles hoy en día. Cuando falta el layout padre, la instalación falla con un error de validación claro.
 
-* Para los diseños estándar de Twenty, importa los identificadores desde `twenty-sdk/define`:
+* Para los diseños estándar de ENJAZ FORCE, importa los identificadores desde `twenty-sdk/define`:
 
   ```ts
   import { STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';
@@ -232,7 +232,7 @@ export default definePageLayoutWidget({
 
 ### Puntos clave
 
-* `pageLayoutTabUniversalIdentifier` es **obligatorio** y debe apuntar a una pestaña que ya exista en el momento de la instalación: una pestaña estándar de Twenty (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), una pestaña de uno de tus propios layouts o una pestaña de la página de registro que Twenty genera para uno de tus objetos. Las pestañas generadas tienen identificadores deterministas, por lo que puedes calcularlos:
+* `pageLayoutTabUniversalIdentifier` es **obligatorio** y debe apuntar a una pestaña que ya exista en el momento de la instalación: una pestaña estándar de ENJAZ FORCE (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), una pestaña de uno de tus propios layouts o una pestaña de la página de registro que ENJAZ FORCE genera para uno de tus objetos. Las pestañas generadas tienen identificadores deterministas, por lo que puedes calcularlos:
 
   ```ts
   import {

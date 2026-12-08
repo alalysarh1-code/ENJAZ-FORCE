@@ -386,7 +386,7 @@ describe('Generated client wrapper auth behavior', () => {
     expect(requestAccessTokenRefresh).toHaveBeenCalledTimes(1);
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(consoleErrorSpy).toHaveBeenCalledWith(
-      'Twenty client: token refresh failed',
+      'ENJAZ FORCE client: token refresh failed',
       expect.any(Error),
     );
 

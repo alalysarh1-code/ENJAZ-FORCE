@@ -11,7 +11,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 Los contenedores de Docker son para alojamiento en producción o autoalojamiento. Para contribuir, consulta la [Configuración local](/es/developers/contribute/capabilities/local-setup).
 </Warning>
 
-Esta guía proporciona instrucciones paso a paso para instalar y configurar la aplicación Twenty utilizando Docker Compose. El objetivo es simplificar el proceso y prevenir errores comunes que podrían arruinar tu configuración.
+Esta guía proporciona instrucciones paso a paso para instalar y configurar la aplicación ENJAZ FORCE utilizando Docker Compose. El objetivo es simplificar el proceso y prevenir errores comunes que podrían arruinar tu configuración.
 
 **Importante:** Solo modifica configuraciones explícitamente mencionadas en esta guía. Alterar otras configuraciones puede causar problemas.
 
@@ -24,7 +24,7 @@ Consulta [Configurar variables de entorno](/es/developers/self-host/capabilities
 
 ## Opción 1: Script de una línea {#option-1-one-line-script}
 
-Instala la última versión estable de Twenty con un solo comando:
+Instala la última versión estable de ENJAZ FORCE con un solo comando:
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -125,9 +125,9 @@ curl http://localhost:3000
 
 ## Configuración {#configuration}
 
-### Exponer Twenty para acceso externo {#expose-twenty-to-external-access}
+### Exponer ENJAZ FORCE para acceso externo {#expose-twenty-to-external-access}
 
-Por defecto, Twenty se ejecuta en `localhost` en el puerto `3000`. La interfaz de usuario resuelve la API desde el propio origen del navegador, por lo que se carga desde cualquier nombre de host que llegue al contenedor, pero aun así establece `SERVER_URL` en tu URL pública: el servidor la usa para los enlaces generados (correos electrónicos, callbacks de OAuth) y para detectar HTTPS para las cookies seguras.
+Por defecto, ENJAZ FORCE se ejecuta en `localhost` en el puerto `3000`. La interfaz de usuario resuelve la API desde el propio origen del navegador, por lo que se carga desde cualquier nombre de host que llegue al contenedor, pero aun así establece `SERVER_URL` en tu URL pública: el servidor la usa para los enlaces generados (correos electrónicos, callbacks de OAuth) y para detectar HTTPS para las cookies seguras.
 
 #### Entendiendo `SERVER_URL` {#understanding-server_url}
 
@@ -139,13 +139,13 @@ Por defecto, Twenty se ejecuta en `localhost` en el puerto `3000`. La interfaz d
 
 ### Requisitos de SSL {#ssl-requirements}
 
-SSL (HTTPS) es requerido para que ciertas características del navegador funcionen correctamente. Aunque estas características podrían funcionar durante el desarrollo local (ya que los navegadores tratan localhost de manera diferente), se requiere una configuración SSL adecuada al alojar Twenty en un dominio regular.
+SSL (HTTPS) es requerido para que ciertas características del navegador funcionen correctamente. Aunque estas características podrían funcionar durante el desarrollo local (ya que los navegadores tratan localhost de manera diferente), se requiere una configuración SSL adecuada al alojar ENJAZ FORCE en un dominio regular.
 
 Por ejemplo, es posible que la API del portapapeles requiera un contexto seguro: algunas características como los botones de copia en toda la aplicación pueden no funcionar sin HTTPS habilitado.
 
-Recomendamos encarecidamente configurar Twenty detrás de un proxy inverso con terminación SSL para una seguridad y funcionalidad óptimas.
+Recomendamos encarecidamente configurar ENJAZ FORCE detrás de un proxy inverso con terminación SSL para una seguridad y funcionalidad óptimas.
 
-<Tip>Antes de exponer Twenty a Internet, lee [Protege tu instancia](/es/developers/self-host/capabilities/security). La mayoría de los equipos pueden mantener la aplicación privada y abrir solo unas pocas rutas.</Tip>
+<Tip>Antes de exponer ENJAZ FORCE a Internet, lee [Protege tu instancia](/es/developers/self-host/capabilities/security). La mayoría de los equipos pueden mantener la aplicación privada y abrir solo unas pocas rutas.</Tip>
 
 #### Configurando `SERVER_URL` {#configuring-server_url}
 
@@ -278,7 +278,7 @@ Si encuentras algún problema, consulta [Solución de Problemas](/es/developers/
 ## Alojamiento gestionado {#managed-hosting}
 
 <Tip>
-  ¿Prefieres no ejecutar y mantener Twenty por tu cuenta? [Encuentra un partner de alojamiento certificado de Twenty](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) para implementar, alojar y gestionar tu instancia de principio a fin. *(O contacta con nuestro equipo: [contact@twenty.com](mailto:contact@twenty.com).)*
+  ¿Prefieres no ejecutar y mantener ENJAZ FORCE por tu cuenta? [Encuentra un partner de alojamiento certificado de ENJAZ FORCE](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose) para implementar, alojar y gestionar tu instancia de principio a fin. *(O contacta con nuestro equipo: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>
 
 <PageBanner illustration="dev-self-host" />

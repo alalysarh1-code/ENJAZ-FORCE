@@ -11,9 +11,9 @@ Wenn Sie bei der Einrichtung der Entwicklungsumgebung, dem Upgrade Ihrer Instanz
 #### Erste Installation führt zu `password authentication failed for user "postgres"`
 
 🚨 **WICHTIG: Diese Lösung ist NUR für Neuinstallationen** 🚨
-Wenn Sie bereits eine bestehende Twenty-Instanz mit Produktionsdaten haben, **NICHT** diesen Schritten folgen, da diese permanent Ihre Datenbank löschen!
+Wenn Sie bereits eine bestehende ENJAZ FORCE-Instanz mit Produktionsdaten haben, **NICHT** diesen Schritten folgen, da diese permanent Ihre Datenbank löschen!
 
-Bei der ersten Installation von Twenty möchten Sie möglicherweise das Standard-Datenbankpasswort ändern.
+Bei der ersten Installation von ENJAZ FORCE möchten Sie möglicherweise das Standard-Datenbankpasswort ändern.
 Das während der ersten Installation gesetzte Passwort wird dauerhaft im Datenbank-Volumen gespeichert. Wenn Sie später versuchen, dieses Passwort in Ihrer Konfiguration zu ändern, ohne das alte Volumen zu entfernen, erhalten Sie Authentifizierungsfehler, da die Datenbank noch das ursprüngliche Passwort verwendet.
 
 ⚠️ WARNUNG: Die folgenden Schritte werden ALLE Datenbankdaten PERMANENT LÖSCHEN! ⚠️
@@ -39,7 +39,7 @@ Löschen Sie dann das Repository und klonen Sie es erneut.
 
 #### Fehlendes Metadaten-Schema {#missing-metadata-schema}
 
-Während der Twenty-Installation müssen Sie Ihre Postgres-Datenbank mit den richtigen Schemata, Erweiterungen und Benutzern bereitstellen.
+Während der ENJAZ FORCE-Installation müssen Sie Ihre Postgres-Datenbank mit den richtigen Schemata, Erweiterungen und Benutzern bereitstellen.
 Wenn Sie diese Bereitstellung erfolgreich durchführen, sollten Sie `default` und `metadata` Schemata in Ihrer Datenbank haben.
 Wenn Sie dies nicht tun, stellen Sie sicher, dass nicht mehr als eine PostgreSQL-Instanz auf Ihrem Computer läuft.
 
@@ -47,7 +47,7 @@ Wenn Sie dies nicht tun, stellen Sie sicher, dass nicht mehr als eine PostgreSQL
 
 Du musst das »21«-Paket erstellen (`npx nx nx nx führen Sie einundzwanzig:build`) bevor du die Datenbank-Initialisierung ausführst.
 
-#### Fehlendes Twenty-x Paket {#missing-twenty-x-package}
+#### Fehlendes ENJAZ FORCE-x Paket {#missing-twenty-x-package}
 
 Stellen Sie sicher, dass Sie `yarn` im Root-Verzeichnis ausführen und dann `npx nx server:dev twenty-server` ausführen. Wenn das immer noch nicht funktioniert, versuchen Sie, das fehlende Paket manuell zu erstellen.
 
@@ -80,7 +80,7 @@ Das Flag --max-old-space-size=8192 setzt ein oberes Limit von 8GB für den Node.
 Referenz: https://stackoverflow.com/questions/56982005/where-do-i-set-node-options-max-old-space-size-2048
 
 **Wenn es nicht funktioniert:**
-Investigate, welche Prozesse den Großteil des Arbeitsspeichers deiner Maschine in Anspruch nehmen. Bei Twenty haben wir festgestellt, dass einige VS Code Erweiterungen viel RAM in Anspruch nahmen, so dass wir sie vorübergehend deaktiviert haben.
+Investigate, welche Prozesse den Großteil des Arbeitsspeichers deiner Maschine in Anspruch nehmen. Bei ENJAZ FORCE haben wir festgestellt, dass einige VS Code Erweiterungen viel RAM in Anspruch nahmen, so dass wir sie vorübergehend deaktiviert haben.
 
 **Wenn es nicht funktioniert:**
 Ein Neustart des Rechners hilft, Geisterprozesse zu bereinigen.
@@ -119,9 +119,9 @@ Das wird erwartet, da der Benutzer nicht autorisiert ist, wenn er ausgeloggt ist
   <img src="/images/docs/developers/self-hosting/webhook-test.jpg" alt="Webhook-Test" />
 </div>
 
-* Öffnen Sie Ihre Twenty-App, navigieren Sie zu `/settings`, und aktivieren Sie den **Erweitert**-Schalter unten links auf dem Bildschirm.
+* Öffnen Sie Ihre ENJAZ FORCE-App, navigieren Sie zu `/settings`, und aktivieren Sie den **Erweitert**-Schalter unten links auf dem Bildschirm.
 * Erstellen Sie einen neuen Webhook.
-* Fügen Sie **Ihre einzigartige Webhook-URL** in das Feld **Endpoint-Url** in Twenty ein. Stellen Sie die **Filter** auf `Companies` und `Created` ein.
+* Fügen Sie **Ihre einzigartige Webhook-URL** in das Feld **Endpoint-Url** in ENJAZ FORCE ein. Stellen Sie die **Filter** auf `Companies` und `Created` ein.
 
 <div style={{textAlign: 'center'}}>
   <img src="/images/docs/developers/self-hosting/webhook-settings.jpg" alt="Webhook-Einstellungen" />
@@ -213,7 +213,7 @@ Beachte, dass der Befehl `database:reset` deine Datenbank komplett löschen und 
 
 #### Verbindungsprobleme hinter einem Reverse-Proxy {#connection-issues-behind-a-reverse-proxy}
 
-Wenn Sie Twenty hinter einem Reverse-Proxy ausführen und Verbindungsprobleme haben:
+Wenn Sie ENJAZ FORCE hinter einem Reverse-Proxy ausführen und Verbindungsprobleme haben:
 
 1. **SERVER_URL überprüfen:**
 
@@ -221,12 +221,12 @@ Wenn Sie Twenty hinter einem Reverse-Proxy ausführen und Verbindungsprobleme ha
 
 2. **Reverse-Proxy-Einstellungen prüfen:**
 
-   * Stellen Sie sicher, dass Ihr Reverse-Proxy Anfragen korrekt an den Twenty-Server weiterleitet.
+   * Stellen Sie sicher, dass Ihr Reverse-Proxy Anfragen korrekt an den ENJAZ FORCE-Server weiterleitet.
    * Stellen Sie sicher, dass Header wie `X-Forwarded-For` und `X-Forwarded-Proto` korrekt gesetzt sind.
 
 3. **Dienste neu starten:**
 
-   Starten Sie nach Änderungen sowohl den Reverse-Proxy als auch die Twenty-Container neu.
+   Starten Sie nach Änderungen sowohl den Reverse-Proxy als auch die ENJAZ FORCE-Container neu.
 
 #### Fehler beim Hochladen eines Bildes – Berechtigung verweigert {#error-when-uploading-an-image-permission-denied}
 
@@ -250,4 +250,4 @@ Wenn Sie auf Probleme stoßen, die in diesem Leitfaden nicht behandelt werden:
 
 * Unterstützung aus der Community:
 
-  Wenden Sie sich an die [Twenty Community](https://github.com/twentyhq/twenty/issues) oder [Support-Kanäle](https://discord.gg/cx5n4Jzs57) für Unterstützung.
+  Wenden Sie sich an die [ENJAZ FORCE Community](https://github.com/twentyhq/twenty/issues) oder [Support-Kanäle](https://discord.gg/cx5n4Jzs57) für Unterstützung.

@@ -34,7 +34,7 @@ export default defineObject({
   labelSingular: 'Slack Assistant Request',
   labelPlural: 'Slack Assistant Requests',
   description:
-    'A request sent to the Twenty assistant from Slack (mention or DM), with its processing status and response.',
+    'A request sent to the ENJAZ FORCE assistant from Slack (mention or DM), with its processing status and response.',
   icon: 'IconBrandSlack',
   labelIdentifierFieldMetadataUniversalIdentifier:
     SLACK_ASSISTANT_REQUEST_NAME_FIELD_UNIVERSAL_IDENTIFIER,

@@ -210,7 +210,7 @@ export default defineRole({
 ```
 
 <Note>
-  Los servidores anteriores a Twenty 2.59 no leen `recordsPermissions`: declara `engines.twenty` como
+  Los servidores anteriores an ENJAZ FORCE 2.59 no leen `recordsPermissions`: declara `engines.twenty` como
   `>=2.59.0` en `package.json` cuando tu aplicación no deba instalarse en ellos.
 </Note>
 
@@ -218,7 +218,7 @@ export default defineRole({
 
 Antes de `recordsPermissions`, un rol declaraba los mismos permisos con propiedades independientes. Siguen
 funcionando, y `defineRole` muestra una advertencia de obsolescencia que nombra las que utiliza un rol. La compilación
-las envía tal como están escritas y Twenty las convierte cuando sincroniza la aplicación. Un rol no puede combinar
+las envía tal como están escritas y ENJAZ FORCE las convierte cuando sincroniza la aplicación. Un rol no puede combinar
 `recordsPermissions` con las propiedades de concesión obsoletas:
 
 | Obsoleto                                                                                                              | Escribe en su lugar                                                                          |
@@ -237,7 +237,7 @@ Notas:
 
 * Asigna a cada regla, predicado y grupo un `universalIdentifier` estable (cualquier uuid): sirve como clave de la entidad
   a través de las actualizaciones.
-* Los predicados pueden hacer referencia a campos que sean propiedad de tu aplicación o de los objetos estándar de Twenty.
+* Los predicados pueden hacer referencia a campos que sean propiedad de tu aplicación o de los objetos estándar de ENJAZ FORCE.
 * La seguridad a nivel de fila se aplica a los espacios de trabajo en el **plan Organization o superior**. En otros
   planes, las reglas declaradas en un manifiesto de aplicación siguen sincronizándose, simplemente no se aplican.
 * La API de metadatos se comporta de forma diferente que el manifiesto aquí: sin la autorización,
@@ -260,7 +260,7 @@ export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
   label: 'Default function role',
-  description: 'Default role for function Twenty client',
+  description: 'Default role for function ENJAZ FORCE client',
   canUpdateAllSettings: false,
   canBeAssignedToAgents: false,
   canBeAssignedToUsers: false,

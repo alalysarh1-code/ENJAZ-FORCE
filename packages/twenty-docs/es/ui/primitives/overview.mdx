@@ -1,14 +1,14 @@
 ---
 title: Primitivos
 sidebarTitle: Resumen
-description: Controles fundamentales para crear interfaces con Twenty UI.
+description: Controles fundamentales para crear interfaces con ENJAZ FORCE UI.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen {#overview}
 
-Los primitivos son los controles fundamentales de Twenty UI. Incluyen entradas, elementos de visualización, navegación y controles compuestos como Select, Popover y AlertDialog. Cada primitivo recibe datos y funciones de devolución de llamada de tu aplicación.
+Los primitivos son los controles fundamentales de ENJAZ FORCE UI. Incluyen entradas, elementos de visualización, navegación y controles compuestos como Select, Popover y AlertDialog. Cada primitivo recibe datos y funciones de devolución de llamada de tu aplicación.
 
 Importa primitivos desde un punto de entrada de familia, como `twenty-ui/primitives/input`. La entrada agregada `twenty-ui/primitives` también exporta todas las familias de primitivas. Consulta [Primeros pasos](/es/ui/getting-started) para obtener información sobre la instalación y la configuración del tema.
 
@@ -53,11 +53,11 @@ Anida Popup dentro de Positioner y Positioner dentro de Portal. Coloca el conten
 
 Cada parte renderizada conserva sus propios atributos nativos, destino de ref y composición de renderizado. [Autocomplete](/es/ui/primitives/input/autocomplete) también conserva las partes de colección, agrupación, cuadrícula, filtrado y estado ascendentes instaladas.
 
-[Dialog](/es/ui/primitives/surfaces/dialog) y [AlertDialog](/es/ui/primitives/surfaces/alert-dialog) exponen partes independientes de `Portal`, `Backdrop`, `Viewport` y `Popup`. Configure el montaje y el destino en Portal, la apariencia de la superposición en Backdrop y Viewport, y el tamaño y el foco del contenido en Popup. Cada parte conserva sus propios atributos nativos, destino de ref y composición de renderizado. Estas API de diálogo son para la interfaz de usuario independiente y el host de Twenty. Los componentes Front usan la [API de diálogo del host de SDK](/es/developers/extend/apps/layout/front-components#host-communication-api).
+[Dialog](/es/ui/primitives/surfaces/dialog) y [AlertDialog](/es/ui/primitives/surfaces/alert-dialog) exponen partes independientes de `Portal`, `Backdrop`, `Viewport` y `Popup`. Configure el montaje y el destino en Portal, la apariencia de la superposición en Backdrop y Viewport, y el tamaño y el foco del contenido en Popup. Cada parte conserva sus propios atributos nativos, destino de ref y composición de renderizado. Estas API de diálogo son para la interfaz de usuario independiente y el host de ENJAZ FORCE. Los componentes Front usan la [API de diálogo del host de SDK](/es/developers/extend/apps/layout/front-components#host-communication-api).
 
 ### Componentes personalizados {#custom-components}
 
-Para las partes que admiten `render`, pase un elemento o componente compatible para reemplazar el elemento predeterminado. Por ejemplo, `Popover.Trigger` puede usar un `Button` de Twenty UI y conservar su comportamiento de activador.
+Para las partes que admiten `render`, pase un elemento o componente compatible para reemplazar el elemento predeterminado. Por ejemplo, `Popover.Trigger` puede usar un `Button` de ENJAZ FORCE UI y conservar su comportamiento de activador.
 
 Un contenedor personalizado debe pasar los props y la ref proporcionados al elemento interactivo. Esto conserva los controladores de eventos, los atributos de accesibilidad, el posicionamiento y la restauración del foco. Este ejemplo los reenvía mediante `Button`, que los adjunta a su botón nativo.
 

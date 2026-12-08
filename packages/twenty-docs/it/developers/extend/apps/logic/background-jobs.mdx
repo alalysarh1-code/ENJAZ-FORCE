@@ -1,6 +1,6 @@
 ---
 title: Job in background
-description: Affida il lavoro lungo o soggetto a limitazioni di frequenza ai worker di Twenty accodando un'altra esecuzione di una logic function invece di fare tutto in linea.
+description: Affida il lavoro lungo o soggetto a limitazioni di frequenza ai worker di ENJAZ FORCE accodando un'altra esecuzione di una logic function invece di fare tutto in linea.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,7 +9,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 L'esecuzione di una logic function è limitata dal suo `timeoutSeconds` (massimo 900 secondi). Qualsiasi attività che non può essere completata in tale intervallo — una risincronizzazione completa, un fan-out per record, un'API di terze parti che applica limitazioni di frequenza — deve essere suddivisa in esecuzioni più piccole.
 
-`enqueueJobs` fa esattamente questo: chiede ai worker di Twenty di eseguire in un secondo momento una delle logic function della tua app, una volta per payload, ogni esecuzione nel proprio processo con il proprio budget di timeout. Il chiamante restituisce immediatamente.
+`enqueueJobs` fa esattamente questo: chiede ai worker di ENJAZ FORCE di eseguire in un secondo momento una delle logic function della tua app, una volta per payload, ogni esecuzione nel proprio processo con il proprio budget di timeout. Il chiamante restituisce immediatamente.
 
 ```text
   ┌─────────────────┐  enqueueJobs(...)  ┌──────────────┐   ┌────────────────────┐
@@ -88,7 +88,7 @@ await enqueueJobs({
 });
 ```
 
-Un ID è composto da un massimo di 128 caratteri tra lettere, cifre, `_`, `.` o `-`, e nessun job in una chiamata può condividerlo con un altro. Passa `payloads` oppure `jobs`, mai entrambi. Quando ometti `jobId`, Twenty ne genera uno.
+Un ID è composto da un massimo di 128 caratteri tra lettere, cifre, `_`, `.` o `-`, e nessun job in una chiamata può condividerlo con un altro. Passa `payloads` oppure `jobs`, mai entrambi. Quando ometti `jobId`, ENJAZ FORCE ne genera uno.
 
 Un `jobId` è anche una chiave di idempotenza: l'accodamento di un ID che la coda conserva ancora viene accettato, ma **non** avvia una seconda esecuzione, e `getJobs` continua a segnalare la prima. Ciò rende sicuro ritentare l'accodamento. Due avvertenze: la garanzia dura solo finché il job viene conservato, quindi lo stesso ID può avviare una nuova esecuzione dopo che l'originale è stato rimosso, e gli ID sono condivisi da tutte le app in un'area di lavoro, quindi aggiungi un prefisso ai tuoi se una collisione sarebbe rilevante.
 
@@ -168,7 +168,7 @@ L'esecuzione in coda eredita l'utente attivo della funzione che l'ha messa in co
 
 I job in coda risiedono in memoria finché non terminano, pertanto ogni spazio di lavoro e ogni applicazione può detenere solo una quota della memoria della coda che gli altri lasciano libera. Anche un singolo job è limitato a 20 MB di payload serializzato.
 
-`enqueueJobs` riporta ciò che ogni chiamata ha utilizzato. Questi campi richiedono Twenty 2.57.0 o versioni successive, che è anche la versione minima del server dell'SDK:
+`enqueueJobs` riporta ciò che ogni chiamata ha utilizzato. Questi campi richiedono ENJAZ FORCE 2.57.0 o versioni successive, che è anche la versione minima del server dell'SDK:
 
 | Campo            | Cosa contiene                                                                                                                                                                                            |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -186,7 +186,7 @@ Mantieni piccoli i payload: passa gli ID dei record e recupera i record durante 
 
 ## Riprova un errore transitorio {#retry-a-transient-failure}
 
-Twenty non ritenta ogni eccezione del codice applicativo. Un normale errore generato viene trattato come un errore permanente. In caso di errore transitorio, una funzione logica in coda può richiedere fino a tre tentativi generando `RetryableLogicFunctionError`.
+ENJAZ FORCE non ritenta ogni eccezione del codice applicativo. Un normale errore generato viene trattato come un errore permanente. In caso di errore transitorio, una funzione logica in coda può richiedere fino a tre tentativi generando `RetryableLogicFunctionError`.
 
 ```ts
 import {
@@ -208,7 +208,7 @@ export const handler = async (
 };
 ```
 
-Genera direttamente `RetryableLogicFunctionError` quando possibile. Se la estendi, non sostituire il relativo `name`: Twenty riconosce il nome serializzato `RetryableLogicFunctionError` in tutti i runtime di esecuzione.
+Genera direttamente `RetryableLogicFunctionError` quando possibile. Se la estendi, non sostituire il relativo `name`: ENJAZ FORCE riconosce il nome serializzato `RetryableLogicFunctionError` in tutti i runtime di esecuzione.
 
 `retryCount` è `0` per l'esecuzione iniziale e aumenta solo quando il codice applicativo richiede un nuovo tentativo. `maxRetries` è al massimo `3` e può essere inferiore quando il job in coda ha un limite complessivo di tentativi inferiore. Gli errori della piattaforma non aumentano `retryCount`, sebbene consumino comunque il budget di sicurezza complessivo della coda.
 
@@ -220,7 +220,7 @@ I nuovi tentativi rieseguono l'intero gestore e possono verificarsi dopo che alc
 
 ## Reagisci quando un job fallisce definitivamente {#react-when-a-job-fails-for-good}
 
-Un'esecuzione in coda può terminare senza che il codice raggiunga la propria gestione degli errori, ad esempio quando raggiunge `timeoutSeconds`. Aggiungi `onJobFailure` accanto a `handler` e Twenty lo chiama una volta quando un'esecuzione in coda della funzione fallisce e non verrà ritentata.
+Un'esecuzione in coda può terminare senza che il codice raggiunga la propria gestione degli errori, ad esempio quando raggiunge `timeoutSeconds`. Aggiungi `onJobFailure` accanto a `handler` e ENJAZ FORCE lo chiama una volta quando un'esecuzione in coda della funzione fallisce e non verrà ritentata.
 
 ```ts src/logic-functions/answer-request.ts
 import { defineLogicFunction } from 'twenty-sdk/define';

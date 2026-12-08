@@ -1,6 +1,6 @@
 ---
 title: Resumen
-description: Coloca tu aplicación dentro de la interfaz de usuario de Twenty — entradas de la barra lateral, vistas guardadas, pestañas de la página de registro y componentes React aislados.
+description: Coloca tu aplicación dentro de la interfaz de usuario de ENJAZ FORCE — entradas de la barra lateral, vistas guardadas, pestañas de la página de registro y componentes React aislados.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Qué cubre la capa de diseño {#what-the-layout-layer-covers}
 
-La **capa de diseño** de una aplicación de Twenty es todo lo que el usuario ve: dónde aparece la aplicación en la barra lateral, qué vistas de lista incluye, cómo se organizan sus páginas de detalles de registro y qué componentes React personalizados se renderizan dentro de esas páginas.
+La **capa de diseño** de una aplicación de ENJAZ FORCE es todo lo que el usuario ve: dónde aparece la aplicación en la barra lateral, qué vistas de lista incluye, cómo se organizan sus páginas de detalles de registro y qué componentes React personalizados se renderizan dentro de esas páginas.
 
 ```text
    Sidebar               Record list            Record detail page
@@ -44,7 +44,7 @@ La **capa de diseño** de una aplicación de Twenty es todo lo que el usuario ve
   </Card>
   <Card href="/es/developers/extend/apps/layout/front-components" img="/images/user-guide/halftone/card-page-front-components.svg">
     <CardTitle>Componentes delanteros</CardTitle>
-    `defineFrontComponent` — componentes React encajados que se renderizan dentro de Twenty.
+    `defineFrontComponent` — componentes React encajados que se renderizan dentro de ENJAZ FORCE.
   </Card>
   <Card href="/es/developers/extend/apps/layout/command-menu-items" img="/images/user-guide/halftone/card-page-command-menu.svg">
     <CardTitle>Command Menu Items</CardTitle>
@@ -63,7 +63,7 @@ La **capa de diseño** de una aplicación de Twenty es todo lo que el usuario ve
 | **Configuración de la app**                | Una entrada en el menú de configuración de la aplicación; declara tantas como necesites  | `defineSettingsMenuItem`                                            |
 | **Menú de comandos (Cmd+K)**               | Una acción rápida fijada o un comando oculto                                             | `defineCommandMenuItem`                                             |
 
-Los componentes de frontend se ejecutan dentro de un Web Worker aislado usando Remote DOM — se renderizan de forma nativa en la página (no dentro de un iframe), pero no pueden acceder directamente a la página o al DOM del host. La comunicación con Twenty ocurre a través de una API de host de paso de mensajes.
+Los componentes de frontend se ejecutan dentro de un Web Worker aislado usando Remote DOM — se renderizan de forma nativa en la página (no dentro de un iframe), pero no pueden acceder directamente a la página o al DOM del host. La comunicación con ENJAZ FORCE ocurre a través de una API de host de paso de mensajes.
 
 Todavía están en desarrollo activo: el sandbox implementa un DOM parcial, por lo que los usos avanzados pueden fallar. Consulta [Limitaciones actuales](/es/developers/extend/apps/layout/front-components#current-limitations).
 

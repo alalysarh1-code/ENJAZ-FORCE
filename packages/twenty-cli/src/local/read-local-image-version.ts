@@ -24,7 +24,7 @@ export const readLocalImageVersion = async ({
   if (!isDefined(version)) {
     throw new CliError({
       code: 'INVALID_RESPONSE',
-      message: `Cannot determine the Twenty version of image ${imageId}.`,
+      message: `Cannot determine the ENJAZ FORCE version of image ${imageId}.`,
       hint: 'Upgrade requires images with a valid APP_VERSION to prevent database downgrades. The existing instance is unchanged.',
     });
   }

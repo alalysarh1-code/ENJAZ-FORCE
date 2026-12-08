@@ -90,7 +90,7 @@ describe('buildSlackRecordUnfurlEntity', () => {
         attributes: {
           title: { text: 'Ada Lovelace' },
           display_type: 'Person',
-          product_name: 'Twenty',
+          product_name: 'ENJAZ FORCE',
           metadata_last_modified: Math.floor(
             Date.parse('2026-02-01T00:00:00.000Z') / 1000,
           ),
@@ -187,7 +187,7 @@ describe('buildSlackRecordUnfurlEntity', () => {
     });
   });
 
-  it('should fall back to the Twenty mark when the record has no icon', () => {
+  it('should fall back to the ENJAZ FORCE mark when the record has no icon', () => {
     const entity = buildSlackRecordUnfurlEntity({
       recordLink: {
         sharedUrl: `${WORKSPACE_BASE_URL}/object/note/${PERSON_ID}`,
@@ -201,7 +201,7 @@ describe('buildSlackRecordUnfurlEntity', () => {
 
     expect(
       entity?.entity_payload.attributes.product_icon,
-    ).toMatchObject({ alt_text: 'Twenty' });
+    ).toMatchObject({ alt_text: 'ENJAZ FORCE' });
   });
 
   it('should return undefined when the record has no title', () => {

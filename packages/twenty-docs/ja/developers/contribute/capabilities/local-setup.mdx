@@ -1,6 +1,6 @@
 ---
 title: ローカルセットアップ
-description: 寄稿者（または好奇心旺盛な開発者）のためのガイドで、ローカルにTwentyを実行したい人向けです。
+description: 寄稿者（または好奇心旺盛な開発者）のためのガイドで、ローカルにENJAZ FORCEを実行したい人向けです。
 ---
 
 ## 前提条件 {#prerequisites}
@@ -8,7 +8,7 @@ description: 寄稿者（または好奇心旺盛な開発者）のためのガ�
 <Tabs>
 <Tab title="LinuxとmacOS">
 
-Twentyをインストールして使用する前に、以下をコンピュータにインストールしてください。
+ENJAZ FORCEをインストールして使用する前に、以下をコンピュータにインストールしてください。
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Node v24.5.0](https://nodejs.org/en/download)
 * [yarn v4](https://yarnpkg.com/getting-started/install)
@@ -201,7 +201,7 @@ cd twenty
 
 ## ステップ4：Redisデータベース（キャッシュ）をセットアップ {#step-4-set-up-a-redis-database-cache}
 
-Twenty は、最高のパフォーマンスを提供するために Redis キャッシュを必要とします。
+ENJAZ FORCE は、最高のパフォーマンスを提供するために Redis キャッシュを必要とします。
 
 <Tabs>
   <Tab title="Linux">
@@ -253,12 +253,12 @@ cp ./packages/twenty-server/.env.example ./packages/twenty-server/.env
 ```
 
 <Info>
-**マルチワークスペースモード:** デフォルトでは、Twenty は単一ワークスペースモードで動作し、ワークスペースは 1 つだけ作成できます。 マルチワークスペース対応を有効にするには（サブドメインベースの機能のテストに有用）、サーバーの `.env` ファイルで `IS_MULTIWORKSPACE_ENABLED=true` を設定してください。 詳細は[マルチワークスペースモード](/ja/developers/self-host/capabilities/setup#multi-workspace-mode)を参照してください。
+**マルチワークスペースモード:** デフォルトでは、ENJAZ FORCE は単一ワークスペースモードで動作し、ワークスペースは 1 つだけ作成できます。 マルチワークスペース対応を有効にするには（サブドメインベースの機能のテストに有用）、サーバーの `.env` ファイルで `IS_MULTIWORKSPACE_ENABLED=true` を設定してください。 詳細は[マルチワークスペースモード](/ja/developers/self-host/capabilities/setup#multi-workspace-mode)を参照してください。
 </Info>
 
 ## ステップ6：依存関係をインストールします {#step-6-installing-dependencies}
 
-Twentyサーバーを構築し、データベースにデータをシードするには、以下のコマンドを実行します：
+ENJAZ FORCEサーバーを構築し、データベースにデータをシードするには、以下のコマンドを実行します：
 
 ```bash
 yarn
@@ -305,16 +305,16 @@ npx nx start twenty-front
 npx nx start
 ```
 
-## ステップ 8: Twentyを使用する {#step-8-use-twenty}
+## ステップ 8: ENJAZ FORCEを使用する {#step-8-use-twenty}
 
 **フロントエンド**
 
-Twentyのフロントエンドは[http://localhost:3001](http://localhost:3001)で稼働しています。
+ENJAZ FORCEのフロントエンドは[http://localhost:3001](http://localhost:3001)で稼働しています。
 デフォルトのデモアカウントを使用してログインできます: `tim@apple.dev` (パスワード: `tim@apple.dev`)
 
 **バックエンド**
 
-* Twentyのサーバーは[http://localhost:3000](http://localhost:3000)で稼働しています
+* ENJAZ FORCEのサーバーは[http://localhost:3000](http://localhost:3000)で稼働しています
 * GraphQL API は [http://localhost:3000/graphql](http://localhost:3000/graphql) でアクセスできます
 * REST API は [http://localhost:3000/rest](http://localhost:3000/rest) でアクセスできます
 

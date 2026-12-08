@@ -223,7 +223,7 @@ describe('whatsappImportChatMessagesHandler', () => {
     );
   });
 
-  it('lets Twenty retry while WhatsApp is unreachable', async () => {
+  it('lets ENJAZ FORCE retry while WhatsApp is unreachable', async () => {
     mocks.listUnipileChatMessagesPage.mockRejectedValue(
       new UnipileRequestError('list chat messages failed', 503),
     );

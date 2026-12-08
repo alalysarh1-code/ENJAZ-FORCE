@@ -18,25 +18,25 @@ cat databases_backup.sql | docker exec -i {db_container_name_or_id} psql -U {pos
 
 Se você usa o Docker Compose, siga estas etapas:
 
-1. Pare o Twenty: `docker compose down`
+1. Pare o ENJAZ FORCE: `docker compose down`
 2. Altere o valor de `TAG` no arquivo `.env` que está no mesmo diretório do seu `docker-compose.yml`
-3. Inicie o Twenty: `docker compose up -d`
+3. Inicie o ENJAZ FORCE: `docker compose up -d`
 
 O servidor executa automaticamente todas as migrações de atualização necessárias na inicialização. Nenhum comando manual é necessário.
 
 ## Atualização para v2.34+ — PostgreSQL 15 no mínimo
 
-O Twenty v2.34 requer PostgreSQL 15 ou mais recente. A configuração oficial do Docker Compose usa PostgreSQL 16. Se a sua instância se conectar a um banco de dados gerenciado externamente, atualize-o antes de iniciar o servidor v2.34.
+O ENJAZ FORCE v2.34 requer PostgreSQL 15 ou mais recente. A configuração oficial do Docker Compose usa PostgreSQL 16. Se a sua instância se conectar a um banco de dados gerenciado externamente, atualize-o antes de iniciar o servidor v2.34.
 
 ## Atualizações entre versões (v1.23+)
 
-A partir da **v1.23**, o Twenty oferece suporte a atualizações entre versões. Você pode pular diretamente de qualquer versão compatível para a versão mais recente sem passar por cada versão intermediária.
+A partir da **v1.23**, o ENJAZ FORCE oferece suporte a atualizações entre versões. Você pode pular diretamente de qualquer versão compatível para a versão mais recente sem passar por cada versão intermediária.
 
 Por exemplo, a atualização da v1.23 diretamente para a v2.0 é totalmente suportada.
 
 ## Atualizando para a v2.5+ — envelope de criptografia em repouso
 
-A partir da **v2.5**, Twenty armazena segredos em repouso (tokens OAuth, variáveis de aplicação, chaves privadas de chaves de assinatura, valores de configuração sigilosos, segredos TOTP) dentro de um envelope versionado `enc:v2:` criptografado com `ENCRYPTION_KEY` (ou `APP_SECRET` se `ENCRYPTION_KEY` não estiver definido).
+A partir da **v2.5**, ENJAZ FORCE armazena segredos em repouso (tokens OAuth, variáveis de aplicação, chaves privadas de chaves de assinatura, valores de configuração sigilosos, segredos TOTP) dentro de um envelope versionado `enc:v2:` criptografado com `ENCRYPTION_KEY` (ou `APP_SECRET` se `ENCRYPTION_KEY` não estiver definido).
 
 A primeira inicialização na v2.5 executa comandos de atualização lentos que **preenchem retroativamente** as linhas existentes no novo envelope. Eles são idempotentes — interromper e reiniciar o servidor retoma do ponto em que parou —, mas podem demorar em bancos de dados grandes. Você pode monitorar o progresso com `upgrade:status`.
 

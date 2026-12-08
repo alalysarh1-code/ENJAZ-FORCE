@@ -16,9 +16,9 @@ description: CSV 가져오기를 사용해 레코드를 일괄 업데이트하�
 
 ## 작동 방식 {#how-it-works}
 
-기존 레코드와 일치하는 **고유 식별자**가 포함된 파일을 가져오면, Twenty는 중복을 생성하는 대신 해당 레코드를 업데이트합니다.
+기존 레코드와 일치하는 **고유 식별자**가 포함된 파일을 가져오면, ENJAZ FORCE는 중복을 생성하는 대신 해당 레코드를 업데이트합니다.
 
-| 고유 식별자가...       | Twenty가...                 |
+| 고유 식별자가...       | ENJAZ FORCE가...                 |
 | ---------------- | -------------------------- |
 | 기존 레코드와 일치함      | **업데이트** 기존 레코드            |
 | 어떤 레코드와도 일치하지 않음 | **생성** 새 레코드               |
@@ -57,7 +57,7 @@ description: CSV 가져오기를 사용해 레코드를 일괄 업데이트하�
 1. **고유 식별자 열을 유지** — `id`, `email`, `domain`을 삭제하지 마세요
 2. 변경하려는 열의 값을 **업데이트**하세요
 3. **업데이트할 필요가 없는 열은 제거하세요** (선택 사항이지만 더 깔끔합니다)
-4. **고유 식별자 값을 변경하지 마세요** — 그렇지 않으면 Twenty가 새 레코드를 생성합니다
+4. **고유 식별자 값을 변경하지 마세요** — 그렇지 않으면 ENJAZ FORCE가 새 레코드를 생성합니다
 
 ### 예시: 직함 업데이트 {#example-updating-job-titles}
 
@@ -82,7 +82,7 @@ id,email,firstName,lastName,jobTitle
 <Warning>
 **고유 식별자 값을 변경하지 마세요.**
 
-`john@acme.com`을 `john.smith@acme.com`으로 변경하면 Twenty는 기존 레코드를 업데이트하는 대신 새 레코드를 생성합니다.
+`john@acme.com`을 `john.smith@acme.com`으로 변경하면 ENJAZ FORCE는 기존 레코드를 업데이트하는 대신 새 레코드를 생성합니다.
 </Warning>
 
 ## 3단계: 업데이트된 파일 가져오기 {#step-3-import-the-updated-file}
@@ -95,7 +95,7 @@ id,email,firstName,lastName,jobTitle
 6. 오류가 있는지 확인하세요
 7. **확인**을 클릭
 
-Twenty는 고유 식별자로 레코드를 매칭하여 새 값으로 업데이트합니다.
+ENJAZ FORCE는 고유 식별자로 레코드를 매칭하여 새 값으로 업데이트합니다.
 
 ## 적합한 고유 식별자 선택 {#choosing-the-right-unique-identifier}
 
@@ -113,7 +113,7 @@ Twenty는 고유 식별자로 레코드를 매칭하여 새 값으로 업데이�
 
 1. 내보내기와 가져오기에 해당 필드를 포함하세요
 2. 가져올 때 해당 필드를 매핑하세요
-3. Twenty가 해당 필드로 매칭합니다
+3. ENJAZ FORCE가 해당 필드로 매칭합니다
 
 ## 4단계: 업데이트 확인 {#step-4-verify-the-updates}
 
@@ -151,7 +151,7 @@ newperson@acme.com,New,Person,Analyst      ← Creates new (email doesn't match)
 | **고유 식별자 변경**   | `john@acme.com`을 `john.smith@acme.com`으로 변경함           | 업데이트 대신 새 레코드를 생성함 | 고유 식별자를 변경하지 마세요                  |
 | **여러 개의 고유 필드** | `email`과 `id`를 모두 매핑함                                  | 매칭 충돌 가능성          | 고유 식별자를 하나만 매핑하세요                 |
 | **고유 식별자 없음**   | 파일에 `firstName`, `lastName`, `jobTitle`만 있음            | 모든 행이 새 레코드를 생성함   | 항상 `email`, `domain`, `id`를 포함하세요 |
-| **대소문자 불일치**    | 파일에는 `John@acme.com`이 있지만 Twenty에는 `john@acme.com`이 있음 | 새 레코드 생성           | 정확한 값을 얻으려면 Twenty에서 내보내세요        |
+| **대소문자 불일치**    | 파일에는 `John@acme.com`이 있지만 ENJAZ FORCE에는 `john@acme.com`이 있음 | 새 레코드 생성           | 정확한 값을 얻으려면 ENJAZ FORCE에서 내보내세요        |
 
 ## FAQ
 
@@ -173,7 +173,7 @@ newperson@acme.com,New,Person,Analyst      ← Creates new (email doesn't match)
   </Accordion>
 
   <Accordion title="어떤 레코드는 업데이트되고 어떤 레코드는 생성되는지 어떻게 알 수 있나요?">
-    가져오기 검토 단계에서 Twenty가 고유 식별자 일치 여부를 기준으로 업데이트될 레코드와 생성될 레코드 수를 보여줍니다.
+    가져오기 검토 단계에서 ENJAZ FORCE가 고유 식별자 일치 여부를 기준으로 업데이트될 레코드와 생성될 레코드 수를 보여줍니다.
   </Accordion>
 
   <Accordion title="일괄 업데이트를 되돌릴 수 있나요?">

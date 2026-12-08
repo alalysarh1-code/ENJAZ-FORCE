@@ -1,7 +1,7 @@
 # Set up Granola
 
-1. In a Granola Business or Enterprise workspace, create an API key from **Settings → Connectors → API keys**. One key serves the whole Twenty workspace; members cannot connect their own Granola accounts yet. A workspace key reaches workspace-visible notes and spaces with API access enabled. A personal key also reaches its owner's notes and notes shared with them.
-2. Install Granola in Twenty, then open **Settings → Applications → Granola → Settings**. You need application-management permission.
+1. In a Granola Business or Enterprise workspace, create an API key from **Settings → Connectors → API keys**. One key serves the whole ENJAZ FORCE workspace; members cannot connect their own Granola accounts yet. A workspace key reaches workspace-visible notes and spaces with API access enabled. A personal key also reaches its owner's notes and notes shared with them.
+2. Install Granola in ENJAZ FORCE, then open **Settings → Applications → Granola → Settings**. You need application-management permission.
 3. Paste the key and click **Connect**. The key is saved as a secret application variable. The API key card shows **Connecting** while the app checks the key, detects its type, registers a signed webhook, and queues the last 31 days of notes, then **Connected**.
 4. If setup does not finish, the card shows why. **Invalid key** offers **Use another key**, which removes the saved key. **Unreachable** and **Setup incomplete** offer **Retry**. If the key itself cannot be saved, an error appears under the key field.
 5. To restrict sync, choose **Some folders** and pick up to 100 folders. A picked folder includes its subfolders, and every click saves. Existing records outside a new filter are retained.
@@ -15,8 +15,8 @@ Granola drops events while an endpoint is paused, and the app never re-enables i
 ## Limits
 
 - Transcripts are fetched in up to 1,000 pages within 800 seconds. Notes beyond either limit are skipped without saving a partial transcript.
-- Notes without a transcript keep their summary and show no transcript in Twenty.
-- A recording links to a calendar event only when Granola's calendar event, or its invitees and start time, match exactly one Twenty event.
+- Notes without a transcript keep their summary and show no transcript in ENJAZ FORCE.
+- A recording links to a calendar event only when Granola's calendar event, or its invitees and start time, match exactly one ENJAZ FORCE event.
 
 ## Local development
 
@@ -28,15 +28,15 @@ yarn test:unit
 twenty app build
 ```
 
-Install the standalone CLI with `npm install -g twenty`. For installation tests, start an isolated Twenty instance with Docker or the repository development setup, then set `TWENTY_API_URL` and `TWENTY_API_KEY` for that instance and run `yarn test`. Use a disposable workspace: setup installs and teardown uninstalls this app.
+Install the standalone CLI with `npm install -g twenty`. For installation tests, start an isolated ENJAZ FORCE instance with Docker or the repository development setup, then set `TWENTY_API_URL` and `TWENTY_API_KEY` for that instance and run `yarn test`. Use a disposable workspace: setup installs and teardown uninstalls this app.
 
 The deployed function-execution tests need an authenticated QA user’s access token in `TWENTY_API_KEY`. The scaffold’s default API key can install the app and inspect its schema, but cannot authorize user-only function execution.
 
-For real webhook QA, expose your Twenty server through a public HTTPS tunnel and configure its advertised server URL accordingly. Registration derives the delivery URL from the runtime's `TWENTY_API_URL`; the app rejects HTTP URLs. Granola requires the resulting HTTPS endpoint to be publicly reachable. A browser-only tunnel does not expose the webhook server.
+For real webhook QA, expose your ENJAZ FORCE server through a public HTTPS tunnel and configure its advertised server URL accordingly. Registration derives the delivery URL from the runtime's `TWENTY_API_URL`; the app rejects HTTP URLs. Granola requires the resulting HTTPS endpoint to be publicly reachable. A browser-only tunnel does not expose the webhook server.
 
 ## API import
 
-Live sync must be set up first. Use a Twenty bearer token belonging to a user with application-management permission:
+Live sync must be set up first. Use an ENJAZ FORCE bearer token belonging to a user with application-management permission:
 
 ```sh
 curl --request POST "$TWENTY_API_URL/s/granola/backfill" \
@@ -51,7 +51,7 @@ curl --request POST "$TWENTY_API_URL/s/granola/backfill" \
 - Generate a meeting, edit its summary, and confirm one Call Recording is updated with transcript and shared summary. Confirm private notes never appear.
 - Deliver the same signed event twice; confirm the deterministic recording ID is unchanged. Check unsigned and expired deliveries are rejected, and that a fresh delivery still verifies after a queue delay.
 - Pick a parent folder, confirm a descendant note syncs and an outside note does not, then switch back to **Everything**.
-- Run initial and manual history imports, including a deleted Twenty recording. Confirm it stays deleted.
+- Run initial and manual history imports, including a deleted ENJAZ FORCE recording. Confirm it stays deleted.
 - Disable the endpoint in Granola, exercise daily catch-up, and confirm updated notes are still imported while the endpoint stays paused. Confirm **Resume** re-enables it.
 - Rotate the key and uninstall. Verify endpoint cleanup, or remove endpoints the replacement key cannot access.
 
@@ -60,4 +60,4 @@ curl --request POST "$TWENTY_API_URL/s/granola/backfill" \
 - [Granola OpenAPI](https://docs.granola.ai/api-reference/openapi.json)
 - [Granola webhooks](https://docs.granola.ai/webhooks)
 - [Granola API keys](https://docs.granola.ai/help-center/sharing/integrations/granola-api)
-- [Twenty publishing](https://docs.twenty.com/developers/extend/apps/operations/publishing)
+- [ENJAZ FORCE publishing](https://docs.twenty.com/developers/extend/apps/operations/publishing)

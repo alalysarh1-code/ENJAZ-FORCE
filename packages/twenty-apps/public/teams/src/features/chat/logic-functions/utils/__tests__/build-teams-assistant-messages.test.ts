@@ -37,7 +37,7 @@ describe('buildTeamsAssistantMessages', () => {
       buildTeamsAssistantMessages({ ...INPUT, workspaceBaseUrl: undefined }),
     );
 
-    expect(content).toContain('never write a Twenty URL');
+    expect(content).toContain('never write an ENJAZ FORCE URL');
     expect(content).not.toContain('/object/');
   });
 

@@ -30,7 +30,7 @@ export const getDesktopCompanionAgenda = async (
   });
   if (!metadata?.data || metadata.errors?.length)
     throw new Error(
-      'Unable to read your connected calendars. Reconnect your Twenty workspace.',
+      'Unable to read your connected calendars. Reconnect your ENJAZ FORCE workspace.',
     );
   const channelIds = metadata.data.myCalendarChannels.map(
     (channel) => channel.id,
@@ -195,7 +195,7 @@ export const getDesktopCompanionAgenda = async (
   return {
     workspace: {
       id: getCurrentWorkspaceId() ?? metadata.data.currentWorkspace.id,
-      name: metadata.data.currentWorkspace.displayName ?? 'Twenty',
+      name: metadata.data.currentWorkspace.displayName ?? 'ENJAZ FORCE',
     },
     meetings,
     recordings: recordings.map(

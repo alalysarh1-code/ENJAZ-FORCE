@@ -1,16 +1,16 @@
 ---
-title: Générer un PDF depuis Twenty
+title: Générer un PDF depuis ENJAZ FORCE
 description: Créez un flux de travail pour générer et joindre un PDF (par exemple un devis) à un enregistrement.
 ---
 
-Générez ou récupérez automatiquement un PDF et joignez-le à un enregistrement dans Twenty. Cette fonctionnalité est couramment utilisée pour créer des devis, des factures ou des rapports liés aux Entreprises, aux Opportunités ou à d'autres objets.
+Générez ou récupérez automatiquement un PDF et joignez-le à un enregistrement dans ENJAZ FORCE. Cette fonctionnalité est couramment utilisée pour créer des devis, des factures ou des rapports liés aux Entreprises, aux Opportunités ou à d'autres objets.
 
 ## Vue d'ensemble {#overview}
 
 Ce flux de travail utilise un **Déclencheur manuel** afin que les utilisateurs puissent générer un PDF à la demande pour tout enregistrement sélectionné. Une **fonction logique** gère :
 
 1. Téléchargement du PDF depuis une URL (provenant d'un service de génération de PDF)
-2. Téléversement du fichier dans Twenty
+2. Téléversement du fichier dans ENJAZ FORCE
 3. Création d'une pièce jointe liée à l'enregistrement
 
 ## Prérequis {#prerequisites}
@@ -55,7 +55,7 @@ export const main = async (
   params: { companyId: string },
 ) => {
   const { companyId } = params;
-  // Replace with your Twenty GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
+  // Replace with your ENJAZ FORCE GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
   // Cloud: https://api.twenty.com/graphql
   // Self-hosted: https://your-domain.com/graphql
 
@@ -260,4 +260,4 @@ Chaque service fournit une API qui retourne une URL PDF, que vous pouvez ensuite
 
 * [Déclencheurs de workflows](/fr/user-guide/workflows/capabilities/workflow-triggers)
 * [Fonctions logiques](/fr/user-guide/workflows/capabilities/workflow-actions#code)
-* [Générer un devis ou une facture depuis Twenty](/fr/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
+* [Générer un devis ou une facture depuis ENJAZ FORCE](/fr/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)

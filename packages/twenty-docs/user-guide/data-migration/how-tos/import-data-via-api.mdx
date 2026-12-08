@@ -1,13 +1,13 @@
 ---
 title: Import Data via API
-description: When and how to use Twenty's APIs for large-scale data imports.
+description: When and how to use ENJAZ FORCE's APIs for large-scale data imports.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-Twenty provides both **GraphQL** and **REST APIs** for programmatic data import. Use the API when CSV import isn't practical for your data volume or when you need automated, recurring imports.
+ENJAZ FORCE provides both **GraphQL** and **REST APIs** for programmatic data import. Use the API when CSV import isn't practical for your data volume or when you need automated, recurring imports.
 
 ## When to Use API Import
 
@@ -25,7 +25,7 @@ Twenty provides both **GraphQL** and **REST APIs** for programmatic data import.
 
 ## API Rate Limits
 
-Twenty enforces rate limits to ensure system stability:
+ENJAZ FORCE enforces rate limits to ensure system stability:
 
 | Limit | Value |
 |-------|-------|
@@ -63,7 +63,7 @@ Anyone with your API key can access and modify your workspace data. Never commit
 
 ### Step 2: Choose Your API
 
-Twenty supports two API types:
+ENJAZ FORCE supports two API types:
 
 | API | Best For | Documentation |
 |-----|----------|---------------|
@@ -78,7 +78,7 @@ Both APIs support:
 
 ### Step 3: Create Your Custom Fields
 
-If your old CRM has custom properties, recreate them in Twenty before importing records. For more than a handful, script it with the Metadata API instead of adding them by hand — see [Create fields with the Metadata API](/developers/extend/api#create-fields-with-the-metadata-api).
+If your old CRM has custom properties, recreate them in ENJAZ FORCE before importing records. For more than a handful, script it with the Metadata API instead of adding them by hand — see [Create fields with the Metadata API](/developers/extend/api#create-fields-with-the-metadata-api).
 
 ### Step 4: Plan Your Import Order
 
@@ -105,7 +105,7 @@ Just like CSV imports, **order matters** for relations:
 ### Validate Data First
 - Clean and validate your data before importing
 - Check required fields are populated
-- Verify formats match Twenty's requirements (see [Field Mapping](/user-guide/data-migration/capabilities/field-mapping))
+- Verify formats match ENJAZ FORCE's requirements (see [Field Mapping](/user-guide/data-migration/capabilities/field-mapping))
 
 ### Log Everything
 - Log every record imported (including IDs)
@@ -114,7 +114,7 @@ Just like CSV imports, **order matters** for relations:
 
 ### Test First
 - Test with a small batch (10-20 records)
-- Verify data appears correctly in Twenty
+- Verify data appears correctly in ENJAZ FORCE
 - Then run the full import
 
 ### Upsert to Avoid Duplicates

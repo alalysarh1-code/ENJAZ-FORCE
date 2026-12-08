@@ -125,7 +125,7 @@ The scripts invoke that local build directly, so the SDK binary cannot shadow it
   "warnings": [
     "\`defaultRoleUniversalIdentifier\` on defineApplication() is deprecated. Use defineApplicationRole() in your role file instead.",
     ""twenty-sdk" is listed under "dependencies" in package.json. It is a build-time only tool and should be moved to "devDependencies".",
-    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by Twenty's injected SDK and should be moved to "devDependencies".",
+    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by ENJAZ FORCE's injected SDK and should be moved to "devDependencies".",
   ],
 }
 `;
@@ -297,7 +297,7 @@ exports[`CLI manifest fixtures and worker transport > matches the manifest, file
     "\`defaultRoleUniversalIdentifier\` on defineApplication() is deprecated. Use defineApplicationRole() in your role file instead.",
     "Front component "my-component" declares no widgetAvailability, so it is not offered in any widget picker. Set widgetAvailability to let users add it to record pages or dashboards.",
     ""twenty-sdk" is listed under "dependencies" in package.json. It is a build-time only tool and should be moved to "devDependencies".",
-    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by Twenty's injected SDK and should be moved to "devDependencies".",
+    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by ENJAZ FORCE's injected SDK and should be moved to "devDependencies".",
   ],
 }
 `;
@@ -1192,7 +1192,7 @@ exports[`CLI manifest fixtures and worker transport > matches the manifest, file
         "canBeAssignedToApiKeys": false,
         "canBeAssignedToUsers": false,
         "canUpdateAllSettings": false,
-        "description": "Default role for function Twenty client",
+        "description": "Default role for function ENJAZ FORCE client",
         "label": "Default function role",
         "permissionFlagUniversalIdentifiers": [
           "9faa55f7-2606-566b-9e1d-aefbedbd0136",
@@ -1419,7 +1419,7 @@ exports[`CLI manifest fixtures and worker transport > matches the manifest, file
     "Front component "root-component" declares no widgetAvailability, so it is not offered in any widget picker. Set widgetAvailability to let users add it to record pages or dashboards.",
     "Front component "test-component" declares no widgetAvailability, so it is not offered in any widget picker. Set widgetAvailability to let users add it to record pages or dashboards.",
     ""twenty-sdk" is listed under "dependencies" in package.json. It is a build-time only tool and should be moved to "devDependencies".",
-    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by Twenty's injected SDK and should be moved to "devDependencies".",
+    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by ENJAZ FORCE's injected SDK and should be moved to "devDependencies".",
   ],
 }
 `;
@@ -1544,7 +1544,7 @@ exports[`CLI manifest fixtures and worker transport > matches the manifest, file
     "\`defaultRoleUniversalIdentifier\` on defineApplication() is deprecated. Use defineApplicationRole() in your role file instead.",
     "Front component "counter" declares no widgetAvailability, so it is not offered in any widget picker. Set widgetAvailability to let users add it to record pages or dashboards.",
     ""twenty-sdk" is listed under "dependencies" in package.json. It is a build-time only tool and should be moved to "devDependencies".",
-    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by Twenty's injected SDK and should be moved to "devDependencies".",
+    ""twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by ENJAZ FORCE's injected SDK and should be moved to "devDependencies".",
   ],
 }
 `;

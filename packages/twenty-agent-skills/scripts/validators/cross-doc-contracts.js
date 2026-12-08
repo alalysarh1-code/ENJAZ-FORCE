@@ -15,7 +15,7 @@ const assertTwentyMcpFormattingContract = (fail) => {
   const requiredSkillFragments = [
     '# Output Contract',
     'If the tool output includes record `id`s',
-    'MUST link each display name back to Twenty',
+    'MUST link each display name back to ENJAZ FORCE',
     '{workspaceOrigin}/object/{objectNameSingular}/{recordId}',
     'Never show unlinked record names',
   ];
@@ -77,8 +77,8 @@ const assertFrontComponentGuidance = (fail) => {
   const requiredDevelopSkillFragments = [
     'references/develop-app/front-components.md',
     'references/develop-app/standalone-pages.md',
-    'Twenty UI imports',
-    'Use `layout.md` for placement, `standalone-pages.md` for full-page custom UI, and `front-component-ui.md` for visual design and Twenty UI component selection',
+    'ENJAZ FORCE UI imports',
+    'Use `layout.md` for placement, `standalone-pages.md` for full-page custom UI, and `front-component-ui.md` for visual design and ENJAZ FORCE UI component selection',
   ];
 
   for (const fragment of requiredDevelopSkillFragments) {
@@ -108,7 +108,7 @@ const assertFrontComponentGuidance = (fail) => {
     'Use `twenty-sdk/front-component`',
     'Use `twenty-client-sdk/core` or `twenty-client-sdk/metadata`',
     'Install `twenty-ui` from npm at the same version as `twenty-sdk` and `twenty-client-sdk`',
-    'import Twenty UI components, icons, and theme tokens from its subpaths',
+    'import ENJAZ FORCE UI components, icons, and theme tokens from its subpaths',
     'ThemeProvider',
     'showcase/twenty-ui-example.front-component.tsx',
     'themeCssVariables',
@@ -163,8 +163,8 @@ const assertFrontComponentGuidance = (fail) => {
   const requiredUiDesignFragments = [
     '# Design Rules',
     'Do not use this reference for source files, registration, runtime imports, data access, CLI commands, or browser verification',
-    '## Twenty UI Defaults',
-    'Prefer Twenty UI primitives',
+    '## ENJAZ FORCE UI Defaults',
+    'Prefer ENJAZ FORCE UI primitives',
     'Use `Callout`',
     'Use `Button`',
     'Use `Tag`, `Status`, `Chip`, and `Avatar`',
@@ -391,7 +391,7 @@ const assertTestingGuidance = (fail) => {
   const operatingRules = readText(operatingRulesPath);
 
   const requiredManageFragments = [
-    'run tests for my Twenty app',
+    'run tests for my ENJAZ FORCE app',
     'references/develop-app/tests.md',
     'twenty local start --test',
     'TWENTY_API_URL=http://localhost:2021 yarn test',
@@ -455,7 +455,7 @@ const OPERATING_RULE_HEADLINES = [
   '**Do not run broad validation unless it is requested.**',
   '**Generate new entities with a CLI.**',
   '**Confirm destructive operations.**',
-  '**Any Twenty instance is a valid target.**',
+  '**Any ENJAZ FORCE instance is a valid target.**',
   '**Workspace URLs and credentials stay user-local.**',
 ];
 

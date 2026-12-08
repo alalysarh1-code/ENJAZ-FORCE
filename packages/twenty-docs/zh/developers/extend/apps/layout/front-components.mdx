@@ -1,9 +1,9 @@
 ---
 title: 前端组件
-description: 构建可在 Twenty 的 UI 中渲染并具备沙盒隔离的 React 组件。
+description: 构建可在 ENJAZ FORCE 的 UI 中渲染并具备沙盒隔离的 React 组件。
 ---
 
-前端组件是直接在 Twenty 的 UI 内渲染的 React 组件。 它们在使用 Remote DOM 的**隔离 Web Worker**中运行——你的代码在沙盒化的、不透明来源的 iframe 中执行，但其 UI 仍然原生渲染在页面中，而不是被限制在该 iframe 内。
+前端组件是直接在 ENJAZ FORCE 的 UI 内渲染的 React 组件。 它们在使用 Remote DOM 的**隔离 Web Worker**中运行——你的代码在沙盒化的、不透明来源的 iframe 中执行，但其 UI 仍然原生渲染在页面中，而不是被限制在该 iframe 内。
 
 <Warning>
 前台组件仍在开发中。 您的代码与部分DOM相反，而不是一个真正的浏览器页面，所以高级的使用可能失败，常常是静默。 请参阅[当前限制](#current-limitations)。
@@ -11,7 +11,7 @@ description: 构建可在 Twenty 的 UI 中渲染并具备沙盒隔离的 React 
 
 ## 前端组件可用位置
 
-在 Twenty 中，前端组件可以在三个位置进行渲染：
+在 ENJAZ FORCE 中，前端组件可以在三个位置进行渲染：
 
 * **侧边栏** — 非无头的前端组件会在右侧侧边栏中打开。 当前端组件从命令菜单触发时，这是默认行为。
 * **小部件（仪表盘和记录页面）** — 前端组件可以作为小部件嵌入到[页面布局](/zh/developers/extend/apps/layout/page-layouts)中。 在配置仪表盘或记录页面布局时，用户可以添加前端组件小部件。
@@ -34,7 +34,7 @@ const HelloWorld = () => {
   return (
     <div style={{ padding: '20px', fontFamily: 'sans-serif' }}>
       <h1>Hello from my app!</h1>
-      <p>This component renders inside Twenty.</p>
+      <p>This component renders inside ENJAZ FORCE.</p>
     </div>
   );
 };
@@ -86,7 +86,7 @@ export default defineCommandMenuItem({
 
 要在应用的 **Settings** 选项卡中，用你自己的组件替换自动生成的变量配置界面，请使用 `defineSettingsFrontComponent` 而不是 `defineFrontComponent` 来进行定义。 它使用相同的[配置字段](#configuration-fields)（除了 `isHeadless`，由于设置组件始终会渲染可见的 UI，因此不接受该字段），并另外将该组件标记为应用的设置 UI。
 
-该组件会渲染为设置选项卡内的一个部分，而不是替换整个选项卡。 Twenty 的系统管理部分——自动升级、App URL 和连接——始终渲染在它上方，且无法被应用覆盖。
+该组件会渲染为设置选项卡内的一个部分，而不是替换整个选项卡。 ENJAZ FORCE 的系统管理部分——自动升级、App URL 和连接——始终渲染在它上方，且无法被应用覆盖。
 
 ```tsx src/front-components/app-settings.tsx
 import { defineSettingsFrontComponent } from 'twenty-sdk/define';
@@ -142,7 +142,7 @@ export default defineFrontComponent({
 });
 ```
 
-由于该组件返回 `null`，Twenty 会跳过为其渲染容器——布局中不会出现空白区域。 该组件仍可访问所有 hooks 和宿主通信 API。
+由于该组件返回 `null`，ENJAZ FORCE 会跳过为其渲染容器——布局中不会出现空白区域。 该组件仍可访问所有 hooks 和宿主通信 API。
 
 ## SDK Command 组件
 
@@ -271,7 +271,7 @@ export default defineFrontComponent({
 
 使用 `httpRouteTriggerSettings` 声明的逻辑函数，可以通过其路由路径在 HTTP 上进行访问。 `RestApiClient` 会将以 `/s/` 开头的路径视为应用路由，将其解析到你的函数提供服务的 URL，并使用 `TWENTY_APP_ACCESS_TOKEN` 对其进行认证。
 
-> **在 Twenty Cloud 上，HTTP 触发的逻辑函数通过每个工作区的专用域名提供服务**，域名为 `https://\<your-workspace-subdomain>.withtwenty.com\<path>`。 对于外部调用方，请从函数的 **HTTP trigger** 设置或应用的 **Settings** 选项卡中复制准确的 URL。
+> **在 ENJAZ FORCE Cloud 上，HTTP 触发的逻辑函数通过每个工作区的专用域名提供服务**，域名为 `https://\<your-workspace-subdomain>.withtwenty.com\<path>`。 对于外部调用方，请从函数的 **HTTP trigger** 设置或应用的 **Settings** 选项卡中复制准确的 URL。
 
 无头前端组件可以通过 `Command` 组件在挂载时执行调用，然后自动卸载：
 
@@ -300,7 +300,7 @@ export default defineFrontComponent({
 });
 ```
 
-传递给 `RestApiClient` 的路径是逻辑函数的 `httpRouteTriggerSettings.path`，并以 `/s` 作为前缀。 保持 `isAuthRequired: true`；Twenty 为你的组件生成的 `TWENTY_APP_ACCESS_TOKEN` 会对请求进行认证：
+传递给 `RestApiClient` 的路径是逻辑函数的 `httpRouteTriggerSettings.path`，并以 `/s` 作为前缀。 保持 `isAuthRequired: true`；ENJAZ FORCE 为你的组件生成的 `TWENTY_APP_ACCESS_TOKEN` 会对请求进行认证：
 
 ```ts src/logic-functions/fetch-prs.logic-function.ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -328,9 +328,9 @@ export default defineLogicFunction({
 `TWENTY_APP_ACCESS_TOKEN` 会被自动注入——参见 [应用变量](#application-variables)。 由于机密应用变量永远不会暴露给前端组件，请将 API 密钥和其他敏感逻辑保留在逻辑函数中，而不是前端组件中。
 </Note>
 
-### 调用 Twenty REST API
+### 调用 ENJAZ FORCE REST API
 
-要在前端组件中调用应用 HTTP 路由或读取、写入 Twenty 记录，请使用来自 `twenty-client-sdk/rest` 的 `RestApiClient`。 它会将 `/s/...` 路径发送到你工作区的函数基础 URL，而将包括 `/rest/...` 在内的其他所有路径发送到 `TWENTY_API_URL`。
+要在前端组件中调用应用 HTTP 路由或读取、写入 ENJAZ FORCE 记录，请使用来自 `twenty-client-sdk/rest` 的 `RestApiClient`。 它会将 `/s/...` 路径发送到你工作区的函数基础 URL，而将包括 `/rest/...` 在内的其他所有路径发送到 `TWENTY_API_URL`。
 
 它始终以查看页面的人的身份行事。 `runAs: 'application'` 仅是逻辑函数选项：组件永远不会收到你自己的应用令牌，因此在此请求它会抛出错误。 将需要访问应用自身资源的工作放在逻辑函数后面，并改为调用该函数。
 
@@ -449,14 +449,14 @@ export default defineFrontComponent({
 
 | 变量                        | 描述                                                  |
 | ------------------------- | --------------------------------------------------- |
-| `TWENTY_API_URL`          | Twenty 核心 API 的基础 URL                               |
+| `TWENTY_API_URL`          | ENJAZ FORCE 核心 API 的基础 URL                               |
 | `TWENTY_APP_ACCESS_TOKEN` | 短期令牌，其作用域是登录人员的角色与应用角色的交集，因此组件永远无法执行超出查看它的人员权限范围的操作 |
 
 ### `TWENTY_FUNCTIONS_URL`
 
-Twenty 还会将 `TWENTY_FUNCTIONS_URL` 注入到前端组件和逻辑函数中：也就是你的应用的 HTTP 触发逻辑函数所提供服务的基础 URL。
+ENJAZ FORCE 还会将 `TWENTY_FUNCTIONS_URL` 注入到前端组件和逻辑函数中：也就是你的应用的 HTTP 触发逻辑函数所提供服务的基础 URL。
 
-之所以存在这个变量，是因为该 URL 并不总是 Twenty 服务器本身。 在 Twenty Cloud 上，应用路由通过每个工作区的专用域名提供服务（`https://\<your-workspace-subdomain>.withtwenty.com`，或者在已配置时为应用的主公共域名），以便应用生成的响应运行在一个与 Twenty 应用源不同的隔离源上。 自托管和本地实例会在服务器本身的 `/s` 前缀下提供应用路由，并且可能完全不会设置该变量。 由于基础 URL 会因工作区和实例而异，你的代码不能将其硬编码——服务器会在运行时注入正确的值。
+之所以存在这个变量，是因为该 URL 并不总是 ENJAZ FORCE 服务器本身。 在 ENJAZ FORCE Cloud 上，应用路由通过每个工作区的专用域名提供服务（`https://\<your-workspace-subdomain>.withtwenty.com`，或者在已配置时为应用的主公共域名），以便应用生成的响应运行在一个与 ENJAZ FORCE 应用源不同的隔离源上。 自托管和本地实例会在服务器本身的 `/s` 前缀下提供应用路由，并且可能完全不会设置该变量。 由于基础 URL 会因工作区和实例而异，你的代码不能将其硬编码——服务器会在运行时注入正确的值。
 
 你很少需要直接读取它。 通过 `RestApiClient` 使用带有 `/s/` 前缀的路径来调用你的路由，客户端会为你解析 URL：它会去掉 `/s` 前缀并将请求发往 `TWENTY_FUNCTIONS_URL`，在该变量未设置时则回退到 `\<TWENTY_API_URL>/s`。 使用 `resolveUrl('/s/\<path>')` 来在不发送请求的情况下获取绝对 URL，例如用于链接。 仅在手动构建 URL 时才直接读取该变量：
 
@@ -552,7 +552,7 @@ export default defineFrontComponent({
 });
 ```
 
-Twenty 会代表你的应用存储这些值，因此写入会立即在本地生效，并在后台保存。 读取操作永不在主机上等待。 不会进行任何同步：这些值不会随着用户切换到其他浏览器或设备而迁移，因此对于任何必须在设备更换后仍然保留的数据，请使用逻辑函数的[key-value store](/zh/developers/extend/apps/logic/key-value-store)。
+ENJAZ FORCE 会代表你的应用存储这些值，因此写入会立即在本地生效，并在后台保存。 读取操作永不在主机上等待。 不会进行任何同步：这些值不会随着用户切换到其他浏览器或设备而迁移，因此对于任何必须在设备更换后仍然保留的数据，请使用逻辑函数的[key-value store](/zh/developers/extend/apps/logic/key-value-store)。
 
 写入都有上限，并且所有限制都按字符而不是字节计算：键最多 512 个字符，单个值最多 262,144 个字符，每个存储区在每个应用和用户下最多 1,048,576 个字符。 违反任一限制的写入会抛出一个 `QuotaExceededError`，与浏览器 API 的行为相同。
 
@@ -679,19 +679,19 @@ export default defineFrontComponent({
 前端组件支持多种样式方案。 你可以使用：
 
 * **内联样式** — `style={{ color: 'red' }}`
-* **Twenty UI 组件** — Twenty 自身的组件库；请参阅下文的 [使用 Twenty UI 组件](#using-twenty-ui-components)
+* **ENJAZ FORCE UI 组件** — ENJAZ FORCE 自身的组件库；请参阅下文的 [使用 ENJAZ FORCE UI 组件](#using-twenty-ui-components)
 * **Emotion** — 使用 `@emotion/react` 的 CSS-in-JS
 * **Styled-components** — `styled.div` 模式
 * **Tailwind CSS** — 工具类
 * **任何 CSS-in-JS 库**（与 React 兼容）
 
-## 使用 Twenty UI 组件
+## 使用 ENJAZ FORCE UI 组件
 
-Twenty 通过 [`twenty-ui`](https://www.npmjs.com/package/twenty-ui/v/1.0.0-alpha.1) 包提供其组件库。 前端组件可以将其用于按钮、标签、状态徽章、Chip、头像、图标、排版，以及能够自动匹配工作区明暗主题的主题令牌。
+ENJAZ FORCE 通过 [`twenty-ui`](https://www.npmjs.com/package/twenty-ui/v/1.0.0-alpha.1) 包提供其组件库。 前端组件可以将其用于按钮、标签、状态徽章、Chip、头像、图标、排版，以及能够自动匹配工作区明暗主题的主题令牌。
 
 ### 安装
 
-将该包添加到你的应用中，并固定为你的 Twenty 实例所提供的版本：
+将该包添加到你的应用中，并固定为你的 ENJAZ FORCE 实例所提供的版本：
 
 ```bash
 yarn add twenty-ui@1.0.0-alpha.1
@@ -746,9 +746,9 @@ import { IconBox, IconCheck } from 'twenty-ui/icon';
 
 ### 主题和主题令牌
 
-Twenty UI 组件会自动匹配工作区的明暗主题——渲染器会在宿主上应用当前启用的配色方案，组件会基于该方案解析自己的颜色。
+ENJAZ FORCE UI 组件会自动匹配工作区的明暗主题——渲染器会在宿主上应用当前启用的配色方案，组件会基于该方案解析自己的颜色。
 
-要在你自己的行内样式中使用相同的设计令牌，请调用 `useTheme()` hook。 它会返回与当前主题关联的 Twenty 主题令牌（间距、颜色、圆角、字体），你的组件中无需设置 `ThemeProvider`：
+要在你自己的行内样式中使用相同的设计令牌，请调用 `useTheme()` hook。 它会返回与当前主题关联的 ENJAZ FORCE 主题令牌（间距、颜色、圆角、字体），你的组件中无需设置 `ThemeProvider`：
 
 ```tsx
 import { useTheme } from 'twenty-ui/theme';
@@ -824,11 +824,11 @@ Portal间隙是为什么Radix、Headless UI、MUI和react-selected popover默认
 
 每个元素都会将其自身的属性转发到宿主 DOM（`a` 上的 `href`，`img` 上的 `src`/`alt`，`input` 上的 `value`/`placeholder`/`disabled` 等），并且在每个元素上都有一组通用属性：`id`、`className`、`style`、`title`、`tabIndex`、`role`、`draggable` 以及任何 `aria-*` / `data-*` 属性（使用连字符形式，因此会丢弃 `ariaLabel`）。 外面的任何东西都被静默丢弃了，因此表达了自定义为 `data *` 。
 
-组件的 CSS（无论来自 `import './styles.css'`、CSS-in-JS 还是 `style` 元素）都会被注入到宿主页面的 `head` 中，且是**未作用域化的（unscoped）**。 所以类名称与 Twenty 自己碰撞(前缀它们，永远不会写上`div ● v.... }`选择器'和`@media`匹配浏览器窗口而不是你的小部件 (使用 `@container` 和你自己的 `container-type`)。 内联 `style` props 不受影响。
+组件的 CSS（无论来自 `import './styles.css'`、CSS-in-JS 还是 `style` 元素）都会被注入到宿主页面的 `head` 中，且是**未作用域化的（unscoped）**。 所以类名称与 ENJAZ FORCE 自己碰撞(前缀它们，永远不会写上`div ● v.... }`选择器'和`@media`匹配浏览器窗口而不是你的小部件 (使用 `@container` 和你自己的 `container-type`)。 内联 `style` props 不受影响。
 
 ### 存储和网络
 
-`localStorage` 和 `sessionStorage` 由 Twenty 提供，而不是由浏览器提供：组件在一个不透明来源的 worker 中运行，因此主机会代表你的应用存储这些值。 有关它们的作用域和限制，请参见[storage](#storage)。 IndexedDB、cookies、Cache API 和 `BroadcastChannel` 仍然不可用。 要在多设备之间持久化状态，请调用[logic function](/zh/developers/extend/apps/logic/logic-functions)并使用其[key-value store](/zh/developers/extend/apps/logic/key-value-store)。
+`localStorage` 和 `sessionStorage` 由 ENJAZ FORCE 提供，而不是由浏览器提供：组件在一个不透明来源的 worker 中运行，因此主机会代表你的应用存储这些值。 有关它们的作用域和限制，请参见[storage](#storage)。 IndexedDB、cookies、Cache API 和 `BroadcastChannel` 仍然不可用。 要在多设备之间持久化状态，请调用[logic function](/zh/developers/extend/apps/logic/logic-functions)并使用其[key-value store](/zh/developers/extend/apps/logic/key-value-store)。
 
 `fetch` 工作, 附有警告:
 

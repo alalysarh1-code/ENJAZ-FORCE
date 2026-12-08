@@ -21,11 +21,11 @@ export default defineApplication({
   description: 'Enrich People and Companies with People Data Labs data.',
   logo: 'public/people-data-labs-icon.png',
   category: 'Enrichment',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   galleryImages: ['public/gallery/cover.png'],
   billing: {
     description:
-      '$0.15 per person match and $0.075 per company match. Not found and skipped records are free. Billed to your Twenty credits.',
+      '$0.15 per person match and $0.075 per company match. Not found and skipped records are free. Billed to your ENJAZ FORCE credits.',
   },
   applicationVariables: {
     [PDL_COMPANY_REQUIRED_FIELDS_ENV_VAR_NAME]: {

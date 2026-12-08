@@ -1,6 +1,6 @@
 ---
 title: Prezentare generală
-description: Integrează-ți aplicația în interfața Twenty — intrări în bara laterală, vizualizări salvate, file în pagina de detalii a înregistrărilor și componente React izolate.
+description: Integrează-ți aplicația în interfațan ENJAZ FORCE — intrări în bara laterală, vizualizări salvate, file în pagina de detalii a înregistrărilor și componente React izolate.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Ce acoperă stratul de aspect {#what-the-layout-layer-covers}
 
-**Stratul de layout** al unei aplicații Twenty reprezintă tot ceea ce vede utilizatorul: unde apare aplicația în bara laterală, ce vizualizări de listă oferă, cum sunt aranjate paginile de detalii ale înregistrărilor și ce componente React personalizate sunt afișate în interiorul acelor pagini.
+**Stratul de layout** al unei aplicații ENJAZ FORCE reprezintă tot ceea ce vede utilizatorul: unde apare aplicația în bara laterală, ce vizualizări de listă oferă, cum sunt aranjate paginile de detalii ale înregistrărilor și ce componente React personalizate sunt afișate în interiorul acelor pagini.
 
 ```text
    Sidebar               Record list            Record detail page
@@ -44,7 +44,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
   </Card>
   <Card href="/ro/developers/extend/apps/layout/front-components" img="/images/user-guide/halftone/card-page-front-components.svg">
     <CardTitle>Componentele frontului</CardTitle>
-    `defineFrontComponent` - componente React sandboxed care redă înăuntrul Twenty.
+    `defineFrontComponent` - componente React sandboxed care redă înăuntrul ENJAZ FORCE.
   </Card>
   <Card href="/ro/developers/extend/apps/layout/command-menu-items" img="/images/user-guide/halftone/card-page-command-menu.svg">
     <CardTitle>Meniul de comandă</CardTitle>
@@ -63,7 +63,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 | **Setări ale aplicației**                          | O intrare în meniul de setări al aplicației; declară oricâte ai nevoie                                  | `defineSettingsMenuItem`                                            |
 | **Meniul de comenzi (Cmd+K)**                      | O acțiune rapidă fixată sau o comandă ascunsă                                                           | `defineCommandMenuItem`                                             |
 
-Componentele front rulează în interiorul unui Web Worker izolat folosind Remote DOM — acestea sunt redate *nativ* în pagină (nu într-un iframe), dar nu pot accesa direct pagina gazdă sau DOM-ul. Comunicarea cu Twenty se face printr-un API al gazdei bazat pe transmiterea de mesaje.
+Componentele front rulează în interiorul unui Web Worker izolat folosind Remote DOM — acestea sunt redate *nativ* în pagină (nu într-un iframe), dar nu pot accesa direct pagina gazdă sau DOM-ul. Comunicarea cu ENJAZ FORCE se face printr-un API al gazdei bazat pe transmiterea de mesaje.
 
 Sunt încă în curs de dezvoltare activă: sandbox-ul implementează un DOM parțial, astfel încât utilizările avansate pot eșua. Vezi [Limitări actuale](/ro/developers/extend/apps/layout/front-components#current-limitations).
 

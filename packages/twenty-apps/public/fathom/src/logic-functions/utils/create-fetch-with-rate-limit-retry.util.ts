@@ -84,7 +84,7 @@ export const createFetchWithRateLimitRetry = (): typeof fetch => {
         totalWaitMs + delayMs > MAX_TOTAL_WAIT_MS
       ) {
         throw new RetryableLogicFunctionError(
-          '[fathom] Twenty API rate limit retry budget exhausted',
+          '[fathom] ENJAZ FORCE API rate limit retry budget exhausted',
         );
       }
 

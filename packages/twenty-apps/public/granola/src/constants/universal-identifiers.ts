@@ -1,6 +1,6 @@
 export const APP_DISPLAY_NAME = 'Granola';
 export const APP_DESCRIPTION =
-  'Sync Granola meeting transcripts and summaries into Twenty Call Recordings.';
+  'Sync Granola meeting transcripts and summaries into ENJAZ FORCE Call Recordings.';
 export const APPLICATION_UNIVERSAL_IDENTIFIER =
   'ffcc3979-0ee6-4d7d-912b-c12997d9f0f4';
 export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =

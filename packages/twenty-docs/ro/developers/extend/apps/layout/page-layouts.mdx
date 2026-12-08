@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Un **layout de pagină** controlează modul în care este aranjată pagina de detalii a unei înregistrări: ce file apar și ce widgeturi conțin acestea. Folosește `definePageLayout()` pentru a declara un layout pentru un obiect pe care îl deții, `definePageLayoutTab()` pentru a adăuga o singură filă la un layout care există deja (al tău sau unul standard Twenty one) sau `definePageLayoutWidget()` pentru a adăuga un singur widget la o filă care există deja.
+Un **layout de pagină** controlează modul în care este aranjată pagina de detalii a unei înregistrări: ce file apar și ce widgeturi conțin acestea. Folosește `definePageLayout()` pentru a declara un layout pentru un obiect pe care îl deții, `definePageLayoutTab()` pentru a adăuga o singură filă la un layout care există deja (al tău sau unul standard ENJAZ FORCE one) sau `definePageLayoutWidget()` pentru a adăuga un singur widget la o filă care există deja.
 
 | Caz de utilizare                                                                                                | Entitate                 |
 | --------------------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -56,7 +56,7 @@ export default definePageLayout({
 
 ### Puncte cheie {#key-points}
 
-* `type` este unul dintre `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` sau `'RECORD_FORM'`. Folosiți `'RECORD_PAGE'` pentru a personaliza vizualizarea de detaliu a unui obiect specific. `'RECORD_FORM'` descrie formularul de creare al unui obiect și conține widgeturi `FORM_FIELD`, fiecare redând un singur câmp. Twenty oferă câte un aspect `'RECORD_FORM'` pentru fiecare obiect, cu câte un widget pentru fiecare câmp care poate fi creat, astfel încât rareori trebuie să creați unul; acesta nu redă încă formulare de înregistrare.
+* `type` este unul dintre `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` sau `'RECORD_FORM'`. Folosiți `'RECORD_PAGE'` pentru a personaliza vizualizarea de detaliu a unui obiect specific. `'RECORD_FORM'` descrie formularul de creare al unui obiect și conține widgeturi `FORM_FIELD`, fiecare redând un singur câmp. ENJAZ FORCE oferă câte un aspect `'RECORD_FORM'` pentru fiecare obiect, cu câte un widget pentru fiecare câmp care poate fi creat, astfel încât rareori trebuie să creați unul; acesta nu redă încă formulare de înregistrare.
 * `objectUniversalIdentifier` specifică la ce obiect se aplică această machetă.
 * Fiecare `tab` definește o secțiune a paginii cu un `title`, `position` și `layoutMode`: utilizați `VERTICAL_LIST` pentru pagini ale înregistrărilor și pagini independente și `GRID` pentru dashboard-uri. O filă `VERTICAL_LIST` stivuiește widgeturile pe verticală. Widgeturile integrate care își gestionează propria derulare, precum cronologiile, fișierele, notițele, sarcinile, fluxurile de lucru și conversațiile, ocupă în mod implicit o singură zonă de vizualizare; câmpurile, componentele frontale, graficele și alte widgeturi cu ajustare la conținut se redau la înălțimea conținutului sau la înălțimea configurată. O filă `GRID` își aranjează întotdeauna widgeturile ca carduri pe o grilă cu 12 coloane.
 * Widgeturile dintr-o filă `VERTICAL_LIST` moștenesc modul de aspect al filei, iar ordinea lor provine din matricea `widgets`. Nu setați `position`; setați opționalul `heightBehavior` de nivel superior la `'TAB_VIEWPORT'` atunci când un widget trebuie să ocupe o zonă de vizualizare completă a filei și să își gestioneze propria derulare sau la `'FIT_CONTENT'` pentru a suprascrie o setare implicită integrată pentru înălțime completă. Widgeturile precedente nu reduc această înălțime. Este permis un singur widget `TAB_VIEWPORT` activ per filă și acesta trebuie să fie după widgeturile adaptate la conținut.
@@ -226,9 +226,9 @@ export default definePageLayoutTab({
 
 ### Puncte cheie {#key-points-2}
 
-* `pageLayoutUniversalIdentifier` este **obligatoriu** și trebuie să indice către un layout de pagină care există deja la momentul instalării — fie un layout standard Twenty, fie unul definit de propria ta aplicație. Referințele cross-app către layouturi deținute de o altă aplicație instalată nu sunt acceptate în prezent. Când lipsește layoutul părinte, instalarea eșuează cu o eroare clară de validare.
+* `pageLayoutUniversalIdentifier` este **obligatoriu** și trebuie să indice către un layout de pagină care există deja la momentul instalării — fie un layout standard ENJAZ FORCE, fie unul definit de propria ta aplicație. Referințele cross-app către layouturi deținute de o altă aplicație instalată nu sunt acceptate în prezent. Când lipsește layoutul părinte, instalarea eșuează cu o eroare clară de validare.
 
-* Pentru layout-urile standard Twenty, importați identificatorii din `twenty-sdk/define`:
+* Pentru layout-urile standard ENJAZ FORCE, importați identificatorii din `twenty-sdk/define`:
 
   ```ts
   import { STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';
@@ -301,7 +301,7 @@ export default definePageLayoutWidget({
 
 ### Puncte cheie {#key-points-3}
 
-* `pageLayoutTabUniversalIdentifier` este **obligatoriu** și trebuie să indice către o filă care există deja la momentul instalării: o filă standard Twenty (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), o filă a unuia dintre propriile tale layouturi sau o filă a paginii de înregistrare pe care Twenty o generează pentru unul dintre obiectele tale. Filele generate au identificatori deterministici, astfel încât îi poți calcula:
+* `pageLayoutTabUniversalIdentifier` este **obligatoriu** și trebuie să indice către o filă care există deja la momentul instalării: o filă standard ENJAZ FORCE (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), o filă a unuia dintre propriile tale layouturi sau o filă a paginii de înregistrare pe care ENJAZ FORCE o generează pentru unul dintre obiectele tale. Filele generate au identificatori deterministici, astfel încât îi poți calcula:
 
   ```ts
   import {

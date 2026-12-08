@@ -30,8 +30,8 @@ msgstr "Opening {title}. Complete any meeting provider confirmation to enter."
 
 #. js-lingui-explicit-id
 #: src/renderer/notice-message.ts:14
-msgid "Recording ended. Twenty is processing your conversation."
-msgstr "Recording ended. Twenty is processing your conversation."
+msgid "Recording ended. ENJAZ FORCE is processing your conversation."
+msgstr "Recording ended. ENJAZ FORCE is processing your conversation."
 
 #. js-lingui-explicit-id
 #: src/renderer/notice-message.ts:16
@@ -60,8 +60,8 @@ msgstr "Recording stopped after the connection was lost. Reconnect to check its 
 
 #. js-lingui-explicit-id
 #: src/renderer/format.ts:13
-msgid "Saved to Twenty"
-msgstr "Saved to Twenty"
+msgid "Saved to ENJAZ FORCE"
+msgstr "Saved to ENJAZ FORCE"
 
 #. js-lingui-explicit-id
 #: src/renderer/format.ts:14
@@ -87,8 +87,8 @@ msgstr "Preparing"
 
 #. js-lingui-explicit-id
 #: src/renderer/useCompanion.ts:59
-msgid "Could not connect to the app. Reopen Twenty."
-msgstr "Could not connect to the app. Reopen Twenty."
+msgid "Could not connect to the app. Reopen ENJAZ FORCE."
+msgstr "Could not connect to the app. Reopen ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/renderer/useCompanion.ts:89
@@ -107,8 +107,8 @@ msgstr "Press Control, Option / Alt, or Command with a key. Escape cancels."
 
 #. js-lingui-explicit-id
 #: src/renderer/ShortcutSetting.tsx:22
-msgid "Open Twenty from anywhere on your computer."
-msgstr "Open Twenty from anywhere on your computer."
+msgid "Open ENJAZ FORCE from anywhere on your computer."
+msgstr "Open ENJAZ FORCE from anywhere on your computer."
 
 #. js-lingui-explicit-id
 #: src/renderer/ShortcutSetting.tsx:29
@@ -127,8 +127,8 @@ msgstr "Press shortcut…"
 
 #. js-lingui-explicit-id
 #: src/renderer/Recordings.tsx:32
-msgid "Open in Twenty"
-msgstr "Open in Twenty"
+msgid "Open in ENJAZ FORCE"
+msgstr "Open in ENJAZ FORCE"
 
 #. js-lingui-explicit-id
 #: src/renderer/Recordings.tsx:47
@@ -157,8 +157,8 @@ msgstr "Try another meeting title."
 
 #. js-lingui-explicit-id
 #: src/renderer/Recordings.tsx:78
-msgid "Your recorded conversations will appear here and in your Twenty workspace."
-msgstr "Your recorded conversations will appear here and in your Twenty workspace."
+msgid "Your recorded conversations will appear here and in your ENJAZ FORCE workspace."
+msgstr "Your recorded conversations will appear here and in your ENJAZ FORCE workspace."
 
 #. js-lingui-explicit-id
 #: src/renderer/components.tsx:64
@@ -306,8 +306,8 @@ msgstr "Set up recording"
 
 #. js-lingui-explicit-id
 #: src/renderer/Permissions.tsx:97
-msgid "Enable audio access to transcribe your conversations and save them in Twenty."
-msgstr "Enable audio access to transcribe your conversations and save them in Twenty."
+msgid "Enable audio access to transcribe your conversations and save them in ENJAZ FORCE."
+msgstr "Enable audio access to transcribe your conversations and save them in ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/renderer/Permissions.tsx:119
@@ -346,8 +346,8 @@ msgstr "Start a recording for an unscheduled conversation."
 
 #. js-lingui-explicit-id
 #: src/renderer/Home.tsx:111
-msgid "Connect a calendar in Twenty to see your upcoming meetings."
-msgstr "Connect a calendar in Twenty to see your upcoming meetings."
+msgid "Connect a calendar in ENJAZ FORCE to see your upcoming meetings."
+msgstr "Connect a calendar in ENJAZ FORCE to see your upcoming meetings."
 
 #. js-lingui-explicit-id
 #: src/renderer/Home.tsx:121
@@ -383,8 +383,8 @@ msgstr "Appearance"
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:74
-msgid "Choose how Twenty looks on this computer."
-msgstr "Choose how Twenty looks on this computer."
+msgid "Choose how ENJAZ FORCE looks on this computer."
+msgstr "Choose how ENJAZ FORCE looks on this computer."
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:82
@@ -408,8 +408,8 @@ msgstr "Launch at login"
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:99
-msgid "Keep Twenty ready in the background when you sign in."
-msgstr "Keep Twenty ready in the background when you sign in."
+msgid "Keep ENJAZ FORCE ready in the background when you sign in."
+msgstr "Keep ENJAZ FORCE ready in the background when you sign in."
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:109
@@ -493,8 +493,8 @@ msgstr "Calendar settings"
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:227
-msgid "Manage your connected calendars in Twenty."
-msgstr "Manage your connected calendars in Twenty."
+msgid "Manage your connected calendars in ENJAZ FORCE."
+msgstr "Manage your connected calendars in ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/renderer/Settings.tsx:242
@@ -524,13 +524,13 @@ msgstr "Waiting for your browser…"
 
 #. js-lingui-explicit-id
 #: src/renderer/Onboarding.tsx:56
-msgid "Connect to Twenty"
-msgstr "Connect to Twenty"
+msgid "Connect to ENJAZ FORCE"
+msgstr "Connect to ENJAZ FORCE"
 
 #. js-lingui-explicit-id
 #: src/renderer/Onboarding.tsx:64
-msgid "Set up Desktop Recorder in Twenty"
-msgstr "Set up Desktop Recorder in Twenty"
+msgid "Set up Desktop Recorder in ENJAZ FORCE"
+msgstr "Set up Desktop Recorder in ENJAZ FORCE"
 
 #. js-lingui-explicit-id
 #: src/renderer/Onboarding.tsx:75
@@ -654,28 +654,28 @@ msgstr "Preview only. A live meeting link would open in your browser."
 
 #. js-lingui-explicit-id
 #: src/renderer/utils/previewCommand.ts:120
-msgid "Preview only. This opens the recording in your Twenty workspace."
-msgstr "Preview only. This opens the recording in your Twenty workspace."
+msgid "Preview only. This opens the recording in your ENJAZ FORCE workspace."
+msgstr "Preview only. This opens the recording in your ENJAZ FORCE workspace."
 
 #. js-lingui-explicit-id
 #: src/renderer/utils/previewCommand.ts:128
-msgid "Preview only. This opens all recordings in your Twenty workspace."
-msgstr "Preview only. This opens all recordings in your Twenty workspace."
+msgid "Preview only. This opens all recordings in your ENJAZ FORCE workspace."
+msgstr "Preview only. This opens all recordings in your ENJAZ FORCE workspace."
 
 #. js-lingui-explicit-id
 #: src/renderer/utils/previewCommand.ts:136
-msgid "Preview only. This opens calendar settings in Twenty."
-msgstr "Preview only. This opens calendar settings in Twenty."
+msgid "Preview only. This opens calendar settings in ENJAZ FORCE."
+msgstr "Preview only. This opens calendar settings in ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/renderer/components/Home.tsx:153
-msgid "View all in Twenty"
-msgstr "View all in Twenty"
+msgid "View all in ENJAZ FORCE"
+msgstr "View all in ENJAZ FORCE"
 
 #. js-lingui-explicit-id
 #: src/main/utils/validateServerUrl.ts:15
-msgid "Enter your Twenty workspace URL, using HTTPS or localhost."
-msgstr "Enter your Twenty workspace URL, using HTTPS or localhost."
+msgid "Enter your ENJAZ FORCE workspace URL, using HTTPS or localhost."
+msgstr "Enter your ENJAZ FORCE workspace URL, using HTTPS or localhost."
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:269
@@ -702,8 +702,8 @@ msgstr "{hours}h"
 #: src/main/utils/connectOAuth.ts:21
 #: src/main/utils/connectOAuth.ts:64
 #: src/main/utils/getDesktopInstallationUrl.ts:14
-msgid "Twenty returned a different OAuth issuer."
-msgstr "Twenty returned a different OAuth issuer."
+msgid "ENJAZ FORCE returned a different OAuth issuer."
+msgstr "ENJAZ FORCE returned a different OAuth issuer."
 
 #. js-lingui-explicit-id
 #: src/main/utils/createTrayMenuTemplate.ts:39
@@ -805,18 +805,18 @@ msgstr "Quit"
 
 #. js-lingui-explicit-id
 #: src/main/errors/TwentyRequestError.ts:11
-msgid "Twenty returned {status} for {path}. Reconnect your workspace."
-msgstr "Twenty returned {status} for {path}. Reconnect your workspace."
+msgid "ENJAZ FORCE returned {status} for {path}. Reconnect your workspace."
+msgstr "ENJAZ FORCE returned {status} for {path}. Reconnect your workspace."
 
 #. js-lingui-explicit-id
 #: src/main/errors/TwentyRequestError.ts:15
-msgid "Twenty returned {status} for {path}. Please try again."
-msgstr "Twenty returned {status} for {path}. Please try again."
+msgid "ENJAZ FORCE returned {status} for {path}. Please try again."
+msgstr "ENJAZ FORCE returned {status} for {path}. Please try again."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:24
-msgid "This Twenty server does not support CLI sign-in. Update Twenty to connect."
-msgstr "This Twenty server does not support CLI sign-in. Update Twenty to connect."
+msgid "This ENJAZ FORCE server does not support CLI sign-in. Update ENJAZ FORCE to connect."
+msgstr "This ENJAZ FORCE server does not support CLI sign-in. Update ENJAZ FORCE to connect."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:54
@@ -830,18 +830,18 @@ msgstr "Invalid authorization issuer."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:76
-msgid "Returning to Twenty… You can close this tab."
-msgstr "Returning to Twenty… You can close this tab."
+msgid "Returning to ENJAZ FORCE… You can close this tab."
+msgstr "Returning to ENJAZ FORCE… You can close this tab."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:77
-msgid "Connection canceled. Return to Twenty."
-msgstr "Connection canceled. Return to Twenty."
+msgid "Connection canceled. Return to ENJAZ FORCE."
+msgstr "Connection canceled. Return to ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:80
-msgid "Twenty connection was canceled."
-msgstr "Twenty connection was canceled."
+msgid "ENJAZ FORCE connection was canceled."
+msgstr "ENJAZ FORCE connection was canceled."
 
 #. js-lingui-explicit-id
 #: src/main/utils/connectOAuth.ts:89
@@ -876,8 +876,8 @@ msgstr "Meeting menu"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:274
-msgid "Twenty · {title}"
-msgstr "Twenty · {title}"
+msgid "ENJAZ FORCE · {title}"
+msgstr "ENJAZ FORCE · {title}"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:286
@@ -891,8 +891,8 @@ msgstr "This shortcut is already in use. Choose another key combination."
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:372
-msgid "Twenty could not start"
-msgstr "Twenty could not start"
+msgid "ENJAZ FORCE could not start"
+msgstr "ENJAZ FORCE could not start"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:375
@@ -906,8 +906,8 @@ msgstr "Stop recording and quit?"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:410
-msgid "The recording will finish processing in Twenty."
-msgstr "The recording will finish processing in Twenty."
+msgid "The recording will finish processing in ENJAZ FORCE."
+msgstr "The recording will finish processing in ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:411
@@ -921,8 +921,8 @@ msgstr "Stop and quit"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:423
-msgid "Twenty could not finish quitting"
-msgstr "Twenty could not finish quitting"
+msgid "ENJAZ FORCE could not finish quitting"
+msgstr "ENJAZ FORCE could not finish quitting"
 
 #. js-lingui-explicit-id
 #: src/main/main.ts:426
@@ -932,8 +932,8 @@ msgstr "Try quitting again."
 #. js-lingui-explicit-id
 #: src/main/services/SecureStore.ts:38
 #: src/renderer/utils/previewState.ts:125
-msgid "Could not unlock your Twenty connection. Reconnect to Twenty."
-msgstr "Could not unlock your Twenty connection. Reconnect to Twenty."
+msgid "Could not unlock your ENJAZ FORCE connection. Reconnect to ENJAZ FORCE."
+msgstr "Could not unlock your ENJAZ FORCE connection. Reconnect to ENJAZ FORCE."
 
 #. js-lingui-explicit-id
 #: src/main/services/SecureStore.ts:46
@@ -963,19 +963,19 @@ msgstr "Your workspace connection changed. Try again."
 
 #. js-lingui-explicit-id
 #: src/main/services/TwentyClient.ts:153
-msgid "Connect your Twenty workspace first."
-msgstr "Connect your Twenty workspace first."
+msgid "Connect your ENJAZ FORCE workspace first."
+msgstr "Connect your ENJAZ FORCE workspace first."
 
 #. js-lingui-explicit-id
 #: src/main/services/TwentyClient.ts:164
 #: src/main/services/TwentyClient.ts:174
-msgid "Reconnect your Twenty workspace."
-msgstr "Reconnect your Twenty workspace."
+msgid "Reconnect your ENJAZ FORCE workspace."
+msgstr "Reconnect your ENJAZ FORCE workspace."
 
 #. js-lingui-explicit-id
 #: src/main/services/TwentyClient.ts:233
-msgid "Twenty could not load your workspace. Try refreshing, or reconnect in Settings if this continues."
-msgstr "Twenty could not load your workspace. Try refreshing, or reconnect in Settings if this continues."
+msgid "ENJAZ FORCE could not load your workspace. Try refreshing, or reconnect in Settings if this continues."
+msgstr "ENJAZ FORCE could not load your workspace. Try refreshing, or reconnect in Settings if this continues."
 
 #. js-lingui-explicit-id
 #: src/main/services/RecordingController.ts:300
@@ -1012,8 +1012,8 @@ msgstr "Your next meeting is starting"
 
 #. js-lingui-explicit-id
 #: src/main/services/Companion.ts:418
-msgid "{title}. Open Twenty to join when you are ready."
-msgstr "{title}. Open Twenty to join when you are ready."
+msgid "{title}. Open ENJAZ FORCE to join when you are ready."
+msgstr "{title}. Open ENJAZ FORCE to join when you are ready."
 
 #. js-lingui-explicit-id
 #: src/main/services/Companion.ts:431
@@ -1087,8 +1087,8 @@ msgstr "Call detected"
 
 #. js-lingui-explicit-id
 #: src/main/services/RecordingController.ts:421
-msgid "Open Twenty to record this conversation."
-msgstr "Open Twenty to record this conversation."
+msgid "Open ENJAZ FORCE to record this conversation."
+msgstr "Open ENJAZ FORCE to record this conversation."
 
 #. js-lingui-explicit-id
 #: src/main/services/RecordingController.ts:458

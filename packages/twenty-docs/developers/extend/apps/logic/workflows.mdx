@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Define a workflow
 
-Apps can ship workflows. Each `defineWorkflow()` call describes one workflow: a trigger and the steps it runs. On install, Twenty creates it as an active workflow in the workspace, ready to run.
+Apps can ship workflows. Each `defineWorkflow()` call describes one workflow: a trigger and the steps it runs. On install, ENJAZ FORCE creates it as an active workflow in the workspace, ready to run.
 
 This workflow runs when a company is created. It calls one of the app's logic functions, then writes the result on the company:
 
@@ -67,7 +67,7 @@ export default defineWorkflow({
 ```
 
 Key points:
-- The workflow and each step need their own `universalIdentifier`, and the trigger can have one. Keep them stable across releases: they are how Twenty matches the installed workflow on the next install.
+- The workflow and each step need their own `universalIdentifier`, and the trigger can have one. Keep them stable across releases: they are how ENJAZ FORCE matches the installed workflow on the next install.
 - `nextStepIds` wires the graph. The trigger points to the first steps, and each step points to the steps that run after it.
 - A step reads earlier output with `{{trigger.<path>}}` or `{{<step universalIdentifier>.<path>}}`.
 - The build validates the whole definition: unsupported trigger or step types, broken step links and references to unknown steps fail it.
@@ -80,7 +80,7 @@ Steps and triggers point at metadata by universal identifier, never by name or i
 - **Logic functions**: your app's own, exposed as a [workflow action](/developers/extend/apps/logic/logic-functions#exposing-a-function-as-an-ai-tool-or-workflow-action) with `workflowActionTriggerSettings`. The workspace Custom application can also reference the workflow actions of the other apps installed in the workspace, as workflows built in the app can.
 - **Agents**: your app's own, from [`defineAgent()`](/developers/extend/apps/logic/skills-and-agents).
 
-A reference Twenty can't resolve fails the install.
+A reference ENJAZ FORCE can't resolve fails the install.
 
 ## Triggers
 
@@ -94,7 +94,7 @@ A reference Twenty can't resolve fails the install.
 
 A manual workflow without `availability` gets no command menu entry.
 
-Every trigger also takes optional `name`, `position` and `outputSchema`, which only shape how the workflow looks in the builder. Without them, Twenty uses a name such as `Manual trigger`, places the trigger at the top of the canvas and computes the output schema from the settings.
+Every trigger also takes optional `name`, `position` and `outputSchema`, which only shape how the workflow looks in the builder. Without them, ENJAZ FORCE uses a name such as `Manual trigger`, places the trigger at the top of the canvas and computes the output schema from the settings.
 
 A webhook workflow listens on `https://<your-twenty-domain>/webhooks/workflows/<workspaceId>/<workflowId>`, where `workflowId` is the id of the installed workflow. The request body is available as `{{trigger.<path>}}`.
 

@@ -12,7 +12,7 @@ const buildMembers = (count: number): IngestMessageParticipant[] =>
   }));
 
 describe('limitWhatsappMessageParticipants', () => {
-  it('keeps every participant of a group Twenty accepts whole', () => {
+  it('keeps every participant of a group ENJAZ FORCE accepts whole', () => {
     const participants: IngestMessageParticipant[] = [
       { role: 'FROM', handle: CHANNEL_HANDLE },
       ...buildMembers(255),
@@ -26,7 +26,7 @@ describe('limitWhatsappMessageParticipants', () => {
     ).toBe(participants);
   });
 
-  it('keeps the sender, the member and the people in Twenty of a larger group', () => {
+  it('keeps the sender, the member and the people in ENJAZ FORCE of a larger group', () => {
     const members = buildMembers(400);
     const personInTwenty = { ...members[399], personId: 'person-id' };
     const sender: IngestMessageParticipant = {

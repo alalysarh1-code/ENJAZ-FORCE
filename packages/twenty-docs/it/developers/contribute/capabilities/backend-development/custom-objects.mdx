@@ -7,15 +7,15 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Gli oggetti sono strutture che permettono di memorizzare dati (record, attributi e valori) specifici di un'organizzazione. Twenty offre sia oggetti standard che personalizzati.
+Gli oggetti sono strutture che permettono di memorizzare dati (record, attributi e valori) specifici di un'organizzazione. ENJAZ FORCE offre sia oggetti standard che personalizzati.
 
-Gli oggetti standard sono oggetti integrati con un set di attributi disponibili per tutti gli utenti. Esempi di oggetti standard in Twenty includono Company e Person. Gli oggetti standard hanno campi standard che sono inoltre disponibili per tutti gli utenti di Twenty, come Company.name.
+Gli oggetti standard sono oggetti integrati con un set di attributi disponibili per tutti gli utenti. Esempi di oggetti standard in ENJAZ FORCE includono Company e Person. Gli oggetti standard hanno campi standard che sono inoltre disponibili per tutti gli utenti di ENJAZ FORCE, come Company.name.
 
 Gli oggetti personalizzati sono oggetti che puoi creare per memorizzare informazioni uniche per la tua organizzazione. Non sono integrati; i membri del tuo workspace possono creare e personalizzare oggetti personalizzati per contenere informazioni non adatte per gli oggetti standard. Anche le app possono definire i propri oggetti.
 
 ## Metadati e dati {#metadata-and-data}
 
-Twenty mantiene separata la descrizione degli oggetti dai relativi record:
+ENJAZ FORCE mantiene separata la descrizione degli oggetti dai relativi record:
 
 * I **metadati** risiedono nello schema `core`, condiviso da tutti gli spazi di lavoro. Le tabelle principali sono `objectMetadata` e `fieldMetadata`, insieme a viste, indici, ruoli e altre entità di metadati. Ogni riga di metadati appartiene a uno spazio di lavoro e a un'applicazione: l'applicazione standard, l'applicazione personalizzata dello spazio di lavoro o un'app installata.
 * I **record** risiedono in uno schema Postgres dedicato per ogni spazio di lavoro (`workspace_<id>`). Ogni oggetto ha la propria tabella, con una colonna per ogni campo (i campi composti come `ADDRESS` utilizzano diverse colonne). Le tabelle degli oggetti personalizzati hanno il prefisso `_`, ad esempio `_rocket`.

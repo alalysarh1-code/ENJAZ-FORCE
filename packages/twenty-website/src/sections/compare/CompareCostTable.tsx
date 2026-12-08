@@ -160,7 +160,7 @@ export function CompareCostTable({
             <HeadCell data-tier>
               {i18n._(comparison.competitorColumnLabel)}
             </HeadCell>
-            <HeadCell data-tier>{i18n._(msg`On Twenty`)}</HeadCell>
+            <HeadCell data-tier>{i18n._(msg`On ENJAZ FORCE`)}</HeadCell>
           </GridRow>
           {comparison.rows.map((row) => (
             <GridRow key={i18n._(row.feature)}>

@@ -12,7 +12,7 @@ const tryBuildWorkspaceCameraTileFrames = async (): Promise<
     return await buildWorkspaceCameraTileFrames();
   } catch (error) {
     console.warn(
-      `[call-recorder] failed to build the workspace camera tile, falling back to the Twenty style: ${error instanceof Error ? error.message : String(error)}`,
+      `[call-recorder] failed to build the workspace camera tile, falling back to the ENJAZ FORCE style: ${error instanceof Error ? error.message : String(error)}`,
     );
 
     return undefined;

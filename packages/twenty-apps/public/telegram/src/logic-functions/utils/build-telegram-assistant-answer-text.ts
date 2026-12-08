@@ -17,12 +17,12 @@ const buildTruncationNotice = ({
   isPlainText: boolean;
 }): string => {
   if (!isNonEmptyString(requestUrl)) {
-    return `\n\n${SHORTENED_NOTICE} The full answer is on this request in Twenty.`;
+    return `\n\n${SHORTENED_NOTICE} The full answer is on this request in ENJAZ FORCE.`;
   }
 
   return isPlainText
-    ? `\n\n${SHORTENED_NOTICE} Read the full answer in Twenty: ${requestUrl}`
-    : `\n\n_${SHORTENED_NOTICE} [Read the full answer in Twenty](${requestUrl})_`;
+    ? `\n\n${SHORTENED_NOTICE} Read the full answer in ENJAZ FORCE: ${requestUrl}`
+    : `\n\n_${SHORTENED_NOTICE} [Read the full answer in ENJAZ FORCE](${requestUrl})_`;
 };
 
 export const buildTelegramAssistantAnswerText = ({

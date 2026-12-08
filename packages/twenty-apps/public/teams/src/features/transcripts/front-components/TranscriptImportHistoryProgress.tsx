@@ -42,7 +42,7 @@ export const TranscriptImportHistoryProgress = ({
           {t('Imported')}
         </MetricRow>
         <MetricRow value={view.skippedCount}>
-          {t('Already in Twenty or deleted')}
+          {t('Already in ENJAZ FORCE or deleted')}
         </MetricRow>
         <MetricRow value={view.unavailableCount}>
           {t('Not available from Microsoft')}

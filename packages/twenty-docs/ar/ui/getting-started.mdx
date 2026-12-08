@@ -1,13 +1,13 @@
 ---
 title: البدء
-description: ثبّت Twenty UI في تطبيق React واستخدم مكوناته وسماته.
+description: ثبّت ENJAZ FORCE UI في تطبيق React واستخدم مكوناته وسماته.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## نظرة عامة {#overview}
 
-Twenty UI هي مكتبة واجهة مستخدم React مفتوحة المصدر الخاصة بـ Twenty. توفر عناصر أساسية ومكونات مشتركة وأيقونات ورموز مميزة للسمة مع CSS مُعد مسبقًا، لذلك لا يحتاج تطبيقك إلى مترجم CSS-in-JS.
+ENJAZ FORCE UI هي مكتبة واجهة مستخدم React مفتوحة المصدر الخاصة بـ ENJAZ FORCE. توفر عناصر أساسية ومكونات مشتركة وأيقونات ورموز مميزة للسمة مع CSS مُعد مسبقًا، لذلك لا يحتاج تطبيقك إلى مترجم CSS-in-JS.
 
 ## تثبيت {#install}
 
@@ -23,7 +23,7 @@ yarn add twenty-ui
 yarn add @monaco-editor/react monaco-editor
 ```
 
-إذا كنت تبني تطبيق Twenty، فاتبع [استخدام مكونات Twenty UI](/ar/developers/extend/apps/layout/front-components#using-twenty-ui-components). يوفر عارض المكونات الأمامية سمة مساحة العمل، ويختلف إعداده عن تطبيق متصفح مستقل. أبقِ `twenty-ui` و`twenty-sdk` و`twenty-client-sdk` على الإصدار نفسه.
+إذا كنت تبني تطبيق ENJAZ FORCE، فاتبع [استخدام مكونات ENJAZ FORCE UI](/ar/developers/extend/apps/layout/front-components#using-twenty-ui-components). يوفر عارض المكونات الأمامية سمة مساحة العمل، ويختلف إعداده عن تطبيق متصفح مستقل. أبقِ `twenty-ui` و`twenty-sdk` و`twenty-client-sdk` على الإصدار نفسه.
 
 ## حمّل الأنماط ووفّر سمة {#load-styles-and-provide-a-theme}
 
@@ -47,13 +47,13 @@ export const App = () => (
 );
 ```
 
-تتضمن ورقة أنماط المكونات إعادة تعيين عامة. راجع تأثيرها عند إضافة Twenty UI إلى تطبيق موجود.
+تتضمن ورقة أنماط المكونات إعادة تعيين عامة. راجع تأثيرها عند إضافة ENJAZ FORCE UI إلى تطبيق موجود.
 
 ## تجاوز الأنماط {#override-styles}
 
-تضع Twenty UI أنماط المكونات وإعادة الضبط في طبقة التسلسل `twenty-ui`. تتجاوز الأنماط التي تكتبها خارج طبقة، مثل `className` أو وحدة CSS أو قاعدة CSS-in-JS، تلك القواعد ذات الطبقات بغض النظر عن خصوصية المحدد أو ترتيب الاستيراد. تظل أوراق أنماط السمة وقواعد Monaco العامة للمحرر الاختيارية دون طبقات.
+تضع ENJAZ FORCE UI أنماط المكونات وإعادة الضبط في طبقة التسلسل `twenty-ui`. تتجاوز الأنماط التي تكتبها خارج طبقة، مثل `className` أو وحدة CSS أو قاعدة CSS-in-JS، تلك القواعد ذات الطبقات بغض النظر عن خصوصية المحدد أو ترتيب الاستيراد. تظل أوراق أنماط السمة وقواعد Monaco العامة للمحرر الاختيارية دون طبقات.
 
-إعادات ضبط العناصر العامة في تطبيقك دون طبقات أيضًا، لذا ستتجاوز مكونات Twenty UI. أعلن طبقة لها قبل تحميل ورقة أنماط Twenty UI:
+إعادات ضبط العناصر العامة في تطبيقك دون طبقات أيضًا، لذا ستتجاوز مكونات ENJAZ FORCE UI. أعلن طبقة لها قبل تحميل ورقة أنماط ENJAZ FORCE UI:
 
 ```css
 @layer reset, twenty-ui;
@@ -65,7 +65,7 @@ export const App = () => (
 }
 ```
 
-مع Tailwind CSS v4، ضع Twenty UI بين طبقتي الأساس والأدوات المساعدة في Tailwind:
+مع Tailwind CSS v4، ضع ENJAZ FORCE UI بين طبقتي الأساس والأدوات المساعدة في Tailwind:
 
 ```css
 @layer theme, base, twenty-ui, components, utilities;
@@ -131,7 +131,7 @@ Popover، وAlertDialog. تجمع المكونات المشتركة العناص
 
 تأتي ثوابت الاستعلام من `twenty-ui/utilities`؛ ويأتي `MOBILE_VIEWPORT` من `twenty-ui/theme`. تتشارك الاشتراكات قائمة `MediaQueryList` واحدة لكل استعلام، وتُحدَّث عند تغير تطابقها. تعيد الخطافات `false` أثناء العرض على الخادم، وأول عرض للترطيب، وعندما يكون `window.matchMedia` غير متاح.
 
-في [مكون واجهة أمامية لـ Twenty](/ar/developers/extend/apps/layout/front-components#current-limitations)، تتبع استعلامات العرض مربع الأداة. لذلك يتبع `useIsMobile` عرض الأداة، بينما يتبع `useIsTouchDevice` الإدخال الأساسي للجهاز. استخدم [تجاوزات القصص](/ar/ui/testing#media-query-overrides) لاختبار هذه الحالات في Storybook.
+في [مكون واجهة أمامية لـ ENJAZ FORCE](/ar/developers/extend/apps/layout/front-components#current-limitations)، تتبع استعلامات العرض مربع الأداة. لذلك يتبع `useIsMobile` عرض الأداة، بينما يتبع `useIsTouchDevice` الإدخال الأساسي للجهاز. استخدم [تجاوزات القصص](/ar/ui/testing#media-query-overrides) لاختبار هذه الحالات في Storybook.
 
 ## استمر {#continue}
 

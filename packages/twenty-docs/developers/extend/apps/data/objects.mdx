@@ -104,8 +104,8 @@ export default defineObject({
 - The `fields` array is required, but it can be empty — you can define objects without custom fields.
 - `openRecordIn` sets where records of this object open when clicked: `ObjectOpenRecordIn.USER_CHOICE` (the default, following each workspace member's own preference from Settings → Experience), `ObjectOpenRecordIn.SIDE_PANEL`, `ObjectOpenRecordIn.RECORD_PAGE`, or `ObjectOpenRecordIn.SPLIT_VIEW`. Pin it to `RECORD_PAGE` for records that need a full page to be usable, the way workflows and dashboards do, or to `SIDE_PANEL` for records that only make sense as a quick panel, the way calendar events do. `SPLIT_VIEW` is meant to keep the list beside the open record; that layout is not available yet, so records pinned to it open on their full page for now.
 - `disabledObjectPermissionActions` lists object permissions that cannot be granted on the object: any of `'canReadObjectRecords'`, `'canCreateObjectRecords'`, `'canUpdateObjectRecords'`, `'canSoftDeleteObjectRecords'` and `'canDestroyObjectRecords'`, the same flags a role sets per object. Creating records still follows the update permission for now: disabling `'canUpdateObjectRecords'` also disables `'canCreateObjectRecords'`, and disabling `'canCreateObjectRecords'` alone has no effect yet. Users, API keys and agents never get these actions on the object, whatever their role grants, and saving an object permission that grants one of them fails. Your app's own logic functions keep them. For example, `['canUpdateObjectRecords', 'canSoftDeleteObjectRecords', 'canDestroyObjectRecords']` makes an object only your app can write, for configuration-like records that grant behavior.
-- `color` sets the accent color of the object in the UI. Omit it and Twenty picks one for the object.
-- `imageIdentifierFieldMetadataUniversalIdentifier` names the field whose value is shown as the record avatar. Omit it to let Twenty pick the default.
+- `color` sets the accent color of the object in the UI. Omit it and ENJAZ FORCE picks one for the object.
+- `imageIdentifierFieldMetadataUniversalIdentifier` names the field whose value is shown as the record avatar. Omit it to let ENJAZ FORCE pick the default.
 - `isLabelSyncedWithName`, on an object or on a field, keeps the API name in sync with the label when the label is edited in Settings. It defaults to `false`, so a renamed label leaves the name untouched.
 - `isSearchable: true`, on a field, includes its values in the object's full-text search (global search and the command menu). It requires the object itself to be searchable and a text-compatible field type. An omitted value means not searchable, except for the object's label identifier field, which is always searchable and cannot be opted out. Each sync enforces the declared state, so a field toggled searchable from Settings reverts on your app's next sync unless the manifest declares it.
 - `isAuditLogged: false`, on a field, keeps its changes out of the record timeline. It defaults to `true`, except on a `POSITION` field, whose changes render blank in the timeline and are never logged. Set it on fields your app rewrites on a schedule, such as a last-contact timestamp or a rollup relation, so each sync does not add an activity row to every record it touches. An update whose whole diff is made of non audit logged fields produces no timeline activity at all. Like `isSearchable`, each sync enforces the declared state.
@@ -116,7 +116,7 @@ export default defineObject({
 
 <Note>
   **Base fields are added automatically.** When you define a custom object,
-  Twenty creates standard fields like `id`, `name`, `createdAt`, `updatedAt`,
+  ENJAZ FORCE creates standard fields like `id`, `name`, `createdAt`, `updatedAt`,
   `createdBy`, `updatedBy`, and `deletedAt` for you. You don't need to declare
   them in your `fields` array — only your custom fields. You can override a
   default field by declaring one with the same name, but this is rarely a good
@@ -153,7 +153,7 @@ A workspace can relabel, recolor, describe, reorder and deactivate the options y
 
 These changes are kept when your app is synced again. Changing an option's `label`, `color`, `description` or `position` in your app changes the default, not what a workspace already overrode. Options the workspace added and options it deactivated stay as they are.
 
-When you read a field's `options` from the metadata API, two properties describe that workspace state. Twenty sets them; your app does not declare them:
+When you read a field's `options` from the metadata API, two properties describe that workspace state. ENJAZ FORCE sets them; your app does not declare them:
 
 - `isActive: false` marks an option the workspace deactivated. Records keep the value, but it is no longer offered when picking a value.
 - `applicationId` is present on an option that another application than the field's owns, such as an option the workspace added to your field. It is read-only and ignored when you write options.

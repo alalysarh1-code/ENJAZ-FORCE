@@ -35,7 +35,7 @@ export class SecureStore {
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code === 'ENOENT') return null;
       throw new Error(
-        i18n._('Could not unlock your Twenty connection. Reconnect to Twenty.'),
+        i18n._('Could not unlock your ENJAZ FORCE connection. Reconnect to ENJAZ FORCE.'),
       );
     }
   }

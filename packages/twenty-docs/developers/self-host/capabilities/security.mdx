@@ -1,6 +1,6 @@
 ---
 title: Securing your instance
-description: Keep Twenty off the public internet and open only the few paths your integrations need.
+description: Keep ENJAZ FORCE off the public internet and open only the few paths your integrations need.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,7 +9,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Overview
 
-Your CRM holds your customers, your deals, your emails and your calendar. When a security fix ships in a Twenty release, the fix itself tells attackers where to look, and every instance that hasn't upgraded yet is a target.
+Your CRM holds your customers, your deals, your emails and your calendar. When a security fix ships in an ENJAZ FORCE release, the fix itself tells attackers where to look, and every instance that hasn't upgraded yet is a target.
 
 Upgrading quickly is the real fix, but most self-hosted instances run a few versions behind. The best protection while you catch up is simple: **make sure nobody on the internet can reach your instance in the first place.**
 
@@ -28,7 +28,7 @@ Split your instance into three zones:
 Each path covers everything under it. Open the public and cloud AI zones only if you use the features behind them, see [Public paths](#public-paths). Otherwise, keep the whole instance private. AI assistants that run on your team's computers, like Claude Code, need nothing opened, see [AI clients](#ai-clients-mcp).
 
 <Note>
-**What you give up:** hosted automation tools that call the Twenty API from their own cloud (Zapier, Make, n8n Cloud) can't reach a private instance. Run them inside your network instead (self-hosted n8n works well), or use [Twenty workflows](/user-guide/workflows/overview). Don't make `/graphql` or `/rest` public to work around this: the app itself runs on those endpoints, so exposing them exposes everything.
+**What you give up:** hosted automation tools that call the ENJAZ FORCE API from their own cloud (Zapier, Make, n8n Cloud) can't reach a private instance. Run them inside your network instead (self-hosted n8n works well), or use [ENJAZ FORCE workflows](/user-guide/workflows/overview). Don't make `/graphql` or `/rest` public to work around this: the app itself runs on those endpoints, so exposing them exposes everything.
 </Note>
 
 ## Choose a setup
@@ -58,10 +58,10 @@ Each path covers everything under it. Open the public and cloud AI zones only if
 
 ## Option 1: Tailscale
 
-[Tailscale](https://tailscale.com) puts your server and your team's devices on a private network. Twenty gets an HTTPS address that only works for people on that network.
+[Tailscale](https://tailscale.com) puts your server and your team's devices on a private network. ENJAZ FORCE gets an HTTPS address that only works for people on that network.
 
 <Steps>
-  <Step title="Bind Twenty to localhost">
+  <Step title="Bind ENJAZ FORCE to localhost">
     In `docker-compose.yml`, change the `server` port mapping so the container is only reachable from the server itself:
 
     ```yaml
@@ -78,12 +78,12 @@ Each path covers everything under it. Open the public and cloud AI zones only if
     sudo tailscale up --hostname=twenty
     ```
   </Step>
-  <Step title="Serve Twenty over HTTPS">
+  <Step title="Serve ENJAZ FORCE over HTTPS">
     ```bash
     sudo tailscale serve --bg 3000
     ```
 
-    Twenty is now at `https://twenty.<your-tailnet>.ts.net`, with a certificate managed by Tailscale. If the command asks you to, enable HTTPS certificates for your tailnet in the admin console.
+    ENJAZ FORCE is now at `https://twenty.<your-tailnet>.ts.net`, with a certificate managed by Tailscale. If the command asks you to, enable HTTPS certificates for your tailnet in the admin console.
   </Step>
   <Step title="Update SERVER_URL">
     ```ini
@@ -104,7 +104,7 @@ Tailscale Funnel publishes a whole port to the internet, not individual paths. Y
 
 ## Option 2: Cloudflare Tunnel and Access
 
-A [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) connects your server to Cloudflare with an outbound connection, so no ports are open on the server. [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) then asks your team to log in with your identity provider before any request reaches Twenty.
+A [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) connects your server to Cloudflare with an outbound connection, so no ports are open on the server. [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) then asks your team to log in with your identity provider before any request reaches ENJAZ FORCE.
 
 <Steps>
   <Step title="Protect the hostname with Access">
@@ -123,8 +123,8 @@ A [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connectio
   <Step title="Create a tunnel">
     In the Cloudflare Zero Trust dashboard, create a tunnel, pick **Docker** as the environment and copy the token. Add a public hostname, `crm.example.com`, pointing to `http://server:3000`.
   </Step>
-  <Step title="Run cloudflared next to Twenty">
-    Add this service to `docker-compose.yml` and remove the `ports` section from `server`. cloudflared reaches Twenty over the Docker network, so the server doesn't need to publish any port.
+  <Step title="Run cloudflared next to ENJAZ FORCE">
+    Add this service to `docker-compose.yml` and remove the `ports` section from `server`. cloudflared reaches ENJAZ FORCE over the Docker network, so the server doesn't need to publish any port.
 
     ```yaml
     services:
@@ -153,7 +153,7 @@ If you use Cloudflare's WAF or bot protection, skip challenges on the MCP and OA
 
 ## Option 3: Your own reverse proxy
 
-If you already run a reverse proxy, allowlist your office or VPN IP addresses for the app and open only the public paths. Bind Twenty to localhost first, as in [option 1](#option-1-tailscale), so nothing bypasses the proxy.
+If you already run a reverse proxy, allowlist your office or VPN IP addresses for the app and open only the public paths. Bind ENJAZ FORCE to localhost first, as in [option 1](#option-1-tailscale), so nothing bypasses the proxy.
 
 <Tabs>
   <Tab title="Caddy">
@@ -220,7 +220,7 @@ If you already run a reverse proxy, allowlist your office or VPN IP addresses fo
     }
     ```
 
-    The `Host` and `X-Forwarded-Proto` headers are required: Twenty builds its OAuth and MCP discovery URLs from them, and without them it advertises `http://127.0.0.1:3000`. Your team's IPs appear in the MCP location too, so local AI clients keep working. Caddy sets these headers on its own.
+    The `Host` and `X-Forwarded-Proto` headers are required: ENJAZ FORCE builds its OAuth and MCP discovery URLs from them, and without them it advertises `http://127.0.0.1:3000`. Your team's IPs appear in the MCP location too, so local AI clients keep working. Caddy sets these headers on its own.
   </Tab>
 </Tabs>
 
@@ -237,26 +237,26 @@ These are the paths that services outside your network call. Open only the ones 
 | `/webhooks/google`, `/webhooks/microsoft` | Google and Microsoft | You turned on push sync for mailboxes and calendars (see below) |
 | `/webhooks/messaging` | Amazon SES, Resend | You send email through SES or Resend and want delivery events |
 | `/emailing` | People who receive your emails | You send email campaigns (unsubscribe links, open and click tracking) |
-| `/mcp`, `/oauth`, `/.well-known` | Claude, ChatGPT | You add Twenty as a connector, see [AI clients](#ai-clients-mcp) |
+| `/mcp`, `/oauth`, `/.well-known` | Claude, ChatGPT | You add ENJAZ FORCE as a connector, see [AI clients](#ai-clients-mcp) |
 
-By default Twenty polls mailboxes and calendars, so Google and Microsoft never call your instance. They only do if you set `IS_CONNECTED_ACCOUNT_WEBHOOK_SUBSCRIPTION_ENABLED=true`.
+By default ENJAZ FORCE polls mailboxes and calendars, so Google and Microsoft never call your instance. They only do if you set `IS_CONNECTED_ACCOUNT_WEBHOOK_SUBSCRIPTION_ENABLED=true`.
 
 How each public path is protected:
 
 - **Workflow webhooks** only check that the workspace and workflow exist. Anyone who knows the URL can trigger the workflow, so treat the URL as a secret and validate the payload in the workflow before acting on it.
 - **App and logic function routes** are public unless the route requires authentication (`isAuthRequired`). For public routes, verify the caller in your own code, for example with the sending service's signature.
-- **Google, Microsoft, SES and Resend webhooks** are verified by Twenty, using the provider's signature or token.
+- **Google, Microsoft, SES and Resend webhooks** are verified by ENJAZ FORCE, using the provider's signature or token.
 - **Email links** can only record an open, a click or an unsubscribe for the recipient they were sent to.
 
 ## AI clients (MCP)
 
-AI assistants are one of the main ways your team will use Twenty, through its [MCP server](/user-guide/ai/capabilities/mcp). What you need to open depends on where the assistant runs, not on which assistant it is.
+AI assistants are one of the main ways your team will use ENJAZ FORCE, through its [MCP server](/user-guide/ai/capabilities/mcp). What you need to open depends on where the assistant runs, not on which assistant it is.
 
 ### Local clients: nothing to open
 
-Claude Code, Codex CLI, Cursor and other tools that run on your computer connect to Twenty from that computer. If it's on your tailnet or VPN, they reach `/mcp` the same way your browser reaches the app. This is the safest setup, so prefer it when you can.
+Claude Code, Codex CLI, Cursor and other tools that run on your computer connect to ENJAZ FORCE from that computer. If it's on your tailnet or VPN, they reach `/mcp` the same way your browser reaches the app. This is the safest setup, so prefer it when you can.
 
-Claude Desktop is the exception: connectors added in **Settings → Connectors** run in Anthropic's cloud, even in the desktop app. To keep the connection local, add Twenty as a local MCP server in `claude_desktop_config.json` instead:
+Claude Desktop is the exception: connectors added in **Settings → Connectors** run in Anthropic's cloud, even in the desktop app. To keep the connection local, add ENJAZ FORCE as a local MCP server in `claude_desktop_config.json` instead:
 
 ```json
 {
@@ -280,7 +280,7 @@ Claude (web, mobile, and connectors in the desktop app) and ChatGPT call your se
 An IP allowlist checks which network a request comes from, not who sent it. Anyone with a Claude or ChatGPT account can add your URL as a connector and send requests to these paths.
 </Warning>
 
-What keeps them out is login. To get a token, a user has to sign in on Twenty's `/authorize` page, which stays in the private zone. Someone outside your network can start the connection flow but can't finish it, and `/mcp` rejects every request without a valid token.
+What keeps them out is login. To get a token, a user has to sign in on ENJAZ FORCE's `/authorize` page, which stays in the private zone. Someone outside your network can start the connection flow but can't finish it, and `/mcp` rejects every request without a valid token.
 
 What stays exposed is the code that runs before login: OAuth discovery, client registration (`/oauth/register`) and the token endpoint. The allowlist narrows that: internet-wide scanners can't reach these paths directly, and requests have to come through Claude's or ChatGPT's infrastructure. It doesn't make that code safe on its own, so upgrades still matter.
 
@@ -298,7 +298,7 @@ If you use cloud connectors:
 
 ## Logic functions
 
-Logic functions call the Twenty API through `SERVER_URL`, so a private instance blocks them like any other caller outside your network. Set `SERVER_INTERNAL_URL` to a private address of the server so they skip the proxy. With Docker Compose, use the server's service name and set it on both the `server` and `worker` services:
+Logic functions call the ENJAZ FORCE API through `SERVER_URL`, so a private instance blocks them like any other caller outside your network. Set `SERVER_INTERNAL_URL` to a private address of the server so they skip the proxy. With Docker Compose, use the server's service name and set it on both the `server` and `worker` services:
 
 ```yaml
 services:
@@ -338,7 +338,7 @@ The header should point to `https://crm.example.com/.well-known/...`. If it show
 ## Baseline checklist
 
 <Check>Postgres and Redis are not published. The default `docker-compose.yml` doesn't publish them; keep it that way if you edit it.</Check>
-<Check>Nothing bypasses your proxy or tunnel. With a proxy on the host, Twenty's port is bound to `127.0.0.1`. With cloudflared in Docker, the `server` service publishes no port. Docker writes its own firewall rules, so ports it publishes skip `ufw` and similar host firewalls.</Check>
+<Check>Nothing bypasses your proxy or tunnel. With a proxy on the host, ENJAZ FORCE's port is bound to `127.0.0.1`. With cloudflared in Docker, the `server` service publishes no port. Docker writes its own firewall rules, so ports it publishes skip `ufw` and similar host firewalls.</Check>
 <Check>Secrets are long and random, and you know how to [rotate them](/developers/self-host/capabilities/key-rotation).</Check>
 <Check>Workspace members use SSO or two-factor authentication.</Check>
 <Check>The database is backed up on a schedule, and you have tested a restore.</Check>

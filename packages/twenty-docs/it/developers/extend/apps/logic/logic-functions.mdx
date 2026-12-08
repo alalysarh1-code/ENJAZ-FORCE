@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Le funzioni logiche sono funzioni TypeScript lato server che vengono eseguite sulla piattaforma Twenty. Possono essere attivate da richieste HTTP, pianificazioni cron o eventi del database — e possono anche essere esposte come strumenti per agenti di IA.
+Le funzioni logiche sono funzioni TypeScript lato server che vengono eseguite sulla piattaforman ENJAZ FORCE. Possono essere attivate da richieste HTTP, pianificazioni cron o eventi del database — e possono anche essere esposte come strumenti per agenti di IA.
 
 <AccordionGroup>
 <Accordion title="defineLogicFunction" description="Definisci funzioni logiche e i relativi trigger">
@@ -85,7 +85,7 @@ Puoi osservare i log con:
 twenty app logs
 ```
 
-Twenty sostituisce il valore di ogni variabile segreta, così come scritto o con escape JSON, e qualsiasi elemento con la forma di un JSON Web Token (che include i token di accesso che inserisce, compresi quelli di esecuzioni precedenti), con `[REDACTED]` nei log e negli errori di una funzione. Un valore di variabile più breve di 8 caratteri viene lasciato così come scritto. Altre codifiche, come base64, non vengono rilevate, quindi non registrare un segreto in un'altra forma. I dati restituiti da una funzione non vengono modificati.
+ENJAZ FORCE sostituisce il valore di ogni variabile segreta, così come scritto o con escape JSON, e qualsiasi elemento con la forma di un JSON Web Token (che include i token di accesso che inserisce, compresi quelli di esecuzioni precedenti), con `[REDACTED]` nei log e negli errori di una funzione. Un valore di variabile più breve di 8 caratteri viene lasciato così come scritto. Altre codifiche, come base64, non vengono rilevate, quindi non registrare un segreto in un'altra forma. I dati restituiti da una funzione non vengono modificati.
 
 </Note>
 
@@ -191,7 +191,7 @@ Sull'host dell'area di lavoro (`/s/`) e sulle route del server, le intestazioni 
 
 #### Dove vengono eseguite le pagine delle route
 
-Ogni risposta della route include `X-Content-Type-Options: nosniff`, pertanto una route caricata come script o foglio di stile deve dichiarare un tipo di contenuto JavaScript o CSS. La maggior parte include anche una policy sandbox, che isola le pagine restituite dalle tue route dall'app Twenty e da altre applicazioni:
+Ogni risposta della route include `X-Content-Type-Options: nosniff`, pertanto una route caricata come script o foglio di stile deve dichiarare un tipo di contenuto JavaScript o CSS. La maggior parte include anche una policy sandbox, che isola le pagine restituite dalle tue route dall'app ENJAZ FORCE e da altre applicazioni:
 
 ```
 Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads
@@ -202,7 +202,7 @@ Una pagina in sandbox mantiene script, moduli, popup, modali e download, ma vien
 | Dove viene servita la route                                                                                            | Intestazioni di risposta | Ambiente isolato |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------- |
 | `/s/` sull'host dell'area di lavoro e route del server                                                                 | Elenco consentito sopra  | Sì               |
-| Il dominio delle funzioni dell'area di lavoro (`https://\<workspace>.withtwenty.com` su Twenty Cloud) | Tutti                    | Sì               |
+| Il dominio delle funzioni dell'area di lavoro (`https://\<workspace>.withtwenty.com` su ENJAZ FORCE Cloud) | Tutti                    | Sì               |
 | Un dominio personalizzato convalidato della tua applicazione                                                           | Tutti                    | No               |
 
 Un dominio personalizzato appartiene a una sola applicazione. Registralo in **Impostazioni → Applicazioni → la tua applicazione → Dominio personalizzato**, aggiungi i record DNS mostrati e attendi che venga convalidato. Da quel momento, `TWENTY_FUNCTIONS_URL` punta a tale dominio, quindi i link creati con `RestApiClient` o `resolveUrl` utilizzano quel dominio.
@@ -327,7 +327,7 @@ L'endpoint è raggiungibile all'indirizzo:
 POST https://your-twenty-server.com/webhooks/server/:applicationRegistrationId/:resolverLogicFunctionUniversalIdentifier
 ```
 
-Il primo segmento è l'id della registrazione della tua app, il secondo è il `universalIdentifier` del resolver dal tuo manifest. Una route viene risolta solo a un resolver di quella registrazione, nel relativo workspace proprietario. Quando la tua app registra il webhook stesso, crea l'URL dall'interno di una funzione logica con `getServerRouteUrl`; Twenty inserisce l'URL di base delle route del server della tua app come `TWENTY_SERVER_ROUTES_URL`:
+Il primo segmento è l'id della registrazione della tua app, il secondo è il `universalIdentifier` del resolver dal tuo manifest. Una route viene risolta solo a un resolver di quella registrazione, nel relativo workspace proprietario. Quando la tua app registra il webhook stesso, crea l'URL dall'interno di una funzione logica con `getServerRouteUrl`; ENJAZ FORCE inserisce l'URL di base delle route del server della tua app come `TWENTY_SERVER_ROUTES_URL`:
 
 ```ts
 import { getServerRouteUrl } from 'twenty-sdk/utils';
@@ -400,7 +400,7 @@ const handler = async (event: RoutePayload) => {
   confronto a tempo costante.
 </Warning>
 
-**Token bearer.** Alcuni provider, come Microsoft Bot Framework, firmano ogni richiesta con un JWT nell'intestazione `Authorization` anziché con un'intestazione di firma. Una route del server può elencare `authorization` in `forwardedRequestHeaders` per riceverla e il resolver la verifica come qualsiasi altra firma. La piattaforma rimuove l'intestazione se contiene un token emesso da Twenty, quindi una route del server non riceve mai una sessione Twenty. `cookie` e `proxy-authorization` non vengono mai inoltrati e le route HTTP non possono inoltrare nessuna di queste tre intestazioni.
+**Token bearer.** Alcuni provider, come Microsoft Bot Framework, firmano ogni richiesta con un JWT nell'intestazione `Authorization` anziché con un'intestazione di firma. Una route del server può elencare `authorization` in `forwardedRequestHeaders` per riceverla e il resolver la verifica come qualsiasi altra firma. La piattaforma rimuove l'intestazione se contiene un token emesso dan ENJAZ FORCE, quindi una route del server non riceve mai una sessione ENJAZ FORCE. `cookie` e `proxy-authorization` non vengono mai inoltrati e le route HTTP non possono inoltrare nessuna di queste tre intestazioni.
 
 Per le firme delle richieste, la maggior parte dei provider firma con HMAC-SHA256; le parti che differiscono sono il nome dell'header, la codifica del digest e la stringa del payload firmato. Alcuni esempi:
 
@@ -692,14 +692,14 @@ Gli helper dell'SDK che accedono alle risorse della tua applicazione usano sempr
 
 Le funzioni logiche possono essere esposte su due superfici, ciascuna con il proprio trigger:
 
-* **`toolTriggerSettings`** — rende la funzione individuabile dalle funzionalità di IA di Twenty (chat, MCP, function calling). Usa lo standard JSON Schema, il formato che gli LLM comprendono nativamente.
-* **`workflowActionTriggerSettings`** — fa apparire la funzione come un passaggio nel builder visivo dei flussi di lavoro. Usa il ricco `InputSchema` di Twenty affinché il builder possa visualizzare correttamente editor di campi, selettori di variabili ed etichette.
+* **`toolTriggerSettings`** — rende la funzione individuabile dalle funzionalità di IA di ENJAZ FORCE (chat, MCP, function calling). Usa lo standard JSON Schema, il formato che gli LLM comprendono nativamente.
+* **`workflowActionTriggerSettings`** — fa apparire la funzione come un passaggio nel builder visivo dei flussi di lavoro. Usa il ricco `InputSchema` di ENJAZ FORCE affinché il builder possa visualizzare correttamente editor di campi, selettori di variabili ed etichette.
 
 Una funzione può optare per uno, l'altro o entrambi. Si affiancano a `cronTriggerSettings`, `eventTriggerSettings` e `httpRouteTriggerSettings` — stesso schema, stessa struttura.
 
 <Note>
   **Relazione con l'azione Code del workflow.** L'azione **Code** incorporata nel
-  generatore di workflow è essa stessa una funzione logica — Twenty ne crea una per ogni passaggio Code
+  generatore di workflow è essa stessa una funzione logica — ENJAZ FORCE ne crea una per ogni passaggio Code
   e ne espone l'editor inline. `workflowActionTriggerSettings` è il modo in cui
   trasformi quel codice inline una tantum in un'azione **riutilizzabile**: definisci la funzione
   una volta nella tua app e diventa selezionabile in qualsiasi workflow, invece di essere
@@ -743,7 +743,7 @@ export default defineLogicFunction({
 Punti chiave:
 
 * Una funzione può combinare le superfici — dichiara sia `toolTriggerSettings` sia `workflowActionTriggerSettings` per esporla in chat E nel builder dei flussi di lavoro.
-* `toolTriggerSettings.inputSchema` e `workflowActionTriggerSettings.inputSchema` sono entrambi opzionali. Se omessi, il builder del manifest li deduce dal codice sorgente dell'handler (JSON Schema per lo strumento di IA, `InputSchema` di Twenty per l'azione del flusso di lavoro). Forniscine uno esplicitamente quando desideri una tipizzazione più ricca — ad esempio, con campi compatibili con `FieldMetadataType` come `CURRENCY` o `RELATION` per il builder dei flussi di lavoro, oppure con campi `description` che l'agente di IA può leggere:
+* `toolTriggerSettings.inputSchema` e `workflowActionTriggerSettings.inputSchema` sono entrambi opzionali. Se omessi, il builder del manifest li deduce dal codice sorgente dell'handler (JSON Schema per lo strumento di IA, `InputSchema` di ENJAZ FORCE per l'azione del flusso di lavoro). Forniscine uno esplicitamente quando desideri una tipizzazione più ricca — ad esempio, con campi compatibili con `FieldMetadataType` come `CURRENCY` o `RELATION` per il builder dei flussi di lavoro, oppure con campi `description` che l'agente di IA può leggere:
 
 ```ts
 export default defineLogicFunction({
@@ -767,7 +767,7 @@ export default defineLogicFunction({
 });
 ```
 
-Per dichiarare i parametri **una sola volta** e servire entrambi i contesti, definisci un unico JSON Schema (`InputJsonSchema`) e convertilo per l'azione del flusso di lavoro con `jsonSchemaToInputSchema` da `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` accetta direttamente il JSON Schema, mentre `workflowActionTriggerSettings.inputSchema` si aspetta l'`InputSchema` di Twenty:
+Per dichiarare i parametri **una sola volta** e servire entrambi i contesti, definisci un unico JSON Schema (`InputJsonSchema`) e convertilo per l'azione del flusso di lavoro con `jsonSchemaToInputSchema` da `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` accetta direttamente il JSON Schema, mentre `workflowActionTriggerSettings.inputSchema` si aspetta l'`InputSchema` di ENJAZ FORCE:
 
 ```ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -898,7 +898,7 @@ Sia `input` sia `output` sono tipizzati come `Record\<string, unknown>`, quindi 
 | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `label`        | Nome mostrato per l’azione nel selettore di passaggi del generatore di workflow. Il valore predefinito è il `name` della funzione.                                                             |
 | `icon`         | Icona mostrata accanto all’azione (un nome `tabler-icons`, ad esempio `IconBuilding`).                                                                                                         |
-| `inputSchema`  | Il ricco `InputSchema` di Twenty: ciò che il generatore visualizza come campi configurabili (con selettori di variabili). Opzionale; quando omesso viene ricavato dall’handler.                |
+| `inputSchema`  | Il ricco `InputSchema` di ENJAZ FORCE: ciò che il generatore visualizza come campi configurabili (con selettori di variabili). Opzionale; quando omesso viene ricavato dall’handler.                |
 | `outputSchema` | Dichiara la struttura restituita dall’handler, così **i passaggi successivi possono mappare ai suoi campi di output**. Opzionale; senza di esso, l’output è esposto come singolo valore opaco. |
 
 Mettendo tutto insieme: una funzione esposta come azione di workflow, con un output dichiarato così che i passaggi successivi possano fare riferimento a `taskId`:
@@ -1031,7 +1031,7 @@ const handler = async (params: { parentMessageId?: string }) => {
 </Note>
 
 <Note>
-**Indirizzi di lavoro.** `isWorkEmail(address)` da `twenty-sdk/email` distingue un indirizzo aziendale da uno personale, utilizzando lo stesso elenco di provider di posta elettronica gratuiti e temporanei usato da Twenty. Ha una propria voce perché quell'elenco pesa circa 240 KB, quindi solo le funzioni che lo importano lo includono nel bundle:
+**Indirizzi di lavoro.** `isWorkEmail(address)` da `twenty-sdk/email` distingue un indirizzo aziendale da uno personale, utilizzando lo stesso elenco di provider di posta elettronica gratuiti e temporanei usato dan ENJAZ FORCE. Ha una propria voce perché quell'elenco pesa circa 240 KB, quindi solo le funzioni che lo importano lo includono nel bundle:
 
 ```ts
 import { isWorkEmail } from 'twenty-sdk/email';
@@ -1050,7 +1050,7 @@ Il dominio viene confrontato così come è scritto, quindi converti prima l'indi
 
 ## Controllo di integrità. {#health-check}
 
-Dichiara un controllo di integrità con `defineHealthCheck` per segnalare se la tua app è effettivamente in grado di funzionare. Riguarda ciò che solo l'app può sapere: una chiave presente ma revocata, un account con il piano sbagliato, un webhook che non è mai stato registrato. Ciò che Twenty può rilevare autonomamente — una variabile obbligatoria che nessuno ha compilato — è gestito da [`isRequired`](/it/developers/extend/apps/config/application) e non richiede codice.
+Dichiara un controllo di integrità con `defineHealthCheck` per segnalare se la tua app è effettivamente in grado di funzionare. Riguarda ciò che solo l'app può sapere: una chiave presente ma revocata, un account con il piano sbagliato, un webhook che non è mai stato registrato. Ciò che ENJAZ FORCE può rilevare autonomamente — una variabile obbligatoria che nessuno ha compilato — è gestito da [`isRequired`](/it/developers/extend/apps/config/application) e non richiede codice.
 
 Viene eseguito lato server, quindi legge le variabili segrete come qualsiasi altra funzione logica. Un controllo dello spazio di lavoro non ha nessuno alle spalle, quindi il gestore non richiede argomenti.
 
@@ -1086,9 +1086,9 @@ Il risultato è un'unione discriminata, non un booleano:
 | `stato`       | Sì                             | `OK` quando non c'è nulla da segnalare, altrimenti `SUCCESS`, `INFO`, `WARNING`, `ERROR` o `NEUTRAL`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `titolo`      | Per ogni stato diverso da `OK` | La prima riga del banner nella pagina delle impostazioni dell'app                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `description` | No                             | Una seconda riga sotto il titolo, che indica cosa fare al riguardo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| `azione`      | No                             | `{ label, location }` per il pulsante del banner. `location` indica dove reindirizza il pulsante: un percorso all'interno di Twenty, ad esempio `/settings/billing`, facoltativamente con un hash per selezionare una scheda, oppure un hash da solo, ad esempio `#variables`, per passare a una scheda della tua pagina delle impostazioni. Aggiungi `/` e una sezione all'hash di quella scheda, ad esempio `#general/connections` per le connessioni dell'app, per scorrere fino a quella sezione ed evidenziarla; ometti la posizione per arrivare alla scheda di configurazione dell'app |
+| `azione`      | No                             | `{ label, location }` per il pulsante del banner. `location` indica dove reindirizza il pulsante: un percorso all'interno di ENJAZ FORCE, ad esempio `/settings/billing`, facoltativamente con un hash per selezionare una scheda, oppure un hash da solo, ad esempio `#variables`, per passare a una scheda della tua pagina delle impostazioni. Aggiungi `/` e una sezione all'hash di quella scheda, ad esempio `#general/connections` per le connessioni dell'app, per scorrere fino a quella sezione ed evidenziarla; ometti la posizione per arrivare alla scheda di configurazione dell'app |
 
-`OK` non mostra alcun banner; ogni altro stato visualizza il titolo in un banner colorato in base allo stato, quindi scegli quello che corrisponde al grado di azione richiesto alla persona. Gli stati sono gli `ApplicationHealthStatus` di Twenty, quindi la stringa semplice e il membro enum sono intercambiabili:
+`OK` non mostra alcun banner; ogni altro stato visualizza il titolo in un banner colorato in base allo stato, quindi scegli quello che corrisponde al grado di azione richiesto alla persona. Gli stati sono gli `ApplicationHealthStatus` di ENJAZ FORCE, quindi la stringa semplice e il membro enum sono intercambiabili:
 
 ```ts
 import { ApplicationHealthStatus } from 'twenty-sdk/define';
@@ -1099,11 +1099,11 @@ return {
 };
 ```
 
-Twenty esegue il controllo all'apertura della pagina delle impostazioni dell'app e ne mostra il risultato in un banner. Non viene memorizzato nulla, quindi ciò che segnali corrisponde sempre a quanto appena restituito dal controllo.
+ENJAZ FORCE esegue il controllo all'apertura della pagina delle impostazioni dell'app e ne mostra il risultato in un banner. Non viene memorizzato nulla, quindi ciò che segnali corrisponde sempre a quanto appena restituito dal controllo.
 
-Un controllo che genera un'eccezione, va in timeout o restituisce una struttura che Twenty non riesce a leggere viene trattato come **sconosciuto**, mai come errore, e non viene mostrato alcun banner. Un'interruzione di servizio di terze parti non dovrebbe colorare di rosso ogni app installata — altrimenti le persone imparerebbero a ignorare il segnale.
+Un controllo che genera un'eccezione, va in timeout o restituisce una struttura che ENJAZ FORCE non riesce a leggere viene trattato come **sconosciuto**, mai come errore, e non viene mostrato alcun banner. Un'interruzione di servizio di terze parti non dovrebbe colorare di rosso ogni app installata — altrimenti le persone imparerebbero a ignorare il segnale.
 
-La posizione deve rimanere all'interno di Twenty, quindi inizia con `/` o `#`: una posizione esterna, relativa al protocollo o relativa perde il proprio pulsante anziché diventare un reindirizzamento altrove. Il pulsante viene inoltre rimosso quando l'app non segnala alcuna posizione e non dispone di una scheda di configurazione a cui ricorrere, quindi un controllo su un'app senza variabili e senza voci del menu delle impostazioni mostra il relativo titolo senza un pulsante non funzionante.
+La posizione deve rimanere all'interno di ENJAZ FORCE, quindi inizia con `/` o `#`: una posizione esterna, relativa al protocollo o relativa perde il proprio pulsante anziché diventare un reindirizzamento altrove. Il pulsante viene inoltre rimosso quando l'app non segnala alcuna posizione e non dispone di una scheda di configurazione a cui ricorrere, quindi un controllo su un'app senza variabili e senza voci del menu delle impostazioni mostra il relativo titolo senza un pulsante non funzionante.
 
 ### Controllo della configurazione di ciascun membro
 
@@ -1136,7 +1136,7 @@ export default defineHealthCheck({
 Un controllo del membro viene eseguito quando un membro apre l'app nella propria pagina **preferenze delle app**, e solo quel membro ne vede il banner. Viene eseguito come quel membro: il gestore riceve `{ userWorkspaceId }` dalla sessione autenticata e le variabili con ambito utente mantengono i propri valori. L'oggetto parametro e l'ID sono obbligatori per questa modalità. Non viene eseguito nelle impostazioni dell'app dello spazio di lavoro. Passa `userWorkspaceId` a `listConnections()` affinché restituisca solo le connessioni di quel membro. Una connessione il cui aggiornamento del token non riesce viene esclusa dall'elenco, quindi "nessuna connessione" include anche "riconnetti". Un pulsante senza `location` apre la scheda Panoramica dell'app in quella pagina.
 
 <Note>
-  I controlli del membro richiedono Twenty 2.55.0 o versioni successive. **Preferenze delle app** non è ancora abilitato
+  I controlli del membro richiedono ENJAZ FORCE 2.55.0 o versioni successive. **Preferenze delle app** non è ancora abilitato
   in tutti gli spazi di lavoro: dove non lo è, un controllo del membro non viene mai eseguito.
 </Note>
 
@@ -1161,7 +1161,7 @@ await createTimelineActivity({
 });
 ```
 
-Twenty risolve gli identificatori universali negli ID dei metadati specifici dell'installazione, verifica che il tipo di attività della cronologia appartenga all'app chiamante e acquisisce un'istantanea dei relativi metadati di presentazione nella nuova attività.
+ENJAZ FORCE risolve gli identificatori universali negli ID dei metadati specifici dell'installazione, verifica che il tipo di attività della cronologia appartenga all'app chiamante e acquisisce un'istantanea dei relativi metadati di presentazione nella nuova attività.
 
 Gli input obbligatori sono `timelineActivityTypeUniversalIdentifier`, `targetObjectUniversalIdentifier` e `targetRecordId`. Puoi anche fornire `happensAt` e `properties`. `happensAt` controlla la posizione e l'ora visualizzata dell'evento nella cronologia; per impostazione predefinita corrisponde all'ora di creazione.
 
@@ -1182,7 +1182,7 @@ Il ruolo della funzione logica deve disporre dell'autorizzazione di scrittura su
 
 ## Client API tipizzati (twenty-client-sdk) {#typed-api-clients-twenty-client-sdk}
 
-Il pacchetto `twenty-client-sdk` fornisce due client GraphQL tipizzati per interagire con l'API di Twenty dalle tue funzioni logiche e dai componenti front-end.
+Il pacchetto `twenty-client-sdk` fornisce due client GraphQL tipizzati per interagire con l'API di ENJAZ FORCE dalle tue funzioni logiche e dai componenti front-end.
 
 | Client              | Importa                      | Endpoint                                                                 | Generato?                                  |
 | ------------------- | ---------------------------- | ------------------------------------------------------------------------ | ------------------------------------------ |
@@ -1314,7 +1314,7 @@ const { objects } = await metadataClient.query({
 
 #### Caricamento dei file
 
-`MetadataApiClient` include un metodo `uploadFile` per allegare file ai campi di tipo file. Il file viene inviato direttamente all'archiviazione file di Twenty: l'API fornisce una destinazione di caricamento, il client invia lì i byte, quindi l'API conferma il caricamento.
+`MetadataApiClient` include un metodo `uploadFile` per allegare file ai campi di tipo file. Il file viene inviato direttamente all'archiviazione file di ENJAZ FORCE: l'API fornisce una destinazione di caricamento, il client invia lì i byte, quindi l'API conferma il caricamento.
 
 ```ts
 import { MetadataApiClient } from 'twenty-client-sdk/metadata';
@@ -1348,10 +1348,10 @@ Punti chiave:
 </AccordionGroup>
 
 <Note>
-  Quando il tuo codice viene eseguito su Twenty (funzioni logiche o componenti front-end), la piattaforma inietta le credenziali come variabili d'ambiente:
+  Quando il tuo codice viene eseguito su ENJAZ FORCE (funzioni logiche o componenti front-end), la piattaforma inietta le credenziali come variabili d'ambiente:
 
-* `TWENTY_API_URL` — URL di base dell'API di Twenty
-* `TWENTY_INTERNAL_API_URL`: indirizzo privato di Twenty. Solo funzioni logiche, e solo quando l'operatore imposta `SERVER_INTERNAL_URL`, ad esempio dietro un proxy di autenticazione. I client lo usano automaticamente, incluso `RestApiClient.resolveUrl`. Se chiami l'API autonomamente, usalo quando è impostato e ricorri a `TWENTY_API_URL` come alternativa. Crea i collegamenti che fornisci ai browser o ad altri servizi, come gli URL dei webhook, a partire da `TWENTY_API_URL` o `getServerRouteUrl`.
+* `TWENTY_API_URL` — URL di base dell'API di ENJAZ FORCE
+* `TWENTY_INTERNAL_API_URL`: indirizzo privato di ENJAZ FORCE. Solo funzioni logiche, e solo quando l'operatore imposta `SERVER_INTERNAL_URL`, ad esempio dietro un proxy di autenticazione. I client lo usano automaticamente, incluso `RestApiClient.resolveUrl`. Se chiami l'API autonomamente, usalo quando è impostato e ricorri a `TWENTY_API_URL` come alternativa. Crea i collegamenti che fornisci ai browser o ad altri servizi, come gli URL dei webhook, a partire da `TWENTY_API_URL` o `getServerRouteUrl`.
 * `TWENTY_APP_ACCESS_TOKEN` — Chiave a breve durata per l'accesso predefinito: il ruolo di una persona intersecato con quello della tua applicazione quando qualcuno è alle spalle dell'esecuzione, il ruolo della tua applicazione quando non c'è nessuno. La persona è chiunque abbia attivato l'esecuzione in una funzione logica, oppure chiunque stia visualizzando la pagina in un componente front-end.
 * `TWENTY_APP_APPLICATION_ACCESS_TOKEN` — Chiave a breve durata con ambito esclusivamente al ruolo della tua applicazione. Solo funzioni logiche, sempre inserita lì, ed è ciò che utilizza `runAs: 'application'`.
 

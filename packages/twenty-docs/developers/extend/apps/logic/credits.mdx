@@ -48,7 +48,7 @@ Operations land on the workspace credit meter and its **Settings > Usage** break
   Price billing is being rolled out and is off by default: until it is enabled for a workspace, the build validates `billing.prices` but the workspace is not charged.
 </Warning>
 
-A price is charged in real currency instead of credits. It is billed as a line of the workspace's own Twenty subscription, so the workspace keeps a single invoice. Prices are in US dollars only for now.
+A price is charged in real currency instead of credits. It is billed as a line of the workspace's own ENJAZ FORCE subscription, so the workspace keeps a single invoice. Prices are in US dollars only for now.
 
 ```ts src/application-config.ts
 billing: {
@@ -85,7 +85,7 @@ billing: {
 | `currency` | Optional. `USD` is the only supported currency for now, and the default |
 | `per` | Omit for a flat fee. `WORKSPACE_MEMBER` makes the amount a rate per workspace member. `CONNECTED_ACCOUNT` makes it a rate per account connected through one of your app's [connection providers](/developers/extend/apps/logic/connections) |
 
-A price follows the billing interval of the workspace: a workspace on a monthly Twenty plan pays the monthly amount, a workspace on a yearly plan pays 12 times the monthly amount once a year.
+A price follows the billing interval of the workspace: a workspace on a monthly ENJAZ FORCE plan pays the monthly amount, a workspace on a yearly plan pays 12 times the monthly amount once a year.
 
 Billing starts when the install completes and stops at uninstall, prorated to the days left in the billing period. A price `per: 'WORKSPACE_MEMBER'` follows the member count of the workspace. A price `per: 'CONNECTED_ACCOUNT'` follows the number of accounts connected to your app in the workspace. Accounts of all your app's connection providers count together: with a Google and a Microsoft provider, a workspace with two Google accounts and one Microsoft account pays for three. The price is not billed while no account is connected, and a disconnected account stops being billed. A workspace on a trial is not charged before the trial ends.
 
@@ -116,7 +116,7 @@ billing: {
 },
 ```
 
-`icon` is optional: a Twenty icon name (e.g. `IconUserSearch`) shown next to the label in your app's credits breakdown on its settings page.
+`icon` is optional: an ENJAZ FORCE icon name (e.g. `IconUserSearch`) shown next to the label in your app's credits breakdown on its settings page.
 
 `operationType` is optional and defaults to `APP_OPERATION`, the dedicated category for app charges. Set it only when the spend really is one of the platform's categories: `AI_CHAT_TOKEN`, `AI_WORKFLOW_TOKEN`, `WORKFLOW_EXECUTION`, `CODE_EXECUTION`, `WEB_SEARCH`, `CALL_RECORDING`, `EMAIL_SEND`, `APP_OPERATION`. It decides how the spend is metered and which counting unit applies (tokens, invocations, minutes) — it is not what admins read. The `label` is.
 
@@ -179,7 +179,7 @@ Declaring charges tells the platform how to *meter* your app; it does not tell a
 
 ```ts src/application-config.ts
 billing: {
-  description: '$0.02 per minute recorded, billed to your Twenty credits',
+  description: '$0.02 per minute recorded, billed to your ENJAZ FORCE credits',
 },
 ```
 

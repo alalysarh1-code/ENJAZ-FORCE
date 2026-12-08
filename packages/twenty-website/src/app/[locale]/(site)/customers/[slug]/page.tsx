@@ -37,7 +37,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const story = CASE_STUDY_STORIES[slug];
   if (!story) {
-    return { title: i18n._(msg`Customer story not found — Twenty`) };
+    return { title: i18n._(msg`Customer story not found — ENJAZ FORCE`) };
   }
   return {
     title: i18n._(story.meta.title),

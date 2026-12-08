@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Define un flujo de trabajo {#define-a-workflow}
 
-Las aplicaciones pueden incluir flujos de trabajo. Cada llamada a `defineWorkflow()` describe un flujo de trabajo: un desencadenador y los pasos que ejecuta. Al instalarse, Twenty lo crea como un flujo de trabajo activo en el espacio de trabajo, listo para ejecutarse.
+Las aplicaciones pueden incluir flujos de trabajo. Cada llamada a `defineWorkflow()` describe un flujo de trabajo: un desencadenador y los pasos que ejecuta. Al instalarse, ENJAZ FORCE lo crea como un flujo de trabajo activo en el espacio de trabajo, listo para ejecutarse.
 
 Este flujo de trabajo se ejecuta cuando se crea una empresa. Llama a una de las funciones lógicas de la aplicación y, después, escribe el resultado en la empresa:
 
@@ -68,7 +68,7 @@ export default defineWorkflow({
 
 Puntos clave:
 
-* El flujo de trabajo y cada paso necesitan su propio `universalIdentifier`, y el desencadenador puede tener uno. Mantenlos estables entre versiones: así es como Twenty encuentra el flujo de trabajo instalado en la próxima instalación.
+* El flujo de trabajo y cada paso necesitan su propio `universalIdentifier`, y el desencadenador puede tener uno. Mantenlos estables entre versiones: así es como ENJAZ FORCE encuentra el flujo de trabajo instalado en la próxima instalación.
 * `nextStepIds` conecta el grafo. El desencadenador apunta a los primeros pasos, y cada paso apunta a los pasos que se ejecutan después de él.
 * Un paso lee la salida anterior con `{{trigger.\<path>}}` o `{{\<step universalIdentifier>.\<path>}}`.
 * La compilación valida toda la definición: los tipos de desencadenador o de paso no compatibles, los enlaces de pasos rotos y las referencias a pasos desconocidos hacen que falle.
@@ -82,7 +82,7 @@ Los pasos y los desencadenadores apuntan a metadatos mediante identificador univ
 * **Funciones lógicas**: las propias de tu aplicación, expuestas como una [acción de flujo de trabajo](/es/developers/extend/apps/logic/logic-functions#exposing-a-function-as-an-ai-tool-or-workflow-action) con `workflowActionTriggerSettings`. La aplicación Personalizada del espacio de trabajo también puede hacer referencia a las acciones de flujo de trabajo de las otras aplicaciones instaladas en el espacio de trabajo, al igual que los flujos de trabajo creados en la aplicación.
 * **Agentes**: los propios de tu aplicación, de [`defineAgent()`](/es/developers/extend/apps/logic/skills-and-agents).
 
-Una referencia que Twenty no puede resolver hace que falle la instalación.
+Una referencia que ENJAZ FORCE no puede resolver hace que falle la instalación.
 
 ## Disparadores {#triggers}
 
@@ -95,7 +95,7 @@ Una referencia que Twenty no puede resolver hace que falle la instalación.
 
 Un flujo de trabajo manual sin `availability` no obtiene ninguna entrada en el menú de comandos.
 
-Cada desencadenador también acepta `name`, `position` y `outputSchema` opcionales, que solo determinan el aspecto del flujo de trabajo en el constructor. Sin ellos, Twenty usa un nombre como `Manual trigger`, coloca el desencadenador en la parte superior del lienzo y calcula el esquema de salida a partir de la configuración.
+Cada desencadenador también acepta `name`, `position` y `outputSchema` opcionales, que solo determinan el aspecto del flujo de trabajo en el constructor. Sin ellos, ENJAZ FORCE usa un nombre como `Manual trigger`, coloca el desencadenador en la parte superior del lienzo y calcula el esquema de salida a partir de la configuración.
 
 Un flujo de trabajo de webhook escucha en `https://\<your-twenty-domain>/webhooks/workflows/\<workspaceId>/\<workflowId>`, donde `workflowId` es el id del flujo de trabajo instalado. El cuerpo de la solicitud está disponible como `{{trigger.\<path>}}`.
 

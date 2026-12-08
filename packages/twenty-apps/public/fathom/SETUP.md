@@ -6,9 +6,9 @@ Follow these steps to get your app running locally.
 
 - Node.js (version specified in `.nvmrc`)
 - Yarn 4
-- Docker (to run the local Twenty server)
+- Docker (to run the local ENJAZ FORCE server)
 - A Fathom OAuth client
-- A public HTTPS URL forwarding to the local Twenty server
+- A public HTTPS URL forwarding to the local ENJAZ FORCE server
 
 Register this OAuth callback in Fathom:
 
@@ -16,7 +16,7 @@ Register this OAuth callback in Fathom:
 https://<development-host>/auth/apps/callback
 ```
 
-Set Twenty's `SERVER_URL` to that same public host. The connection hook registers
+Set ENJAZ FORCE's `SERVER_URL` to that same public host. The connection hook registers
 this destination with Fathom automatically:
 
 ```text
@@ -34,10 +34,10 @@ to the workspace that made the connection, so no per-workspace domain is needed.
    yarn install
    ```
 
-2. Start a local Twenty server with Docker or the repository development setup. Install the standalone CLI with `npm install -g twenty`, then run `twenty auth login --url http://localhost:2020`.
+2. Start a local ENJAZ FORCE server with Docker or the repository development setup. Install the standalone CLI with `npm install -g twenty`, then run `twenty auth login --url http://localhost:2020`.
 
 3. Set `FATHOM_CLIENT_ID` and `FATHOM_CLIENT_SECRET` as server variables in
-   Twenty.
+   ENJAZ FORCE.
 
 4. Start the development server and sync your app:
 
@@ -94,7 +94,7 @@ unavailable.
   is how a re-shared recording gets its media.
 
 Import pacing is best-effort: concurrent jobs can reserve overlapping slots.
-After Fathom creates a download, Twenty retries saving its ID up to three total
+After Fathom creates a download, ENJAZ FORCE retries saving its ID up to three total
 attempts. A crash or failed save can still cause a later retry to request
 another download generation; provider creation and local persistence are not
 atomic.

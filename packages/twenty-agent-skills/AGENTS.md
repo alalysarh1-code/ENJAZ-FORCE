@@ -1,19 +1,19 @@
-# Twenty Codex Plugin — Agent Guidance
+# ENJAZ FORCE Codex Plugin — Agent Guidance
 
-This file is the canonical entry point for any agent (Codex, ChatGPT Developer Mode, or compatible) running with the Twenty plugin loaded. It encodes the boundaries, conventions, and operating rules that apply across all five bundled skills.
+This file is the canonical entry point for any agent (Codex, ChatGPT Developer Mode, or compatible) running with the ENJAZ FORCE plugin loaded. It encodes the boundaries, conventions, and operating rules that apply across all five bundled skills.
 
 Per-skill SKILL.md files own task-specific guidance. This file owns the cross-skill expectations.
 
 ## What This Plugin Does
 
-The Twenty Codex plugin helps users build, operate, develop, publish, and query Twenty apps — modular extensions for the Twenty CRM platform. It bundles:
+The ENJAZ FORCE Codex plugin helps users build, operate, develop, publish, and query ENJAZ FORCE apps — modular extensions for the ENJAZ FORCE CRM platform. It bundles:
 
-- **5 skills** for the canonical Twenty app workflows.
+- **5 skills** for the canonical ENJAZ FORCE app workflows.
 - **15 reference docs** under `references/` covering concepts, data model, UI, layouts, CLI, publishing, and MCP.
-- **1 public MCP server** (`twenty-docs`) for searching official Twenty documentation.
+- **1 public MCP server** (`twenty-docs`) for searching official ENJAZ FORCE documentation.
 - **1 setup helper** (`scripts/setup-mcp.sh`) for adding user-local workspace MCP endpoints.
 
-A Twenty app is a standalone npm package that extends a running Twenty instance. It is not a standalone application. For the full mental model read `references/concepts/how-apps-work.md` before doing anything substantive.
+An ENJAZ FORCE app is a standalone npm package that extends a running ENJAZ FORCE instance. It is not a standalone application. For the full mental model read `references/concepts/how-apps-work.md` before doing anything substantive.
 
 ## Skill Routing
 
@@ -21,7 +21,7 @@ Pick exactly one skill at a time based on the user's intent. Skills are delibera
 
 | User intent                                                                | Skill            |
 | -------------------------------------------------------------------------- | ---------------- |
-| Scaffold a brand-new Twenty app                                            | `create-app`     |
+| Scaffold a brand-new ENJAZ FORCE app                                            | `create-app`     |
 | Add or modify objects, fields, logic, views, front components, workflows   | `develop-app`    |
 | Manage remotes, sync, build, deploy, logs, troubleshoot, CI/CD             | `manage-app`     |
 | Prepare README, marketplace metadata, logos, screenshots for publishing    | `publish-app`    |
@@ -51,7 +51,7 @@ When a skill points at a reference, read only what the task needs:
 - `develop-app/logic.md` — logic functions, skills, agents, post-install, connection providers.
 - `develop-app/workflows.md` — workflows, manual triggers, draft/activate lifecycle.
 - `develop-app/tests.md` — test organization (`*.spec.ts` in `__tests__/`).
-- `design/front-component-ui.md` — Twenty UI defaults and visual design rules.
+- `design/front-component-ui.md` — ENJAZ FORCE UI defaults and visual design rules.
 - `manage-app/cli-and-sync.md` — CLI command semantics, sync modes, build, deploy, logs, CI/CD.
 - `publish-app/prepare-for-app-store.md` — README, marketplace metadata, logos, screenshots.
 - `use-twenty-mcp/setup.md` — workspace MCP URL normalization and OAuth setup.

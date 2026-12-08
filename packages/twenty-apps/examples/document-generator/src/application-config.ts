@@ -19,7 +19,7 @@ export default defineApplication({
     'public/gallery/03-documents.png',
     'public/gallery/04-generated-document.png',
   ],
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   websiteUrl:
     'https://docs.twenty.com/developers/extend/apps/tutorials/document-generator/overview',

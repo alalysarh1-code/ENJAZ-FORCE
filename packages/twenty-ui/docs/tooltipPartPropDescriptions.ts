@@ -28,7 +28,7 @@ export const TOOLTIP_PART_PROP_DESCRIPTIONS = {
     children:
       'Content rendered as supplied. Does not create a portal, positioner, title layout or arrow.',
     ref: 'Ref to the popup div. Native props, styles and render target this element.',
-    withExitAnimation: 'Enables the optional Twenty exit transition.',
+    withExitAnimation: 'Enables the optional ENJAZ FORCE exit transition.',
     maxWidth:
       'Maximum popup width. Defaults to 300 pixels and is capped by the space available beside the anchor.',
   },

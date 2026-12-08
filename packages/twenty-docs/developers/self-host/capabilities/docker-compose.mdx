@@ -1,6 +1,6 @@
 ---
 title: Docker Compose
-description: Run Twenty in production with Docker Compose.
+description: Run ENJAZ FORCE in production with Docker Compose.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -11,7 +11,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 Docker containers are for production hosting or self-hosting. For contributing, please check the [Local Setup](/developers/contribute/capabilities/local-setup).
 </Warning>
 
-This guide provides step-by-step instructions to install and configure the Twenty application using Docker Compose. The aim is to make the process straightforward and prevent common pitfalls that could break your setup.
+This guide provides step-by-step instructions to install and configure the ENJAZ FORCE application using Docker Compose. The aim is to make the process straightforward and prevent common pitfalls that could break your setup.
 
 **Important:** Only modify settings explicitly mentioned in this guide. Altering other configurations may lead to issues.
 
@@ -24,7 +24,7 @@ See [Setup Environment Variables](/developers/self-host/capabilities/setup) for 
 
 ## Option 1: One-line script
 
-Install the latest stable version of Twenty with a single command:
+Install the latest stable version of ENJAZ FORCE with a single command:
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
 ```
@@ -115,9 +115,9 @@ curl http://localhost:3000
 
 ## Configuration
 
-### Expose Twenty to External Access
+### Expose ENJAZ FORCE to External Access
 
-By default, Twenty runs on `localhost` at port `3000`. The UI resolves the API from the browser's own origin, so it loads from any hostname that reaches the container — but still set `SERVER_URL` to your public URL: the server uses it for generated links (emails, OAuth callbacks) and to detect HTTPS for secure cookies.
+By default, ENJAZ FORCE runs on `localhost` at port `3000`. The UI resolves the API from the browser's own origin, so it loads from any hostname that reaches the container — but still set `SERVER_URL` to your public URL: the server uses it for generated links (emails, OAuth callbacks) and to detect HTTPS for secure cookies.
 
 #### Understanding `SERVER_URL`
 
@@ -129,13 +129,13 @@ By default, Twenty runs on `localhost` at port `3000`. The UI resolves the API f
 
 ### SSL Requirements
 
-SSL (HTTPS) is required for certain browser features to work properly. While these features might work during local development (as browsers treat localhost differently), a proper SSL setup is needed when hosting Twenty on a regular domain.
+SSL (HTTPS) is required for certain browser features to work properly. While these features might work during local development (as browsers treat localhost differently), a proper SSL setup is needed when hosting ENJAZ FORCE on a regular domain.
 
 For example, the clipboard API might require a secure context - some features like copy buttons throughout the application might not work without HTTPS enabled.
 
-We strongly recommend setting up Twenty behind a reverse proxy with SSL termination for optimal security and functionality.
+We strongly recommend setting up ENJAZ FORCE behind a reverse proxy with SSL termination for optimal security and functionality.
 
-<Tip>Before exposing Twenty to the internet, read [Securing your instance](/developers/self-host/capabilities/security). Most teams can keep the app private and open only a few paths.</Tip>
+<Tip>Before exposing ENJAZ FORCE to the internet, read [Securing your instance](/developers/self-host/capabilities/security). Most teams can keep the app private and open only a few paths.</Tip>
 
 #### Configuring `SERVER_URL`
 
@@ -261,7 +261,7 @@ If you encounter any problem, check [Troubleshooting](/developers/self-host/capa
 ## Managed Hosting
 
 <Tip>
-  Prefer not to run and maintain Twenty yourself? [Find a certified Twenty hosting partner](https://twenty.com/partners/list?categories=HOSTING&ref=docs-docker-compose) to deploy, host, and manage your instance end-to-end. *(Or reach our team: [contact@twenty.com](mailto:contact@twenty.com).)*
+  Prefer not to run and maintain ENJAZ FORCE yourself? [Find a certified ENJAZ FORCE hosting partner](https://twenty.com/partners/list?categories=HOSTING&ref=docs-docker-compose) to deploy, host, and manage your instance end-to-end. *(Or reach our team: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>
 
 <PageBanner illustration="dev-self-host" />

@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## كيف تعمل العلاقات {#how-relations-work}
 
-تربط العلاقات كائنين معًا. في Twenty، تكون العلاقات دائمًا **ثنائية الاتجاه** — لكل علاقة جانبَان، ويُصرَّح عن كل جانب كحقل يُشير إلى الآخر.
+تربط العلاقات كائنين معًا. في ENJAZ FORCE، تكون العلاقات دائمًا **ثنائية الاتجاه** — لكل علاقة جانبَان، ويُصرَّح عن كل جانب كحقل يُشير إلى الآخر.
 
 | نوع العلاقة   | الوصف                                                  | هل لديه مفتاح خارجي؟   |
 | ------------- | ------------------------------------------------------ | ---------------------- |
@@ -106,11 +106,11 @@ export default defineField({
 });
 ```
 
-يجب أن يحدد `RECIPIENT_FIELD_ID` علاقة `MANY_TO_ONE` أو علاقة morph في كائن الربط. يخبر Twenty بالسجل المرتبط الذي يمثل الهدف عندما تعبر ميزة مثل [توزيع نشاط المخطط الزمني](/ar/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) كائن الربط.
+يجب أن يحدد `RECIPIENT_FIELD_ID` علاقة `MANY_TO_ONE` أو علاقة morph في كائن الربط. يخبر ENJAZ FORCE بالسجل المرتبط الذي يمثل الهدف عندما تعبر ميزة مثل [توزيع نشاط المخطط الزمني](/ar/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) كائن الربط.
 
 ## الربط مع الكائنات القياسية {#relating-to-standard-objects}
 
-لإنشاء علاقة مع كائن Twenty مضمّن (Person, Company, etc.)، استخدم `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
+لإنشاء علاقة مع كائن ENJAZ FORCE مضمّن (Person, Company, etc.)، استخدم `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`.
 
 يُعلَن عن العلاقة دائمًا على كلا الكائنين، ولا يتغير ذلك عندما يكون أحد الجانبين كائنًا قياسيًا: يجب أن يعرّف البيان أيضًا الحقل العكسي على الكائن القياسي، مع `universalIdentifier` الخاص بالكائن القياسي على أنه `objectUniversalIdentifier`. إذا كان الحقل العكسي مفقودًا، يفشل التطبيق في المزامنة مع `Relation field target metadata not found`.
 

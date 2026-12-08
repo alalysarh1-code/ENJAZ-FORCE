@@ -22,7 +22,7 @@ import {
 } from './compare-data';
 
 const TWENTY_CARD_ICON = {
-  alt: 'Twenty Organization plan icon',
+  alt: 'ENJAZ FORCE Organization plan icon',
   src: '/images/pricing/plans/organization.webp',
   widthPx: 75,
 };
@@ -268,7 +268,7 @@ export function CompareReceipt({
                 size="xs"
                 weight="light"
               >
-                Twenty
+                ENJAZ FORCE
               </Heading>
               <PriceLine>
                 <Heading as="h4" family="sans" size="sm" weight="regular">

@@ -27,7 +27,7 @@ export default defineLogicFunction({
     ENQUEUE_UPCOMING_CALENDAR_EVENTS_SWEEP_LOGIC_FUNCTION_UNIVERSAL_IDENTIFIER,
   name: 'enqueue-upcoming-calendar-events-sweep',
   description:
-    'Enqueues the upcoming calendar events sweep at a stable workspace-specific delay to distribute Twenty API traffic.',
+    'Enqueues the upcoming calendar events sweep at a stable workspace-specific delay to distribute ENJAZ FORCE API traffic.',
   timeoutSeconds: 30,
   handler: enqueueUpcomingCalendarEventsSweepHandler,
   cronTriggerSettings: {

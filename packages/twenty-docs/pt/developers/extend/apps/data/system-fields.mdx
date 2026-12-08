@@ -1,11 +1,11 @@
 ---
 title: Referenciando metadados de sistema
-description: Resolva os identificadores universais determinísticos dos metadados que o Twenty provisiona automaticamente em cada objeto, para que seu app possa referenciá-los sem hardcoding.
+description: Resolva os identificadores universais determinísticos dos metadados que o ENJAZ FORCE provisiona automaticamente em cada objeto, para que seu app possa referenciá-los sem hardcoding.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
-Todo objeto no Twenty vem com **metadados de sistema** que você nunca declara explicitamente, como um conjunto de campos e uma visualização principal de lista com suas colunas. O servidor cria tudo isso quando o objeto é provisionado, e o conjunto cresce conforme o Twenty cresce.
+Todo objeto no ENJAZ FORCE vem com **metadados de sistema** que você nunca declara explicitamente, como um conjunto de campos e uma visualização principal de lista com suas colunas. O servidor cria tudo isso quando o objeto é provisionado, e o conjunto cresce conforme o ENJAZ FORCE cresce.
 
 Como você não o declara, não existe nenhuma constante `universalIdentifier` para você importar. Em vez disso, o servidor **deriva** cada identificador de forma determinística, e o `twenty-sdk` expõe a mesma derivação para que seu manifesto possa resolver o valor exato que o servidor usa.
 
@@ -19,7 +19,7 @@ Então, como você referencia `createdAt` como uma coluna em uma [visualização
 
 ### O Problema
 
-Desde o Twenty 2.19, o identificador universal de um campo de sistema é **derivado deterministicamente** pelo servidor a partir de três entradas: o identificador universal do aplicativo, o identificador universal do objeto e o nome do campo. Inventar um id e deixá-lo hardcoded não funciona: ele não corresponde a nada no servidor, e a sincronização rejeita a referência pendente:
+Desde o ENJAZ FORCE 2.19, o identificador universal de um campo de sistema é **derivado deterministicamente** pelo servidor a partir de três entradas: o identificador universal do aplicativo, o identificador universal do objeto e o nome do campo. Inventar um id e deixá-lo hardcoded não funciona: ele não corresponde a nada no servidor, e a sincronização rejeita a referência pendente:
 
 ```
 Dev sync failed: viewField: INVALID_VIEW_DATA: Field metadata not found
@@ -96,7 +96,7 @@ O mesmo id resolvido funciona em qualquer lugar onde se espera um `fieldMetadata
 ### Campos de relação do sistema
 
 <Note>
-  `getSystemRelationFieldUniversalIdentifier` está disponível a partir da versão 2.23 do `twenty-sdk` e requer um servidor Twenty na versão 2.23 ou posterior.
+  `getSystemRelationFieldUniversalIdentifier` está disponível a partir da versão 2.23 do `twenty-sdk` e requer um servidor ENJAZ FORCE na versão 2.23 ou posterior.
 </Note>
 
 Além dos campos escalares de sistema acima, o servidor também provisiona quatro **campos de relação de sistema** em cada objeto: `timelineActivities`, `attachments`, `noteTargets` e `taskTargets`, cada um apontando para o objeto de relação padrão correspondente.
@@ -142,7 +142,7 @@ Assim como acontece com campos de sistema escalares, o id resolvido funciona em 
 
 <Note>
   `getSystemViewUniversalIdentifier` e `getSystemViewFieldUniversalIdentifier`
-  estão disponíveis a partir da versão 2.26 do `twenty-sdk` e requerem um servidor Twenty na versão 2.26 ou posterior.
+  estão disponíveis a partir da versão 2.26 do `twenty-sdk` e requerem um servidor ENJAZ FORCE na versão 2.26 ou posterior.
 </Note>
 
 O servidor também provisiona uma **visualização de sistema** em cada objeto: a visualização principal de lista (`All {objectLabelPlural}`, com chave `ViewKey.INDEX` (derivada com `SYSTEM_VIEW_KEYS.INDEX`)), com uma coluna por campo exibível. Assim como os campos de relação de sistema, seus identificadores são derivados **sem usar nomes**, então renomear um objeto ou um campo nunca os altera.
@@ -180,7 +180,7 @@ const rocketNameColumnId = getSystemViewFieldUniversalIdentifier({
 });
 ```
 
-Observe o primeiro argumento: uma coluna é colocada em namespace pelo aplicativo proprietário do **campo que ela exibe**, não pelo que é proprietário da visualização. Um campo que seu app adiciona a um objeto padrão tem sua coluna derivada sob o seu aplicativo, em uma visualização de propriedade do Twenty.
+Observe o primeiro argumento: uma coluna é colocada em namespace pelo aplicativo proprietário do **campo que ela exibe**, não pelo que é proprietário da visualização. Um campo que seu app adiciona a um objeto padrão tem sua coluna derivada sob o seu aplicativo, em uma visualização de propriedade do ENJAZ FORCE.
 
 <Warning>
   As visualizações de sistema e suas colunas são **de propriedade do servidor**: resolva seus identificadores
@@ -191,9 +191,9 @@ Observe o primeiro argumento: uma coluna é colocada em namespace pelo aplicativ
   `defineViewField()` para esse mesmo campo em uma visualização de sistema entra em conflito com ela.
 </Warning>
 
-## Objetos Padrão do Twenty
+## Objetos Padrão do ENJAZ FORCE
 
-Para um objeto **padrão** do Twenty (Person, Company, Opportunity, …), você não precisa derivar nada: os identificadores são constantes pré‑computadas que você pode importar diretamente, tanto para campos quanto para visualizações.
+Para um objeto **padrão** do ENJAZ FORCE (Person, Company, Opportunity, …), você não precisa derivar nada: os identificadores são constantes pré‑computadas que você pode importar diretamente, tanto para campos quanto para visualizações.
 
 ```ts
 import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

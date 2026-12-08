@@ -1,12 +1,12 @@
 # CLI And Sync
 
-Use this reference for Twenty app CLI command behavior, remotes, authentication, sync, validation commands, build, deploy, logs, function execution, and CI/CD troubleshooting.
+Use this reference for ENJAZ FORCE app CLI command behavior, remotes, authentication, sync, validation commands, build, deploy, logs, function execution, and CI/CD troubleshooting.
 
 Use `../develop-app/app-structure.md` only for app file layout and post-entity-edit validation checklists.
 
 ## App Checks
 
-Before running operational commands, confirm the current directory is a Twenty app and inspect the active scripts and remotes:
+Before running operational commands, confirm the current directory is an ENJAZ FORCE app and inspect the active scripts and remotes:
 
 ```bash
 test -f package.json
@@ -45,7 +45,7 @@ If a validation command fails because of entity definitions, switch to `develop-
 
 ## Remotes
 
-A remote is a Twenty server that the app can sync or deploy to. Credentials are managed by the standalone CLI. Use `twenty auth login` and `twenty remote list`.
+A remote is an ENJAZ FORCE server that the app can sync or deploy to. Credentials are managed by the standalone CLI. Use `twenty auth login` and `twenty remote list`.
 
 Common commands:
 
@@ -53,7 +53,7 @@ Common commands:
 # Add a remote interactively.
 twenty auth login
 
-# Connect to a local Twenty server.
+# Connect to a local ENJAZ FORCE server.
 twenty auth login --url http://localhost:2020
 
 # Add a remote non-interactively.
@@ -142,7 +142,7 @@ Build before deploy when the user asks for release readiness or when debugging p
 twenty app build
 ```
 
-Publish an app to npm, or publish privately to a configured Twenty server registry:
+Publish an app to npm, or publish privately to a configured ENJAZ FORCE server registry:
 
 ```bash
 twenty app publish
@@ -179,7 +179,7 @@ Integration tests install and uninstall the app on their target server, so run t
 
 ## Local development environment
 
-`twenty local start` runs a complete local Twenty instance, including web UI,
+`twenty local start` runs a complete local ENJAZ FORCE instance, including web UI,
 API, worker and databases. Docker must be running with a local socket context.
 No app directory or saved remote is required. Login remains separate:
 `twenty auth login --url http://localhost:2020 --name local`.

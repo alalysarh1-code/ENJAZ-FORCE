@@ -12,7 +12,7 @@ export const validateServerUrl = (value: string): string => {
     url.pathname !== '/'
   ) {
     throw new Error(
-      i18n._('Enter your Twenty workspace URL, using HTTPS or localhost.'),
+      i18n._('Enter your ENJAZ FORCE workspace URL, using HTTPS or localhost.'),
     );
   }
   return url.origin;

@@ -110,7 +110,7 @@ Las partes renderizadas conservan los atributos nativos, controladores, referenc
 
 ## Objetos y elementos agrupados {#object-and-grouped-items}
 
-Los elementos pueden ser cadenas u objetos arbitrarios. Usa `itemToStringValue` para proporcionar el texto usado para el filtrado, el completado y el envío de formularios. Los objetos con la forma `{ value, label }` usan su etiqueta automáticamente. Renderiza el mismo valor de elemento proporcionado a través de Root; no se requiere ninguna forma de elemento específica de Twenty ni prop de igualdad de selección. Autocomplete gestiona la entrada de texto en lugar de un valor de objeto seleccionado independiente.
+Los elementos pueden ser cadenas u objetos arbitrarios. Usa `itemToStringValue` para proporcionar el texto usado para el filtrado, el completado y el envío de formularios. Los objetos con la forma `{ value, label }` usan su etiqueta automáticamente. Renderiza el mismo valor de elemento proporcionado a través de Root; no se requiere ninguna forma de elemento específica de ENJAZ FORCE ni prop de igualdad de selección. Autocomplete gestiona la entrada de texto en lugar de un valor de objeto seleccionado independiente.
 
 Para datos agrupados, pasa grupos con un array `items`. Root conserva el tipo de elemento para `itemToStringValue` y `onItemHighlighted`. Renderiza los elementos secundarios filtrados de cada grupo mediante `Group` y `Collection`:
 
@@ -178,7 +178,7 @@ export const GroupedCityInput = () => (
 
 <StoryEmbed storyId="ui-input-autocomplete-collections--grouped-objects" title="Sugerencias de objetos agrupados" height={440} />
 
-`Item.startIcon`, `Item.endIcon` y `Item.description` proporcionan contenido complementario. Compón `Trigger` y `Clear` con [Button](/es/ui/primitives/input/button) de Twenty UI mediante `render`. `Icon` puede contener un icono de `twenty-ui/icon`. Mantén `Status` y `Empty` montados mientras actualizas sus elementos secundarios para que los lectores de pantalla puedan anunciar los cambios.
+`Item.startIcon`, `Item.endIcon` y `Item.description` proporcionan contenido complementario. Compón `Trigger` y `Clear` con [Button](/es/ui/primitives/input/button) de ENJAZ FORCE UI mediante `render`. `Icon` puede contener un icono de `twenty-ui/icon`. Mantén `Status` y `Empty` montados mientras actualizas sus elementos secundarios para que los lectores de pantalla puedan anunciar los cambios.
 
 ## Filtrado externo y sugerencias del servidor {#external-filtering-and-server-suggestions}
 
@@ -229,7 +229,7 @@ Mantén Root montado cuando los resultados lleguen de forma asíncrona. Controla
 
 ## Composición de entrada y formularios nativos {#input-composition-and-native-forms}
 
-`Input` acepta `size="sm"` o `size="md"` y usa los mismos estilos que [Input](/es/ui/primitives/input/input). Compónlo con una entrada existente mediante `render`. El control compuesto controla entonces su apariencia: `Input` no añade estilos de Input e ignora `size`, pero sigue pasando tu `className`, atributos nativos, controladores, ref y atributos de estado. Reenvíalos al elemento input real. Renderiza `Input` de Twenty UI para mantener la apariencia estándar.
+`Input` acepta `size="sm"` o `size="md"` y usa los mismos estilos que [Input](/es/ui/primitives/input/input). Compónlo con una entrada existente mediante `render`. El control compuesto controla entonces su apariencia: `Input` no añade estilos de Input e ignora `size`, pero sigue pasando tu `className`, atributos nativos, controladores, ref y atributos de estado. Reenvíalos al elemento input real. Renderiza `Input` de ENJAZ FORCE UI para mantener la apariencia estándar.
 
 `InputGroup` proporciona diseño y un ancla sin añadir bordes a la entrada. Puede contener chips o representar un contenedor existente. Usa [InputGroup](/es/ui/primitives/input/input-group) mediante su prop `render` cuando todo el grupo necesite el estilo de entrada, como ocurre con las sugerencias de objetos agrupados. Un `Input` sin `render` dentro de él elimina su propio borde. Asigne a la entrada una etiqueta accesible o compóngala con [Field](/es/ui/primitives/input/field).
 

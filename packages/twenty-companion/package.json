@@ -1,9 +1,9 @@
 {
   "name": "@twentyhq/companion",
-  "productName": "Twenty",
+  "productName": "ENJAZ FORCE",
   "version": "0.1.0",
   "private": true,
-  "description": "See upcoming meetings, record calls, and open transcripts and summaries in your Twenty workspace.",
+  "description": "See upcoming meetings, record calls, and open transcripts and summaries in your ENJAZ FORCE workspace.",
   "license": "AGPL-3.0",
   "type": "module",
   "main": "dist/main.cjs",

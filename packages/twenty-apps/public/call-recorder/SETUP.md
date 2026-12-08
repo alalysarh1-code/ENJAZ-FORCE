@@ -1,10 +1,10 @@
 # Call Recorder — Self-hosting setup
 
-This guide is for Twenty **server admins**. It covers connecting Call Recorder
+This guide is for ENJAZ FORCE **server admins**. It covers connecting Call Recorder
 to the recording service (Recall.ai), the environment variables it reads, and
 how to wire up the webhook.
 
-If you're on **Twenty Cloud**, these credentials may already be configured —
+If you're on **ENJAZ FORCE Cloud**, these credentials may already be configured —
 check with your workspace before setting them.
 
 ## What you need to wire up
@@ -32,7 +32,7 @@ Set these on the application registration after installing
 |---|---|---|
 | `RECALL_API_KEY` | Yes | Recall.ai API key for the configured region; used to schedule, update, and cancel bots. |
 | `RECALL_REGION` | No | Recall.ai region for API requests. Defaults to `eu-central-1` (Europe / Frankfurt). |
-| `CALL_RECORDER_RECORDING_RETENTION_HOURS` | No | How long Recall.ai retains the source media after processing. Defaults to `166` hours (6 days 22 hours), just under Recall's 168-hour free-storage window. Values above `168` may incur Recall storage charges. Twenty's ingested copy is unaffected. |
+| `CALL_RECORDER_RECORDING_RETENTION_HOURS` | No | How long Recall.ai retains the source media after processing. Defaults to `166` hours (6 days 22 hours), just under Recall's 168-hour free-storage window. Values above `168` may incur Recall storage charges. ENJAZ FORCE's ingested copy is unaffected. |
 | `RECALL_WEBHOOK_SECRET` | Yes | Svix signing secret (`whsec_…`) used to verify incoming Recall webhooks. |
 
 > **Calendar scheduling** (`CALL_RECORDER_CALENDAR_BOT_SCHEDULING_ENABLED`,
@@ -85,7 +85,7 @@ ingested. Recall produces only the artifacts requested at bot creation (mixed
 MP3 + MP4); if processing fails, the recording is marked `FAILED`.
 
 Recall.ai retains the source media for a limited window (about seven days by
-default) to stay inside its free-storage window. Twenty ingests and stores the
+default) to stay inside its free-storage window. ENJAZ FORCE ingests and stores the
 video, audio, and transcript in its own storage, so they remain available after
 Recall's media expires.
 

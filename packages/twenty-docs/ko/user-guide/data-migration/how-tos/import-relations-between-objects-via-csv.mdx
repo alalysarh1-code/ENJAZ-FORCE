@@ -21,7 +21,7 @@ description: CSV 가져오기 중 레코드 연결에 대한 완전한 단계별
 
 "one" 쪽은 **상위**입니다. "many" 쪽은 **하위**입니다.
 
-### Twenty에서 흔한 관계 {#common-relations-in-twenty}
+### ENJAZ FORCE에서 흔한 관계 {#common-relations-in-twenty}
 
 | 관계      | "One" 쪽(상위) | "Many" 쪽(하위) |
 | ------- | ----------- | ------------ |
@@ -41,7 +41,7 @@ description: CSV 가져오기 중 레코드 연결에 대한 완전한 단계별
 
 ## 2단계: 상위 레코드를 먼저 가져오기 {#step-2-import-the-parent-records-first}
 
-참조하려면 상위("one" 쪽) 레코드가 Twenty에 먼저 존재해야 합니다.
+참조하려면 상위("one" 쪽) 레코드가 ENJAZ FORCE에 먼저 존재해야 합니다.
 
 **가져오기 순서:**
 
@@ -73,7 +73,7 @@ description: CSV 가져오기 중 레코드 연결에 대한 완전한 단계별
 
 `id`가 필요하다면:
 
-1. Twenty에서 상위 레코드를 내보내세요
+1. ENJAZ FORCE에서 상위 레코드를 내보내세요
 2. 내보내기에는 `id` 열이 포함됩니다
 3. 이 ID를 하위 레코드 파일에서 사용하세요
 
@@ -119,7 +119,7 @@ Bob,Johnson,bob@techstart.io,Developer,https://techstart.io
 <Warning>
 **도메인 형식이 중요합니다!**
 
-`https://domain.com`을 사용하세요(`domain.com`만 사용하지 마세요). 이는 Twenty가 회사 도메인을 저장하는 방식과 일치하며, 매칭 오류를 방지합니다.
+`https://domain.com`을 사용하세요(`domain.com`만 사용하지 마세요). 이는 ENJAZ FORCE가 회사 도메인을 저장하는 방식과 일치하며, 매칭 오류를 방지합니다.
 </Warning>
 
 ### 중요 규칙 {#important-rules}
@@ -139,7 +139,7 @@ Bob,Johnson,bob@techstart.io,Developer,https://techstart.io
 5. 나머지 매핑을 완료하세요
 6. 오류를 검토하고 확인하세요
 
-Twenty가 각 하위 레코드를 일치하는 상위에 자동으로 연결합니다.
+ENJAZ FORCE가 각 하위 레코드를 일치하는 상위에 자동으로 연결합니다.
 
 ## 7단계: 가져오기 확인 {#step-7-verify-the-import}
 
@@ -157,8 +157,8 @@ Twenty가 각 하위 레코드를 일치하는 상위에 자동으로 연결합�
 | **잘못된 도메인 형식**  | `https://acme.com` 대신 `acme.com`을 사용함 | `https://`가 포함된 전체 URL 형식을 사용하세요 |
 | **여러 개의 고유 필드** | `companyId`와 `companyDomain`을 둘 다 매핑함 | 고유 식별자를 하나만 매핑하세요                |
 | **관계 필드 누락**    | 데이터 모델에 관계 필드가 존재하지 않음                | 가져오기 전에 **설정 → 데이터 모델**에서 생성하세요  |
-| **존재하지 않는 레코드** | 상위 레코드가 Twenty에 존재하지 않음               | 상위 레코드를 먼저 가져오거나, 오타를 확인하세요      |
-| **대소문자 불일치**    | 파일에는 `Acme.com`, Twenty에는 `acme.com`  | 대소문자가 정확히 일치하는지 확인하세요            |
+| **존재하지 않는 레코드** | 상위 레코드가 ENJAZ FORCE에 존재하지 않음               | 상위 레코드를 먼저 가져오거나, 오타를 확인하세요      |
+| **대소문자 불일치**    | 파일에는 `Acme.com`, ENJAZ FORCE에는 `acme.com`  | 대소문자가 정확히 일치하는지 확인하세요            |
 
 ## 워크스페이스 구성원에 연결하기 {#linking-to-workspace-members}
 
@@ -178,7 +178,7 @@ Review proposal,jane@yourcompany.com
 <AccordionGroup>
   <Accordion title="상위 레코드에 도메인이나 이메일이 없으면 어떻게 하나요?">
     다음 두 가지 옵션이 있습니다:
-    1. Twenty의 `id`를 사용하세요(상위 레코드를 내보내 ID를 가져오세요)
+    1. ENJAZ FORCE의 `id`를 사용하세요(상위 레코드를 내보내 ID를 가져오세요)
     2. 데이터 모델에 사용자 지정 고유 필드를 만들어 이전 시스템의 외부 ID를 저장하세요
   </Accordion>
 

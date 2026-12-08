@@ -1,25 +1,25 @@
 # Slack — Self-hosting setup
 
-This guide is for Twenty **server admins**. It covers creating the Slack app
-Twenty connects to, the server variables it reads, and the extra wiring the
+This guide is for ENJAZ FORCE **server admins**. It covers creating the Slack app
+ENJAZ FORCE connects to, the server variables it reads, and the extra wiring the
 conversational assistant needs.
 
-If you're on **Twenty Cloud**, these credentials may already be configured —
+If you're on **ENJAZ FORCE Cloud**, these credentials may already be configured —
 check with your workspace before setting them.
 
 ## What you need to wire up
 
-Twenty connects to a **Slack app that you create and own**. Three things must be
+ENJAZ FORCE connects to a **Slack app that you create and own**. Three things must be
 configured:
 
 1. A **Slack app** with the right bot scopes and redirect URL, so workspaces can
    authorize it.
-2. Its **client ID and secret**, set as server variables on the Twenty
+2. Its **client ID and secret**, set as server variables on the ENJAZ FORCE
    application registration.
 3. For the conversational assistant, a **signing secret**, **event
    subscriptions** and **interactivity**, so Slack can reach your deployment.
 
-Use a dedicated Slack app — do not reuse one across Twenty apps.
+Use a dedicated Slack app — do not reuse one across ENJAZ FORCE apps.
 
 ## Creating the Slack app
 
@@ -40,7 +40,7 @@ the `assistant:write` scope.
 
 ### Bot token scopes
 
-Twenty uses Slack's bot OAuth (`oauth/v2/authorize` with `scope=…`), so scopes
+ENJAZ FORCE uses Slack's bot OAuth (`oauth/v2/authorize` with `scope=…`), so scopes
 must be added under **OAuth & Permissions → Bot Token Scopes** and not only
 under **User Token Scopes**. Every scope requested at connect time must appear
 there, since Slack validates the set:
@@ -70,7 +70,7 @@ disconnect and **Add connection** again.
 
 ### Redirect URL
 
-Set it to the origin your Twenty **server** uses for API routes, not the SPA:
+Set it to the origin your ENJAZ FORCE **server** uses for API routes, not the SPA:
 
 ```text
 https://<your-twenty-host>/auth/apps/callback
@@ -81,14 +81,14 @@ Local monorepo dev is usually `http://localhost:3000` — confirm the port
 
 > **Do not enable Slack's PKCE opt-in.** The manifest leaves it off, and it
 > should stay off. Turning it on marks the app a **public client**, which is
-> one-way and reversible only by Slack support, and Twenty always sends the
+> one-way and reversible only by Slack support, and ENJAZ FORCE always sends the
 > client secret on the token exchange, so a public-client app is liable to have
 > that exchange rejected. It also makes Slack treat `http://localhost…` as a
 > *desktop* redirect, and desktop redirects cannot request bot scopes, which
 > breaks local dev outright. See Slack's
 > [Using PKCE](https://docs.slack.dev/authentication/using-pkce) docs.
 >
-> This is separate from Twenty sending a PKCE challenge on the authorize
+> This is separate from ENJAZ FORCE sending a PKCE challenge on the authorize
 > request, which it does regardless of this setting.
 
 ## Server variables
@@ -137,7 +137,7 @@ Under **Subscribe to bot events**, add:
 
 - `app_home_opened` — a user opened the bot's Messages tab; sets the suggested prompts
 - `app_mention` — mentions of the bot in a channel
-- `link_shared` — a Twenty record link was pasted or posted; renders the record link preview (see Record link previews)
+- `link_shared` — an ENJAZ FORCE record link was pasted or posted; renders the record link preview (see Record link previews)
 - `entity_details_requested` — a user expanded a record link preview; fills the side panel with the record's details
 - `message.im` — direct messages to the bot
 - `message.channels` — replies in public-channel threads, for un-mentioned follow-ups
@@ -292,13 +292,13 @@ re-fire) and people who joined Slack after connection.
 
 ## Record link previews (work objects)
 
-Pasting a link to a Twenty person, company, opportunity, note or task renders it
+Pasting a link to an ENJAZ FORCE person, company, opportunity, note or task renders it
 as a [work object](https://docs.slack.dev/messaging/work-objects) preview: a card
 carrying the record's name and a few key fields. The card appears as soon as the
 link is pasted into the composer, before the message is sent. Optional — skip
 this section and links stay plain text.
 
-Register the domain of your Twenty **front** URL under **Event Subscriptions →
+Register the domain of your ENJAZ FORCE **front** URL under **Event Subscriptions →
 App unfurl domains**: the workspace URL members open, without the scheme, for
 example `crm.example.com`. Apps created from the manifest have
 `<your-twenty-front-host>` preconfigured; replace it before pasting. Slack only
@@ -327,7 +327,7 @@ records, so no card renders and nothing in the logs says why.
 
 Slack stamps your Slack app's icon on the corner of every record card for
 attribution, and an app without one gets Slack's generic placeholder. Upload the
-Twenty logo (or your own) under **Basic Information → Display Information → App
+ENJAZ FORCE logo (or your own) under **Basic Information → Display Information → App
 icon**; icons cannot be set from a manifest.
 
 Previews are rendered only when the person who posted the link maps to a
@@ -351,7 +351,7 @@ configured.
   feature enabled, opening the bot's Messages tab shows clickable example
   prompts, refreshed on every open.
 - **Direct messages.** Each new message in the bot's Messages tab starts its own
-  conversation thread: the bot shows a "Twenty is thinking…" status while it
+  conversation thread: the bot shows a "ENJAZ FORCE is thinking…" status while it
   works, replies in the thread, and titles the thread after the question.
   Context is scoped to the thread, not the whole DM history.
 - **Channel mentions.** The bot shows its thinking status in the mention's
@@ -374,9 +374,9 @@ configured.
   answer out of the channel. It fires once per channel for 30 days, and only for
   the bot's own join — humans joining afterwards trigger nothing. Skip the
   subscription if you would rather it arrived silently.
-- **One Slack workspace per Twenty workspace.** Connecting Slack claims that
-  Slack team for the connecting Twenty workspace, and on the same server a
-  second Twenty workspace connecting the same team is rejected. Removing the last
+- **One Slack workspace per ENJAZ FORCE workspace.** Connecting Slack claims that
+  Slack team for the connecting ENJAZ FORCE workspace, and on the same server a
+  second ENJAZ FORCE workspace connecting the same team is rejected. Removing the last
   connection using it releases the claim, and so does uninstalling the app or
   removing it on the Slack side — with `app_uninstalled` and `tokens_revoked` subscribed,
   Slack reports the removal and the claim is released. The dead connection still
@@ -404,7 +404,7 @@ Fields use camelCase in the step UI:
 | Slack reports *"didn't respond with the value of the challenge parameter"* | `SLACK_WEBHOOK_SECRET` is not set, so the handshake fails signature verification | Set it on the application registration, then re-save the Request URL |
 | The bot answers mentions but ignores thread follow-ups | `channels:history` / `groups:history` missing, the bot isn't in the channel, or the 24-hour window lapsed | Confirm the subscriptions and scopes, invite the bot, and mention it again to reopen the thread |
 | Feedback buttons show a warning when clicked | **Interactivity & Shortcuts** is not enabled, or its Request URL is wrong | Enable it and set the `slack-interactivity-resolver` URL above |
-| Connecting is rejected because the Slack team is already claimed | Another Twenty workspace on this server has connected the same Slack team | Remove the connection on that workspace, or uninstall the app there, to release the claim |
+| Connecting is rejected because the Slack team is already claimed | Another ENJAZ FORCE workspace on this server has connected the same Slack team | Remove the connection on that workspace, or uninstall the app there, to release the claim |
 | A manual link stays *Awaiting consent* | The person has not answered the consent DM, or `im:write` was not granted so it was never sent | Resend the request from the **Slack user links** settings section; if nothing arrives, reconnect to grant `im:write` |
 | The bot declines a person with *"not linked"* instead of answering | The Slack account has no link, or its verified email no longer matches the member | Check the link's status in the settings section and link the account by hand if the email cannot match |
 | The bot asks a linked member to mention it in a new message | The message was not addressed to the assistant, such as a reply in a followed thread from someone who never mentioned it there | Mention the assistant in a new message |

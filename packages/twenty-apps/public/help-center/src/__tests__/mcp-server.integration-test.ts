@@ -6,7 +6,7 @@ import { APPLICATION_UNIVERSAL_IDENTIFIER } from 'src/constants/universal-identi
 import helpCenterMcpServer from 'src/mcp-servers/help-center';
 
 describe('App installation', () => {
-  it('registers the public Twenty documentation MCP server', async () => {
+  it('registers the public ENJAZ FORCE documentation MCP server', async () => {
     const client = new MetadataApiClient();
 
     const { findManyApplications } = await client.query({

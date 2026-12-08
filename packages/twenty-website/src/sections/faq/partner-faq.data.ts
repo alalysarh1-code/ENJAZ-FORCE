@@ -13,7 +13,7 @@ export const PARTNER_FAQ_QUESTIONS: readonly FaqQuestion[] = [
   },
   {
     question: msg`How are partners vetted?`,
-    answer: msg`Every partner is certified by Twenty and reviewed on delivered projects, technical depth, and customer feedback before joining the directory.`,
+    answer: msg`Every partner is certified by ENJAZ FORCE and reviewed on delivered projects, technical depth, and customer feedback before joining the directory.`,
   },
   {
     question: msg`Can a partner run my migration?`,
@@ -21,10 +21,10 @@ export const PARTNER_FAQ_QUESTIONS: readonly FaqQuestion[] = [
   },
   {
     question: msg`Do partners support self-hosting?`,
-    answer: msg`Yes. Some partners specialise in deploying, upgrading, and operating self-hosted Twenty instances on your own infrastructure.`,
+    answer: msg`Yes. Some partners specialise in deploying, upgrading, and operating self-hosted ENJAZ FORCE instances on your own infrastructure.`,
   },
   {
     question: msg`How do I become a partner?`,
-    answer: msg`Agencies and freelancers apply through the Twenty partner program page, which lists the requirements and carries the application form.`,
+    answer: msg`Agencies and freelancers apply through the ENJAZ FORCE partner program page, which lists the requirements and carries the application form.`,
   },
 ];

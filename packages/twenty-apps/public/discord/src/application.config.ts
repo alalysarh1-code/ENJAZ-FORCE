@@ -7,11 +7,11 @@ import {
 
 export default defineApplication({
   universalIdentifier: APPLICATION_UNIVERSAL_IDENTIFIER,
-  displayName: 'Twenty Discord',
+  displayName: 'ENJAZ FORCE Discord',
   description:
-    'Connect Discord to Twenty. Workflow steps post, update, and delete bot messages and add reactions using a Discord bot token shared across the deployment.',
+    'Connect Discord to ENJAZ FORCE. Workflow steps post, update, and delete bot messages and add reactions using a Discord bot token shared across the deployment.',
   logoUrl: 'public/twenty-discord.svg',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Communication',
   websiteUrl: 'https://docs.twenty.com/developers/extend/apps/getting-started',
   termsUrl: 'https://www.twenty.com/terms',

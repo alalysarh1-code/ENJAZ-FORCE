@@ -1,15 +1,15 @@
 ---
 title: Servidor MCP
-description: Conecta asistentes de IA a tu espacio de trabajo de Twenty mediante el Model Context Protocol.
+description: Conecta asistentes de IA a tu espacio de trabajo de ENJAZ FORCE mediante el Model Context Protocol.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen {#overview}
 
-Twenty expone un servidor [MCP](https://modelcontextprotocol.io/) para que los asistentes de IA — Claude Desktop, Claude Code, Cursor, ChatGPT y otros — puedan leer y escribir tus datos de CRM mediante lenguaje natural.
+ENJAZ FORCE expone un servidor [MCP](https://modelcontextprotocol.io/) para que los asistentes de IA — Claude Desktop, Claude Code, Cursor, ChatGPT y otros — puedan leer y escribir tus datos de CRM mediante lenguaje natural.
 
-Usa tu **URL del espacio de trabajo** (la URL que utilizas para acceder a Twenty) como el punto de acceso MCP. En Twenty Cloud, la URL de tu espacio de trabajo puede ser `https://{mycompany}.twenty.com` o un dominio personalizado. El servidor está disponible en:
+Usa tu **URL del espacio de trabajo** (la URL que utilizas para acceder an ENJAZ FORCE) como el punto de acceso MCP. En ENJAZ FORCE Cloud, la URL de tu espacio de trabajo puede ser `https://{mycompany}.twenty.com` o un dominio personalizado. El servidor está disponible en:
 
 | Entorno             | Punto de acceso MCP                                                             |
 | ------------------- | ------------------------------------------------------------------------------- |
@@ -43,7 +43,7 @@ Agrega esto a la configuración de tu cliente MCP, reemplazando `{your-workspace
 
 Eso es todo: no se necesita clave de API. Cuando el cliente se conecte por primera vez, hará lo siguiente:
 
-1. Descubrir los metadatos de OAuth de Twenty a través de `/.well-known/oauth-protected-resource` y `/.well-known/oauth-authorization-server`
+1. Descubrir los metadatos de OAuth de ENJAZ FORCE a través de `/.well-known/oauth-protected-resource` y `/.well-known/oauth-authorization-server`
 2. Registrarse como cliente OAuth mediante registro dinámico de clientes (RFC 7591)
 3. Abrir tu navegador para autorizar el acceso
 4. Recibir tokens y conectarse al servidor MCP
@@ -78,7 +78,7 @@ Para crear una clave de API, ve a **Settings → Developers → API → + Create
 
 ### 1. Copia la configuración {#1-copy-the-config}
 
-Ve a **Settings → AI → MCP** en Twenty. Elige tu método de autenticación (OAuth o API Key), copia el fragmento JSON (ya usará la URL de tu espacio de trabajo) y pégalo en el archivo de configuración de tu cliente MCP.
+Ve a **Settings → AI → MCP** en ENJAZ FORCE. Elige tu método de autenticación (OAuth o API Key), copia el fragmento JSON (ya usará la URL de tu espacio de trabajo) y pégalo en el archivo de configuración de tu cliente MCP.
 
 | Cliente            | Ubicación del archivo de configuración                                                                                                                              |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -89,7 +89,7 @@ Ve a **Settings → AI → MCP** en Twenty. Elige tu método de autenticación (
 
 ### 2. Conectar {#2-connect}
 
-Reinicia tu cliente MCP (o recarga la configuración). Si usas OAuth, se te redirigirá a Twenty para autorizar el acceso. Si usas una clave de API, la conexión es inmediata.
+Reinicia tu cliente MCP (o recarga la configuración). Si usas OAuth, se te redirigirá an ENJAZ FORCE para autorizar el acceso. Si usas una clave de API, la conexión es inmediata.
 
 ### 3. Empieza a usarlo {#3-start-using-it}
 
@@ -136,7 +136,7 @@ Las conexiones MCP heredan los permisos del usuario autenticado (OAuth) o del ro
 
 ## Configuración autohospedada {#self-hosted-configuration}
 
-Para instancias autohospedadas, reemplaza `{your-workspace-url}` por la URL de tu servidor. Asegúrate de que `SERVER_URL` en tu entorno coincida con la URL pública de tu instancia de Twenty — se utiliza para generar los metadatos de descubrimiento de OAuth.
+Para instancias autohospedadas, reemplaza `{your-workspace-url}` por la URL de tu servidor. Asegúrate de que `SERVER_URL` en tu entorno coincida con la URL pública de tu instancia de ENJAZ FORCE — se utiliza para generar los metadatos de descubrimiento de OAuth.
 
 ```bash
 SERVER_URL=https://twenty.yourcompany.com

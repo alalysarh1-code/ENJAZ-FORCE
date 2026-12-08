@@ -13,7 +13,7 @@ Rispondi alle email in arrivo in pochi secondi — non ore. Questo flusso di lav
 
 Ogni email include un'intestazione nascosta `Message-ID` — un'impronta univoca assegnata dal server di posta del mittente. Quando rispondi a un'email, il tuo client di posta imposta un'intestazione `In-Reply-To` che fa riferimento a quell'impronta. È così che Gmail, Outlook e tutti gli altri client raggruppano i messaggi nei thread.
 
-In Twenty, quell'impronta è memorizzata come `headerMessageId` sull'oggetto Message. Il tuo flusso di lavoro la recupera e la passa al campo In-Reply-To dell'azione Send Email.
+In ENJAZ FORCE, quell'impronta è memorizzata come `headerMessageId` sull'oggetto Message. Il tuo flusso di lavoro la recupera e la passa al campo In-Reply-To dell'azione Send Email.
 
 ## Creazione del flusso di lavoro {#building-the-workflow}
 
@@ -25,7 +25,7 @@ Vai a **Flussi di lavoro** nella barra laterale e fai clic su **New Workflow**.
 
 Scegli **Record is created** e seleziona **Messages**.
 
-Ogni volta che un'email arriva in Twenty, questo si attiva.
+Ogni volta che un'email arriva in ENJAZ FORCE, questo si attiva.
 
 <img src="/images/user-guide/workflows/auto-reply/workflow-overview.png" style={{width:'100%'}} />
 
@@ -118,7 +118,7 @@ Attiva il flusso di lavoro, quindi invia un'email di prova alla casella di posta
 
 ## Idee per sviluppare ulteriormente {#ideas-to-build-on}
 
-* **Rispondi solo ai VIP** — aggiungi un ramo che controlli il dominio del mittente o se esiste come Contatto in Twenty
+* **Rispondi solo ai VIP** — aggiungi un ramo che controlli il dominio del mittente o se esiste come Contatto in ENJAZ FORCE
 * **Instrada in base all'intento** — usa prompt distinti di AI Agent per gestire le richieste commerciali in modo diverso rispetto a quelle di supporto
 * **Arricchisci prima di rispondere** — aggiungi un passaggio Search Records per inserire nel prompt dell'AI l'azienda del mittente o la cronologia delle trattative per risposte più personalizzate
 

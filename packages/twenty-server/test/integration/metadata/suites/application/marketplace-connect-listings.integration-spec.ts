@@ -6,7 +6,7 @@ import { type CoreEntityCacheService } from 'src/engine/core-entity-cache/servic
 import { MARKETPLACE_CATALOG_CACHE_ENTITY_ID } from 'src/engine/core-modules/application/application-marketplace/constants/marketplace-apps-cache.constant';
 import { TWENTY_CLI_APPLICATION_REGISTRATION } from 'src/engine/workspace-manager/twenty-standard-application/constants/twenty-cli-application-registration.constant';
 
-const CONNECT_LISTING_NAMES = ['Claude', 'ChatGPT', 'Twenty CLI'];
+const CONNECT_LISTING_NAMES = ['Claude', 'ChatGPT', 'ENJAZ FORCE CLI'];
 
 const findManyMarketplaceAppsQuery = gql`
   query FindManyMarketplaceApps {
@@ -48,7 +48,7 @@ describe('Marketplace connect listings', () => {
     ).invalidate('marketplaceCatalog', MARKETPLACE_CATALOG_CACHE_ENTITY_ID);
   });
 
-  it('should list Claude, ChatGPT and the Twenty CLI first, each with a connect link', async () => {
+  it('should list Claude, ChatGPT and the ENJAZ FORCE CLI first, each with a connect link', async () => {
     const response = await makeMetadataApiRequest({
       query: findManyMarketplaceAppsQuery,
     });
@@ -71,7 +71,7 @@ describe('Marketplace connect listings', () => {
     }
   });
 
-  it('should describe the Twenty CLI card, not its OAuth registration', async () => {
+  it('should describe the ENJAZ FORCE CLI card, not its OAuth registration', async () => {
     const response = await makeMetadataApiRequest({
       query: findMarketplaceAppDetailQuery,
       variables: {
@@ -84,7 +84,7 @@ describe('Marketplace connect listings', () => {
     expect(response.body.data.findMarketplaceAppDetail).toEqual({
       universalIdentifier:
         TWENTY_CLI_APPLICATION_REGISTRATION.universalIdentifier,
-      name: 'Twenty CLI',
+      name: 'ENJAZ FORCE CLI',
       sourceType: 'OAUTH_ONLY',
       connectUrl: expect.stringMatching(/^https:\/\/docs\.twenty\.com\//),
       websiteUrl: expect.stringMatching(/^https:\/\/docs\.twenty\.com\//),

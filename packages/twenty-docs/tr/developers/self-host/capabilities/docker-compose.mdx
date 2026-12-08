@@ -8,7 +8,7 @@ Docker kapsayıcıları, üretim ortamında barındırma veya kendi kendine bar�
 
 ## Genel Bakış {#overview}
 
-Bu kılavuz, Docker Compose kullanarak Twenty uygulamasını kurmak ve yapılandırmak için adım adım yönergeler sunar. Amaç, süreci sadeleştirmek ve kurulumunuzu bozabilecek yaygın sorunları önlemektir.
+Bu kılavuz, Docker Compose kullanarak ENJAZ FORCE uygulamasını kurmak ve yapılandırmak için adım adım yönergeler sunar. Amaç, süreci sadeleştirmek ve kurulumunuzu bozabilecek yaygın sorunları önlemektir.
 
 **Önemli:** Yalnızca bu kılavuzda açıkça belirtilen ayarları değiştirin. Diğer yapılandırmaları değiştirmek sorunlara yol açabilir.
 
@@ -21,7 +21,7 @@ Bu kılavuz, Docker Compose kullanarak Twenty uygulamasını kurmak ve yapıland
 
 ## Seçenek 1: Tek satırlık komut dosyası {#option-1-one-line-script}
 
-Tek bir komutla en son kararlı Twenty sürümünü yükleyin:
+Tek bir komutla en son kararlı ENJAZ FORCE sürümünü yükleyin:
 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)
@@ -106,9 +106,9 @@ curl http://localhost:3000
 
 ## Yapılandırma {#configuration}
 
-### Twenty'yi Dış Erişime Açma {#expose-twenty-to-external-access}
+### ENJAZ FORCE'yi Dış Erişime Açma {#expose-twenty-to-external-access}
 
-Varsayılan olarak, Twenty `localhost` üzerinde `3000` portunda çalışır. UI, API'ye tarayıcının kendi origin'inden erişir; bu nedenle konteynere ulaşan herhangi bir ana bilgisayar adından yüklenir — ancak yine de `SERVER_URL` değerini herkese açık URL'nize ayarlayın: sunucu bunu oluşturulan bağlantılar (e-postalar, OAuth geri çağrıları) ve güvenli çerezler için HTTPS'i saptamak amacıyla kullanır.
+Varsayılan olarak, ENJAZ FORCE `localhost` üzerinde `3000` portunda çalışır. UI, API'ye tarayıcının kendi origin'inden erişir; bu nedenle konteynere ulaşan herhangi bir ana bilgisayar adından yüklenir — ancak yine de `SERVER_URL` değerini herkese açık URL'nize ayarlayın: sunucu bunu oluşturulan bağlantılar (e-postalar, OAuth geri çağrıları) ve güvenli çerezler için HTTPS'i saptamak amacıyla kullanır.
 
 #### `SERVER_URL`'a Genel Bakış {#understanding-server_url}
 
@@ -120,11 +120,11 @@ Varsayılan olarak, Twenty `localhost` üzerinde `3000` portunda çalışır. UI
 
 ### SSL Gereksinimleri {#ssl-requirements}
 
-Belirli tarayıcı özelliklerinin düzgün çalışabilmesi için SSL (HTTPS) gereklidir. Bu özellikler yerel geliştirme sırasında çalışabilirken (tarayıcılar localhost'u farklı şekilde ele alır), Twenty'yi düzenli bir alanda barındırırken uygun bir SSL kurulumu gereklidir.
+Belirli tarayıcı özelliklerinin düzgün çalışabilmesi için SSL (HTTPS) gereklidir. Bu özellikler yerel geliştirme sırasında çalışabilirken (tarayıcılar localhost'u farklı şekilde ele alır), ENJAZ FORCE'yi düzenli bir alanda barındırırken uygun bir SSL kurulumu gereklidir.
 
 Örneğin, panoya kopyalama API'si güvenli bir bağlam gerektirebilir - uygulama boyunca kopyalama düğmeleri gibi bazı özellikler HTTPS etkinleştirilmediğinde çalışmayabilir.
 
-Optimum güvenlik ve işlevsellik için Twenty'nin SSL sonlandırma ile bir ters proxy arkasında ayarlanmasını şiddetle öneririz.
+Optimum güvenlik ve işlevsellik için ENJAZ FORCE'nin SSL sonlandırma ile bir ters proxy arkasında ayarlanmasını şiddetle öneririz.
 
 #### `SERVER_URL`'ı Yapılandırma {#configuring-server_url}
 
@@ -257,5 +257,5 @@ Herhangi bir sorunla karşılaşırsanız, çözümler için [Sorun Giderme](/tr
 ## Yönetilen Barındırma {#managed-hosting}
 
 <Tip>
-  Twenty'yi kendiniz çalıştırıp bakımını yapmak istemiyor musunuz? [Sertifikalı bir Twenty barındırma iş ortağı bulun](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose); kurulumunuzun dağıtımını yapması, barındırması ve uçtan uca yönetmesi için. *(Veya ekibimize ulaşın: [contact@twenty.com](mailto:contact@twenty.com).)*
+  ENJAZ FORCE'yi kendiniz çalıştırıp bakımını yapmak istemiyor musunuz? [Sertifikalı bir ENJAZ FORCE barındırma iş ortağı bulun](https://twenty.com/partners/list?categories=HOSTING\&ref=docs-docker-compose); kurulumunuzun dağıtımını yapması, barındırması ve uçtan uca yönetmesi için. *(Veya ekibimize ulaşın: [contact@twenty.com](mailto:contact@twenty.com).)*
 </Tip>

@@ -17,8 +17,8 @@ const buildTruncationNotice = ({
   workspaceBaseUrl: string | undefined;
 }): string =>
   isNonEmptyString(workspaceBaseUrl)
-    ? `\n\n_Shortened to fit Teams. [Read the full answer in Twenty](${workspaceBaseUrl}/object/${TEAMS_ASSISTANT_REQUEST_OBJECT_NAME_SINGULAR}/${requestId})_`
-    : '\n\n_Shortened to fit Teams. The full answer is on this request in Twenty._';
+    ? `\n\n_Shortened to fit Teams. [Read the full answer in ENJAZ FORCE](${workspaceBaseUrl}/object/${TEAMS_ASSISTANT_REQUEST_OBJECT_NAME_SINGULAR}/${requestId})_`
+    : '\n\n_Shortened to fit Teams. The full answer is on this request in ENJAZ FORCE._';
 
 const hasOpenCodeFence = (text: string): boolean =>
   text.split(CODE_FENCE).length % 2 === 0;

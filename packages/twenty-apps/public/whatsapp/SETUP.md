@@ -1,13 +1,13 @@
 # Setup
 
-WhatsApp accounts are connected through [Unipile](https://www.unipile.com) (API v2). On Twenty Cloud this is already configured: only [Import rules and limits](#import-rules-and-limits) apply there. The rest of this guide is for self-hosted instances and local development.
+WhatsApp accounts are connected through [Unipile](https://www.unipile.com) (API v2). On ENJAZ FORCE Cloud this is already configured: only [Import rules and limits](#import-rules-and-limits) apply there. The rest of this guide is for self-hosted instances and local development.
 
 ## Prerequisites
 
 - Node.js (version in `.nvmrc`) and Yarn 4
-- A Twenty server on 2.64 or later
+- An ENJAZ FORCE server on 2.64 or later
 - A Unipile application on [dashboardv2.unipile.com](https://dashboardv2.unipile.com)
-- A public HTTPS URL reaching the Twenty server, so Unipile can deliver webhooks (a tunnel such as `cloudflared tunnel --url http://localhost:3000` in development)
+- A public HTTPS URL reaching the ENJAZ FORCE server, so Unipile can deliver webhooks (a tunnel such as `cloudflared tunnel --url http://localhost:3000` in development)
 
 ## 1. Configure Unipile
 
@@ -20,7 +20,7 @@ WhatsApp accounts are connected through [Unipile](https://www.unipile.com) (API 
 
 The LinkedIn app can share the same Unipile application: give each app its own webhook endpoint, each one ignores the events of the other provider.
 
-## 2. Configure Twenty
+## 2. Configure ENJAZ FORCE
 
 1. Install the app on its owner workspace; the webhook URL only answers once it is installed there.
 2. Open WhatsApp under **Settings → Developers → Apps → My apps** and, in the **Config** tab, set these **Server Variables**:
@@ -38,7 +38,7 @@ The LinkedIn app can share the same Unipile application: give each app its own w
 | Webhook | `whatsapp-webhook-resolver` | Checks the `unipile-signature` header and dispatches the event to the workspace that connected the account |
 | New message | `whatsapp-handle-webhook-event` | Ingests the message into the member's channel; flags the connection when the device is unlinked from the phone |
 | Connection check | `whatsapp-check-connection` | Reads the Unipile account's status when a member opens their connections, and shows a banner when it is signed out or interrupted |
-| Reply | `whatsapp-send-message` | Sends a reply written in Twenty to the conversation's Unipile chat; the `message.new` webhook that follows is de-duplicated on the returned message id |
+| Reply | `whatsapp-send-message` | Sends a reply written in ENJAZ FORCE to the conversation's Unipile chat; the `message.new` webhook that follows is de-duplicated on the returned message id |
 | Upgrade | `whatsapp-post-install` | Keeps connections that never saved an import policy on the default they had: **All chats** before 0.2.0, **Contacts only** before 1.2.0 |
 | Disconnect, uninstall | `whatsapp-on-disconnect`, `whatsapp-uninstall` | Deletes the channel and the Unipile account, which Unipile bills per connected account |
 
@@ -51,12 +51,12 @@ Everything that talks to Unipile lives in `src/unipile` and depends on nothing e
 - **Shared files are attached up to 25 MB.** Images, videos, voice notes and documents come with their message.
 - **People are matched on their phone number.** A message links to the Person whose **Phones** field holds the sender's number, calling code included. Add the number to a Person and their messages link to it.
 - **Hidden numbers are left out.** WhatsApp does not always share a participant's phone number, mostly in groups. Those participants are skipped, and a chat where nobody's number is known is not imported.
-- **Replies go to existing conversations.** You can reply from Twenty to any imported conversation, with files totaling up to 25 MB per reply once message attachments are enabled on your workspace. Starting a new conversation happens on WhatsApp.
+- **Replies go to existing conversations.** You can reply from ENJAZ FORCE to any imported conversation, with files totaling up to 25 MB per reply once message attachments are enabled on your workspace. Starting a new conversation happens on WhatsApp.
 - **Nothing is imported until you choose.** WhatsApp mixes personal and work conversations, so a connection starts on **Selected chats** with no conversation selected. Pick conversations in **Import**, or choose **Contacts only** or **All chats**. Connections made before 1.2.0 keep the default they had: **All chats** before 0.2.0, **Contacts only** after.
 - **Recent history is imported on its own.** Linking your account imports the 100 most recent conversations for **Contacts only** or **All chats**, or your selected conversations (up to 200) for **Selected chats**, most recent first, and so does reconnecting it or changing what gets imported (import, contact auto-creation). Right after linking, WhatsApp is still handing over your history, so the first import can miss older conversations: reconnect the account to import again.
-- **You can pick the conversations to import.** In **Import**, choose **Selected chats** and tick the conversations Twenty should bring in: only those are imported, new messages and history alike, whoever is in them. The list shows your 200 most recent conversations at most, and up to 200 can be selected.
-- **Group chats need a contact.** With **All chats** or **Contacts only**, a group is imported once at least one member is already a Person in Twenty.
-- **A group conversation shows on every member.** Each message of a group is linked to its known-number members, up to Twenty's participant limit. When contact auto-creation applies, a Person is created for every one of those members; a member WhatsApp only knows by their number is named after that number. Members of groups imported earlier are linked the next time the history is imported.
+- **You can pick the conversations to import.** In **Import**, choose **Selected chats** and tick the conversations ENJAZ FORCE should bring in: only those are imported, new messages and history alike, whoever is in them. The list shows your 200 most recent conversations at most, and up to 200 can be selected.
+- **Group chats need a contact.** With **All chats** or **Contacts only**, a group is imported once at least one member is already a Person in ENJAZ FORCE.
+- **A group conversation shows on every member.** Each message of a group is linked to its known-number members, up to ENJAZ FORCE's participant limit. When contact auto-creation applies, a Person is created for every one of those members; a member WhatsApp only knows by their number is named after that number. Members of groups imported earlier are linked the next time the history is imported.
 - **Keep your phone online.** WhatsApp unlinks devices of a phone that stays offline for too long; the connection then asks to be reconnected with a new QR code.
 - **Settings are per member.** Import, visibility and contact auto-creation live in **Settings → Apps preferences → WhatsApp → Sync** and apply to your own connection.
 

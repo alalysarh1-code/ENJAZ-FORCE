@@ -1,13 +1,13 @@
 # Prepare App Listing
 
-Use this reference for the publish-facing documentation and visuals of a Twenty app. It complements `create-app`; read this when the app is ready for packaging, marketplace listing, npm publishing, private sharing, or user-facing review.
+Use this reference for the publish-facing documentation and visuals of an ENJAZ FORCE app. It complements `create-app`; read this when the app is ready for packaging, marketplace listing, npm publishing, private sharing, or user-facing review.
 
 ## When To Use
 
 Use this when the user asks to:
 
-- Write or improve a Twenty app `README.md`.
-- Prepare npm package content or Twenty marketplace copy.
+- Write or improve an ENJAZ FORCE app `README.md`.
+- Prepare npm package content or ENJAZ FORCE marketplace copy.
 - Add or audit `defineApplication()` marketplace metadata.
 - Create, select, capture, or validate app logo and screenshots.
 - Decide what belongs in `public/` for marketplace, front components, or logic functions.
@@ -15,7 +15,7 @@ Use this when the user asks to:
 
 ## Source Rules
 
-Twenty marketplace metadata comes from `defineApplication()`:
+ENJAZ FORCE marketplace metadata comes from `defineApplication()`:
 
 - `displayName`
 - `description`
@@ -63,7 +63,7 @@ Use this structure unless the app already has a stronger local convention:
 ```markdown
 # App Display Name
 
-One-sentence summary of what the app adds to Twenty.
+One-sentence summary of what the app adds to ENJAZ FORCE.
 
 ## What It Does
 
@@ -71,7 +71,7 @@ One-sentence summary of what the app adds to Twenty.
 - Concrete user-facing capability.
 - Concrete user-facing capability.
 
-## What It Adds To Twenty
+## What It Adds To ENJAZ FORCE
 
 - Objects:
 - Fields:
@@ -84,7 +84,7 @@ One-sentence summary of what the app adds to Twenty.
 
 ## Requirements
 
-- Twenty server/version requirement, if any.
+- ENJAZ FORCE server/version requirement, if any.
 - Third-party account or OAuth app requirements, if any.
 - Required server variables or application variables.
 
@@ -93,7 +93,7 @@ One-sentence summary of what the app adds to Twenty.
 1. Install or deploy the app.
 2. Configure required variables.
 3. Add any required connections.
-4. Open the relevant Twenty view or app settings page.
+4. Open the relevant ENJAZ FORCE view or app settings page.
 
 ## Usage
 
@@ -119,7 +119,7 @@ Keep the README accurate and specific. Do not claim the app supports an entity, 
 Use plain product language:
 
 - Lead with the workspace outcome, not the implementation.
-- Name the Twenty objects and views users will actually interact with.
+- Name the ENJAZ FORCE objects and views users will actually interact with.
 - Explain setup variables by their exact names.
 - Distinguish server admin setup from workspace member usage.
 - For OAuth connections, mention the provider redirect URI: `<SERVER_URL>/auth/apps/callback`.
@@ -152,7 +152,7 @@ Logo guidance:
 - Make it legible at small sizes.
 - Use simple geometry or product-specific symbolism.
 - Avoid text-heavy logos unless the brand requires it.
-- Do not use the Twenty logo as the app logo unless the app is officially owned by Twenty and the user intends that.
+- Do not use the ENJAZ FORCE logo as the app logo unless the app is officially owned by ENJAZ FORCE and the user intends that.
 
 Screenshot guidance:
 
@@ -191,7 +191,7 @@ Set `requestedIframeMediaPermissions` only when a front component or an `IFRAME`
 
 Only set `aboutDescription` when the marketplace About tab should differ from the npm README. Otherwise keep one source of truth in `README.md`. The About tab renders markdown text only: images and raw HTML (badges, `<div>` blocks) are not rendered, so keep the marketplace-facing content in plain markdown.
 
-If the app requires a specific Twenty server version, set `engines.twenty` in `package.json`. If publishing to npm, add the `twenty-app` keyword.
+If the app requires a specific ENJAZ FORCE server version, set `engines.twenty` in `package.json`. If publishing to npm, add the `twenty-app` keyword.
 
 ## Validation
 

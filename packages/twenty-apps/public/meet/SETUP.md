@@ -1,10 +1,10 @@
 # Meet setup
 
-The server admin does this once per Twenty server, in one Google Cloud project.
+The server admin does this once per ENJAZ FORCE server, in one Google Cloud project.
 Workspace members then only connect their Google account.
 
-URLs below start with `<server-url>`: the `SERVER_URL` of your Twenty server,
-which can differ from the address members open Twenty at.
+URLs below start with `<server-url>`: the `SERVER_URL` of your ENJAZ FORCE server,
+which can differ from the address members open ENJAZ FORCE at.
 
 ## Google Cloud project
 
@@ -57,7 +57,7 @@ In the Google Cloud console, open **Google Auth Platform**.
    <server-url>/auth/apps/callback
    ```
 
-   In Twenty, open **Settings > Admin Panel > Apps > Meet**, and set
+   In ENJAZ FORCE, open **Settings > Admin Panel > Apps > Meet**, and set
    `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in its **Config** tab.
 
 ### Google verification
@@ -96,7 +96,7 @@ or a recording is ready.
      --role='roles/pubsub.publisher'
    ```
 
-3. Set `GOOGLE_MEET_PUBSUB_TOPIC` in Twenty to the full topic name:
+3. Set `GOOGLE_MEET_PUBSUB_TOPIC` in ENJAZ FORCE to the full topic name:
 
    ```text
    projects/<project-id>/topics/twenty-meet
@@ -104,7 +104,7 @@ or a recording is ready.
 
 ## Push subscription
 
-Pub/Sub forwards each message to Twenty and signs the request, and Twenty
+Pub/Sub forwards each message to ENJAZ FORCE and signs the request, and ENJAZ FORCE
 refuses any request that is not signed for the audience and service account
 configured below.
 
@@ -120,7 +120,7 @@ configured below.
    subscription needs `roles/iam.serviceAccountUser` on it.
 
 2. Create the push subscription. The endpoint is the Meet server route
-   of your Twenty server:
+   of your ENJAZ FORCE server:
 
    ```bash
    gcloud pubsub subscriptions create twenty-meet-push \
@@ -157,22 +157,22 @@ variable still missing.
 
 2. After a member's call ends, open **Pub/Sub > Subscriptions >
    twenty-meet-push > Metrics** in the Google Cloud console. Successful
-   push requests mean Twenty received Google's events. Failed ones usually mean
-   the audience or service account set in Twenty does not match the
+   push requests mean ENJAZ FORCE received Google's events. Failed ones usually mean
+   the audience or service account set in ENJAZ FORCE does not match the
    subscription.
 
 ## What happens next
 
-- A member connects their Google account from the app's settings. Twenty
+- A member connects their Google account from the app's settings. ENJAZ FORCE
   subscribes to that account's Meet events.
 - When a transcript, Gemini notes or a recording is ready, Google publishes an
-  event, Pub/Sub pushes it to Twenty, and the call is imported as a Call
+  event, Pub/Sub pushes it to ENJAZ FORCE, and the call is imported as a Call
   Recording in the member's workspace, with the notes as its summary and the
   recording as its video.
 - When a call has a transcript but no Gemini notes, an AI agent writes its
   summary instead. This uses AI credits; each member can turn off AI
   summaries for their own calls in Settings, under Apps preferences.
-- Once a day, Twenty renews each subscription (Google expires them after 7
+- Once a day, ENJAZ FORCE renews each subscription (Google expires them after 7
   days) and imports the calls of the last two days whose event was missed.
 - When a member removes their connection, the subscription is deleted.
 
@@ -181,5 +181,5 @@ variable still missing.
 - Only calls the member organized are imported, and only when transcription,
   Gemini notes or recording was on. Google keeps conference data for 30 days.
 - A call keeps the video of its first recording, up to 500 MB.
-- A Google account delivers events to one workspace per Twenty server. A second
+- A Google account delivers events to one workspace per ENJAZ FORCE server. A second
   workspace connecting the same account only gets the daily import.

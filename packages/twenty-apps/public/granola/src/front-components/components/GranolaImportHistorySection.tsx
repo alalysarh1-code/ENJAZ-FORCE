@@ -85,7 +85,7 @@ export const GranolaImportHistorySection = () => {
       <Section.Header
         title={t('Import history')}
         description={t(
-          'Bring older notes from the synced folders into Call Recordings. Recordings you deleted in Twenty stay deleted.',
+          'Bring older notes from the synced folders into Call Recordings. Recordings you deleted in ENJAZ FORCE stay deleted.',
         )}
       />
       <form onSubmit={handleSubmit}>

@@ -1,13 +1,13 @@
 ---
 title: Estendere gli oggetti
-description: Aggiungi campi agli oggetti standard di Twenty (Person, Company, …) o agli oggetti di altre app usando defineField.
+description: Aggiungi campi agli oggetti standard di ENJAZ FORCE (Person, Company, …) o agli oggetti di altre app usando defineField.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Usa `defineField()` per aggiungere un campo a un oggetto che non possiedi — un oggetto standard di Twenty come Person o Company, oppure un oggetto fornito da un'altra app installata. A differenza dei campi inline dichiarati all'interno di [`defineObject`](/it/developers/extend/apps/data/objects), i campi autonomi richiedono un `objectUniversalIdentifier` per specificare quale oggetto estendono.
+Usa `defineField()` per aggiungere un campo a un oggetto che non possiedi — un oggetto standard di ENJAZ FORCE come Person o Company, oppure un oggetto fornito da un'altra app installata. A differenza dei campi inline dichiarati all'interno di [`defineObject`](/it/developers/extend/apps/data/objects), i campi autonomi richiedono un `objectUniversalIdentifier` per specificare quale oggetto estendono.
 
 ```ts src/fields/company-loyalty-tier.field.ts
 import { defineField, FieldType } from 'twenty-sdk/define';
@@ -29,7 +29,7 @@ export default defineField({
 
 ## Punti chiave {#key-points}
 
-* `objectUniversalIdentifier` identifica l'oggetto di destinazione. Per gli oggetti standard di Twenty, importa la costante da `twenty-sdk`:
+* `objectUniversalIdentifier` identifica l'oggetto di destinazione. Per gli oggetti standard di ENJAZ FORCE, importa la costante da `twenty-sdk`:
 
   ```ts
   import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

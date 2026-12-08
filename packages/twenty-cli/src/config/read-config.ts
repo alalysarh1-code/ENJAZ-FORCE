@@ -15,7 +15,7 @@ const createInvalidConfigError = (configPath: string, reason: string) =>
   new CliError({
     code: 'INVALID_CONFIG',
     exitCode: EXIT_CODE.USAGE,
-    message: `${configPath} is not a valid Twenty config: ${reason}`,
+    message: `${configPath} is not a valid ENJAZ FORCE config: ${reason}`,
     hint: 'Fix or move the file. It is never overwritten while it is invalid.',
     details: { configPath },
   });

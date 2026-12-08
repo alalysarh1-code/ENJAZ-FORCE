@@ -187,7 +187,7 @@ describe('teamsPostChannelMessageHandler', () => {
 
     expect(result).toEqual({
       success: false,
-      error: expect.stringContaining('Add the Twenty app to the team'),
+      error: expect.stringContaining('Add the ENJAZ FORCE app to the team'),
     });
   });
 

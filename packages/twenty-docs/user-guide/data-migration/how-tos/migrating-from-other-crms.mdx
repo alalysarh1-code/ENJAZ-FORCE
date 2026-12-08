@@ -1,13 +1,13 @@
 ---
 title: Migrating from Other CRMs
-description: Step-by-step guide to migrate your data from any CRM to Twenty.
+description: Step-by-step guide to migrate your data from any CRM to ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Overview
 
-This guide walks you through migrating your data from any CRM to Twenty. The process involves auditing your data, preparing your Twenty workspace, exporting from your current system, and importing into Twenty.
+This guide walks you through migrating your data from any CRM to ENJAZ FORCE. The process involves auditing your data, preparing your ENJAZ FORCE workspace, exporting from your current system, and importing into ENJAZ FORCE.
 
 <Note>Views, workflows, and permissions must be recreated manually after migration. Plan time for this configuration work.</Note>
 
@@ -29,9 +29,9 @@ Migration is an opportunity for a fresh start. Don't bring over clutter.
 
 ## Step 2: Map Your Data Model
 
-Create a mapping document between your current CRM and Twenty:
+Create a mapping document between your current CRM and ENJAZ FORCE:
 
-| Your CRM | Twenty |
+| Your CRM | ENJAZ FORCE |
 |----------|--------|
 | Account / Organization | **Company** |
 | Contact / Person | **People** |
@@ -41,14 +41,14 @@ Create a mapping document between your current CRM and Twenty:
 
 **For each field, document:**
 - The source field name
-- The target Twenty field
+- The target ENJAZ FORCE field
 - Any format transformations needed (dates, phone numbers, etc.)
 
 <Note>Keep this mapping document handy during import—you'll reference it when mapping columns.</Note>
 
-## Step 3: Set Up Your Twenty Workspace
+## Step 3: Set Up Your ENJAZ FORCE Workspace
 
-Before importing data, prepare your Twenty workspace:
+Before importing data, prepare your ENJAZ FORCE workspace:
 
 ### Create Custom Objects and Fields
 
@@ -68,7 +68,7 @@ The CSV import creates records, not fields. Create all custom fields in Settings
 <Warning>
 **Invite users BEFORE importing data.**
 
-If your data includes user references (Account Owner, Assignee, etc.), those users must exist in Twenty before import. Otherwise, those relations cannot be mapped.
+If your data includes user references (Account Owner, Assignee, etc.), those users must exist in ENJAZ FORCE before import. Otherwise, those relations cannot be mapped.
 </Warning>
 
 1. Go to **Settings → Members**
@@ -94,19 +94,19 @@ Export your data from your current CRM:
 
 ## Step 5: Clean and Format Your Data
 
-Open each exported CSV in a spreadsheet application and prepare it for Twenty.
+Open each exported CSV in a spreadsheet application and prepare it for ENJAZ FORCE.
 
 ### Remove Duplicates
 
 1. Sort by the unique field (email for People, domain for Companies)
 2. Remove or merge duplicate rows
-3. Verify no duplicates exist in Twenty already
+3. Verify no duplicates exist in ENJAZ FORCE already
 
 ### Format Fields Correctly
 
 | Field Type | Required Format |
 |------------|-----------------|
-| **Domain** | `domain.com` (Twenty strips `https://`, `www.` and paths) |
+| **Domain** | `domain.com` (ENJAZ FORCE strips `https://`, `www.` and paths) |
 | **Email** | `name@domain.com` (must be unique) |
 | **Date** | `YYYY-MM-DD` |
 | **Phone** | Three columns: Number, Country Code, Calling Code |
@@ -133,11 +133,11 @@ See [How to Import Relations](/user-guide/data-migration/how-tos/import-relation
 If your data includes user assignments (Owner, Assignee):
 
 1. Add a column with the **user's email** (not just their ID from the old system)
-2. Use the same email addresses that users used to join your Twenty workspace
+2. Use the same email addresses that users used to join your ENJAZ FORCE workspace
 
 See [How to Prepare Your CSV Files](/user-guide/data-migration/how-tos/prepare-your-csv-files) for complete formatting guide.
 
-## Step 6: Import to Twenty
+## Step 6: Import to ENJAZ FORCE
 
 <Warning>
 **Import Order Matters!**
@@ -156,7 +156,7 @@ The parent record must exist before you can reference it.
 
 For each CSV file, in order:
 
-1. Navigate to the object in Twenty
+1. Navigate to the object in ENJAZ FORCE
 2. Click **⋮ → Import [Object]** (for example, **Import People**)
 3. Upload the CSV file
 4. Map columns to fields:
@@ -205,7 +205,7 @@ After importing data, complete your workspace configuration:
 
 ### Connect Email and Calendar
 - Each user connects their own account in **Settings → Apps preferences**
-- Twenty will start syncing emails to contact records
+- ENJAZ FORCE will start syncing emails to contact records
 - See [Email & Calendar](/user-guide/calendar-emails/overview)
 
 ### Train Your Team
@@ -216,7 +216,7 @@ After importing data, complete your workspace configuration:
 
 | Issue | Cause | Solution |
 |-------|-------|----------|
-| **Duplicate errors** | Email/domain appears twice in your file | Remove duplicates from file. Values that already exist in Twenty update the existing record |
+| **Duplicate errors** | Email/domain appears twice in your file | Remove duplicates from file. Values that already exist in ENJAZ FORCE update the existing record |
 | **Relation not found** | Parent record doesn't exist | Import parent objects first (Companies before People) |
 | **Missing fields** | Custom field doesn't exist | Create field in Settings → Data Model before importing |
 | **Select field errors** | Value matches no option | Use API names (choose **Show API values** in the field's options menu to find them) or exact labels, or match the value by hand during column mapping |
@@ -247,7 +247,7 @@ See [How to Fix Import Errors](/user-guide/data-migration/how-tos/fix-import-err
 
 <AccordionGroup>
   <Accordion title="Can I migrate workflows automatically?">
-    Not currently. Workflows must be recreated manually in Twenty.
+    Not currently. Workflows must be recreated manually in ENJAZ FORCE.
   </Accordion>
 
   <Accordion title="What about file attachments?">
@@ -266,7 +266,7 @@ See [How to Fix Import Errors](/user-guide/data-migration/how-tos/fix-import-err
 ## Need Help?
 
 <Tip>
-  Want help with your migration? [Find a certified Twenty partner](https://twenty.com/partners/list?categories=SOLUTIONING&ref=docs-migrate-crm) to move your data, pipelines, and users end-to-end.
+  Want help with your migration? [Find a certified ENJAZ FORCE partner](https://twenty.com/partners/list?categories=SOLUTIONING&ref=docs-migrate-crm) to move your data, pipelines, and users end-to-end.
 </Tip>
 
 <PageBanner illustration="data-migration" />

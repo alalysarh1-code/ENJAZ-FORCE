@@ -53,7 +53,7 @@ export default defineLogicFunction({
   universalIdentifier: GRANOLA_SYNC_NOTE_UNIVERSAL_IDENTIFIER,
   name: 'granola-sync-note',
   description:
-    'Sync one accessible Granola note into a Call Recording with its transcript and summary. Uses the workspace API key and preserves recordings deleted in Twenty.',
+    'Sync one accessible Granola note into a Call Recording with its transcript and summary. Uses the workspace API key and preserves recordings deleted in ENJAZ FORCE.',
   timeoutSeconds: 900,
   handler: granolaSyncNoteHandler,
   toolTriggerSettings: { inputSchema: GRANOLA_SYNC_NOTE_INPUT_SCHEMA },

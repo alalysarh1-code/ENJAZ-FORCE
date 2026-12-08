@@ -1,13 +1,13 @@
 ---
 title: Componente front-end
-description: Construiți componente React care se afișează în interfața Twenty, cu izolare în sandbox.
+description: Construiți componente React care se afișează în interfațan ENJAZ FORCE, cu izolare în sandbox.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Componentele front-end sunt componente React care se afișează direct în interfața Twenty. Acestea rulează într-un **Web Worker** izolat folosind Remote DOM — codul se execută într-un iframe cu origine opacă, într-un mediu izolat (sandboxed), însă interfața sa se redă în continuare nativ în pagină, în loc să fie limitată la acel iframe.
+Componentele front-end sunt componente React care se afișează direct în interfațan ENJAZ FORCE. Acestea rulează într-un **Web Worker** izolat folosind Remote DOM — codul se execută într-un iframe cu origine opacă, într-un mediu izolat (sandboxed), însă interfața sa se redă în continuare nativ în pagină, în loc să fie limitată la acel iframe.
 
 <Warning>
   Componentele Front sunt încă în curs de dezvoltare activă. Codul tău se execută pe un DOM parțial, nu pe o pagină reală a browserului, astfel încât utilizările avansate pot eșua, adesea în tăcere. Vezi [Limitări actuale](#current-limitations).
@@ -15,7 +15,7 @@ Componentele front-end sunt componente React care se afișează direct în inter
 
 ## Unde pot fi utilizate componentele front-end {#where-front-components-can-be-used}
 
-Componentele front-end pot fi afișate în patru locații în cadrul Twenty:
+Componentele front-end pot fi afișate în patru locații în cadrul ENJAZ FORCE:
 
 * **Panou lateral** — Componentele front-end care nu sunt headless se deschid în panoul lateral din dreapta. Acesta este comportamentul implicit atunci când o componentă front-end este declanșată din meniul de comenzi.
 * **Widgeturi (tablouri de bord și pagini de înregistrare)** — Componentele frontale pot fi încorporate ca widgeturi în [machetele de pagină](/ro/developers/extend/apps/layout/page-layouts). La configurarea unui tablou de bord sau a machetei unei pagini de înregistrare, utilizatorii pot adăuga un widget de componentă front-end.
@@ -40,7 +40,7 @@ const HelloWorld = () => {
   return (
     <div style={{ padding: '20px', fontFamily: 'sans-serif' }}>
       <h1>Hello from my app!</h1>
-      <p>This component renders inside Twenty.</p>
+      <p>This component renders inside ENJAZ FORCE.</p>
     </div>
   );
 };
@@ -141,7 +141,7 @@ Elementul de meniu indică către componenta front-end, nu către componenta car
 
 Fiecare element se redă ca o filă pe pagina aplicației, sub **Setări > Aplicații**, după **Prezentare generală**, în ordinea `position`.
 
-Declarați câte aveți nevoie. Propria filă **Prezentare generală** a Twenty — actualizare automată, URL-ul aplicației și conexiuni — este întotdeauna prima și nu poate fi suprascrisă de o aplicație; URL-ul aplicației se afișează doar când aplicația are funcții declanșate prin HTTP.
+Declarați câte aveți nevoie. Propria filă **Prezentare generală** an ENJAZ FORCE — actualizare automată, URL-ul aplicației și conexiuni — este întotdeauna prima și nu poate fi suprascrisă de o aplicație; URL-ul aplicației se afișează doar când aplicația are funcții declanșate prin HTTP.
 
 ### Câmpuri {#fields}
 
@@ -227,7 +227,7 @@ export default defineFrontComponent({
 });
 ```
 
-Deoarece componenta returnează `null`, Twenty omite redarea unui container pentru ea — nu apare spațiu gol în layout. Componenta are în continuare acces la toate hook-urile și la API-ul de comunicare cu gazda.
+Deoarece componenta returnează `null`, ENJAZ FORCE omite redarea unui container pentru ea — nu apare spațiu gol în layout. Componenta are în continuare acces la toate hook-urile și la API-ul de comunicare cu gazda.
 
 ## Componentele Command din SDK {#sdk-command-components}
 
@@ -358,7 +358,7 @@ Componentele de front rulează în browser, într-un Web Worker sandboxat în in
 
 O funcție logică declarată cu `httpRouteTriggerSettings` este accesibilă prin HTTP la ruta sa. `RestApiClient` tratează căile care încep cu `/s/` ca rute ale aplicației, le rezolvă către URL-ul de la care sunt deservite funcțiile tale și le autentifică folosind `TWENTY_APP_ACCESS_TOKEN`.
 
-> **În Twenty Cloud, funcțiile logice declanșate prin HTTP sunt deservite pe un domeniu dedicat pentru fiecare spațiu de lucru** la `https://\<your-workspace-subdomain>.withtwenty.com\<path>`. Pentru apelanții externi, copiază URL-ul exact din setările **HTTP trigger** ale funcției sau din fila **Settings** a aplicației.
+> **În ENJAZ FORCE Cloud, funcțiile logice declanșate prin HTTP sunt deservite pe un domeniu dedicat pentru fiecare spațiu de lucru** la `https://\<your-workspace-subdomain>.withtwenty.com\<path>`. Pentru apelanții externi, copiază URL-ul exact din setările **HTTP trigger** ale funcției sau din fila **Settings** a aplicației.
 
 O componentă de front headless poate efectua apelul la montare prin componenta `Command`, apoi se demontează automat:
 
@@ -387,7 +387,7 @@ export default defineFrontComponent({
 });
 ```
 
-Calea transmisă către `RestApiClient` este proprietatea `httpRouteTriggerSettings.path` a funcției logice, cu prefixul `/s`. Păstrează `isAuthRequired: true`; `TWENTY_APP_ACCESS_TOKEN` pe care Twenty îl generează pentru componenta ta autentifică cererea:
+Calea transmisă către `RestApiClient` este proprietatea `httpRouteTriggerSettings.path` a funcției logice, cu prefixul `/s`. Păstrează `isAuthRequired: true`; `TWENTY_APP_ACCESS_TOKEN` pe care ENJAZ FORCE îl generează pentru componenta ta autentifică cererea:
 
 ```ts src/logic-functions/fetch-prs.logic-function.ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -418,9 +418,9 @@ export default defineLogicFunction({
   funcția logică, nu în componenta de front.
 </Note>
 
-### Apelarea API-ului REST Twenty {#calling-the-twenty-rest-api}
+### Apelarea API-ului REST ENJAZ FORCE {#calling-the-twenty-rest-api}
 
-Pentru a apela rute HTTP ale aplicației sau pentru a citi și scrie înregistrări Twenty dintr-un front component, folosește `RestApiClient` din `twenty-client-sdk/rest`. Trimite căile de forma `/s/...` către URL-ul de bază al funcțiilor spațiului tău de lucru, iar orice altă cale, inclusiv `/rest/...`, către `TWENTY_API_URL`.
+Pentru a apela rute HTTP ale aplicației sau pentru a citi și scrie înregistrări ENJAZ FORCE dintr-un front component, folosește `RestApiClient` din `twenty-client-sdk/rest`. Trimite căile de forma `/s/...` către URL-ul de bază al funcțiilor spațiului tău de lucru, iar orice altă cale, inclusiv `/rest/...`, către `TWENTY_API_URL`.
 
 Acționează întotdeauna ca persoana care se uită la pagină. `runAs: 'application'` este o opțiune exclusivă pentru funcțiile logice: o componentă nu primește niciodată propriul token al aplicației tale, astfel că solicitarea lui aici generează o eroare. Pune activitatea care necesită propriul acces al aplicației în spatele unei funcții logice și apeleaz-o în schimb pe aceasta.
 
@@ -678,14 +678,14 @@ Următoarele variabile de sistem sunt întotdeauna disponibile prin `process.env
 
 | Variabilă                 | Descriere                                                                                                                                                                                         |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `TWENTY_API_URL`          | URL-ul de bază al API-ului de bază Twenty                                                                                                                                                         |
+| `TWENTY_API_URL`          | URL-ul de bază al API-ului de bază ENJAZ FORCE                                                                                                                                                         |
 | `TWENTY_APP_ACCESS_TOKEN` | Token cu durată scurtă, limitat la rolul persoanei autentificate intersectat cu cel al aplicației tale, astfel încât o componentă nu poate face niciodată mai mult decât persoana care o privește |
 
 ### `TWENTY_FUNCTIONS_URL`
 
-Twenty injectează, de asemenea, `TWENTY_FUNCTIONS_URL` în front components și în funcțiile logice: URL-ul de bază de la care sunt deservite funcțiile logice ale aplicației tale declanșate prin HTTP.
+ENJAZ FORCE injectează, de asemenea, `TWENTY_FUNCTIONS_URL` în front components și în funcțiile logice: URL-ul de bază de la care sunt deservite funcțiile logice ale aplicației tale declanșate prin HTTP.
 
-Există deoarece acel URL nu este întotdeauna chiar serverul Twenty. În Twenty Cloud, rutele aplicației sunt deservite pe un domeniu dedicat pentru fiecare spațiu de lucru (`https://\<your-workspace-subdomain>.withtwenty.com` sau domeniul personalizat principal al aplicației atunci când are unul; consultați [unde rulează paginile de rută](/ro/developers/extend/apps/logic/logic-functions#where-route-pages-run)), astfel încât răspunsurile create de aplicație să ruleze pe propria lor origine, nu pe originea aplicației Twenty. Instanțele self-hosted și locale deservesc rutele aplicației sub prefixul `/s` chiar pe server și este posibil să nu seteze deloc variabila. Deoarece URL-ul de bază variază în funcție de spațiul de lucru și de instanță, codul tău nu îl poate hardcoda — serverul injectează valoarea corectă la runtime.
+Există deoarece acel URL nu este întotdeauna chiar serverul ENJAZ FORCE. În ENJAZ FORCE Cloud, rutele aplicației sunt deservite pe un domeniu dedicat pentru fiecare spațiu de lucru (`https://\<your-workspace-subdomain>.withtwenty.com` sau domeniul personalizat principal al aplicației atunci când are unul; consultați [unde rulează paginile de rută](/ro/developers/extend/apps/logic/logic-functions#where-route-pages-run)), astfel încât răspunsurile create de aplicație să ruleze pe propria lor origine, nu pe originea aplicației ENJAZ FORCE. Instanțele self-hosted și locale deservesc rutele aplicației sub prefixul `/s` chiar pe server și este posibil să nu seteze deloc variabila. Deoarece URL-ul de bază variază în funcție de spațiul de lucru și de instanță, codul tău nu îl poate hardcoda — serverul injectează valoarea corectă la runtime.
 
 Rareori ai nevoie să o citești direct. Apelează-ți rutele prin `RestApiClient` folosind o cale prefixată cu `/s/`, iar clientul îți rezolvă URL-ul: elimină prefixul `/s` și țintește `TWENTY_FUNCTIONS_URL`, folosind `\<TWENTY_API_URL>/s` ca rezervă atunci când variabila nu este setată. Folosește `resolveUrl('/s/\<path>')` pentru a obține URL-ul absolut fără a trimite o cerere, de exemplu pentru un link. Citește variabila direct doar atunci când construiești manual un URL:
 
@@ -708,7 +708,7 @@ Componentele front-end pot declanșa navigare, ferestre modale și notificări f
 | `updateProgress(progress)`                         | Actualizați un indicator de progres                                                                                                                                                            |
 | `uploadFile(file, { fieldMetadataId, fileName? })` | Încarcă un `Blob` într-un câmp FILES; returnează `{ status: 'uploaded', file: { fileId, path, url, size, mimeType } }` sau `{ status: 'failed', reason: 'invalid-params' \| 'upload-failed' }` |
 
-Utilizați `openCommandConfirmationModal` din `twenty-sdk/front-component` pentru casete de dialog. Aceasta acceptă opțiuni structurate pentru titlu, subtitlu și butoane și se rezolvă la `'confirm'` sau `'cancel'`. Twenty gestionează fereastra modală, gestionarea focalizării, închiderea și derularea paginii. Componentele front-end nu trebuie să redea direct componentele `Dialog`, `AlertDialog`, elementele `dialog` native sau ferestrele popover native ale browserului. Furnizarea unui container de portal local nu face ca modalitatea deținută direct de aplicație să fie acceptată.
+Utilizați `openCommandConfirmationModal` din `twenty-sdk/front-component` pentru casete de dialog. Aceasta acceptă opțiuni structurate pentru titlu, subtitlu și butoane și se rezolvă la `'confirm'` sau `'cancel'`. ENJAZ FORCE gestionează fereastra modală, gestionarea focalizării, închiderea și derularea paginii. Componentele front-end nu trebuie să redea direct componentele `Dialog`, `AlertDialog`, elementele `dialog` native sau ferestrele popover native ale browserului. Furnizarea unui container de portal local nu face ca modalitatea deținută direct de aplicație să fie acceptată.
 
 Iată un exemplu care folosește API-ul gazdei pentru a afișa un snackbar și a închide panoul lateral după finalizarea unei acțiuni:
 
@@ -790,7 +790,7 @@ export default defineFrontComponent({
 });
 ```
 
-Twenty stochează valorile în numele aplicației tale, astfel încât o operație de scriere este aplicată local imediat și salvată în fundal. Citirile nu așteaptă niciodată gazda. Nimic nu este sincronizat: valorile nu urmează utilizatorul într-un alt browser sau pe o altă mașină, așa că folosește [key-value store-ul](/ro/developers/extend/apps/logic/key-value-store) al unei logic function pentru orice trebuie să supraviețuiască unei schimbări de dispozitiv.
+ENJAZ FORCE stochează valorile în numele aplicației tale, astfel încât o operație de scriere este aplicată local imediat și salvată în fundal. Citirile nu așteaptă niciodată gazda. Nimic nu este sincronizat: valorile nu urmează utilizatorul într-un alt browser sau pe o altă mașină, așa că folosește [key-value store-ul](/ro/developers/extend/apps/logic/key-value-store) al unei logic function pentru orice trebuie să supraviețuiască unei schimbări de dispozitiv.
 
 Scrierile sunt limitate, iar fiecare limită ia în calcul caracterele, nu octeții: cheile au cel mult 512 caractere, o singură valoare are cel mult 262.144 de caractere, iar fiecare spațiu de stocare are cel mult 1.048.576 de caractere per aplicație și utilizator. O scriere care depășește o limită aruncă o eroare `QuotaExceededError`, la fel ca API-ul de browser.
 
@@ -907,7 +907,7 @@ Consultați [secțiunea despre resurse publice](/ro/developers/extend/apps/confi
 
 ## Partajare dependențe între componentele din față {#sharing-dependencies-across-front-components}
 
-Fără dependențe partajate, fiecare componentă front își include propria copie a bibliotecilor pe care le importă, astfel încât o aplicație cu cinci componente livrează React de cinci ori. Declară dependențe partajate în fișierul `package.json` pentru a construi acele biblioteci o dată și a avea fiecare componentă a aplicației să le încarce dintr-un singur fișier cache. Aplicațiile create cu `twenty app init` partajează deja `react` și `react-dom/client`; adăugați orice alt pachet pe care îl importă componentele dvs., cum ar fi o familie Twenty UI:
+Fără dependențe partajate, fiecare componentă front își include propria copie a bibliotecilor pe care le importă, astfel încât o aplicație cu cinci componente livrează React de cinci ori. Declară dependențe partajate în fișierul `package.json` pentru a construi acele biblioteci o dată și a avea fiecare componentă a aplicației să le încarce dintr-un singur fișier cache. Aplicațiile create cu `twenty app init` partajează deja `react` și `react-dom/client`; adăugați orice alt pachet pe care îl importă componentele dvs., cum ar fi o familie ENJAZ FORCE UI:
 
 ```json package.json
 {
@@ -951,15 +951,15 @@ Câteva lucruri de știut:
 Componentele front-end acceptă mai multe abordări de stilizare. Puteți folosi:
 
 * **Stiluri inline** — `style={{ color: 'red' }}`
-* **Componente UI Twenty** — biblioteca proprie de componente a Twenty; vezi [Folosirea componentelor UI Twenty](#using-twenty-ui-components) mai jos
+* **Componente UI ENJAZ FORCE** — biblioteca proprie de componente an ENJAZ FORCE; vezi [Folosirea componentelor UI ENJAZ FORCE](#using-twenty-ui-components) mai jos
 * **Emotion** — CSS-in-JS cu `@emotion/react`
 * **Styled-components** — pattern-uri `styled.div`
 * **Tailwind CSS** — clase utilitare
 * **Orice bibliotecă CSS-in-JS** compatibilă cu React
 
-## Folosirea componentelor UI Twenty {#using-twenty-ui-components}
+## Folosirea componentelor UI ENJAZ FORCE {#using-twenty-ui-components}
 
-Twenty livrează biblioteca sa de componente ca pachetul [`twenty-ui`](https://www.npmjs.com/package/twenty-ui). Preferați controalele și tokenurile de temă pentru a oferi componentelor frontale același aspect și aceleași interacțiuni ca în restul Twenty. Consultați [componentele partajate](/ro/ui/components/overview) și [elementele primitive](/ro/ui/primitives/overview) pentru exemple, proprietăți și API-uri de compunere.
+ENJAZ FORCE livrează biblioteca sa de componente ca pachetul [`twenty-ui`](https://www.npmjs.com/package/twenty-ui). Preferați controalele și tokenurile de temă pentru a oferi componentelor frontale același aspect și aceleași interacțiuni ca în restul ENJAZ FORCE. Consultați [componentele partajate](/ro/ui/components/overview) și [elementele primitive](/ro/ui/primitives/overview) pentru exemple, proprietăți și API-uri de compunere.
 
 ### Instalare {#installation}
 
@@ -969,7 +969,7 @@ Aplicațiile noi generate cu `twenty app init` includ deja `twenty-ui`. Pentru o
 yarn add -D twenty-ui@2.51.0
 ```
 
-`twenty-ui` este inclus în momentul compilării, fie în fiecare componentă frontală, fie în [pachetul de dependențe partajate](#sharing-dependencies-across-front-components) al aplicației dvs. Twenty încarcă foile de stil ale componentelor și temei și aplică schema de culori activă a spațiului de lucru. Nu trebuie să imporți `twenty-ui/style.css`, foile de stil ale temei sau să adaugi un `ThemeProvider` rădăcină, așa cum ai face într-o aplicație React independentă.
+`twenty-ui` este inclus în momentul compilării, fie în fiecare componentă frontală, fie în [pachetul de dependențe partajate](#sharing-dependencies-across-front-components) al aplicației dvs. ENJAZ FORCE încarcă foile de stil ale componentelor și temei și aplică schema de culori activă a spațiului de lucru. Nu trebuie să imporți `twenty-ui/style.css`, foile de stil ale temei sau să adaugi un `ThemeProvider` rădăcină, așa cum ai face într-o aplicație React independentă.
 
 ### Importarea componentelor {#importing-components}
 
@@ -1002,7 +1002,7 @@ Transmiteți `alignItemWithTrigger={false}` către `Select.Positioner`. Aliniere
 
 Folosește [`Dropdown`](/ro/ui/components/navigation/dropdown) din `twenty-ui/components/navigation` pentru meniuri de acțiuni, selectoare de opțiuni și panouri de formulare nonmodale. Folosește `enqueueSnackbar` din `twenty-sdk/front-component` pentru notificările gazdei.
 
-API-urile independente `Dialog` și `AlertDialog` sunt, de asemenea, exportate de Twenty UI, dar utilizarea directă în componentele front-end este interzisă. Utilizați [API-ul de comunicare cu gazda](#host-communication-api) pentru casete de dialog.
+API-urile independente `Dialog` și `AlertDialog` sunt, de asemenea, exportate de ENJAZ FORCE UI, dar utilizarea directă în componentele front-end este interzisă. Utilizați [API-ul de comunicare cu gazda](#host-communication-api) pentru casete de dialog.
 
 Aceste puncte de intrare nu necesită Monaco. Punctul de intrare separat `twenty-ui/components/code-editor` depinde de Monaco, al cărui încărcător de scripturi nu este acceptat în sandbox-ul componentei front, astfel încât `CodeEditor` nu poate deveni interactiv acolo.
 
@@ -1056,7 +1056,7 @@ Fiecare pictogramă denumită este eliminată prin tree-shaking, astfel încât 
 
 ### Teme și tokeni de temă {#theming-and-theme-tokens}
 
-Componentele Twenty UI corespund automat temei luminoase și întunecate a spațiului de lucru. Motorul de randare aplică schema de culori activă pe gazdă, iar componentele își rezolvă variabilele CSS în raport cu aceasta.
+Componentele ENJAZ FORCE UI corespund automat temei luminoase și întunecate a spațiului de lucru. Motorul de randare aplică schema de culori activă pe gazdă, iar componentele își rezolvă variabilele CSS în raport cu aceasta.
 
 Pentru a folosi aceiași tokeni de design în propriile tale stiluri inline, apelează `useTheme()` în corpul componentei. În componentele front, acesta returnează implicit referințe la variabile CSS, astfel încât stilurile urmează tema activă a gazdei fără un `ThemeProvider` local:
 
@@ -1111,7 +1111,7 @@ Poziționarea din `getBoundingClientRect` și observarea dimensiunii prin `Resiz
 
 `matchMedia()` evaluează `width`, `height`, `orientation`, `-webkit-device-pixel-ratio`, `resolution`, `hover`, `pointer` și `prefers-color-scheme`, în forma `min-`/`max-`, forma de interval de nivelul 4 (`(width >= 600px)`, `(400px \<= width \<= 800px)`) și forma fără valoare (`(width)`). Lățimile, înălțimile și `orientation` descriu **caseta widgetului dvs.**, nu fereastra de vizualizare a browserului, astfel încât urmează `document.body.clientWidth` în loc de `window.innerWidth`, iar `em` și `rem` sunt considerate ca având 16px. `hover` și `pointer` descriu modalitatea principală de intrare a dispozitivului utilizatorului. Orice altă condiție este considerată necunoscută, la fel cum browserele tratează caracteristicile necunoscute: elementul separat prin virgulă în care apare este evaluat la `false`, chiar și sub `not`, cu excepția cazului în care restul acelui element decide deja rezultatul, ca în `not print and (prefers-reduced-motion: reduce)`. Acest lucru acoperă caracteristicile necunoscute și sintaxa pe care acest analizator nu o implementează în interiorul unei condiții, precum grupurile imbricate, cum ar fi `((min-width: 600px))`, `not` în interiorul unui grup și valorile `calc()`. Un `or` între condiții face ca elementul său să fie `false`. Constructorii `MediaQueryList` și `MediaQueryListEvent` nu sunt expuși nici ei, astfel încât verificările `instanceof` față de aceștia generează un `ReferenceError`.
 
-Deoarece acea foaie de stil ajunge la pagina reală, o regulă `@media (min-width: ...)` este evaluată de gazdă în raport cu fereastra de vizualizare a browserului, în timp ce `matchMedia('(min-width: ...)')` răspunde pentru caseta widgetului dvs. Pentru ca CSS să urmeze aceeași casetă pe care o vede JavaScript-ul dvs., declarați propriul `container-type` pe un înveliș și interogați-l: o regulă `@container` fără unul se rezolvă în raport cu cel mai apropiat container al gazdei, nu cu widgetul dvs. Aceeași separare se aplică schemei de culori, unde o foaie de stil `@media (prefers-color-scheme: dark)` urmează preferința browserului și a sistemului de operare, în timp ce `matchMedia('(prefers-color-scheme: dark)')` urmează tema selectată în Twenty, așadar folosiți tokenurile din `useTheme()` pentru stilizare atunci când cele două trebuie să fie consecvente.
+Deoarece acea foaie de stil ajunge la pagina reală, o regulă `@media (min-width: ...)` este evaluată de gazdă în raport cu fereastra de vizualizare a browserului, în timp ce `matchMedia('(min-width: ...)')` răspunde pentru caseta widgetului dvs. Pentru ca CSS să urmeze aceeași casetă pe care o vede JavaScript-ul dvs., declarați propriul `container-type` pe un înveliș și interogați-l: o regulă `@container` fără unul se rezolvă în raport cu cel mai apropiat container al gazdei, nu cu widgetul dvs. Aceeași separare se aplică schemei de culori, unde o foaie de stil `@media (prefers-color-scheme: dark)` urmează preferința browserului și a sistemului de operare, în timp ce `matchMedia('(prefers-color-scheme: dark)')` urmează tema selectată în ENJAZ FORCE, așadar folosiți tokenurile din `useTheme()` pentru stilizare atunci când cele două trebuie să fie consecvente.
 
 Înălțimea care vă este furnizată este tot propria dvs. casetă și, în funcție de locul în care gazda vă montează, acea casetă poate fi dimensionată de propriul conținut. Ramificarea aspectului în funcție de `min-height`, `max-height` sau `orientation` se poate autoalimenta și oscila. Preferați interogările bazate pe lățime sau `@container` cu `container-type: inline-size` pentru deciziile privind aspectul.
 
@@ -1156,7 +1156,7 @@ Un `ref` îți oferă un element din sandbox, nu un `HTMLElement`.
 
 `element.classList` funcționează, fiind susținut de atributul `class`: `add`, `remove`, `toggle`, `replace`, `contains`, `item`, `length`, `value` și iterarea se comportă toate la fel ca într-un browser, iar `className` rămâne sincronizat. `element.dataset` funcționează la fel, fiind susținut de atributele `data-*`; scrie numele `data-*` cu litere mici, deoarece sandbox-ul păstrează numele atributelor așa cum sunt scrise, în loc să le transforme în litere mici ca un browser.
 
-Portalurile body se pot extinde până la 200px dincolo de fiecare margine a componentei tale, inclusiv în afara cadrului de derulare al unui widget. Suprapunerile mai mari sunt decupate la această zonă, așa că oferă meniurilor lungi propriul container cu derulare. Navigarea cu tastatura în listele Twenty UI, precum Autocomplete și Select, afișează opțiunea evidențiată în acel container. API-urile native de nivel superior, cum ar fi `showModal()`, `showPopover()` și `requestFullscreen()`, sunt blocate.
+Portalurile body se pot extinde până la 200px dincolo de fiecare margine a componentei tale, inclusiv în afara cadrului de derulare al unui widget. Suprapunerile mai mari sunt decupate la această zonă, așa că oferă meniurilor lungi propriul container cu derulare. Navigarea cu tastatura în listele ENJAZ FORCE UI, precum Autocomplete și Select, afișează opțiunea evidențiată în acel container. API-urile native de nivel superior, cum ar fi `showModal()`, `showPopover()` și `requestFullscreen()`, sunt blocate.
 
 ### Evenimente {#events}
 
@@ -1176,17 +1176,17 @@ Listener-ele `document` primesc evenimentele care trec din componenta ta, cu o e
 
 Fiecare element își transmite propriile proprietăți către DOM-ul gazdă (`href` pe `a`, `src`/`alt` pe `img`, `value`/`placeholder`/`disabled` pe `input` etc.), plus un set comun pe fiecare element: `id`, `className`, `style`, `title`, `tabIndex`, `role`, `draggable` și orice atribut `aria-*` / `data-*` (cu cratimă, astfel încât `ariaLabel` este omis). Orice în afara acestora este ignorat în tăcere, așa că exprimă starea personalizată ca `data-*`.
 
-CSS-ul componentelor, fie din `import './styles.css'`, CSS-in-JS sau un element `style`, este injectat în `head`-ul paginii gazdă **fără scope (unscoped)**. Astfel numele de clase intră în coliziune cu cele ale Twenty (prefixează-le și nu scrie niciodată un selector simplu `div { ... }`), iar `@media` se potrivește cu fereastra browserului, nu cu widgetul tău (folosește `@container` cu propriul tău `container-type`). Proprietățile `style` inline nu sunt afectate.
+CSS-ul componentelor, fie din `import './styles.css'`, CSS-in-JS sau un element `style`, este injectat în `head`-ul paginii gazdă **fără scope (unscoped)**. Astfel numele de clase intră în coliziune cu cele ale ENJAZ FORCE (prefixează-le și nu scrie niciodată un selector simplu `div { ... }`), iar `@media` se potrivește cu fereastra browserului, nu cu widgetul tău (folosește `@container` cu propriul tău `container-type`). Proprietățile `style` inline nu sunt afectate.
 
 ### Stocare și rețea {#storage-and-network}
 
-`localStorage` și `sessionStorage` sunt furnizate de Twenty, nu de browser: componenta rulează într-un worker cu o origine opacă, astfel încât gazda stochează valorile în numele aplicației tale. Consultă secțiunea [storage](#storage) pentru aria lor de aplicare și limite. IndexedDB, cookie-urile, Cache API și `BroadcastChannel` rămân indisponibile. Pentru a păstra starea între dispozitive, apelează o [logic function](/ro/developers/extend/apps/logic/logic-functions) și folosește [key-value store-ul](/ro/developers/extend/apps/logic/key-value-store) acesteia.
+`localStorage` și `sessionStorage` sunt furnizate de ENJAZ FORCE, nu de browser: componenta rulează într-un worker cu o origine opacă, astfel încât gazda stochează valorile în numele aplicației tale. Consultă secțiunea [storage](#storage) pentru aria lor de aplicare și limite. IndexedDB, cookie-urile, Cache API și `BroadcastChannel` rămân indisponibile. Pentru a păstra starea între dispozitive, apelează o [logic function](/ro/developers/extend/apps/logic/logic-functions) și folosește [key-value store-ul](/ro/developers/extend/apps/logic/key-value-store) acesteia.
 
 `fetch` funcționează, cu unele rezerve:
 
-* Apelurile către Twenty API și către rutele aplicației tale sunt proxate de gazdă, așa că preferă [`RestApiClient`](#calling-the-twenty-rest-api). La apelurile proxate, `AbortSignal` și celelalte opțiuni `RequestInit` sunt eliminate, iar doar corpurile de tip `string` și `URLSearchParams` sunt acceptate.
+* Apelurile către ENJAZ FORCE API și către rutele aplicației tale sunt proxate de gazdă, așa că preferă [`RestApiClient`](#calling-the-twenty-rest-api). La apelurile proxate, `AbortSignal` și celelalte opțiuni `RequestInit` sunt eliminate, iar doar corpurile de tip `string` și `URLSearchParams` sunt acceptate.
 * Alte origini părăsesc sandbox-ul cu `Origin: null`, astfel încât un API terț răspunde doar dacă trimite `Access-Control-Allow-Origin: *`. Apelează-l dintr-o logic function în schimb.
-* `fetch('/rest/people')` nu este niciodată asociat cu Twenty API, deoarece sandbox-ul nu are un URL de pagină față de care să rezolve o cale relativă.
+* `fetch('/rest/people')` nu este niciodată asociat cu ENJAZ FORCE API, deoarece sandbox-ul nu are un URL de pagină față de care să rezolve o cale relativă.
 
 ### Selectarea fișierului {#file-selection}
 
@@ -1198,9 +1198,9 @@ URL-urile obiect create de worker și atribuite lui `img.src` acceptă previzual
 
 Declarați `microphone`, `camera` sau ambele în matricea `requestedCapabilities` transmisă către `defineApplication()` pentru ca aceste capabilități să apară în timpul instalării. Aprobarea se aplică întregului spațiu de lucru și necesită un membru care poate gestiona aplicații.
 
-Dacă o aplicație instalată apelează `navigator.mediaDevices.getUserMedia()` fără accesul necesar, Twenty întrerupe capturarea și afișează un dialog de aprobare. Aceasta acceptă și aplicații mai vechi fără declarații de capabilități. Membrii care nu pot gestiona aplicații trebuie să solicite unui administrator al spațiului de lucru să aprobe accesul. Anularea dialogului respinge solicitarea înainte de a fi solicitate permisiunile browserului sau ale sistemului de operare.
+Dacă o aplicație instalată apelează `navigator.mediaDevices.getUserMedia()` fără accesul necesar, ENJAZ FORCE întrerupe capturarea și afișează un dialog de aprobare. Aceasta acceptă și aplicații mai vechi fără declarații de capabilități. Membrii care nu pot gestiona aplicații trebuie să solicite unui administrator al spațiului de lucru să aprobe accesul. Anularea dialogului respinge solicitarea înainte de a fi solicitate permisiunile browserului sau ale sistemului de operare.
 
-Actualizările pachetului păstrează permisiunile existente ale spațiului de lucru și nu acordă automat acces suplimentar la conținut media. Aplicațiile de dezvoltare sincronizate local primesc capabilitățile declarate în manifestul lor. După aprobarea accesului, Twenty nu mai întreabă pentru fiecare captură, însă permisiunile browserului și ale sistemului de operare se aplică în continuare.
+Actualizările pachetului păstrează permisiunile existente ale spațiului de lucru și nu acordă automat acces suplimentar la conținut media. Aplicațiile de dezvoltare sincronizate local primesc capabilitățile declarate în manifestul lor. După aprobarea accesului, ENJAZ FORCE nu mai întreabă pentru fiecare captură, însă permisiunile browserului și ale sistemului de operare se aplică în continuare.
 
 Un punct portocaliu în antetul spațiului de lucru indică o captură activă. Treceți cu cursorul peste punct sau selectați-l pentru a vedea aplicațiile care folosesc microfonul sau camera și pentru a opri captura acestora. Solicitările în așteptare apar ca un punct conturat cu un control de anulare.
 
@@ -1208,7 +1208,7 @@ Un punct portocaliu în antetul spațiului de lucru indică o captură activă. 
 
 ### Site-uri web încorporate cu acces la conținut media {#embedded-websites-with-media-access}
 
-Pentru a încorpora un instrument de telefonie sau video, declarați originea HTTPS a acestuia în [`requestedIframeMediaPermissions`](/ro/developers/extend/apps/config/application#embedded-website-media-access) din aplicația dvs., cu accesul la microfon și cameră configurat separat. Instalarea aplicației acordă spațiului de lucru acces pentru aceste site-uri web. Actualizările aplicațiilor publicate păstrează permisiunile existente și nu acordă automat acces suplimentar la conținut media. Aplicațiile de dezvoltare sincronizate local primesc automat site-urile web declarate în manifestul lor. Un membru care poate gestiona aplicații poate aproba cererile noi din fila **Vizualizare generală** instalată, sub **acces media încorporat** \*\* > **Revizuiți accesul la mass-media**. Această aprobare utilizează o confirmare nativă a browserului care afișează aplicația, originile site-urilor web și accesul solicitat la microfon sau cameră. Twenty citește site-urile web autorizate când se încarcă o filă, deci reîncărcați filele Twenty deschise după instalare sau aprobare.
+Pentru a încorpora un instrument de telefonie sau video, declarați originea HTTPS a acestuia în [`requestedIframeMediaPermissions`](/ro/developers/extend/apps/config/application#embedded-website-media-access) din aplicația dvs., cu accesul la microfon și cameră configurat separat. Instalarea aplicației acordă spațiului de lucru acces pentru aceste site-uri web. Actualizările aplicațiilor publicate păstrează permisiunile existente și nu acordă automat acces suplimentar la conținut media. Aplicațiile de dezvoltare sincronizate local primesc automat site-urile web declarate în manifestul lor. Un membru care poate gestiona aplicații poate aproba cererile noi din fila **Vizualizare generală** instalată, sub **acces media încorporat** \*\* > **Revizuiți accesul la mass-media**. Această aprobare utilizează o confirmare nativă a browserului care afișează aplicația, originile site-urilor web și accesul solicitat la microfon sau cameră. ENJAZ FORCE citește site-urile web autorizate când se încarcă o filă, deci reîncărcați filele ENJAZ FORCE deschise după instalare sau aprobare.
 
 Solicitați funcțiile corespunzătoare în iframe:
 
@@ -1222,7 +1222,7 @@ Solicitați funcțiile corespunzătoare în iframe:
 />
 ```
 
-Pentru video, utilizați `allow="microphone; camera"` și declarați ambele pentru origine. Twenty deleagă doar accesul media acordat aplicației dvs. pentru acea origine. Membrii trebuie să selecteze controlul **Activează** al elementului încorporat și să aprobe o confirmare nativă a browserului care afișează aplicația, originea site-ului web și accesul solicitat la microfon sau cameră înainte ca acesta să primească acces la conținut media. Permisiunile browserului și ale sistemului de operare se aplică în continuare. `srcDoc` și elementele încorporate la originea proprie a Twenty nu pot primi această delegare. Widgeturile de aspect de pagină `IFRAME` definite de aplicație utilizează originile autorizate ale aplicației proprietare și același flux de confirmare.
+Pentru video, utilizați `allow="microphone; camera"` și declarați ambele pentru origine. ENJAZ FORCE deleagă doar accesul media acordat aplicației dvs. pentru acea origine. Membrii trebuie să selecteze controlul **Activează** al elementului încorporat și să aprobe o confirmare nativă a browserului care afișează aplicația, originea site-ului web și accesul solicitat la microfon sau cameră înainte ca acesta să primească acces la conținut media. Permisiunile browserului și ale sistemului de operare se aplică în continuare. `srcDoc` și elementele încorporate la originea proprie an ENJAZ FORCE nu pot primi această delegare. Widgeturile de aspect de pagină `IFRAME` definite de aplicație utilizează originile autorizate ale aplicației proprietare și același flux de confirmare.
 
 Elementele încorporate activate apar în același indicator din antet ca și capturarea nativă, cu **Acces la microfon activat** sau **Acces la cameră activat**, în loc să indice că înregistrarea este activă. Indicatorul rămâne vizibil cât timp accesul este activat, chiar dacă elementul încorporat este ascuns. **Dezactivează** descarcă iframe-ul și îl reîncarcă cu accesul media blocat. Capturarea aplicației prin `getUserMedia()` continuă să raporteze capturarea efectivă și păstrează propriul control **Oprește**.
 

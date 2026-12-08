@@ -477,7 +477,7 @@ const MediaNotes = () => {
       <h3 style={{ fontSize: '15px', margin: '0 0 12px' }}>Media notes</h3>
       <p style={{ color: '#555', fontSize: '13px', margin: '0 0 16px' }}>
         Record a note with your microphone or camera. The recording is stored in
-        Twenty and attached to a Media note record.
+        ENJAZ FORCE and attached to a Media note record.
       </p>
 
       {activeRecording === null ? (

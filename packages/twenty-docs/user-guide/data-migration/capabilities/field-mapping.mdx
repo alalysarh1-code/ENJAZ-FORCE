@@ -8,19 +8,19 @@ import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## How Field Mapping Works
 
-When you upload a file, Twenty analyzes your columns and attempts to match them to existing fields.
+When you upload a file, ENJAZ FORCE analyzes your columns and attempts to match them to existing fields.
 
 ### Automatic Mapping
-Twenty tries to match columns based on:
+ENJAZ FORCE tries to match columns based on:
 - Column header names (exact or similar matches)
 - Data type detection (dates, numbers, emails)
 - Common field patterns
 
-<Note>**Quick tip:** Export a few rows from the object you want to import. The exported file will have the exact column names Twenty expects, making automatic mapping seamless during import.</Note>
+<Note>**Quick tip:** Export a few rows from the object you want to import. The exported file will have the exact column names ENJAZ FORCE expects, making automatic mapping seamless during import.</Note>
 
 ### Manual Mapping Options
 For each column, you can:
-- **Map to a field**: Select the matching Twenty field from a dropdown
+- **Map to a field**: Select the matching ENJAZ FORCE field from a dropdown
 - **Do not import**: Skip the column entirely (data won't be imported)
 
 <Note>**Fields must exist before import.** The import creates records, not fields. Create custom fields under **Settings → Data Model** before importing.</Note>
@@ -84,7 +84,7 @@ Dates written with slashes are read month first, so `DD/MM/YYYY` is not supporte
 ```
 
 ### ID Fields
-Specifying an `id` during import is optional. Twenty auto-generates one if not provided.
+Specifying an `id` during import is optional. ENJAZ FORCE auto-generates one if not provided.
 
 Use cases for mapping an `id` column:
 - **Set a specific ID**: Choose the UUID for newly created records
@@ -105,7 +105,7 @@ Similar to Domain fields:
 - Use full URL format: `https://example.com`
 - For secondary links, use **Links / Secondary Links** column with this format:
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### Multi-Select Fields
@@ -131,7 +131,7 @@ If a record already has `VALUE2` and `VALUE3` selected, and you import `["VALUE1
 - No thousands separators
 
 ### Phone Fields
-Phone is a nested field with multiple columns. If the calling code is empty, Twenty derives it from the number (and the country code, if provided)
+Phone is a nested field with multiple columns. If the calling code is empty, ENJAZ FORCE derives it from the number (and the country code, if provided)
 - **Phones / Primary Phone Number**: The phone number (e.g., `4159095555`)
 - **Phones / Primary Phone Country Code**: Country code (e.g., `US`)
 - **Phones / Primary Phone Calling Code**: Dialing code (e.g., `+1`)

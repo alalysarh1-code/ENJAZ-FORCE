@@ -64,7 +64,7 @@ describe('exa_web_search handler', () => {
     searchAndContentsMock.mockResolvedValue({
       results: [
         {
-          title: 'Twenty CRM',
+          title: 'ENJAZ FORCE CRM',
           url: 'https://twenty.com',
           highlights: ['Open-source CRM', 'Built with modern tech'],
         },
@@ -79,7 +79,7 @@ describe('exa_web_search handler', () => {
       message: 'Found 1 results for "twenty crm"',
       result: [
         {
-          title: 'Twenty CRM',
+          title: 'ENJAZ FORCE CRM',
           url: 'https://twenty.com',
           snippet: 'Open-source CRM\nBuilt with modern tech',
         },

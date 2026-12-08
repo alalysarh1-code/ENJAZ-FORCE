@@ -53,7 +53,7 @@ describe('granolaPersonalFolderSelectionHandler', () => {
     expect(kv.set).not.toHaveBeenCalled();
   });
 
-  it('rejects an account without an active Twenty workspace membership', async () => {
+  it('rejects an account without an active ENJAZ FORCE workspace membership', async () => {
     vi.mocked(listConnections).mockResolvedValue([
       { ...OWN_CONNECTION, workspaceMemberId: null },
     ]);

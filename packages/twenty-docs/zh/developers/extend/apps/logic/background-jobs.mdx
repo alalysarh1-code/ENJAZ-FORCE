@@ -1,11 +1,11 @@
 ---
 title: 后台作业
-description: 通过将另一次逻辑函数运行入队，而不是在当前执行中完成所有工作，把耗时较长或受速率限制的工作交给 Twenty 工作进程处理。
+description: 通过将另一次逻辑函数运行入队，而不是在当前执行中完成所有工作，把耗时较长或受速率限制的工作交给 ENJAZ FORCE 工作进程处理。
 ---
 
 一次逻辑函数运行会受到其 `timeoutSeconds`（最大 900 秒）的限制。 任何无法在该时间窗口内完成的工作——例如完整的重新同步、逐记录的扇出、对你进行速率限制的第三方 API——都必须拆分为更小的运行。
 
-`enqueueJob` 正是用于此：它会请求 Twenty 工作进程稍后在其自己的进程中运行你应用中的某个逻辑函数，并使用其独立的超时预算。 调用方会立即返回。
+`enqueueJob` 正是用于此：它会请求 ENJAZ FORCE 工作进程稍后在其自己的进程中运行你应用中的某个逻辑函数，并使用其独立的超时预算。 调用方会立即返回。
 
 ```text
   ┌─────────────────┐  enqueueJob(...)   ┌──────────────┐   ┌────────────────────┐
@@ -57,7 +57,7 @@ await enqueueJob({
 
 ## 重试瞬时故障
 
-Twenty 不会重试应用程序代码引发的每个异常。 普通的抛出错误会被视为永久性故障。 对于瞬时故障，已排队的逻辑函数可以通过抛出 `RetryableLogicFunctionError` 请求最多重试三次。
+ENJAZ FORCE 不会重试应用程序代码引发的每个异常。 普通的抛出错误会被视为永久性故障。 对于瞬时故障，已排队的逻辑函数可以通过抛出 `RetryableLogicFunctionError` 请求最多重试三次。
 
 ```ts
 import {
@@ -79,7 +79,7 @@ export const handler = async (
 };
 ```
 
-尽可能直接抛出 `RetryableLogicFunctionError`。 如果扩展它，请勿替换其 `name`：Twenty 会在各个执行运行时中识别序列化后的名称 `RetryableLogicFunctionError`。
+尽可能直接抛出 `RetryableLogicFunctionError`。 如果扩展它，请勿替换其 `name`：ENJAZ FORCE 会在各个执行运行时中识别序列化后的名称 `RetryableLogicFunctionError`。
 
 `retryCount` 在初始执行时为 `0`，且仅在应用程序代码请求重试时增加。 `maxRetries` 最多为 `3`；当已排队作业的总体重试限制更小时，该值可能更低。 平台故障不会增加 `retryCount`，尽管它们仍会消耗队列的总体安全预算。
 

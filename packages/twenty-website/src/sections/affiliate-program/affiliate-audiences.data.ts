@@ -20,7 +20,7 @@ export const AFFILIATE_AUDIENCES: readonly AffiliateAudience[] = [
   },
   {
     title: msg`Consultants and agencies`,
-    body: msg`Recommend Twenty to your clients, even on projects you don't implement.`,
+    body: msg`Recommend ENJAZ FORCE to your clients, even on projects you don't implement.`,
     model: 'pocket-compass',
   },
   {

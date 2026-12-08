@@ -32,12 +32,12 @@ export function AppsMarketplaceHeader() {
       <HeaderStack>
         <Eyebrow>{i18n._(msg`Marketplace`)}</Eyebrow>
         <Heading as="h1" size="lg" weight="light">
-          {i18n._(msg`Apps for *Twenty*`)}
+          {i18n._(msg`Apps for *ENJAZ FORCE*`)}
         </Heading>
         <HeaderBody>
           <Body muted size="md">
             {i18n._(
-              msg`Extend your CRM with apps from Twenty and its community. Every app here is reviewed by our team for security and quality — install one in a click and it's live in your workspace.`,
+              msg`Extend your CRM with apps from ENJAZ FORCE and its community. Every app here is reviewed by our team for security and quality — install one in a click and it's live in your workspace.`,
             )}
           </Body>
         </HeaderBody>

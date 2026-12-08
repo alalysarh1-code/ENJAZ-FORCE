@@ -28,7 +28,7 @@ crossDocContracts.assertTestingGuidance(fail);
 setupHelper.assertSetupHelper(fail);
 
 if (failures.length > 0) {
-  console.error('Twenty Agent Skills source validation failed:');
+  console.error('ENJAZ FORCE Agent Skills source validation failed:');
 
   for (const failure of failures) {
     console.error(`- ${failure}`);
@@ -37,4 +37,4 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
-console.log('Twenty Agent Skills source validation passed.');
+console.log('ENJAZ FORCE Agent Skills source validation passed.');

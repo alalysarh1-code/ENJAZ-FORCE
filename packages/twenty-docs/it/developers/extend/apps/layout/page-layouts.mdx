@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Un **layout di pagina** controlla come è organizzata la pagina di dettaglio di un record: quali schede compaiono e quali widget contengono. Usa `definePageLayout()` per dichiarare un layout per un oggetto di tua proprietà, `definePageLayoutTab()` per aggiungere una singola scheda a un layout già esistente (tuo o uno standard di Twenty one), oppure `definePageLayoutWidget()` per aggiungere un singolo widget a una scheda già esistente.
+Un **layout di pagina** controlla come è organizzata la pagina di dettaglio di un record: quali schede compaiono e quali widget contengono. Usa `definePageLayout()` per dichiarare un layout per un oggetto di tua proprietà, `definePageLayoutTab()` per aggiungere una singola scheda a un layout già esistente (tuo o uno standard di ENJAZ FORCE one), oppure `definePageLayoutWidget()` per aggiungere un singolo widget a una scheda già esistente.
 
 | Caso d'uso                                                                                                     | Entità                   |
 | -------------------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -56,7 +56,7 @@ export default definePageLayout({
 
 ### Punti chiave {#key-points}
 
-* `type` è uno tra `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` o `'RECORD_FORM'`. Usa `'RECORD_PAGE'` per personalizzare la vista dei dettagli di un oggetto specifico. `'RECORD_FORM'` descrive il modulo di creazione di un oggetto e contiene widget `FORM_FIELD`, ognuno dei quali visualizza un singolo campo. Twenty fornisce un layout `'RECORD_FORM'` per oggetto con un widget per ogni campo creabile, quindi raramente è necessario crearne uno; non esegue ancora il rendering dei moduli di record.
+* `type` è uno tra `'RECORD_INDEX'`, `'RECORD_PAGE'`, `'DASHBOARD'`, `'STANDALONE_PAGE'` o `'RECORD_FORM'`. Usa `'RECORD_PAGE'` per personalizzare la vista dei dettagli di un oggetto specifico. `'RECORD_FORM'` descrive il modulo di creazione di un oggetto e contiene widget `FORM_FIELD`, ognuno dei quali visualizza un singolo campo. ENJAZ FORCE fornisce un layout `'RECORD_FORM'` per oggetto con un widget per ogni campo creabile, quindi raramente è necessario crearne uno; non esegue ancora il rendering dei moduli di record.
 * `objectUniversalIdentifier` specifica a quale oggetto si applica questo layout.
 * Ogni `tab` definisce una sezione della pagina con `title`, `position` e `layoutMode`: usa `VERTICAL_LIST` per le pagine dei record e le pagine autonome, e `GRID` per le dashboard. Una tab `VERTICAL_LIST` dispone i widget verticalmente. I widget integrati che gestiscono il proprio scorrimento, come timeline, file, note, attività, flussi di lavoro e conversazioni, riempiono un'area di visualizzazione per impostazione predefinita; i campi, i componenti front, i grafici e altri widget con adattamento al contenuto vengono visualizzati all'altezza del loro contenuto o all'altezza configurata. Una tab `GRID` dispone sempre i widget come schede su una griglia di 12 colonne.
 * I widget in una tab `VERTICAL_LIST` ereditano la modalità di layout della tab e il loro ordine deriva dall'array `widgets`. Non impostare `position`; imposta l'opzionale `heightBehavior` di primo livello su `'TAB_VIEWPORT'` quando un widget deve occupare una viewport completa della tab e gestire il proprio scorrimento, oppure su `'FIT_CONTENT'` per sovrascrivere un'impostazione predefinita integrata a tutta altezza. I widget precedenti non riducono tale altezza. È consentito un solo widget `TAB_VIEWPORT` attivo per tab e deve trovarsi dopo i widget fit-content.
@@ -226,9 +226,9 @@ export default definePageLayoutTab({
 
 ### Punti chiave {#key-points-2}
 
-* `pageLayoutUniversalIdentifier` è **obbligatorio** e deve puntare a un layout di pagina che esiste già al momento dell’installazione — oppure un layout standard di Twenty o uno definito dalla tua app. I riferimenti tra app a layout di proprietà di un’altra app installata non sono attualmente supportati. Quando il layout di pagina padre manca, l’installazione non va a buon fine e restituisce un chiaro errore di validazione.
+* `pageLayoutUniversalIdentifier` è **obbligatorio** e deve puntare a un layout di pagina che esiste già al momento dell’installazione — oppure un layout standard di ENJAZ FORCE o uno definito dalla tua app. I riferimenti tra app a layout di proprietà di un’altra app installata non sono attualmente supportati. Quando il layout di pagina padre manca, l’installazione non va a buon fine e restituisce un chiaro errore di validazione.
 
-* Per i layout standard di Twenty, importa gli identificatori da `twenty-sdk/define`:
+* Per i layout standard di ENJAZ FORCE, importa gli identificatori da `twenty-sdk/define`:
 
   ```ts
   import { STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';
@@ -301,7 +301,7 @@ export default definePageLayoutWidget({
 
 ### Punti chiave {#key-points-3}
 
-* `pageLayoutTabUniversalIdentifier` è **obbligatorio** e deve puntare a una scheda già esistente al momento dell'installazione: una scheda Twenty standard (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), una scheda di uno dei tuoi layout o una scheda della pagina del record che Twenty genera per uno dei tuoi oggetti. Le schede generate hanno identificatori deterministici, quindi puoi calcolarli:
+* `pageLayoutTabUniversalIdentifier` è **obbligatorio** e deve puntare a una scheda già esistente al momento dell'installazione: una schedan ENJAZ FORCE standard (`STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS.\<object>RecordPage.tabs.\<tab>.universalIdentifier`), una scheda di uno dei tuoi layout o una scheda della pagina del record che ENJAZ FORCE genera per uno dei tuoi oggetti. Le schede generate hanno identificatori deterministici, quindi puoi calcolarli:
 
   ```ts
   import {

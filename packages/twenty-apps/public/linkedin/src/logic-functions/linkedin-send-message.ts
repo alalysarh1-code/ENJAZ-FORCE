@@ -98,7 +98,7 @@ export default defineLogicFunction({
   universalIdentifier: LINKEDIN_SEND_MESSAGE_UNIVERSAL_IDENTIFIER,
   name: 'linkedin-send-message',
   description:
-    'Sends a reply written in Twenty, with its attachments, to its LinkedIn conversation through Unipile.',
+    'Sends a reply written in ENJAZ FORCE, with its attachments, to its LinkedIn conversation through Unipile.',
   timeoutSeconds: LINKEDIN_SEND_MESSAGE_TIMEOUT_SECONDS,
   handler: linkedinSendMessageHandler,
 });

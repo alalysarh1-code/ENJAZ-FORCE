@@ -62,7 +62,7 @@ describe('getSystemNotificationSettings', () => {
       {
         operatingSystem: 'mac',
         browserName: 'Safari',
-        settingsEntryName: 'Twenty',
+        settingsEntryName: 'ENJAZ FORCE',
         url: MAC_NOTIFICATION_SETTINGS_URL,
       },
     ],

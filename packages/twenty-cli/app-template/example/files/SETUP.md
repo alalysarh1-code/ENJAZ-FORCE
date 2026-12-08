@@ -7,7 +7,7 @@ npm install -g twenty
 yarn install
 ```
 
-Connect to your existing Twenty workspace, or start a server using the [local-server guide](https://docs.twenty.com/developers/extend/apps/getting-started/local-server):
+Connect to your existing ENJAZ FORCE workspace, or start a server using the [local-server guide](https://docs.twenty.com/developers/extend/apps/getting-started/local-server):
 
 ```bash
 twenty auth login --url https://your-workspace.twenty.com --name dev

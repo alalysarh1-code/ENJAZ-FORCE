@@ -221,7 +221,7 @@ describe('linkedinImportChatMessagesHandler', () => {
     );
   });
 
-  it('lets Twenty retry while LinkedIn is unreachable', async () => {
+  it('lets ENJAZ FORCE retry while LinkedIn is unreachable', async () => {
     mocks.listUnipileChatMessagesPage.mockRejectedValue(
       new UnipileRequestError('list chat messages failed', 503),
     );

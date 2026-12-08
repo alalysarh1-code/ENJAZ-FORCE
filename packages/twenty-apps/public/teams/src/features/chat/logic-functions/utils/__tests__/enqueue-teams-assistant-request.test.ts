@@ -152,11 +152,11 @@ describe('enqueueTeamsAssistantRequest', () => {
       ...PAYLOAD,
       activity: {
         ...PAYLOAD.activity,
-        text: '<at>Twenty</at>',
+        text: '<at>ENJAZ FORCE</at>',
         entities: [
           {
             type: 'mention',
-            text: '<at>Twenty</at>',
+            text: '<at>ENJAZ FORCE</at>',
             mentioned: { id: '28:bot-app-id' },
           },
         ],

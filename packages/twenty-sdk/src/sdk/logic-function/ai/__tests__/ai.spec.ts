@@ -41,7 +41,7 @@ describe('ai.generate', () => {
   it('POSTs the generate mutation to /metadata and returns the result', async () => {
     const result = await ai.generate({
       input: 'Is Acme a good fit?',
-      instructions: 'Qualify leads for Twenty.',
+      instructions: 'Qualify leads for ENJAZ FORCE.',
     });
 
     expect(result).toEqual(RESULT);
@@ -56,7 +56,7 @@ describe('ai.generate', () => {
     expect(sentBody.variables).toEqual({
       input: {
         input: [{ role: 'user', content: 'Is Acme a good fit?' }],
-        instructions: 'Qualify leads for Twenty.',
+        instructions: 'Qualify leads for ENJAZ FORCE.',
       },
     });
   });

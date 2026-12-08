@@ -131,13 +131,13 @@ const assertSender = (event: Electron.IpcMainInvokeEvent) => {
 if (!SMOKE)
   app.setPath(
     'userData',
-    join(app.getPath('appData'), doNotTranslate('Twenty Companion')),
+    join(app.getPath('appData'), doNotTranslate('ENJAZ FORCE Companion')),
   );
 
 if (!app.requestSingleInstanceLock()) app.quit();
 else {
   // Electron binds macOS encryption to this name before ready.
-  app.setName(doNotTranslate('Twenty Companion'));
+  app.setName(doNotTranslate('ENJAZ FORCE Companion'));
   if (SMOKE) {
     const directory = mkdtempSync(join(tmpdir(), 'twenty-companion-smoke-'));
     app.setPath('userData', directory);
@@ -157,7 +157,7 @@ else {
   void app
     .whenReady()
     .then(async () => {
-      app.setName('Twenty');
+      app.setName('ENJAZ FORCE');
       await app.dock?.show();
       const webPreferences = {
         preload: join(__dirname, 'preload.cjs'),
@@ -171,7 +171,7 @@ else {
         minWidth: 760,
         minHeight: 580,
         show: false,
-        title: 'Twenty',
+        title: 'ENJAZ FORCE',
         titleBarStyle:
           process.platform === 'darwin' ? 'hiddenInset' : 'default',
         trafficLightPosition: { x: 18, y: 25 },
@@ -200,7 +200,7 @@ else {
       }
       if (process.platform === 'darwin') trayImage.setTemplateImage(true);
       tray = new Tray(trayImage, '8fd0b192-e117-4987-8b6f-98ef6f6f0c35');
-      tray.setToolTip('Twenty');
+      tray.setToolTip('ENJAZ FORCE');
       if (process.platform === 'win32')
         tray.on('click', () => tray.popUpContextMenu());
       const updateApplicationMenu = (shortcut: string) =>
@@ -261,8 +261,8 @@ else {
                   ' · ' +
                   recording.title
               : next
-                ? i18n._('Twenty · {title}', { title: next.title })
-                : 'Twenty',
+                ? i18n._('ENJAZ FORCE · {title}', { title: next.title })
+                : 'ENJAZ FORCE',
           );
         },
         () => showApp(),
@@ -357,7 +357,7 @@ else {
         return;
       }
       dialog.showErrorBox(
-        i18n._('Twenty could not start'),
+        i18n._('ENJAZ FORCE could not start'),
         error instanceof Error
           ? error.message
           : i18n._('Restart the app to try again.'),
@@ -395,7 +395,7 @@ else {
           const { response } = await dialog.showMessageBox(mainWindow, {
             type: 'question',
             message: i18n._('Stop recording and quit?'),
-            detail: i18n._('The recording will finish processing in Twenty.'),
+            detail: i18n._('The recording will finish processing in ENJAZ FORCE.'),
             buttons: [i18n._('Keep recording'), i18n._('Stop and quit')],
             cancelId: 0,
             defaultId: 0,
@@ -408,7 +408,7 @@ else {
         setImmediate(() => app.quit());
       } catch (error) {
         dialog.showErrorBox(
-          i18n._('Twenty could not finish quitting'),
+          i18n._('ENJAZ FORCE could not finish quitting'),
           error instanceof Error
             ? error.message
             : i18n._('Try quitting again.'),

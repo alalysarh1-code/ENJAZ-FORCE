@@ -5,10 +5,10 @@ import { AUTH_LOGIN_COMMAND_DEFINITION } from '@/commands/auth/login/auth-login.
 export const COMMAND_TOPICS: CommandTopicDefinition[] = [
   {
     path: ['local'],
-    description: 'Run a local Twenty development environment',
+    description: 'Run a local ENJAZ FORCE development environment',
     helpGroup: HELP_GROUP.APP,
     helpHint:
-      'Runs Twenty, including its web UI, worker and databases. Requires a local Docker installation. Sign in afterward with twenty auth login.',
+      'Runs ENJAZ FORCE, including its web UI, worker and databases. Requires a local Docker installation. Sign in afterward with twenty auth login.',
   },
   {
     path: ['app'],

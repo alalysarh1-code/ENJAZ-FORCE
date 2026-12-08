@@ -1,13 +1,13 @@
 ---
 title: Țintirea metadatelor de sistem
-description: Rezolvă identificatorii universali determinați ai metadatelor pe care Twenty le provizionează automat pe fiecare obiect, astfel încât aplicația ta să le poată referenția fără hardcodare.
+description: Rezolvă identificatorii universali determinați ai metadatelor pe care ENJAZ FORCE le provizionează automat pe fiecare obiect, astfel încât aplicația ta să le poată referenția fără hardcodare.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Fiecare obiect din Twenty vine cu **metadate de sistem** pe care nu le declari niciodată tu însuți, cum ar fi un set de câmpuri și o vizualizare principală de listă cu coloanele sale. Serverul le creează pe toate atunci când obiectul este provizionat, iar setul crește pe măsură ce Twenty evoluează.
+Fiecare obiect din ENJAZ FORCE vine cu **metadate de sistem** pe care nu le declari niciodată tu însuți, cum ar fi un set de câmpuri și o vizualizare principală de listă cu coloanele sale. Serverul le creează pe toate atunci când obiectul este provizionat, iar setul crește pe măsură ce ENJAZ FORCE evoluează.
 
 Deoarece nu îl declari, nu există nicio constantă `universalIdentifier` pe care să o imporți. În schimb, serverul **derivează** fiecare identificator într-un mod determinist, iar `twenty-sdk` expune aceeași derivare astfel încât manifestul tău să poată rezolva exact valoarea pe care o folosește serverul.
 
@@ -21,7 +21,7 @@ Deci cum faci referire la `createdAt` ca o coloană într-o [vizualizare](/ro/de
 
 ### Problema {#the-problem}
 
-Începând cu Twenty 2.19, identificatorul universal al unui câmp de sistem este **derivat deterministic** de server din trei intrări: identificatorul universal al aplicației, identificatorul universal al obiectului și numele câmpului. Inventarea unui id și hardcodarea lui nu va funcționa: acesta nu se potrivește cu nimic de pe server, iar sincronizarea respinge referința rămasă în aer:
+Începând cu ENJAZ FORCE 2.19, identificatorul universal al unui câmp de sistem este **derivat deterministic** de server din trei intrări: identificatorul universal al aplicației, identificatorul universal al obiectului și numele câmpului. Inventarea unui id și hardcodarea lui nu va funcționa: acesta nu se potrivește cu nimic de pe server, iar sincronizarea respinge referința rămasă în aer:
 
 ```
 Dev sync failed: viewField: INVALID_VIEW_DATA: Field metadata not found
@@ -98,7 +98,7 @@ Același id calculat funcționează oriunde este așteptat un `fieldMetadataUniv
 ### Câmpuri de relație de sistem {#system-relation-fields}
 
 <Note>
-  `getSystemRelationFieldUniversalIdentifier` este disponibil începând cu versiunea 2.23 a `twenty-sdk` și necesită un server Twenty pe versiunea 2.23 sau o versiune ulterioară.
+  `getSystemRelationFieldUniversalIdentifier` este disponibil începând cu versiunea 2.23 a `twenty-sdk` și necesită un server ENJAZ FORCE pe versiunea 2.23 sau o versiune ulterioară.
 </Note>
 
 Pe lângă câmpurile scalare de sistem de mai sus, serverul mai pune la dispoziție patru **câmpuri de relație de sistem** pentru fiecare obiect: `timelineActivities`, `attachments`, `noteTargets` și `taskTargets`, fiecare indicând către obiectul de relație standard corespunzător.
@@ -144,7 +144,7 @@ Ca și în cazul câmpurilor de sistem scalare, id-ul rezolvat funcționează or
 
 <Note>
   `getSystemViewUniversalIdentifier` și `getSystemViewFieldUniversalIdentifier`
-  sunt disponibile începând cu versiunea 2.26 a `twenty-sdk` și necesită un server Twenty pe
+  sunt disponibile începând cu versiunea 2.26 a `twenty-sdk` și necesită un server ENJAZ FORCE pe
   versiunea 2.26 sau o versiune ulterioară.
 </Note>
 
@@ -183,7 +183,7 @@ const rocketNameColumnId = getSystemViewFieldUniversalIdentifier({
 });
 ```
 
-Observă primul argument: o coloană este plasată în spațiul de nume al aplicației care deține **câmpul pe care îl afișează**, nu al celei care deține vizualizarea. Un câmp pe care aplicația ta îl adaugă la un obiect standard își obține coloana derivată sub aplicația ta, pe o vizualizare deținută de Twenty.
+Observă primul argument: o coloană este plasată în spațiul de nume al aplicației care deține **câmpul pe care îl afișează**, nu al celei care deține vizualizarea. Un câmp pe care aplicația ta îl adaugă la un obiect standard își obține coloana derivată sub aplicația ta, pe o vizualizare deținută de ENJAZ FORCE.
 
 <Warning>
   Vizualizările de sistem și coloanele lor sunt **deținute de server**: rezolvă-le identificatorii
@@ -194,9 +194,9 @@ Observă primul argument: o coloană este plasată în spațiul de nume al aplic
   `defineViewField()` pentru același câmp într-o vizualizare de sistem intră în conflict cu aceasta.
 </Warning>
 
-## Obiecte standard Twenty {#standard-twenty-objects}
+## Obiecte standard ENJAZ FORCE {#standard-twenty-objects}
 
-Pentru un obiect Twenty **standard** (Person, Company, Opportunity, …), nu trebuie să derivezi nimic: identificatorii sunt constante pre-calculate pe care le poți importa direct, atât pentru câmpuri, cât și pentru vizualizări.
+Pentru un obiect ENJAZ FORCE **standard** (Person, Company, Opportunity, …), nu trebuie să derivezi nimic: identificatorii sunt constante pre-calculate pe care le poți importa direct, atât pentru câmpuri, cât și pentru vizualizări.
 
 ```ts
 import { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';

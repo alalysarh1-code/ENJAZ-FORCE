@@ -28,17 +28,17 @@ msgstr "33%割引"
 msgid "...with AI that actually helps you *work faster*"
 msgstr "…*本当に*仕事のスピードを上げてくれるAIとともに"
 
-#. js-lingui-id: PtoUO1
+#. js-lingui-id: 0WvIz+
 #. placeholder {0}: app.name
 #: src/app/[locale]/(site)/apps/[slug]/page.tsx
-msgid "{0} — Twenty Apps"
-msgstr "{0} — Twenty アプリケーション"
+msgid "{0} — ENJAZ FORCE Apps"
+msgstr "{0} — ENJAZ FORCE アプリケーション"
 
-#. js-lingui-id: Z6mKXu
+#. js-lingui-id: nv4r8J
 #. placeholder {0}: partner.name
 #: src/app/[locale]/(site)/partners/profile/[slug]/page.tsx
-msgid "{0} — Twenty Partner"
-msgstr "{0} — Twenty パートナー"
+msgid "{0} — ENJAZ FORCE Partner"
+msgstr "{0} — ENJAZ FORCE パートナー"
 
 #. js-lingui-id: sGt3Jm
 #. placeholder {0}: i18n._(card.attribution.company)
@@ -116,10 +116,10 @@ msgstr "/ユーザー/月"
 msgid "/year"
 msgstr "/年"
 
-#. js-lingui-id: UEDohT
 #: src/sections/footer/FooterBottom.tsx
-msgid "© {year} – Twenty"
-msgstr "© {year} – Twenty"
+#. js-lingui-id: Cik5ae
+msgid "© {year} – ENJAZ FORCE"
+msgstr "© {year} – ENJAZ FORCE"
 
 #. js-lingui-id: 2ygf/L
 #: src/partner-application/partner-application-copy.ts
@@ -127,10 +127,10 @@ msgstr "© {year} – Twenty"
 msgid "← Back"
 msgstr "← 戻る"
 
-#. js-lingui-id: 9j/bUt
 #: src/partners-marketplace/BackToMarketplaceLink.tsx
-msgid "← Twenty partners"
-msgstr "← Twenty パートナー一覧に戻る"
+#. js-lingui-id: /LAcpU
+msgid "← ENJAZ FORCE partners"
+msgstr "← ENJAZ FORCE パートナー一覧に戻る"
 
 #. js-lingui-id: WYQYI0
 #: src/sections/partner-programs/partner-levels.data.ts
@@ -779,10 +779,10 @@ msgstr ""
 msgid "A CRM that grows with you"
 msgstr "一緒に成長するCRM"
 
-#. js-lingui-id: och6cp
 #: src/case-studies/case-study-stories.ts
-msgid "A CRM that grows with you | NetZero & Twenty"
-msgstr "一緒に成長するCRM | NetZero & Twenty"
+#. js-lingui-id: 2EhOVF
+msgid "A CRM that grows with you | NetZero & ENJAZ FORCE"
+msgstr "一緒に成長するCRM | NetZero & ENJAZ FORCE"
 
 #. js-lingui-id: N3qsQD
 #: src/case-studies/case-study-stories.ts
@@ -813,14 +813,10 @@ msgstr "カスタムCRMは組織に優位性をもたらしますが、*それ�
 msgid "A directory profile"
 msgstr "ディレクトリプロフィール"
 
-#. js-lingui-id: 4lAzBW
 #: src/sections/compare/compare-data.ts
-msgid ""
-"A feature-by-feature price check, with sources.\n"
-"Most of what HubSpot gates behind tiers is simply included in Twenty."
-msgstr ""
-"機能ごとの価格をソース付きでチェック。\n"
-"HubSpot が階層の後ろに隠しているものの多くは、Twenty では標準で含まれています。"
+#. js-lingui-id: QeDmZI
+msgid "\"\"A feature-by-feature price check, with sources.\n\"\"Most of what HubSpot gates behind tiers is simply included in ENJAZ FORCE."
+msgstr "\"\"機能ごとの価格をソース付きでチェック。\n\"\"HubSpot が階層の後ろに隠しているものの多くは、ENJAZ FORCE では標準で含まれています。"
 
 #. js-lingui-id: eZ3I1t
 #: src/sections/compare/compare-data.ts
@@ -930,10 +926,10 @@ msgstr "ユーザーごとにUserおよびAdminの権限を設定できます。
 msgid "About 150 hours per month saved in manual operations. Real-time metrics for the business owner. Growth readiness without adding operational headcount. A team that can answer questions that used to take days to piece together."
 msgstr "月あたり約150時間分の手作業を削減。経営者のためのリアルタイム指標。運用人員を増やさずに成長に備えられる状態。かつては情報をかき集めるのに数日かかっていたような質問にも答えられるチーム。"
 
-#. js-lingui-id: 41o3VS
 #: src/case-studies/case-study-catalog.ts
-msgid "AC&T and Flycoder moved from a dead vendor export to self-hosted Twenty, with over 90% lower CRM cost and full control."
-msgstr "AC&TとFlycoderは、停止したベンダーのエクスポートからセルフホスト版Twentyへ移行し、CRMコストを90%以上削減しつつ、完全なコントロールを手に入れました。"
+#. js-lingui-id: 9Cl6LX
+msgid "AC&T and Flycoder moved from a dead vendor export to self-hosted ENJAZ FORCE, with over 90% lower CRM cost and full control."
+msgstr "AC&TとFlycoderは、停止したベンダーのエクスポートからセルフホスト版ENJAZ FORCEへ移行し、CRMコストを90%以上削減しつつ、完全なコントロールを手に入れました。"
 
 #. js-lingui-id: TuJiQF
 #: src/sections/three-cards/three-cards.data.ts
@@ -946,15 +942,15 @@ msgstr "AC&T Education Migration"
 msgid "AC&T Education Migration (actimmi.com) is an education agency in Australia. They help international students with applications to education providers and visas. They had been on a previous CRM until the vendor shut the system down, leaving nothing but a CSV export."
 msgstr "AC&T Education Migration (actimmi.com) はオーストラリアの教育エージェンシーです。彼らは、教育機関への出願やビザ申請を国際学生向けに支援しています。以前は別のCRMを利用していましたが、そのベンダーがシステムを停止してしまい、CSVエクスポートだけが残されました。"
 
-#. js-lingui-id: MPzy5R
 #: src/sections/three-cards/three-cards.data.ts
-msgid "AC&T moved to a self-hosted Twenty instance with no vendor risk, no forced migration, and CRM costs reduced by more than 90%."
-msgstr "AC&Tは、ベンダーリスクも強制移行もないセルフホスト版Twentyインスタンスへ移行し、CRMコストを90%以上削減しました。"
+#. js-lingui-id: CJK3IK
+msgid "AC&T moved to a self-hosted ENJAZ FORCE instance with no vendor risk, no forced migration, and CRM costs reduced by more than 90%."
+msgstr "AC&Tは、ベンダーリスクも強制移行もないセルフホスト版ENJAZ FORCEインスタンスへ移行し、CRMコストを90%以上削減しました。"
 
-#. js-lingui-id: J+A83M
 #: src/sections/helped/helped.data.ts
-msgid "AC&T replaced a shuttered vendor CRM with self-hosted Twenty and cut CRM costs by more than 90%."
-msgstr "AC&Tは、閉鎖されたベンダーCRMをセルフホスト版Twentyに置き換え、CRMコストを90%以上削減しました。"
+#. js-lingui-id: ZKDZFx
+msgid "AC&T replaced a shuttered vendor CRM with self-hosted ENJAZ FORCE and cut CRM costs by more than 90%."
+msgstr "AC&Tは、閉鎖されたベンダーCRMをセルフホスト版ENJAZ FORCEに置き換え、CRMコストを90%以上削減しました。"
 
 #. js-lingui-id: Ex+PbS
 #: src/sections/pricing-plans/plans-data.ts
@@ -982,10 +978,10 @@ msgstr "アカウントオーナー"
 msgid "Action"
 msgstr "アクション"
 
-#. js-lingui-id: rBxOyl
 #: src/platform/routing/static-website-routes.ts
-msgid "Activate your Twenty Organization license after checkout and copy your key into your self-hosted instance."
-msgstr "決済後にTwenty Organizationライセンスをアクティベートし、キーをセルフホスト型インスタンスにコピーしてください。"
+#. js-lingui-id: slw5Hs
+msgid "Activate your ENJAZ FORCE Organization license after checkout and copy your key into your self-hosted instance."
+msgstr "決済後にENJAZ FORCE Organizationライセンスをアクティベートし、キーをセルフホスト型インスタンスにコピーしてください。"
 
 #. js-lingui-id: iSbLT2
 #: src/sections/enterprise-activate/EnterpriseActivateClient.tsx
@@ -1172,15 +1168,15 @@ msgstr "Afghanistan 🇦🇫"
 msgid "Africa"
 msgstr "アフリカ"
 
-#. js-lingui-id: 7X/+39
 #: src/sections/faq/partner-faq.data.ts
-msgid "Agencies and freelancers apply through the Twenty partner program page, which lists the requirements and carries the application form."
-msgstr "エージェンシーおよびフリーランサーは、要件と申請フォームが掲載されているTwentyパートナープログラムのページから申請します。"
+#. js-lingui-id: LU0Ws8
+msgid "Agencies and freelancers apply through the ENJAZ FORCE partner program page, which lists the requirements and carries the application form."
+msgstr "エージェンシーおよびフリーランサーは、要件と申請フォームが掲載されているENJAZ FORCEパートナープログラムのページから申請します。"
 
-#. js-lingui-id: BvtK0/
 #: src/sections/partner-lead/PartnerBecomeStrip.tsx
-msgid "Agencies and freelancers who implement Twenty can join as integrators."
-msgstr "Twenty を導入する代理店やフリーランサーは、インテグレーターとして参加できます。"
+#. js-lingui-id: JD91YP
+msgid "Agencies and freelancers who implement ENJAZ FORCE can join as integrators."
+msgstr "ENJAZ FORCE を導入する代理店やフリーランサーは、インテグレーターとして参加できます。"
 
 #. js-lingui-id: NmHsVh
 #: src/partner-application/data/partner-team-type-options.ts
@@ -1346,15 +1342,15 @@ msgstr "すべて"
 msgid "Alternative Partners"
 msgstr "Alternative Partners"
 
-#. js-lingui-id: GDVvyT
 #: src/case-studies/case-study-stories.ts
-msgid "Alternative Partners is a consulting firm that moved from Salesforce to a self-hosted Twenty instance. Benjamin Reynolds led the migration. He had already become a Twenty expert implementing Twenty for one of Twenty's first cloud customers."
-msgstr "Alternative Partnersは、Salesforceからセルフホスト版Twentyインスタンスへ移行したコンサルティングファームです。移行はBenjamin Reynolds氏が主導しました。彼は、Twentyの初期クラウド顧客の1社向けにTwentyを実装する中で、すでにTwentyのエキスパートになっていました。"
+#. js-lingui-id: uYRp3+
+msgid "Alternative Partners is a consulting firm that moved from Salesforce to a self-hosted ENJAZ FORCE instance. Benjamin Reynolds led the migration. He had already become an ENJAZ FORCE expert implementing ENJAZ FORCE for one of ENJAZ FORCE's first cloud customers."
+msgstr "Alternative Partnersは、Salesforceからセルフホスト版ENJAZ FORCEインスタンスへ移行したコンサルティングファームです。移行はBenjamin Reynolds氏が主導しました。彼は、ENJAZ FORCEの初期クラウド顧客の1社向けにENJAZ FORCEを実装する中で、すでにENJAZ FORCEのエキスパートになっていました。"
 
-#. js-lingui-id: CCrRuT
 #: src/case-studies/case-study-catalog.ts
-msgid "Alternative Partners replaced Salesforce with self-hosted Twenty, using agentic AI to compress migration work."
-msgstr "Alternative Partnersは、Salesforceをセルフホスト版Twentyに置き換え、エージェント型AIを使って移行作業を圧縮しました。"
+#. js-lingui-id: w1kZWI
+msgid "Alternative Partners replaced Salesforce with self-hosted ENJAZ FORCE, using agentic AI to compress migration work."
+msgstr "Alternative Partnersは、Salesforceをセルフホスト版ENJAZ FORCEに置き換え、エージェント型AIを使って移行作業を圧縮しました。"
 
 #. js-lingui-id: UIu18Y
 #: src/sections/three-cards/three-cards.data.ts
@@ -1463,20 +1459,20 @@ msgstr "APIファースト"
 msgid "APIs are extra. Simplicity has a price."
 msgstr "APIは別料金です。シンプルさには代償があります。"
 
-#. js-lingui-id: MqJvvH
 #: src/sections/menu/data/menu.ts
-msgid "APIs, SDKs and webhooks to extend Twenty and ship apps on top of your CRM data."
-msgstr "Twentyを拡張し、CRMデータ上にアプリを構築するためのAPI、SDK、Webhook。"
+#. js-lingui-id: eGQN5k
+msgid "APIs, SDKs and webhooks to extend ENJAZ FORCE and ship apps on top of your CRM data."
+msgstr "ENJAZ FORCEを拡張し、CRMデータ上にアプリを構築するためのAPI、SDK、Webhook。"
 
 #. js-lingui-id: Oh+wHS
 #: src/sections/pricing-plan-table/plan-table-data.ts
 msgid "App logs"
 msgstr "アプリログ"
 
-#. js-lingui-id: L/34fX
 #: src/app/[locale]/(site)/apps/[slug]/page.tsx
-msgid "App not found — Twenty"
-msgstr "アプリが見つかりません — Twenty"
+#. js-lingui-id: eru8eg
+msgid "App not found — ENJAZ FORCE"
+msgstr "アプリが見つかりません — ENJAZ FORCE"
 
 #. js-lingui-id: xHy9tF
 #: src/affiliate-application/affiliate-application-copy.ts
@@ -1489,14 +1485,10 @@ msgstr "申し込みを受け付けました"
 msgid "Apply"
 msgstr "申請する"
 
-#. js-lingui-id: YlcqKV
 #: src/affiliate-application/affiliate-application-copy.ts
-msgid ""
-"Apply as a\n"
-"*Twenty creator*"
-msgstr ""
-"*Twentyクリエイター*に\n"
-"申請する"
+#. js-lingui-id: nYZvGq
+msgid "\"\"Apply as a\n\"\"*ENJAZ FORCE creator*"
+msgstr "\"\"*ENJAZ FORCEクリエイター*に\n\"\"申請する"
 
 #. js-lingui-id: IBo99W
 #: src/app/[locale]/(site)/partners/creators/page.tsx
@@ -1525,10 +1517,10 @@ msgstr ""
 msgid "Apps"
 msgstr "アプリケーション"
 
-#. js-lingui-id: lAg+Wy
 #: src/apps-marketplace/AppsMarketplaceHeader.tsx
-msgid "Apps for *Twenty*"
-msgstr "*Twenty* 用アプリケーション"
+#. js-lingui-id: UlAibq
+msgid "Apps for *ENJAZ FORCE*"
+msgstr "*ENJAZ FORCE* 用アプリケーション"
 
 #. js-lingui-id: 1AsfMD
 #: src/sections/product-feature/DashboardVisual/data/dashboard-visual-data.ts
@@ -1702,10 +1694,10 @@ msgstr "Barbados 🇧🇧"
 msgid "Because apparently privacy feels more premium with a surcharge."
 msgstr "どうやら、追加料金がつくとプライバシーも高級に感じるようです。"
 
-#. js-lingui-id: qEQv1F
 #: src/case-studies/case-study-stories.ts
-msgid "Because everything is built on Twenty's open foundation, Flycoder could wire the exact logic AC&T needed without fighting the platform."
-msgstr "すべてがTwentyのオープンな基盤の上に構築されているため、Flycoderはプラットフォームと闘うことなく、AC&Tに必要なロジックをそのまま配線できました。"
+#. js-lingui-id: n594u2
+msgid "Because everything is built on ENJAZ FORCE's open foundation, Flycoder could wire the exact logic AC&T needed without fighting the platform."
+msgstr "すべてがENJAZ FORCEのオープンな基盤の上に構築されているため、Flycoderはプラットフォームと闘うことなく、AC&Tに必要なロジックをそのまま配線できました。"
 
 #. js-lingui-id: uIG0OH
 #: src/case-studies/case-study-stories.ts
@@ -1717,28 +1709,20 @@ msgstr "基盤がしっかりしているからこそ、W3Gradsは次の展開�
 msgid "Because true orchestration means putting a dollar sign on every dramatic entrance."
 msgstr "本当のオーケストレーションとは、あらゆる劇的な登場に値札を付けることです。"
 
-#. js-lingui-id: Z7U/Og
 #: src/case-studies/case-study-stories.ts
-msgid "Because Twenty's API is fully open, I could connect it to every other tool in our stack. When a proposal is won, what used to take four people manually setting things up across four different tools now happens in a single click. That is the kind of time saving that only becomes possible when everything is connected."
-msgstr "TwentyのAPIが完全にオープンであるおかげで、スタック内の他のあらゆるツールと接続できました。案件が受注されたとき、以前はfour人がfourつの異なるツールで手作業の設定を行っていたプロセスが、今ではワンクリックで完了します。これは、すべてがつながって初めて実現するレベルの時間短縮です。"
+#. js-lingui-id: fy7lYB
+msgid "Because ENJAZ FORCE's API is fully open, I could connect it to every other tool in our stack. When a proposal is won, what used to take four people manually setting things up across four different tools now happens in a single click. That is the kind of time saving that only becomes possible when everything is connected."
+msgstr "ENJAZ FORCEのAPIが完全にオープンであるおかげで、スタック内の他のあらゆるツールと接続できました。案件が受注されたとき、以前はfour人がfourつの異なるツールで手作業の設定を行っていたプロセスが、今ではワンクリックで完了します。これは、すべてがつながって初めて実現するレベルの時間短縮です。"
 
-#. js-lingui-id: ailSLm
 #: src/app/[locale]/(site)/partners/creators/page.tsx
-msgid ""
-"Become a\n"
-"*Twenty creator*"
-msgstr ""
-"なる\n"
-"*Twentyクリエイター*"
+#. js-lingui-id: Agfy6f
+msgid "\"\"Become a\n\"\"*ENJAZ FORCE creator*"
+msgstr "\"\"なる\n\"\"*ENJAZ FORCEクリエイター*"
 
-#. js-lingui-id: tpaBVA
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
-msgid ""
-"Become a\n"
-"*Twenty integrator*"
-msgstr ""
-"なる\n"
-"*Twentyインテグレーター*"
+#. js-lingui-id: YOs3pa
+msgid "\"\"Become a\n\"\"*ENJAZ FORCE integrator*"
+msgstr "\"\"なる\n\"\"*ENJAZ FORCEインテグレーター*"
 
 #. js-lingui-id: XWAIlg
 #: src/sections/menu/data/menu.ts
@@ -1751,15 +1735,15 @@ msgstr "クリエイターになる"
 msgid "become a genius!"
 msgstr "天才になろう！"
 
-#. js-lingui-id: p9CxH1
 #: src/platform/routing/static-website-routes.ts
-msgid "Become a Twenty Integrator — Partner Program"
-msgstr "Twenty インテグレーターになる — パートナープログラム"
+#. js-lingui-id: mYrCnQ
+msgid "Become an ENJAZ FORCE Integrator — Partner Program"
+msgstr "ENJAZ FORCE インテグレーターになる — パートナープログラム"
 
-#. js-lingui-id: gWiWoT
 #: src/platform/routing/static-website-routes.ts
-msgid "Become a Twenty integrator: implement the #1 open source CRM for your clients, earn 20% on the clients you bring, and grow into a Lead Integrator to receive client briefs."
-msgstr "Twenty インテグレーターになりましょう。クライアント向けにナンバー1のオープンソース CRM を導入し、紹介したクライアントから20%を獲得できます。リードインテグレーターへと成長すれば、クライアントブリーフも受け取れます。"
+#. js-lingui-id: vyny1w
+msgid "Become an ENJAZ FORCE integrator: implement the #1 open source CRM for your clients, earn 20% on the clients you bring, and grow into a Lead Integrator to receive client briefs."
+msgstr "ENJAZ FORCE インテグレーターになりましょう。クライアント向けにナンバー1のオープンソース CRM を導入し、紹介したクライアントから20%を獲得できます。リードインテグレーターへと成長すれば、クライアントブリーフも受け取れます。"
 
 #. js-lingui-id: wGnM6h
 #: src/sections/menu/data/menu.ts
@@ -1767,15 +1751,15 @@ msgstr "Twenty インテグレーターになりましょう。クライアン�
 msgid "Become an integrator"
 msgstr "インテグレーターになる"
 
-#. js-lingui-id: Zw6ZMh
 #: src/sections/faq/AffiliateProgramFaq.tsx
-msgid "Becoming *a Twenty creator*"
-msgstr "*Twenty クリエイター*になるには"
+#. js-lingui-id: d5hioS
+msgid "Becoming *an ENJAZ FORCE creator*"
+msgstr "*ENJAZ FORCE クリエイター*になるには"
 
-#. js-lingui-id: eapyFD
 #: src/sections/faq/BecomePartnerFaq.tsx
-msgid "Becoming *a Twenty integrator*"
-msgstr "*Twenty インテグレーター*になるには"
+#. js-lingui-id: vDMpes
+msgid "Becoming *an ENJAZ FORCE integrator*"
+msgstr "*ENJAZ FORCE インテグレーター*になるには"
 
 #. js-lingui-id: 83Wi6G
 #: src/sections/home-stepper/data/stepper.data.ts
@@ -1817,10 +1801,10 @@ msgstr "Benjamin Reynolds"
 msgid "Bertrams"
 msgstr "Bertrams"
 
-#. js-lingui-id: CrZWSz
 #: src/partner-application/partner-application-copy.ts
-msgid "Best proof first: a live Twenty instance URL, a public repo, or a YouTube link. Loom, Drive and file links are accepted but slower to review."
-msgstr "まず最良の証拠をご提示ください: 稼働中のTwentyインスタンスのURL、公開リポジトリ、またはYouTubeリンク。Loom、Drive、ファイルリンクも受け付けますが、レビューに時間がかかります。"
+#. js-lingui-id: idN0/N
+msgid "Best proof first: a live ENJAZ FORCE instance URL, a public repo, or a YouTube link. Loom, Drive and file links are accepted but slower to review."
+msgstr "まず最良の証拠をご提示ください: 稼働中のENJAZ FORCEインスタンスのURL、公開リポジトリ、またはYouTubeリンク。Loom、Drive、ファイルリンクも受け付けますが、レビューに時間がかかります。"
 
 #. js-lingui-id: YBt9YP
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
@@ -2014,10 +1998,10 @@ msgstr "一括削除"
 msgid "Burkina Faso 🇧🇫"
 msgstr "Burkina Faso 🇧🇫"
 
-#. js-lingui-id: j8RGrG
 #: src/case-studies/case-study-stories.ts
-msgid "Burned by vendor lock-in, AC&T built a CRM they actually own | Twenty"
-msgstr "ベンダーロックインに焼かれたAC&Tが、自社で本当に所有できるCRMを構築 | Twenty"
+#. js-lingui-id: YAAzvK
+msgid "Burned by vendor lock-in, AC&T built a CRM they actually own | ENJAZ FORCE"
+msgstr "ベンダーロックインに焼かれたAC&Tが、自社で本当に所有できるCRMを構築 | ENJAZ FORCE"
 
 #. js-lingui-id: jtdtLa
 #: src/partner-application/data/partner-country-options.ts
@@ -2064,10 +2048,10 @@ msgstr "Cameroon 🇨🇲"
 msgid "Can a partner run my migration?"
 msgstr "パートナーに移行を依頼できますか？"
 
-#. js-lingui-id: wCALve
 #: src/sections/faq/faq.data.ts
-msgid "Can developers extend Twenty with code?"
-msgstr "開発者はコードでTwentyを拡張できますか？"
+#. js-lingui-id: N+kzar
+msgid "Can developers extend ENJAZ FORCE with code?"
+msgstr "開発者はコードでENJAZ FORCEを拡張できますか？"
 
 #. js-lingui-id: 6mytgb
 #: src/sections/faq/faq.data.ts
@@ -2243,10 +2227,10 @@ msgstr "フィルターをクリア"
 msgid "Clearer dashboard numbers"
 msgstr "より見やすいダッシュボードの数値"
 
-#. js-lingui-id: HdvI9Q
 #: src/sections/faq/become-partner-faq.data.ts
-msgid "Click Apply as an integrator and complete the short application: who you are, the clients you work with, and what you have built with Twenty. We review every application by hand."
-msgstr "「インテグレーターとして申請する」をクリックし、あなた自身、取引先のクライアント、Twenty で構築したものについて、簡単な申請を完了してください。すべての申請を担当者が確認します。"
+#. js-lingui-id: CD2TN7
+msgid "Click Apply as an integrator and complete the short application: who you are, the clients you work with, and what you have built with ENJAZ FORCE. We review every application by hand."
+msgstr "「インテグレーターとして申請する」をクリックし、あなた自身、取引先のクライアント、ENJAZ FORCE で構築したものについて、簡単な申請を完了してください。すべての申請を担当者が確認します。"
 
 #. js-lingui-id: glfrZq
 #: src/platform/releases/ReleaseNotes.tsx
@@ -2289,10 +2273,10 @@ msgstr "料金ウィンドウを閉じる"
 msgid "cloud"
 msgstr "cloud"
 
-#. js-lingui-id: gHCE2l
 #: src/client-brief/client-brief-copy.ts
-msgid "Cloud (Twenty-hosted)"
-msgstr "クラウド（Twenty ホスト）"
+#. js-lingui-id: o3R+9C
+msgid "Cloud (ENJAZ FORCE-hosted)"
+msgstr "クラウド（ENJAZ FORCE ホスト）"
 
 #. js-lingui-id: N/+h4B
 #: src/client-brief/client-brief-copy.ts
@@ -2619,10 +2603,10 @@ msgstr "ホバーしてメール、電話番号、リンクをコピー"
 msgid "Copy the Organization key above."
 msgstr "上のOrganizationキーをコピーしてください。"
 
-#. js-lingui-id: PXnj76
 #: src/sections/enterprise-activate/EnterpriseActivateClient.tsx
-msgid "Copy this key and paste it into your Twenty self-hosted instance settings."
-msgstr "このキーをコピーして、Twentyセルフホストインスタンスの設定に貼り付けてください。"
+#. js-lingui-id: inXoaM
+msgid "Copy this key and paste it into your ENJAZ FORCE self-hosted instance settings."
+msgstr "このキーをコピーして、ENJAZ FORCEセルフホストインスタンスの設定に貼り付けてください。"
 
 #. js-lingui-id: FapWIq
 #: src/sections/product-feature/ProductFeature.tsx
@@ -2679,20 +2663,20 @@ msgstr "カスタムロールを作成・管理できます。オブジェクト
 msgid "Create and organize sidebar items more easily with a cleaner navigation setup."
 msgstr "サイドバー項目の作成と整理がしやすくなり、より分かりやすいナビゲーション構成になりました。"
 
-#. js-lingui-id: B9nLrl
 #: src/sections/menu/data/menu.ts
-msgid "Create apps on Twenty"
-msgstr "Twenty上にアプリを作成"
+#. js-lingui-id: 6Bojin
+msgid "Create apps on ENJAZ FORCE"
+msgstr "ENJAZ FORCE上にアプリを作成"
 
 #. js-lingui-id: CA2rtv
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Create calendar events directly from a record’s timeline, with the current contact prefilled as a guest."
 msgstr "レコードのタイムラインから直接カレンダーイベントを作成し、現在の連絡先をゲストとして事前入力できます。"
 
-#. js-lingui-id: qYvjpx
 #: src/app/[locale]/(site)/partners/creators/page.tsx
-msgid "Create content or run a community. Earn 20% on every team you bring to Twenty, every month for a year."
-msgstr "コンテンツを作成するか、コミュニティを運営しましょう。Twentyに紹介したすべてのチームから、一年間毎月20%を獲得できます。"
+#. js-lingui-id: PMUgV9
+msgid "Create content or run a community. Earn 20% on every team you bring to ENJAZ FORCE, every month for a year."
+msgstr "コンテンツを作成するか、コミュニティを運営しましょう。ENJAZ FORCEに紹介したすべてのチームから、一年間毎月20%を獲得できます。"
 
 #. js-lingui-id: 20ZdFp
 #: src/platform/releases/ReleaseNotes.tsx
@@ -3005,10 +2989,10 @@ msgstr "お客様の声プレビュー"
 msgid "Customer story"
 msgstr "導入事例"
 
-#. js-lingui-id: zKLqOg
 #: src/app/[locale]/(site)/customers/[slug]/page.tsx
-msgid "Customer story not found — Twenty"
-msgstr "導入事例が見つかりません — Twenty"
+#. js-lingui-id: ug3639
+msgid "Customer story not found — ENJAZ FORCE"
+msgstr "導入事例が見つかりません — ENJAZ FORCE"
 
 #. js-lingui-id: NihQNk
 #: src/sections/menu/data/menu.ts
@@ -3222,25 +3206,25 @@ msgstr "デモ"
 msgid "Denmark 🇩🇰"
 msgstr "Denmark 🇩🇰"
 
-#. js-lingui-id: w9Q2vI
 #: src/sections/partner-lead/partner-services.data.ts
-msgid "Deploy, upgrade and operate Twenty on your own infrastructure."
-msgstr "自社のインフラストラクチャ上でTwentyをデプロイ、アップグレード、運用します。"
+#. js-lingui-id: APWFNU
+msgid "Deploy, upgrade and operate ENJAZ FORCE on your own infrastructure."
+msgstr "自社のインフラストラクチャ上でENJAZ FORCEをデプロイ、アップグレード、運用します。"
 
-#. js-lingui-id: 59TXqJ
 #: src/partner-application/partner-application-copy.ts
-msgid "Describe a real Twenty project (customer or internal): who it was for, what you built, and how you used the areas you selected. Min. {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} characters."
-msgstr "実際の Twenty プロジェクト（顧客向けまたは社内向け）について記述してください。誰のためのプロジェクトか、何を構築したのか、そして選択した領域をどのように活用したのかを説明してください。最小 {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} 文字。"
+#. js-lingui-id: QCbTBT
+msgid "Describe a real ENJAZ FORCE project (customer or internal): who it was for, what you built, and how you used the areas you selected. Min. {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} characters."
+msgstr "実際の ENJAZ FORCE プロジェクト（顧客向けまたは社内向け）について記述してください。誰のためのプロジェクトか、何を構築したのか、そして選択した領域をどのように活用したのかを説明してください。最小 {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} 文字。"
 
 #. js-lingui-id: tqbpyT
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Designed specifically for financial data, the <0>Currency Field</0> ensures correct calculation and standard formatting for monetary figures. <1>Example Use Case</1>: Record and manage global transactions in their original currencies while maintaining precision in financial reporting."
 msgstr "金融データ向けに特化して設計された<0>通貨フィールド</0>は、金額の正確な計算と標準的なフォーマットを保証します。<1>ユースケース例</1>：グローバルな取引を元の通貨のまま記録・管理しつつ、財務レポートの精度を維持できます。"
 
-#. js-lingui-id: X5B6sd
 #: src/sections/helped/HelpedScene.tsx
-msgid "Dev teams power company-wide *change with Twenty*"
-msgstr "開発チームは、Twentyを使って全社的な*変革*を推進します"
+#. js-lingui-id: HqAiSE
+msgid "Dev teams power company-wide *change with ENJAZ FORCE*"
+msgstr "開発チームは、ENJAZ FORCEを使って全社的な*変革*を推進します"
 
 #. js-lingui-id: 7aDnUb
 #: src/apps-marketplace/AppDetail.tsx
@@ -3305,10 +3289,10 @@ msgstr "ディレクトリ"
 msgid "Discord (opens in new tab)"
 msgstr "Discord（新しいタブで開く）"
 
-#. js-lingui-id: old0Lj
 #: src/sections/releases-hero/ReleasesHero.tsx
-msgid "Discover the newest features and improvements in Twenty, the #1 Open Source CRM."
-msgstr "Twentyは#1のオープンソースCRMであり、その最新機能と改善点をご紹介します。"
+#. js-lingui-id: RjLoJz
+msgid "Discover the newest features and improvements in ENJAZ FORCE, the #1 Open Source CRM."
+msgstr "ENJAZ FORCEは#1のオープンソースCRMであり、その最新機能と改善点をご紹介します。"
 
 #. js-lingui-id: W+b/DF
 #: src/sections/menu/data/menu.ts
@@ -3335,10 +3319,10 @@ msgstr "レコードページ内に、関連レコードをテーブル、かん
 msgid "Djibouti 🇩🇯"
 msgstr "Djibouti 🇩🇯"
 
-#. js-lingui-id: Zjjbne
 #: src/sections/faq/faq.data.ts
-msgid "Do I need a developer to customize Twenty?"
-msgstr "Twentyをカスタマイズするには開発者が必要ですか？"
+#. js-lingui-id: wjD5JE
+msgid "Do I need a developer to customize ENJAZ FORCE?"
+msgstr "ENJAZ FORCEをカスタマイズするには開発者が必要ですか？"
 
 #. js-lingui-id: ISZL/U
 #: src/sections/faq/partner-faq.data.ts
@@ -3350,10 +3334,10 @@ msgstr "パートナーはセルフホスティングをサポートしていま
 msgid "Does it cost anything?"
 msgstr "費用はかかりますか？"
 
-#. js-lingui-id: Zx22Ih
 #: src/sections/faq/faq.data.ts
-msgid "Does Twenty work with Claude, ChatGPT, and Cursor?"
-msgstr "TwentyはClaude、ChatGPT、Cursorと連携しますか？"
+#. js-lingui-id: c9gD1F
+msgid "Does ENJAZ FORCE work with Claude, ChatGPT, and Cursor?"
+msgstr "ENJAZ FORCEはClaude、ChatGPT、Cursorと連携しますか？"
 
 #. js-lingui-id: bMDnQR
 #: src/partner-application/data/partner-country-options.ts
@@ -3365,10 +3349,10 @@ msgstr "Dominica 🇩🇲"
 msgid "Dominican Republic 🇩🇴"
 msgstr "Dominican Republic 🇩🇴"
 
-#. js-lingui-id: pOLPPB
 #: src/sections/home-stepper/data/stepper.data.ts
-msgid "Don't get locked into someone else's ecosystem. Twenty's developer experience looks like normal software, with local setup, real data, live testing, and no proprietary tooling."
-msgstr "他社のエコシステムにロックインされないでください。Twentyの開発者体験は、ローカルセットアップ、実データ、ライブテスト、そして独自ツールなしの、ごく普通のソフトウェア開発のようなものです。"
+#. js-lingui-id: TtksRE
+msgid "Don't get locked into someone else's ecosystem. ENJAZ FORCE's developer experience looks like normal software, with local setup, real data, live testing, and no proprietary tooling."
+msgstr "他社のエコシステムにロックインされないでください。ENJAZ FORCEの開発者体験は、ローカルセットアップ、実データ、ライブテスト、そして独自ツールなしの、ごく普通のソフトウェア開発のようなものです。"
 
 #. js-lingui-id: DPfwMq
 #: src/sections/product-stepper/LayoutVisual/LayoutVisual.tsx
@@ -3434,10 +3418,10 @@ msgstr "ステージ間で案件をドラッグ＆ドロップ"
 msgid "Dutch"
 msgstr "Dutch"
 
-#. js-lingui-id: kUOwve
 #: src/platform/routing/static-website-routes.ts
-msgid "Dynamics 365 Sales runs $105/user/month plus $40/GB database storage. See the full comparison with Twenty, from $9 per user, open source."
-msgstr "Dynamics 365 Sales は、ユーザー1人あたり月額$105に加えて、データベースストレージが$40/GBです。オープンソースの Twenty（ユーザー1人あたり$9〜）との詳細な比較をご覧ください。"
+#. js-lingui-id: By4yWb
+msgid "Dynamics 365 Sales runs $105/user/month plus $40/GB database storage. See the full comparison with ENJAZ FORCE, from $9 per user, open source."
+msgstr "Dynamics 365 Sales は、ユーザー1人あたり月額$105に加えて、データベースストレージが$40/GBです。オープンソースの ENJAZ FORCE（ユーザー1人あたり$9〜）との詳細な比較をご覧ください。"
 
 #. js-lingui-id: kqC52U
 #: src/sections/compare/compare-data.ts
@@ -3499,10 +3483,10 @@ msgstr "12か月間20%を獲得"
 msgid "Earn 20% of seat revenue for 12 months on every client on Organization or Enterprise."
 msgstr "Organization または Enterprise のすべてのクライアントについて、シート収益の20%を12か月間獲得できます。"
 
-#. js-lingui-id: BEQmN/
 #: src/platform/routing/static-website-routes.ts
-msgid "Earn 20% of seat revenue for 12 months on every team you bring to Twenty Cloud. The creator program is for content creators, communities and tech partners."
-msgstr "Twenty Cloud に紹介したすべてのチームについて、シート収益の20%を12か月間獲得できます。クリエイタープログラムは、コンテンツクリエイター、コミュニティ、テクノロジーパートナー向けです。"
+#. js-lingui-id: 15vSaE
+msgid "Earn 20% of seat revenue for 12 months on every team you bring to ENJAZ FORCE Cloud. The creator program is for content creators, communities and tech partners."
+msgstr "ENJAZ FORCE Cloud に紹介したすべてのチームについて、シート収益の20%を12か月間獲得できます。クリエイタープログラムは、コンテンツクリエイター、コミュニティ、テクノロジーパートナー向けです。"
 
 #. js-lingui-id: LGRdoM
 #: src/sections/menu/data/menu.ts
@@ -3514,10 +3498,10 @@ msgstr "紹介したすべてのクライアントから、一年間毎月20%を
 msgid "Earn 20% on every team you bring, every month for a year."
 msgstr "紹介したすべてのチームから、一年間毎月20%を獲得できます。"
 
-#. js-lingui-id: PmTEhm
 #: src/sections/menu/data/menu.ts
-msgid "Earn by sharing Twenty"
-msgstr "Twenty を紹介して収益を得る"
+#. js-lingui-id: d9ixuJ
+msgid "Earn by sharing ENJAZ FORCE"
+msgstr "ENJAZ FORCE を紹介して収益を得る"
 
 #. js-lingui-id: eBNtzO
 #: src/platform/releases/ReleaseNotes.tsx
@@ -3599,15 +3583,15 @@ msgstr "El Salvador 🇸🇻"
 msgid "Elevate Consulting is a management consultancy based in Canada. When Justin Beadle, Director of Digital and Information, joined, the company ran entirely on Word documents, Excel spreadsheets, sticky notes, emails, and reliance on people. There was no CRM, no API-accessible tools, only a patchwork trying to stand in for a single source of truth."
 msgstr "Elevate Consultingはカナダの経営コンサルティング会社です。デジタル & 情報担当ディレクターのJustin Beadleが入社した時、同社の業務はWord文書、Excelスプレッドシート、付箋、メール、そして人への依存だけで回っていました。CRMも、APIでアクセス可能なツールもなく、唯一の信頼できる情報源の代わりを務めようとする寄せ集めの仕組みがあるだけでした。"
 
-#. js-lingui-id: 2THY70
 #: src/case-studies/case-study-catalog.ts
-msgid "Elevate Consulting uses Twenty as the API backbone connecting billing, Teams, resourcing, and a custom front end around client and opportunity data."
-msgstr "Elevate ConsultingはTwentyを請求、Teams、リソース管理、そして顧客・案件データを扱うカスタムフロントエンドをつなぐAPIのバックボーンとして利用しています。"
+#. js-lingui-id: s5hGia
+msgid "Elevate Consulting uses ENJAZ FORCE as the API backbone connecting billing, Teams, resourcing, and a custom front end around client and opportunity data."
+msgstr "Elevate ConsultingはENJAZ FORCEを請求、Teams、リソース管理、そして顧客・案件データを扱うカスタムフロントエンドをつなぐAPIのバックボーンとして利用しています。"
 
-#. js-lingui-id: wiTeYI
 #: src/case-studies/case-study-stories.ts
-msgid "Elevate's CEO was so impressed with Twenty he started recommending it to clients before the internal setup was even complete. The team is exploring bringing Twenty to client projects as part of their consulting practice, including as the backend for custom-built products tailored to specific operational needs."
-msgstr "ElevateのCEOはTwentyに強い感銘を受け、社内のセットアップが完了する前からクライアントに推奨し始めました。チームは、特定の業務要件に合わせたカスタムプロダクトのバックエンドとしてなど、コンサルティング案件の一部としてTwentyをクライアントプロジェクトに組み込むことを検討しています。"
+#. js-lingui-id: //ufIJ
+msgid "Elevate's CEO was so impressed with ENJAZ FORCE he started recommending it to clients before the internal setup was even complete. The team is exploring bringing ENJAZ FORCE to client projects as part of their consulting practice, including as the backend for custom-built products tailored to specific operational needs."
+msgstr "ElevateのCEOはENJAZ FORCEに強い感銘を受け、社内のセットアップが完了する前からクライアントに推奨し始めました。チームは、特定の業務要件に合わせたカスタムプロダクトのバックエンドとしてなど、コンサルティング案件の一部としてENJAZ FORCEをクライアントプロジェクトに組み込むことを検討しています。"
 
 #. js-lingui-id: O3oNi5
 #: src/affiliate-application/affiliate-application-copy.ts
@@ -3847,15 +3831,15 @@ msgstr "ヨーロッパ"
 msgid "Even the training material is a feature worth celebrating."
 msgstr "トレーニング資料さえも、称賛に値する機能です。"
 
-#. js-lingui-id: sQP1sF
 #: src/platform/routing/static-website-routes.ts
-msgid "Every new release of Twenty, the #1 Open Source CRM, with changelogs, demos, and the highlights teams care about most."
-msgstr "TwentyというNo.1オープンソースCRMのすべての新リリースについて、変更履歴、デモ、そしてチームが最も気にするハイライトをお届けします。"
+#. js-lingui-id: yrs1NO
+msgid "Every new release of ENJAZ FORCE, the #1 Open Source CRM, with changelogs, demos, and the highlights teams care about most."
+msgstr "ENJAZ FORCEというNo.1オープンソースCRMのすべての新リリースについて、変更履歴、デモ、そしてチームが最も気にするハイライトをお届けします。"
 
-#. js-lingui-id: xt/iek
 #: src/sections/faq/partner-faq.data.ts
-msgid "Every partner is certified by Twenty and reviewed on delivered projects, technical depth, and customer feedback before joining the directory."
-msgstr "すべてのパートナーは、ディレクトリに掲載される前に、提供済みプロジェクト、技術的な深さ、顧客フィードバックについてTwentyの認定と審査を受けます。"
+#. js-lingui-id: sbHntK
+msgid "Every partner is certified by ENJAZ FORCE and reviewed on delivered projects, technical depth, and customer feedback before joining the directory."
+msgstr "すべてのパートナーは、ディレクトリに掲載される前に、提供済みプロジェクト、技術的な深さ、顧客フィードバックについてENJAZ FORCEの認定と審査を受けます。"
 
 #. js-lingui-id: rkZTD7
 #: src/sections/product-feature/data/feature-tiles.ts
@@ -3935,20 +3919,20 @@ msgstr "導入事例をもっと見る"
 msgid "Extend beyond the CRM screens"
 msgstr "CRM 画面の外まで拡張"
 
-#. js-lingui-id: l8rr+n
 #: src/platform/routing/static-website-routes.ts
-msgid "Extend Twenty with apps — call recording, enrichment, Slack, Discord, Linear and more. Install any app on your open source CRM workspace in one click."
-msgstr "通話録音、エンリッチメント、Slack、Discord、Linear などのアプリで Twenty を拡張しましょう。オープンソースの CRM ワークスペースに、任意のアプリをワンクリックでインストールできます。"
+#. js-lingui-id: HXsuLm
+msgid "Extend ENJAZ FORCE with apps — call recording, enrichment, Slack, Discord, Linear and more. Install any app on your open source CRM workspace in one click."
+msgstr "通話録音、エンリッチメント、Slack、Discord、Linear などのアプリで ENJAZ FORCE を拡張しましょう。オープンソースの CRM ワークスペースに、任意のアプリをワンクリックでインストールできます。"
 
 #. js-lingui-id: ZToPid
 #: src/sections/menu/data/menu.ts
 msgid "Extend your CRM"
 msgstr "CRM を拡張"
 
-#. js-lingui-id: NJnspH
 #: src/apps-marketplace/AppsMarketplaceHeader.tsx
-msgid "Extend your CRM with apps from Twenty and its community. Every app here is reviewed by our team for security and quality — install one in a click and it's live in your workspace."
-msgstr "Twenty とそのコミュニティのアプリで CRM を拡張しましょう。ここにあるすべてのアプリは、セキュリティと品質について当社チームが審査しています。ワンクリックでインストールすれば、すぐにワークスペースで利用できます。"
+#. js-lingui-id: iRvMud
+msgid "Extend your CRM with apps from ENJAZ FORCE and its community. Every app here is reviewed by our team for security and quality — install one in a click and it's live in your workspace."
+msgstr "ENJAZ FORCE とそのコミュニティのアプリで CRM を拡張しましょう。ここにあるすべてのアプリは、セキュリティと品質について当社チームが審査しています。ワンクリックでインストールすれば、すぐにワークスペースで利用できます。"
 
 #. js-lingui-id: weFouS
 #: src/sections/pricing-salesfarce/salesfarce-data.ts
@@ -4150,15 +4134,15 @@ msgstr "AIチャットリストから会話をフィルタリング、アーカ�
 msgid "Filtered metrics from any object"
 msgstr "任意のオブジェクトから絞り込んだ指標を作成"
 
-#. js-lingui-id: MD032e
 #: src/sections/menu/data/menu.ts
-msgid "Find a Twenty partner"
-msgstr "Twentyパートナーを探す"
+#. js-lingui-id: Q5d1NW
+msgid "Find an ENJAZ FORCE partner"
+msgstr "ENJAZ FORCEパートナーを探す"
 
-#. js-lingui-id: AwJQl7
 #: src/platform/routing/static-website-routes.ts
-msgid "Find a Twenty Partner — Certified Open Source CRM Experts"
-msgstr "Twentyパートナーを探す — 認定オープンソースCRMエキスパート"
+#. js-lingui-id: zPd4Yg
+msgid "Find an ENJAZ FORCE Partner — Certified Open Source CRM Experts"
+msgstr "ENJAZ FORCEパートナーを探す — 認定オープンソースCRMエキスパート"
 
 #. js-lingui-id: RiVrPY
 #: src/platform/releases/ReleaseNotes.tsx
@@ -4170,10 +4154,10 @@ msgstr "マーケットプレイスから直接、People Data Labs、Last Contac
 msgid "Find experts to roll it out"
 msgstr "導入を支援する専門家を見つける"
 
-#. js-lingui-id: wHyJkT
 #: src/sections/pricing-engagement-band/PricingEngagementBand.tsx
-msgid "Find the right partner to implement, customize, and tailor Twenty to your team."
-msgstr "Twentyを導入・カスタマイズし、チームに最適化してくれる、最適なパートナーを見つけましょう。"
+#. js-lingui-id: oUJnbO
+msgid "Find the right partner to implement, customize, and tailor ENJAZ FORCE to your team."
+msgstr "ENJAZ FORCEを導入・カスタマイズし、チームに最適化してくれる、最適なパートナーを見つけましょう。"
 
 #. js-lingui-id: 9V48qi
 #: src/partner-application/data/partner-country-options.ts
@@ -4214,10 +4198,10 @@ msgstr ""
 msgid "Fly through your workspace with shortcuts and short load times."
 msgstr "ショートカットと短い読み込み時間で、ワークスペース内を軽快に移動できます。"
 
-#. js-lingui-id: HjFq2b
 #: src/case-studies/case-study-stories.ts
-msgid "Flycoder, a full-stack development partner, helped them set up Twenty as a self-hosted instance shaped around how AC&T actually operates. The data model centers on students, not a generic contact-and-deal pipeline. Statuses update automatically: a workflow runs nightly to keep enrollment records current. Automated email reminders cover important dates. Adding a new record takes under a minute."
-msgstr "フルスタック開発パートナーであるFlycoderは、AC&Tの実際の業務に合わせて形作られたセルフホスト版Twentyのセットアップを支援しました。データモデルの中心は汎用的な連絡先と案件のパイプラインではなく学生です。ステータスは自動で更新され、毎晩走るワークフローが入学記録を最新に保ちます。重要な日付には自動メールリマインダーが送信され、新しいレコードの追加も短時間で完了します。"
+#. js-lingui-id: hF0/A0
+msgid "Flycoder, a full-stack development partner, helped them set up ENJAZ FORCE as a self-hosted instance shaped around how AC&T actually operates. The data model centers on students, not a generic contact-and-deal pipeline. Statuses update automatically: a workflow runs nightly to keep enrollment records current. Automated email reminders cover important dates. Adding a new record takes under a minute."
+msgstr "フルスタック開発パートナーであるFlycoderは、AC&Tの実際の業務に合わせて形作られたセルフホスト版ENJAZ FORCEのセットアップを支援しました。データモデルの中心は汎用的な連絡先と案件のパイプラインではなく学生です。ステータスは自動で更新され、毎晩走るワークフローが入学記録を最新に保ちます。重要な日付には自動メールリマインダーが送信され、新しいレコードの追加も短時間で完了します。"
 
 #. js-lingui-id: mjIRMF
 #: src/case-studies/case-study-stories.ts
@@ -4259,10 +4243,10 @@ msgstr "かつて付箋で回していた会社にとって、これは単なる
 msgid "For one team, on your servers."
 msgstr "お客様のサーバー上で、単一チーム向け。"
 
-#. js-lingui-id: oRdST7
 #: src/sections/partner-programs/partner-levels.data.ts
-msgid "For partners with extensive experience implementing Twenty"
-msgstr "Twentyの導入において豊富な経験を持つパートナー向け"
+#. js-lingui-id: S6bhyD
+msgid "For partners with extensive experience implementing ENJAZ FORCE"
+msgstr "ENJAZ FORCEの導入において豊富な経験を持つパートナー向け"
 
 #. js-lingui-id: jCGEo0
 #: src/sections/pricing-plans/plans-data.ts
@@ -4279,10 +4263,10 @@ msgstr "厳格なコンプライアンス要件に、大規模対応。"
 msgid "For twenty years, CRM meant the same thing: a place to log calls, track deals, and pull reports on Friday. The real work happened in people's heads, in Slack threads, in hallway conversations. The CRM kept score. Nobody expected more from it."
 msgstr "長年にわたり、CRMの意味はほぼ変わりませんでした。通話を記録し、案件を追跡し、金曜日にレポートを出す場所。それ以外の本当の仕事は、人の頭の中やSlackスレッド、廊下での会話で行われていました。CRMはスコアボードにすぎず、それ以上を期待する人はいなかったのです。"
 
-#. js-lingui-id: Z0PcL7
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Forward shared inboxes such as support@yourcompany.com into Twenty without connecting a full mailbox."
-msgstr "完全なメールボックスを接続せずに、support@yourcompany.comなどの共有受信トレイをTwentyへ転送できます。"
+#. js-lingui-id: 66UJJ2
+msgid "Forward shared inboxes such as support@yourcompany.com into ENJAZ FORCE without connecting a full mailbox."
+msgstr "完全なメールボックスを接続せずに、support@yourcompany.comなどの共有受信トレイをENJAZ FORCEへ転送できます。"
 
 #. js-lingui-id: UCoxP5
 #: src/sections/testimonials/partner-testimonials.data.ts
@@ -4297,10 +4281,10 @@ msgstr "創業者, Nine Dots Ventures"
 msgid "Founder, Wintactix"
 msgstr "創業者, Wintactix"
 
-#. js-lingui-id: iAVWWq
 #: src/sections/partner-lead/PartnerServicesExplainer.tsx
-msgid "Four kinds of work, delivered by teams that build on Twenty every day."
-msgstr "毎日Twentyを構築するチームが提供する、4種類のサービス。"
+#. js-lingui-id: hvPOqE
+msgid "Four kinds of work, delivered by teams that build on ENJAZ FORCE every day."
+msgstr "毎日ENJAZ FORCEを構築するチームが提供する、4種類のサービス。"
 
 #. js-lingui-id: 671GY5
 #: src/partner-application/data/partner-country-options.ts
@@ -4339,10 +4323,10 @@ msgstr "30日間の保留後、50ドルから。"
 msgid "From application *to clients*"
 msgstr "申請から*クライアント獲得*まで"
 
-#. js-lingui-id: J8YeMT
 #: src/sections/partner-programs/partner-levels.data.ts
-msgid "From companies looking for a Twenty partner"
-msgstr "Twentyパートナーを探している企業から"
+#. js-lingui-id: qmOAir
+msgid "From companies looking for an ENJAZ FORCE partner"
+msgstr "ENJAZ FORCEパートナーを探している企業から"
 
 #. js-lingui-id: Iuxc00
 #: src/sections/product-feature/data/feature-tiles.ts
@@ -4364,24 +4348,20 @@ msgstr "文書からオープンAPIへ"
 msgid "From link *to payout*"
 msgstr "リンクから*支払いまで*"
 
-#. js-lingui-id: 2CtZ6T
 #: src/case-studies/case-study-stories.ts
-msgid ""
-"From Salesforce to\n"
-"*self-hosted Twenty*"
-msgstr ""
-"Salesforce から\n"
-"*セルフホスト版 Twenty へ*"
+#. js-lingui-id: idyLme
+msgid "\"\"From Salesforce to\n\"\"*self-hosted ENJAZ FORCE*"
+msgstr "\"\"Salesforce から\n\"\"*セルフホスト版 ENJAZ FORCE へ*"
 
-#. js-lingui-id: kl+hEJ
 #: src/case-studies/case-study-catalog.ts
-msgid "From Salesforce to self-hosted Twenty"
-msgstr "Salesforceからセルフホスト版Twentyへ"
+#. js-lingui-id: HPtQXE
+msgid "From Salesforce to self-hosted ENJAZ FORCE"
+msgstr "Salesforceからセルフホスト版ENJAZ FORCEへ"
 
-#. js-lingui-id: syU/BD
 #: src/case-studies/case-study-stories.ts
-msgid "From Salesforce to self-hosted Twenty, powered by AI | Alternative Partners"
-msgstr "Salesforceからセルフホスト版Twentyへ、AIで実現した移行 | Alternative Partners"
+#. js-lingui-id: wDxaoo
+msgid "From Salesforce to self-hosted ENJAZ FORCE, powered by AI | Alternative Partners"
+msgstr "Salesforceからセルフホスト版ENJAZ FORCEへ、AIで実現した移行 | Alternative Partners"
 
 #. js-lingui-id: UfoVki
 #: src/case-studies/case-study-stories.ts
@@ -4482,10 +4462,10 @@ msgstr "Germany 🇩🇪"
 msgid "Get help anytime"
 msgstr "いつでもサポートを受ける"
 
-#. js-lingui-id: zn+MlF
 #: src/platform/routing/static-website-routes.ts
-msgid "Get help with Twenty, whether you run it on our cloud or host it yourself, including the Twenty app for Slack."
-msgstr "クラウドでTwentyを運用する場合でもセルフホストする場合でも、Slack用Twentyアプリを含むTwentyのサポートを受けられます。"
+#. js-lingui-id: 9mu/J+
+msgid "Get help with ENJAZ FORCE, whether you run it on our cloud or host it yourself, including the ENJAZ FORCE app for Slack."
+msgstr "クラウドでENJAZ FORCEを運用する場合でもセルフホストする場合でも、Slack用ENJAZ FORCEアプリを含むENJAZ FORCEのサポートを受けられます。"
 
 #. js-lingui-id: b+jRGN
 #: src/sections/partner-lead/PartnerDirectoryPanel.tsx
@@ -4499,10 +4479,10 @@ msgstr "マッチングを受ける"
 msgid "Get paid monthly"
 msgstr "毎月報酬を受け取る"
 
-#. js-lingui-id: WClQV1
 #: src/sections/menu/data/menu.ts
-msgid "Get paid to share Twenty"
-msgstr "Twenty を紹介して報酬を得る"
+#. js-lingui-id: gjo4EJ
+msgid "Get paid to share ENJAZ FORCE"
+msgstr "ENJAZ FORCE を紹介して報酬を得る"
 
 #. js-lingui-id: ZDIydz
 #: src/sections/why-twenty-signoff/WhyTwentySignoff.tsx
@@ -4578,15 +4558,15 @@ msgstr "Google カレンダー連携"
 msgid "Google User Data"
 msgstr "Google ユーザーデータ"
 
-#. js-lingui-id: Sd4rz/
 #: src/platform/routing/static-website-routes.ts
-msgid "Google User Data | Twenty"
-msgstr "Google ユーザーデータ | Twenty"
+#. js-lingui-id: 2tc4qD
+msgid "Google User Data | ENJAZ FORCE"
+msgstr "Google ユーザーデータ | ENJAZ FORCE"
 
-#. js-lingui-id: lW8GOS
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Granola meeting notes in Twenty"
-msgstr "Twenty の Granola 会議メモ"
+#. js-lingui-id: Dpo0ZV
+msgid "Granola meeting notes in ENJAZ FORCE"
+msgstr "ENJAZ FORCE の Granola 会議メモ"
 
 #. js-lingui-id: 1W3PAd
 #: src/platform/releases/ReleaseNotes.tsx
@@ -4623,10 +4603,10 @@ msgstr "アカウント所有者や会社などの関連レコードで、テー
 msgid "Grow with a flexible foundation"
 msgstr "柔軟な基盤で成長する"
 
-#. js-lingui-id: fZUmXy
 #: src/sections/menu/data/menu.ts
-msgid "Grow your practice with Twenty"
-msgstr "Twenty とともにビジネスを成長させる"
+#. js-lingui-id: GCMN0q
+msgid "Grow your practice with ENJAZ FORCE"
+msgstr "ENJAZ FORCE とともにビジネスを成長させる"
 
 #. js-lingui-id: M/8CC1
 #: src/partner-application/data/partner-country-options.ts
@@ -4658,10 +4638,10 @@ msgstr "Haiti 🇭🇹"
 msgid "Halftone generator"
 msgstr "ハーフトーンジェネレーター"
 
-#. js-lingui-id: DHC85F
 #: src/platform/routing/static-website-routes.ts
-msgid "Halftone Generator | Twenty"
-msgstr "Halftone Generator | Twenty"
+#. js-lingui-id: LwAWVO
+msgid "Halftone Generator | ENJAZ FORCE"
+msgstr "Halftone Generator | ENJAZ FORCE"
 
 #. js-lingui-id: nYmi60
 #: src/sections/product-feature/EmailsVisual/data/threads.ts
@@ -4710,10 +4690,10 @@ msgstr "変更を非表示"
 msgid "Hindi"
 msgstr "Hindi"
 
-#. js-lingui-id: 6NGgln
 #: src/sections/partner-hero/PartnerLeadHero.tsx
-msgid "Hire the people who *build on Twenty*"
-msgstr "*Twenty を構築する*人材を採用"
+#. js-lingui-id: SuAQLQ
+msgid "Hire the people who *build on ENJAZ FORCE*"
+msgstr "*ENJAZ FORCE を構築する*人材を採用"
 
 #. js-lingui-id: qfSbUb
 #: src/case-studies/case-study-stories.ts
@@ -4741,10 +4721,10 @@ msgstr "Homesellerはシンガポールの高ボリューム不動産仲介会�
 msgid "Homeseller kept their habits. WhatsApp stayed WhatsApp. What changed is that everything flowing through those conversations now lands in a structured system, tracked, classified, and visible in real time."
 msgstr "Homesellerは従来のやり方を変えませんでした。WhatsAppはこれまでどおりWhatsAppのままです。変わったのは、その会話で流れるすべてが、構造化されたシステムに取り込まれ、追跡・分類され、リアルタイムで可視化されるようになったことです。"
 
-#. js-lingui-id: xaIV9m
 #: src/case-studies/case-study-stories.ts
-msgid "Homeseller, WhatsApp, and a CRM built around the business | Nine Dots & Twenty"
-msgstr "Homeseller、WhatsApp、そしてビジネスを中心に据えたCRM | Nine Dots & Twenty"
+#. js-lingui-id: QIx3b1
+msgid "Homeseller, WhatsApp, and a CRM built around the business | Nine Dots & ENJAZ FORCE"
+msgstr "Homeseller、WhatsApp、そしてビジネスを中心に据えたCRM | Nine Dots & ENJAZ FORCE"
 
 #. js-lingui-id: zbfmqm
 #: src/partner-application/data/partner-country-options.ts
@@ -4782,15 +4762,15 @@ msgstr "設定を開いて探す代わりに、列ヘッダーまたはフィー
 msgid "Hover an email, phone or link in the side panel to copy it in one click, as you already could in tables."
 msgstr "サイドパネルでメール、電話番号、リンクにホバーすると、テーブルですでにできたように、ワンクリックでコピーできます。"
 
-#. js-lingui-id: XnFo3G
 #: src/case-studies/case-study-stories.ts
-msgid "How AC&T Education Migration and Flycoder replaced a shuttered vendor CRM with self-hosted Twenty, with 90%+ lower cost and full ownership."
-msgstr "AC&T Education MigrationとFlycoderが、閉鎖されたベンダーCRMをセルフホスト版Twentyに置き換え、コストを90％以上削減し、完全なオーナーシップを獲得した方法。"
+#. js-lingui-id: zYXpzW
+msgid "How AC&T Education Migration and Flycoder replaced a shuttered vendor CRM with self-hosted ENJAZ FORCE, with 90%+ lower cost and full ownership."
+msgstr "AC&T Education MigrationとFlycoderが、閉鎖されたベンダーCRMをセルフホスト版ENJAZ FORCEに置き換え、コストを90％以上削減し、完全なオーナーシップを獲得した方法。"
 
-#. js-lingui-id: PYi0f6
 #: src/case-studies/case-study-stories.ts
-msgid "How Alternative Partners migrated from Salesforce to self-hosted Twenty using agentic AI in the implementation loop: fast migration, durable ownership."
-msgstr "Alternative Partnersが、実装ループにエージェント型AIを取り込むことでSalesforceからセルフホスト版Twentyへ移行し、高速なマイグレーションと永続的なオーナーシップを実現した方法。"
+#. js-lingui-id: ZIlVgj
+msgid "How Alternative Partners migrated from Salesforce to self-hosted ENJAZ FORCE using agentic AI in the implementation loop: fast migration, durable ownership."
+msgstr "Alternative Partnersが、実装ループにエージェント型AIを取り込むことでSalesforceからセルフホスト版ENJAZ FORCEへ移行し、高速なマイグレーションと永続的なオーナーシップを実現した方法。"
 
 #. js-lingui-id: Xtipai
 #: src/sections/faq/partner-faq.data.ts
@@ -4817,10 +4797,10 @@ msgstr "パートナーになるには？"
 msgid "How does matching work?"
 msgstr "マッチングの仕組みは？"
 
-#. js-lingui-id: +MLOVo
 #: src/case-studies/case-study-stories.ts
-msgid "How Elevate Consulting moved off documents and spreadsheets to Twenty as the API-connected CRM at the center of their stack."
-msgstr "Elevate Consultingが文書とスプレッドシートから脱却し、スタックの中心となるAPI接続CRMとしてTwentyを採用した方法。"
+#. js-lingui-id: O2iQiR
+msgid "How Elevate Consulting moved off documents and spreadsheets to ENJAZ FORCE as the API-connected CRM at the center of their stack."
+msgstr "Elevate Consultingが文書とスプレッドシートから脱却し、スタックの中心となるAPI接続CRMとしてENJAZ FORCEを採用した方法。"
 
 #. js-lingui-id: 8AULTO
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
@@ -4845,49 +4825,45 @@ msgstr "リンクの有効期間はどのくらいですか？"
 msgid "How long you are committed"
 msgstr "どれくらいの期間コミットするか"
 
-#. js-lingui-id: iRzy9e
 #: src/case-studies/case-study-stories.ts
-msgid "How NetZero uses Twenty across carbon credits, agricultural products, and franchised industrial systems with a modular CRM and a roadmap toward AI-assisted workflows."
-msgstr "NetZeroがカーボンクレジット、農業製品、フランチャイズ型産業システムにまたがって、モジュラー型CRM Twentyを活用し、AI支援ワークフローへのロードマップを描いている方法。"
+#. js-lingui-id: bLAksG
+msgid "How NetZero uses ENJAZ FORCE across carbon credits, agricultural products, and franchised industrial systems with a modular CRM and a roadmap toward AI-assisted workflows."
+msgstr "NetZeroがカーボンクレジット、農業製品、フランチャイズ型産業システムにまたがって、モジュラー型CRM ENJAZ FORCEを活用し、AI支援ワークフローへのロードマップを描いている方法。"
 
-#. js-lingui-id: NZYA4S
 #: src/case-studies/case-study-stories.ts
-msgid "How Nine Dots Ventures rebuilt a Singapore real estate agency on Twenty with APIs, n8n, Grafana, and AI on top of 2,000+ WhatsApp messages a day."
-msgstr "Nine Dots Venturesが、1日2,000件以上のWhatsAppメッセージの上に、API、n8n、Grafana、AIを組み合わせて、シンガポールの不動産仲介会社をTwenty上で再構築した方法。"
+#. js-lingui-id: Ktnsr7
+msgid "How Nine Dots Ventures rebuilt a Singapore real estate agency on ENJAZ FORCE with APIs, n8n, Grafana, and AI on top of 2,000+ WhatsApp messages a day."
+msgstr "Nine Dots Venturesが、1日2,000件以上のWhatsAppメッセージの上に、API、n8n、Grafana、AIを組み合わせて、シンガポールの不動産仲介会社をENJAZ FORCE上で再構築した方法。"
 
-#. js-lingui-id: 5sWcC0
 #: src/sections/case-study-promo/CaseStudyPromo.tsx
-msgid ""
-"How teams\n"
-"*built with Twenty*"
-msgstr ""
-"チームが\n"
-"*Twenty で構築した方法*"
+#. js-lingui-id: yGU1zZ
+msgid "\"\"How teams\n\"\"*built with ENJAZ FORCE*"
+msgstr "\"\"チームが\n\"\"*ENJAZ FORCE で構築した方法*"
 
-#. js-lingui-id: OvyVf2
 #: src/platform/routing/static-website-routes.ts
-msgid "How Twenty accesses, uses, shares, stores, and deletes the Google user data of Gmail, Google Calendar, and Google Meet, under Google's Limited Use requirements."
-msgstr "Google の限定使用要件に基づき、Twenty が Gmail、Google カレンダー、Google Meet の Google ユーザーデータにアクセスし、使用、共有、保存、削除する方法。"
+#. js-lingui-id: xv8eOU
+msgid "How ENJAZ FORCE accesses, uses, shares, stores, and deletes the Google user data of Gmail, Google Calendar, and Google Meet, under Google's Limited Use requirements."
+msgstr "Google の限定使用要件に基づき、ENJAZ FORCE が Gmail、Google カレンダー、Google Meet の Google ユーザーデータにアクセスし、使用、共有、保存、削除する方法。"
 
-#. js-lingui-id: Z3Cabh
 #: src/platform/routing/static-website-routes.ts
-msgid "How Twenty collects, uses, and protects your data — our GDPR- and CCPA-compliant privacy policy."
-msgstr "Twenty がデータをどのように収集・利用・保護するかを説明する、GDPR と CCPA に準拠したプライバシーポリシーです。"
+#. js-lingui-id: wg3Yg9
+msgid "How ENJAZ FORCE collects, uses, and protects your data — our GDPR- and CCPA-compliant privacy policy."
+msgstr "ENJAZ FORCE がデータをどのように収集・利用・保護するかを説明する、GDPR と CCPA に準拠したプライバシーポリシーです。"
 
-#. js-lingui-id: URQPvK
 #: src/case-studies/case-study-stories.ts
-msgid "How W3villa Technologies shipped W3Grads, an AI mock interview platform for institutions, on Twenty as the operational backbone."
-msgstr "W3villa Technologiesが、教育機関向けAI模擬面接プラットフォーム「W3Grads」を、運用のバックボーンとしてTwenty上に構築して出荷した方法。"
+#. js-lingui-id: 2MdP+m
+msgid "How W3villa Technologies shipped W3Grads, an AI mock interview platform for institutions, on ENJAZ FORCE as the operational backbone."
+msgstr "W3villa Technologiesが、教育機関向けAI模擬面接プラットフォーム「W3Grads」を、運用のバックボーンとしてENJAZ FORCE上に構築して出荷した方法。"
 
-#. js-lingui-id: 5DnZXR
 #: src/affiliate-application/affiliate-application-copy.ts
-msgid "How you plan to promote Twenty"
-msgstr "Twentyのプロモーション方法"
+#. js-lingui-id: ZctXfU
+msgid "How you plan to promote ENJAZ FORCE"
+msgstr "ENJAZ FORCEのプロモーション方法"
 
-#. js-lingui-id: lCvjWk
 #: src/affiliate-application/affiliate-application-copy.ts
-msgid "How you plan to promote Twenty must be 2,000 characters or fewer."
-msgstr "Twentyのプロモーション方法は2,000文字以内で入力してください。"
+#. js-lingui-id: fyrj+Z
+msgid "How you plan to promote ENJAZ FORCE must be 2,000 characters or fewer."
+msgstr "ENJAZ FORCEのプロモーション方法は2,000文字以内で入力してください。"
 
 #. js-lingui-id: slTOKD
 #: src/platform/releases/ReleaseNotes.tsx
@@ -4904,10 +4880,10 @@ msgstr "https://"
 msgid "HubSpot brings a full marketing suite and a huge agency ecosystem. If you need marketing automation more than a CRM, it is a fair choice."
 msgstr "HubSpot はフル機能のマーケティングスイートと巨大な代理店エコシステムを備えています。CRM よりもマーケティングオートメーションが重要であれば、公平な選択肢と言えるでしょう。"
 
-#. js-lingui-id: EITYKN
 #: src/platform/routing/static-website-routes.ts
-msgid "HubSpot gates custom objects behind its $150/seat Enterprise tier. See the full price comparison, with sources, and what Twenty includes from $9 per user."
-msgstr "HubSpot はカスタムオブジェクトを$150/席の Enterprise 階層の背後に隠しています。ソース付きの詳細な価格比較と、Twenty がユーザー1人あたり$9〜で何を含んでいるかをご覧ください。"
+#. js-lingui-id: RPa1rr
+msgid "HubSpot gates custom objects behind its $150/seat Enterprise tier. See the full price comparison, with sources, and what ENJAZ FORCE includes from $9 per user."
+msgstr "HubSpot はカスタムオブジェクトを$150/席の Enterprise 階層の背後に隠しています。ソース付きの詳細な価格比較と、ENJAZ FORCE がユーザー1人あたり$9〜で何を含んでいるかをご覧ください。"
 
 #. js-lingui-id: htrFcw
 #: src/partner-application/data/partner-country-options.ts
@@ -4920,10 +4896,10 @@ msgstr "Hungary 🇭🇺"
 msgid "I agree to the <0>Partner Program Terms</0>"
 msgstr "<0>パートナープログラム利用規約</0>に同意します"
 
-#. js-lingui-id: W336yc
 #: src/sections/faq/become-partner-faq.data.ts
-msgid "I create content but do not implement Twenty. Is this for me?"
-msgstr "コンテンツを作成していますが、Twenty は導入しません。自分に適していますか？"
+#. js-lingui-id: SsQexD
+msgid "I create content but do not implement ENJAZ FORCE. Is this for me?"
+msgstr "コンテンツを作成していますが、ENJAZ FORCE は導入しません。自分に適していますか？"
 
 #. js-lingui-id: RYDa0v
 #: src/partner-application/data/partner-country-options.ts
@@ -4941,10 +4917,10 @@ msgstr "ICP"
 msgid "Identity"
 msgstr "アイデンティティ"
 
-#. js-lingui-id: 9JU/6K
 #: src/sections/faq/affiliate-program-faq.data.ts
-msgid "If it's their first Twenty workspace and no partner code is set on it yet, they can enter yours on the /settings/partner page of their workspace during their free trial. Within 30 days of the first payment, they can also ask us to add it. Once a code is saved on a workspace, it can't be changed."
-msgstr "それが相手にとって初めてのTwentyワークスペースで、まだパートナーコードが設定されていない場合は、無料トライアル期間中にワークスペースの/settings/partnerページであなたのコードを入力できます。初回の支払いから30日以内であれば、コードの追加を当社に依頼することもできます。ワークスペースにコードが保存されると、変更できません。"
+#. js-lingui-id: 4j0oMf
+msgid "If it's their first ENJAZ FORCE workspace and no partner code is set on it yet, they can enter yours on the /settings/partner page of their workspace during their free trial. Within 30 days of the first payment, they can also ask us to add it. Once a code is saved on a workspace, it can't be changed."
+msgstr "それが相手にとって初めてのENJAZ FORCEワークスペースで、まだパートナーコードが設定されていない場合は、無料トライアル期間中にワークスペースの/settings/partnerページであなたのコードを入力できます。初回の支払いから30日以内であれば、コードの追加を当社に依頼することもできます。ワークスペースにコードが保存されると、変更できません。"
 
 #. js-lingui-id: 6M+L8e
 #: src/sections/compare/compare-data.ts
@@ -4971,15 +4947,15 @@ msgstr "IMAP"
 msgid "Impersonate users"
 msgstr "ユーザーのなりすまし"
 
-#. js-lingui-id: eq1tyZ
 #: src/sections/menu/data/menu.ts
-msgid "Implement Twenty for clients"
-msgstr "クライアント向けに Twenty を導入する"
+#. js-lingui-id: V0s68d
+msgid "Implement ENJAZ FORCE for clients"
+msgstr "クライアント向けに ENJAZ FORCE を導入する"
 
-#. js-lingui-id: NUAkZc
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
-msgid "Implement Twenty for your clients. Earn 20% on every client you bring, every month for a year."
-msgstr "クライアント向けにTwentyを導入しましょう。紹介したすべてのクライアントから、一年間毎月20%を獲得できます。"
+#. js-lingui-id: QPW3/p
+msgid "Implement ENJAZ FORCE for your clients. Earn 20% on every client you bring, every month for a year."
+msgstr "クライアント向けにENJAZ FORCEを導入しましょう。紹介したすべてのクライアントから、一年間毎月20%を獲得できます。"
 
 #. js-lingui-id: N4OVNn
 #: src/sections/compare/compare-data.ts
@@ -5035,20 +5011,20 @@ msgstr "データをインポートして、自社の数字を確認しましょ
 msgid "Import your data and see your own numbers. No six-month implementation project required."
 msgstr "データをインポートして、自社の数字を確認しましょう。6か月の導入プロジェクトは不要です。"
 
-#. js-lingui-id: qF2Mif
 #: src/sections/compare/compare-data.ts
-msgid "Import your data and see your own numbers. Pipedrive exports map cleanly onto Twenty objects."
-msgstr "データをインポートして、自社の数字を確認しましょう。Pipedrive のエクスポートは Twenty のオブジェクトにきれいにマッピングされます。"
+#. js-lingui-id: 70DMz0
+msgid "Import your data and see your own numbers. Pipedrive exports map cleanly onto ENJAZ FORCE objects."
+msgstr "データをインポートして、自社の数字を確認しましょう。Pipedrive のエクスポートは ENJAZ FORCE のオブジェクトにきれいにマッピングされます。"
 
-#. js-lingui-id: AvqnMU
 #: src/sections/compare/compare-data.ts
-msgid "Import your data and see your own numbers. Twenty's importer handles Dynamics exports without a consulting project."
-msgstr "データをインポートして、自社の数字を確認しましょう。Twenty のインポーターは、コンサルティングプロジェクトなしで Dynamics のエクスポートに対応します。"
+#. js-lingui-id: UxUVKX
+msgid "Import your data and see your own numbers. ENJAZ FORCE's importer handles Dynamics exports without a consulting project."
+msgstr "データをインポートして、自社の数字を確認しましょう。ENJAZ FORCE のインポーターは、コンサルティングプロジェクトなしで Dynamics のエクスポートに対応します。"
 
-#. js-lingui-id: L8Hqt4
 #: src/sections/compare/compare-data.ts
-msgid "Import your data and see your own numbers. Twenty's importer handles Salesforce exports out of the box."
-msgstr "データをインポートして、自社の数字を確認しましょう。Twenty のインポーターは、Salesforce のエクスポートをそのまま扱えます。"
+#. js-lingui-id: zL3BZm
+msgid "Import your data and see your own numbers. ENJAZ FORCE's importer handles Salesforce exports out of the box."
+msgstr "データをインポートして、自社の数字を確認しましょう。ENJAZ FORCE のインポーターは、Salesforce のエクスポートをそのまま扱えます。"
 
 #. js-lingui-id: ZAKTS6
 #: src/sections/product-feature/data/feature-tiles.ts
@@ -5070,10 +5046,10 @@ msgstr "オンボーディング体験の改善"
 msgid "Improved Performance"
 msgstr "パフォーマンスの改善"
 
-#. js-lingui-id: InyU0Z
 #: src/case-studies/case-study-stories.ts
-msgid "In June 2025, Justin learned Twenty v1 had shipped. Within two or three days, the CEO asked him to look into setting up a CRM. The shift came from the potential of what could be built on top of fully open APIs. The timing was perfect."
-msgstr "2025年6月、JustinはTwenty v1がリリースされたことを知りました。その数日後、CEOからCRMの導入を検討するよう依頼されました。この転機を生んだのは、フルオープンAPIの上に何を構築できるかという可能性でした。タイミングは完璧でした。"
+#. js-lingui-id: C6GJgF
+msgid "In June 2025, Justin learned ENJAZ FORCE v1 had shipped. Within two or three days, the CEO asked him to look into setting up a CRM. The shift came from the potential of what could be built on top of fully open APIs. The timing was perfect."
+msgstr "2025年6月、JustinはENJAZ FORCE v1がリリースされたことを知りました。その数日後、CEOからCRMの導入を検討するよう依頼されました。この転機を生んだのは、フルオープンAPIの上に何を構築できるかという可能性でした。タイミングは完璧でした。"
 
 #. js-lingui-id: d1Aru8
 #: src/sections/helped/HelpedScene.tsx
@@ -5181,15 +5157,15 @@ msgstr "ワークフロー実行の各ステップについて、AI呼び出し�
 msgid "Install"
 msgstr "インストール"
 
-#. js-lingui-id: f0Q+8L
 #: src/sections/menu/data/menu.ts
-msgid "Install call recording, enrichment, Slack, Linear and more — every app reviewed by Twenty."
-msgstr "通話録音、エンリッチメント、Slack、Linear などをインストールしましょう。すべてのアプリは Twenty が審査しています。"
+#. js-lingui-id: qUgEOD
+msgid "Install call recording, enrichment, Slack, Linear and more — every app reviewed by ENJAZ FORCE."
+msgstr "通話録音、エンリッチメント、Slack、Linear などをインストールしましょう。すべてのアプリは ENJAZ FORCE が審査しています。"
 
-#. js-lingui-id: R6HbUq
 #: src/apps-marketplace/AppDetail.tsx
-msgid "Install on Twenty"
-msgstr "Twenty にインストール"
+#. js-lingui-id: /0vnOn
+msgid "Install on ENJAZ FORCE"
+msgstr "ENJAZ FORCE にインストール"
 
 #. js-lingui-id: K8iwJx
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -5212,10 +5188,10 @@ msgstr "インテグレーター"
 msgid "Interactive call recordings"
 msgstr "インタラクティブな通話録音"
 
-#. js-lingui-id: OChKCc
 #: src/platform/routing/static-website-routes.ts
-msgid "Interactive halftone generator exported from Twenty."
-msgstr "Twentyからエクスポートされたインタラクティブなハーフトーンジェネレーター。"
+#. js-lingui-id: o/FNNR
+msgid "Interactive halftone generator exported from ENJAZ FORCE."
+msgstr "ENJAZ FORCEからエクスポートされたインタラクティブなハーフトーンジェネレーター。"
 
 #. js-lingui-id: MAqMna
 #: src/platform/releases/ReleaseNotes.tsx
@@ -5282,26 +5258,26 @@ msgstr "Iraq 🇮🇶"
 msgid "Ireland 🇮🇪"
 msgstr "Ireland 🇮🇪"
 
-#. js-lingui-id: /yQIKP
 #: src/sections/faq/faq.data.ts
-msgid "Is Twenty really open-source?"
-msgstr "Twentyは本当にオープンソースですか？"
+#. js-lingui-id: g/Mkzi
+msgid "Is ENJAZ FORCE really open-source?"
+msgstr "ENJAZ FORCEは本当にオープンソースですか？"
 
 #. js-lingui-id: SdtpDP
 #: src/partner-application/data/partner-country-options.ts
 msgid "Israel 🇮🇱"
 msgstr "Israel 🇮🇱"
 
-#. js-lingui-id: QjEULz
 #: src/case-studies/case-study-catalog.ts
+#. js-lingui-id: QjEULz
 msgid "It is just such a nicer experience than dealing with a Salesforce or a HubSpot. My mission has been to get every tool API-accessible, so everything talks to each other."
-msgstr "SalesforceやHubSpotと比べて、Twentyの体験は本当に心地よいものです。私の使命は、すべてのツールをAPIでアクセス可能にし、互いに連携させることでした。"
+msgstr "SalesforceやHubSpotと比べて、ENJAZ FORCEの体験は本当に心地よいものです。私の使命は、すべてのツールをAPIでアクセス可能にし、互いに連携させることでした。"
 
-#. js-lingui-id: FJ51pP
 #: src/sections/testimonials/testimonials.data.ts
 #: src/case-studies/case-study-stories.ts
-msgid "It is just such a nicer experience than dealing with a Salesforce or a HubSpot. My mission has been to get every tool API-accessible, so everything talks to each other. Twenty made that possible in a way older CRM platforms simply do not."
-msgstr "SalesforceやHubSpotと比べて、Twentyの体験は本当に心地よいものです。私の使命は、すべてのツールをAPIでアクセス可能にし、互いに連携させることでした。Twentyによって、従来のCRMプラットフォームでは到底実現できなかった形で、それが可能になりました。"
+#. js-lingui-id: J5iXeB
+msgid "It is just such a nicer experience than dealing with a Salesforce or a HubSpot. My mission has been to get every tool API-accessible, so everything talks to each other. ENJAZ FORCE made that possible in a way older CRM platforms simply do not."
+msgstr "SalesforceやHubSpotと比べて、ENJAZ FORCEの体験は本当に心地よいものです。私の使命は、すべてのツールをAPIでアクセス可能にし、互いに連携させることでした。ENJAZ FORCEによって、従来のCRMプラットフォームでは到底実現できなかった形で、それが可能になりました。"
 
 #. js-lingui-id: kqIAbN
 #: src/case-studies/case-study-stories.ts
@@ -5365,11 +5341,11 @@ msgstr "エコシステムに参加し、オープンソースのプリミティ
 msgid "Join our growing partner ecosystem"
 msgstr "成長中のパートナーエコシステムに参加しましょう"
 
-#. js-lingui-id: m/pXki
 #: src/sections/customers-catalog-signoff/CustomersCatalogSignoff.tsx
 #: src/sections/case-study-detail/CustomersCaseStudySignoff.tsx
-msgid "Join the teams that chose to own their CRM. Start building with Twenty today."
-msgstr "CRM を自分たちで所有する道を選んだチームに加わりましょう。今日から Twenty で構築を始めてください。"
+#. js-lingui-id: vgLHfy
+msgid "Join the teams that chose to own their CRM. Start building with ENJAZ FORCE today."
+msgstr "CRM を自分たちで所有する道を選んだチームに加わりましょう。今日から ENJAZ FORCE で構築を始めてください。"
 
 #. js-lingui-id: QbxNys
 #: src/partner-application/data/partner-country-options.ts
@@ -5406,15 +5382,15 @@ msgstr "Jun 2025"
 msgid "Justin Beadle"
 msgstr "Justin Beadle"
 
-#. js-lingui-id: vYXuJI
 #: src/case-studies/case-study-stories.ts
-msgid "Justin built workflows for notifications across the team, alerting the right people in Teams when a prospect becomes a lead or when project milestones are reached. Forms in Twenty let the business development team log activity without leaving the tool. The impact is real for the organization. The tool has been adaptable from opportunity-level work at a client to executive-level decisions."
-msgstr "Justinはチーム全体への通知ワークフローを構築し、見込み顧客がリードになった時やプロジェクトのマイルストーンに到達した時に、Teams上で適切なメンバーにアラートが届くようにしました。Twentyのフォーム機能により、ビジネス開発チームはツールから離れずに活動を記録できます。これは組織にとって実感のあるインパクトとなっています。クライアントの案件レベルから経営陣レベルの意思決定に至るまで、このツールは柔軟に対応してきました。"
+#. js-lingui-id: r1Xuz0
+msgid "Justin built workflows for notifications across the team, alerting the right people in Teams when a prospect becomes a lead or when project milestones are reached. Forms in ENJAZ FORCE let the business development team log activity without leaving the tool. The impact is real for the organization. The tool has been adaptable from opportunity-level work at a client to executive-level decisions."
+msgstr "Justinはチーム全体への通知ワークフローを構築し、見込み顧客がリードになった時やプロジェクトのマイルストーンに到達した時に、Teams上で適切なメンバーにアラートが届くようにしました。ENJAZ FORCEのフォーム機能により、ビジネス開発チームはツールから離れずに活動を記録できます。これは組織にとって実感のあるインパクトとなっています。クライアントの案件レベルから経営陣レベルの意思決定に至るまで、このツールは柔軟に対応してきました。"
 
-#. js-lingui-id: E6Oohx
 #: src/case-studies/case-study-stories.ts
-msgid "Justin's broader mission at Elevate has been to move the company off static documents and onto tools with API access. By the end of 2025, that was in place: time billing, resource planning, Microsoft Teams, and project management were all accessible via API, with Twenty at the center holding client and opportunity data. Team members could use that information strategically instead of re-keying it."
-msgstr "ElevateにおけるJustinのより広い使命は、静的な文書から脱却し、APIアクセス可能なツールへ会社を移行させることでした。2025年末までにはそれが実現し、工数計測、リソース計画、Microsoft Teams、プロジェクト管理のすべてがAPI経由でアクセス可能となり、その中心でTwentyが顧客と案件データを保持する形になりました。チームメンバーはその情報を、単なる再入力ではなく戦略的に活用できるようになったのです。"
+#. js-lingui-id: e9ttRo
+msgid "Justin's broader mission at Elevate has been to move the company off static documents and onto tools with API access. By the end of 2025, that was in place: time billing, resource planning, Microsoft Teams, and project management were all accessible via API, with ENJAZ FORCE at the center holding client and opportunity data. Team members could use that information strategically instead of re-keying it."
+msgstr "ElevateにおけるJustinのより広い使命は、静的な文書から脱却し、APIアクセス可能なツールへ会社を移行させることでした。2025年末までにはそれが実現し、工数計測、リソース計画、Microsoft Teams、プロジェクト管理のすべてがAPI経由でアクセス可能となり、その中心でENJAZ FORCEが顧客と案件データを保持する形になりました。チームメンバーはその情報を、単なる再入力ではなく戦略的に活用できるようになったのです。"
 
 #. js-lingui-id: 3LDjR0
 #: src/platform/releases/ReleaseNotes.tsx
@@ -5524,10 +5500,10 @@ msgstr "レイアウト"
 msgid "Lead Integrator"
 msgstr "リードインテグレーター"
 
-#. js-lingui-id: +Ss/og
 #: src/sections/menu/data/menu.ts
-msgid "Learn how to use Twenty"
-msgstr "Twentyの使い方を学ぶ"
+#. js-lingui-id: XiH52b
+msgid "Learn how to use ENJAZ FORCE"
+msgstr "ENJAZ FORCEの使い方を学ぶ"
 
 #. js-lingui-id: zwWKhA
 #: src/apps-marketplace/AppCard.tsx
@@ -5667,10 +5643,10 @@ msgstr "Salesforce 公開料金ページのリスト価格（年間払い）。2
 msgid "List view"
 msgstr "リストビュー"
 
-#. js-lingui-id: 2ypJDK
 #: src/sections/partner-programs/partner-levels.data.ts
-msgid "Listed in the Twenty partner directory"
-msgstr "Twentyパートナーディレクトリに掲載"
+#. js-lingui-id: r1wo5l
+msgid "Listed in the ENJAZ FORCE partner directory"
+msgstr "ENJAZ FORCEパートナーディレクトリに掲載"
 
 #. js-lingui-id: 2WIZYd
 #: src/partner-application/data/partner-country-options.ts
@@ -5858,10 +5834,10 @@ msgstr "マーケットプレイス"
 msgid "Marshall Islands 🇲🇭"
 msgstr "Marshall Islands 🇲🇭"
 
-#. js-lingui-id: bJNKJ1
 #: src/sections/menu/data/menu.ts
-msgid "Master every corner of Twenty"
-msgstr "Twentyを隅々まで使いこなす"
+#. js-lingui-id: M4b8eU
+msgid "Master every corner of ENJAZ FORCE"
+msgstr "ENJAZ FORCEを隅々まで使いこなす"
 
 #. js-lingui-id: HG/EUg
 #: src/partner-application/data/partner-country-options.ts
@@ -5883,15 +5859,15 @@ msgstr "May"
 msgid "MCP server"
 msgstr "MCPサーバー"
 
-#. js-lingui-id: bwCiCi
 #: src/sections/menu/data/menu.ts
-msgid "Meet the certified agencies and consultants implementing Twenty for teams worldwide."
-msgstr "世界中のチーム向けにTwentyを実装している、認定代理店とコンサルタントをご紹介します。"
+#. js-lingui-id: dlfKdz
+msgid "Meet the certified agencies and consultants implementing ENJAZ FORCE for teams worldwide."
+msgstr "世界中のチーム向けにENJAZ FORCEを実装している、認定代理店とコンサルタントをご紹介します。"
 
-#. js-lingui-id: ujYZ+f
 #: src/sections/case-study-promo/CaseStudyPromo.tsx
-msgid "Meet the teams who shaped Twenty into their own CRM with self-hosted deployments, AI-assisted workflows, and API-first product stacks."
-msgstr "セルフホストデプロイ、AI支援ワークフロー、APIファーストなプロダクトスタックを通じて、Twentyを自社専用CRMに作り変えたチームを紹介します。"
+#. js-lingui-id: W/a2ze
+msgid "Meet the teams who shaped ENJAZ FORCE into their own CRM with self-hosted deployments, AI-assisted workflows, and API-first product stacks."
+msgstr "セルフホストデプロイ、AI支援ワークフロー、APIファーストなプロダクトスタックを通じて、ENJAZ FORCEを自社専用CRMに作り変えたチームを紹介します。"
 
 #. js-lingui-id: oE8Gmu
 #: src/sections/product-feature/DashboardVisual/data/dashboard-visual-data.ts
@@ -5928,10 +5904,10 @@ msgstr "Micronesia 🇫🇲"
 msgid "Microsoft o365 Integration"
 msgstr "Microsoft o365 連携"
 
-#. js-lingui-id: 1+j2It
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Microsoft Teams transcripts in Twenty"
-msgstr "Twenty の Microsoft Teams 文字起こし"
+#. js-lingui-id: W9Qri5
+msgid "Microsoft Teams transcripts in ENJAZ FORCE"
+msgstr "ENJAZ FORCE の Microsoft Teams 文字起こし"
 
 #. js-lingui-id: z1ceJ1
 #: src/sections/compare/compare-data.ts
@@ -5978,10 +5954,10 @@ msgstr "最低プロジェクト予算 *"
 msgid "Model deals, assets, or anything else"
 msgstr "取引・資産・その他何でもモデリング可能"
 
-#. js-lingui-id: 179i38
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Model your data, add business logic, and design layouts — everything you need to ship an app on top of Twenty, in one place."
-msgstr "データをモデリングし、ビジネスロジックを追加し、レイアウトを設計できます。Twenty上にアプリを構築して出荷するために必要なものが、すべて一か所にそろっています。"
+#. js-lingui-id: 2zIN8b
+msgid "Model your data, add business logic, and design layouts — everything you need to ship an app on top of ENJAZ FORCE, in one place."
+msgstr "データをモデリングし、ビジネスロジックを追加し、レイアウトを設計できます。ENJAZ FORCE上にアプリを構築して出荷するために必要なものが、すべて一か所にそろっています。"
 
 #. js-lingui-id: 6m8rMT
 #: src/partner-application/data/partner-country-options.ts
@@ -6184,15 +6160,15 @@ msgstr "Netherlands 🇳🇱"
 msgid "NetZero"
 msgstr "NetZero"
 
-#. js-lingui-id: J8ZssL
 #: src/sections/helped/helped.data.ts
-msgid "NetZero runs a modular Twenty setup across carbon credits, ag products, and industrial systems."
-msgstr "NetZeroは、カーボンクレジット、農産物、産業システムを対象に、モジュラーなTwenty環境を運用しています。"
+#. js-lingui-id: gRlGDF
+msgid "NetZero runs a modular ENJAZ FORCE setup across carbon credits, ag products, and industrial systems."
+msgstr "NetZeroは、カーボンクレジット、農産物、産業システムを対象に、モジュラーなENJAZ FORCE環境を運用しています。"
 
-#. js-lingui-id: 7HVBV+
 #: src/case-studies/case-study-catalog.ts
-msgid "NetZero uses Twenty as a modular CRM across product lines and countries, with a roadmap into AI-assisted workflows."
-msgstr "NetZeroは、プロダクトラインと国をまたいだモジュラーCRMとしてTwentyを活用し、AI支援ワークフローへのロードマップを描いています。"
+#. js-lingui-id: z6ULUE
+msgid "NetZero uses ENJAZ FORCE as a modular CRM across product lines and countries, with a roadmap into AI-assisted workflows."
+msgstr "NetZeroは、プロダクトラインと国をまたいだモジュラーCRMとしてENJAZ FORCEを活用し、AI支援ワークフローへのロードマップを描いています。"
 
 #. js-lingui-id: 3PtYTO
 #: src/case-studies/case-study-stories.ts
@@ -6290,15 +6266,15 @@ msgstr "Niger 🇳🇪"
 msgid "Nigeria 🇳🇬"
 msgstr "Nigeria 🇳🇬"
 
-#. js-lingui-id: qZ+egR
 #: src/case-studies/case-study-catalog.ts
-msgid "Nine Dots put Twenty at the center of Homeseller's stack with APIs, automation, and AI on top of WhatsApp-heavy operations."
-msgstr "Nine Dotsは、WhatsApp中心のオペレーションの上にAPI、自動化、AIを重ね、Homesellerのスタックの中心にTwentyを据えました。"
+#. js-lingui-id: ArneoQ
+msgid "Nine Dots put ENJAZ FORCE at the center of Homeseller's stack with APIs, automation, and AI on top of WhatsApp-heavy operations."
+msgstr "Nine Dotsは、WhatsApp中心のオペレーションの上にAPI、自動化、AIを重ね、Homesellerのスタックの中心にENJAZ FORCEを据えました。"
 
-#. js-lingui-id: sGuHDu
 #: src/case-studies/case-study-stories.ts
-msgid "Nine Dots rebuilt Homeseller's operations on Twenty, with a custom data model shaped around their sales flow. Because Twenty is open and everything is accessible via API, they connected it to what the business actually needed: n8n for automated workflows (in-app workflows were not available at that time), Grafana for live dashboards fed from Twenty, and a custom AI layer to parse and extract structured insights from more than 2,000 WhatsApp messages a day."
-msgstr "Nine DotsはHomesellerのオペレーションをTwenty上で再構築し、営業フローに合わせて設計されたカスタムデータモデルを導入しました。Twentyがオープンで、すべてにAPI経由でアクセスできるため、彼らはビジネスに本当に必要なものと接続できました。自動化ワークフロー用のn8n（当時アプリ内ワークフローはまだ未提供）、Twentyから供給されるライブダッシュボード用のGrafana、そして2,000件を超えるWhatsAppメッセージから構造化されたインサイトを抽出するカスタムAIレイヤーです。"
+#. js-lingui-id: AOFJgT
+msgid "Nine Dots rebuilt Homeseller's operations on ENJAZ FORCE, with a custom data model shaped around their sales flow. Because ENJAZ FORCE is open and everything is accessible via API, they connected it to what the business actually needed: n8n for automated workflows (in-app workflows were not available at that time), Grafana for live dashboards fed from ENJAZ FORCE, and a custom AI layer to parse and extract structured insights from more than 2,000 WhatsApp messages a day."
+msgstr "Nine DotsはHomesellerのオペレーションをENJAZ FORCE上で再構築し、営業フローに合わせて設計されたカスタムデータモデルを導入しました。ENJAZ FORCEがオープンで、すべてにAPI経由でアクセスできるため、彼らはビジネスに本当に必要なものと接続できました。自動化ワークフロー用のn8n（当時アプリ内ワークフローはまだ未提供）、ENJAZ FORCEから供給されるライブダッシュボード用のGrafana、そして2,000件を超えるWhatsAppメッセージから構造化されたインサイトを抽出するカスタムAIレイヤーです。"
 
 #. js-lingui-id: G0GGKA
 #: src/case-studies/case-study-stories.ts
@@ -6362,10 +6338,10 @@ msgstr "いいえ。申請と参加は無料です。料金は自由に設定で
 msgid "No. Build custom objects, fields, views, and no-code workflows straight from Settings. Unlimited, no extra charge."
 msgstr "いいえ。設定からカスタムオブジェクト、フィールド、ビュー、ノーコードワークフローを作成できます。無制限で、追加料金もかかりません。"
 
-#. js-lingui-id: xLHsWO
 #: src/sections/faq/affiliate-program-faq.data.ts
-msgid "No. Self-referrals, your own workspace, and existing Twenty customers don't earn commission."
-msgstr "いいえ。自己紹介、自身のワークスペース、既存のTwenty顧客はコミッションの対象になりません。"
+#. js-lingui-id: HNMU5s
+msgid "No. Self-referrals, your own workspace, and existing ENJAZ FORCE customers don't earn commission."
+msgstr "いいえ。自己紹介、自身のワークスペース、既存のENJAZ FORCE顧客はコミッションの対象になりません。"
 
 #. js-lingui-id: 4yg7QV
 #: src/sections/compare/compare-data.ts
@@ -6467,10 +6443,10 @@ msgstr "シート収益の"
 msgid "Of seat revenue on Cloud Organization and Enterprise plans, per customer, counted from their first payment."
 msgstr "Cloud OrganizationプランおよびEnterpriseプランのシート収益のうち、各顧客の初回支払いから計算。"
 
-#. js-lingui-id: pkrZnO
 #: src/case-studies/case-study-stories.ts
-msgid "Olivier recognizes that NetZero's current use of Twenty is still relatively simple: workflows and integrations are not yet as deep as he eventually wants, because he prioritized getting foundations right first."
-msgstr "Olivierは、NetZeroによる現在のTwenty利用はまだ比較的シンプルであり、ワークフローやインテグレーションは、今後彼が目指すほど深くはないと認識しています。まずは基盤を正しく整えることを優先してきたからです。"
+#. js-lingui-id: Ils60J
+msgid "Olivier recognizes that NetZero's current use of ENJAZ FORCE is still relatively simple: workflows and integrations are not yet as deep as he eventually wants, because he prioritized getting foundations right first."
+msgstr "Olivierは、NetZeroによる現在のENJAZ FORCE利用はまだ比較的シンプルであり、ワークフローやインテグレーションは、今後彼が目指すほど深くはないと認識しています。まずは基盤を正しく整えることを優先してきたからです。"
 
 #. js-lingui-id: l/1LQc
 #: src/sections/testimonials/testimonials.data.ts
@@ -6527,10 +6503,10 @@ msgstr "SAP の場合"
 msgid "On this page"
 msgstr "このページについて"
 
-#. js-lingui-id: EnS09a
 #: src/sections/compare/CompareCostTable.tsx
-msgid "On Twenty"
-msgstr "Twenty の場合"
+#. js-lingui-id: Naf08Q
+msgid "On ENJAZ FORCE"
+msgstr "ENJAZ FORCE の場合"
 
 #. js-lingui-id: sRJVQ1
 #: src/sections/partner-lead/partner-services.data.ts
@@ -6599,10 +6575,10 @@ msgstr "メニューを開く"
 msgid "Open source, Engineering and GTM communities."
 msgstr "オープンソース、エンジニアリング、GTMのコミュニティ。"
 
-#. js-lingui-id: ChnLgw
 #: src/sections/enterprise-activate/EnterpriseActivateClient.tsx
-msgid "Open your Twenty self-hosted instance Settings → Admin Panel → Organization."
-msgstr "Twentyセルフホストインスタンスの設定を開き、Admin Panel → Organizationに進んでください。"
+#. js-lingui-id: lvA1ww
+msgid "Open your ENJAZ FORCE self-hosted instance Settings → Admin Panel → Organization."
+msgstr "ENJAZ FORCEセルフホストインスタンスの設定を開き、Admin Panel → Organizationに進んでください。"
 
 #. js-lingui-id: r2NnGk
 #: src/sections/product-signoff/ProductSignoff.tsx
@@ -6640,15 +6616,15 @@ msgstr "Organization"
 msgid "Organization *activation*"
 msgstr "組織の*アクティベーション*"
 
-#. js-lingui-id: CKppYD
 #: src/platform/routing/static-website-routes.ts
-msgid "Organization Activation | Twenty"
-msgstr "組織のアクティベーション | Twenty"
+#. js-lingui-id: KHxpeo
+msgid "Organization Activation | ENJAZ FORCE"
+msgstr "組織のアクティベーション | ENJAZ FORCE"
 
-#. js-lingui-id: gedycB
 #: src/sections/faq/affiliate-program-faq.data.ts
-msgid "Organization and Enterprise plans on Twenty Cloud. Pro plans and AI credits are not included."
-msgstr "Twenty CloudのOrganizationおよびEnterpriseプラン。ProプランとAIクレジットは含まれません。"
+#. js-lingui-id: sn9tCD
+msgid "Organization and Enterprise plans on ENJAZ FORCE Cloud. Pro plans and AI credits are not included."
+msgstr "ENJAZ FORCE CloudのOrganizationおよびEnterpriseプラン。ProプランとAIクレジットは含まれません。"
 
 #. js-lingui-id: 3Yz0mq
 #: src/sections/compare/compare-data.ts
@@ -6717,10 +6693,10 @@ msgstr "スタックのオーナーシップは、なぜかいつも在庫切れ
 msgid "Package"
 msgstr "パッケージ"
 
-#. js-lingui-id: h/oMMb
 #: src/platform/routing/static-website-routes.ts
-msgid "Packaged CRMs make every company look the same. Twenty is the open source CRM teams shape around their workflow, with a modern UI and a developer-first platform."
-msgstr "パッケージ化されたCRMは、どの会社も同じように見せてしまいます。Twentyは、モダンなUIと開発者ファーストなプラットフォームを備え、チームが自分たちのワークフローに合わせて形作るオープンソースCRMです。"
+#. js-lingui-id: rov0hj
+msgid "Packaged CRMs make every company look the same. ENJAZ FORCE is the open source CRM teams shape around their workflow, with a modern UI and a developer-first platform."
+msgstr "パッケージ化されたCRMは、どの会社も同じように見せてしまいます。ENJAZ FORCEは、モダンなUIと開発者ファーストなプラットフォームを備え、チームが自分たちのワークフローに合わせて形作るオープンソースCRMです。"
 
 #. js-lingui-id: +AiiMt
 #: src/sections/pricing-salesfarce/salesfarce-data.ts
@@ -6777,20 +6753,20 @@ msgstr "パートナー情報と連絡先"
 msgid "Partner matching"
 msgstr "パートナーマッチング"
 
-#. js-lingui-id: 4RPECg
 #: src/app/[locale]/(site)/partners/profile/[slug]/page.tsx
-msgid "Partner not found — Twenty Partners"
-msgstr "パートナーが見つかりません — Twenty Partners"
+#. js-lingui-id: 6wbGBW
+msgid "Partner not found — ENJAZ FORCE Partners"
+msgstr "パートナーが見つかりません — ENJAZ FORCE Partners"
 
 #. js-lingui-id: eaBcp2
 #: src/app/[locale]/(site)/partners/terms/page.tsx
 msgid "Partner Program Terms"
 msgstr "パートナープログラム利用規約"
 
-#. js-lingui-id: jrUo5h
 #: src/platform/routing/static-website-routes.ts
-msgid "Partner Program Terms | Twenty"
-msgstr "パートナープログラム利用規約 | Twenty"
+#. js-lingui-id: z0TaHb
+msgid "Partner Program Terms | ENJAZ FORCE"
+msgstr "パートナープログラム利用規約 | ENJAZ FORCE"
 
 #. js-lingui-id: dRIK0d
 #: src/sections/testimonials/PartnerTestimonialsCarousel.tsx
@@ -6930,10 +6906,10 @@ msgstr "該当するすべてのカテゴリを選択してください。"
 msgid "Pick your model, build agents that write emails or enrich records inside workflows, and expose your workspace to any MCP-compatible client."
 msgstr "モデルを選び、メールを作成したりレコードを補強するエージェントをワークフロー内に構築し、ワークスペースを任意の MCP 対応クライアントへ公開できます。"
 
-#. js-lingui-id: j3vw0M
 #: src/platform/routing/static-website-routes.ts
-msgid "Pipedrive caps automations per company and keeps SSO for its top tier. Compare real per-seat costs with Twenty, from $9 per user with no caps."
-msgstr "Pipedrive は会社ごとに自動化数へ上限を設け、SSO を最上位プランのみに限定しています。上限なしでユーザー1人あたり$9〜の Twenty と、実際の席単価を比較してください。"
+#. js-lingui-id: TVIKsD
+msgid "Pipedrive caps automations per company and keeps SSO for its top tier. Compare real per-seat costs with ENJAZ FORCE, from $9 per user with no caps."
+msgstr "Pipedrive は会社ごとに自動化数へ上限を設け、SSO を最上位プランのみに限定しています。上限なしでユーザー1人あたり$9〜の ENJAZ FORCE と、実際の席単価を比較してください。"
 
 #. js-lingui-id: SxlMNM
 #: src/sections/compare/compare-data.ts
@@ -6950,10 +6926,10 @@ msgstr "パイプライン管理"
 msgid "Pipeline, contacts, email sync"
 msgstr "パイプライン、コンタクト、メール同期"
 
-#. js-lingui-id: gzkkC3
 #: src/platform/routing/static-website-routes.ts
-msgid "Pipelines, custom objects, AI assistants, and a native API on top of Postgres. Twenty is the open source CRM with the modern UX teams actually want to use."
-msgstr "パイプライン、カスタムオブジェクト、AIアシスタント、そしてPostgres上のネイティブAPI。Twentyは、チームが本当に使いたくなるモダンなUXを備えたオープンソースCRMです。"
+#. js-lingui-id: cdZKlJ
+msgid "Pipelines, custom objects, AI assistants, and a native API on top of Postgres. ENJAZ FORCE is the open source CRM with the modern UX teams actually want to use."
+msgstr "パイプライン、カスタムオブジェクト、AIアシスタント、そしてPostgres上のネイティブAPI。ENJAZ FORCEは、チームが本当に使いたくなるモダンなUXを備えたオープンソースCRMです。"
 
 #. js-lingui-id: h4k6l4
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -7129,10 +7105,10 @@ msgstr "Organization での優先サポート"
 msgid "Privacy Policy"
 msgstr "プライバシーポリシー"
 
-#. js-lingui-id: DJ3uVe
 #: src/platform/routing/static-website-routes.ts
-msgid "Privacy Policy | Twenty"
-msgstr "プライバシーポリシー | Twenty"
+#. js-lingui-id: ShWJFO
+msgid "Privacy Policy | ENJAZ FORCE"
+msgstr "プライバシーポリシー | ENJAZ FORCE"
 
 #. js-lingui-id: 8wTqgw
 #: src/platform/releases/ReleaseNotes.tsx
@@ -7304,30 +7280,30 @@ msgstr ""
 msgid "Ready to build *your own story?*"
 msgstr "*自分だけのストーリー*を作る準備はできましたか"
 
-#. js-lingui-id: UF2KDj
 #: src/sections/case-study-detail/CustomersCaseStudySignoff.tsx
-msgid "Ready to grow *with Twenty?*"
-msgstr "Twenty と一緒に*成長する準備はできましたか？*"
+#. js-lingui-id: z8Aatp
+msgid "Ready to grow *with ENJAZ FORCE?*"
+msgstr "ENJAZ FORCE と一緒に*成長する準備はできましたか？*"
 
 #. js-lingui-id: weCYiW
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Ready-to-use object pages"
 msgstr "すぐに使えるオブジェクトページ"
 
-#. js-lingui-id: zTY2by
 #: src/platform/routing/static-website-routes.ts
-msgid "Real customer stories from teams running their business on Twenty: how they migrated, what they customised, and what changed once their CRM finally fit."
-msgstr "Twentyでビジネスを運営しているチームのリアルな導入事例。どのように移行し、何をカスタマイズし、CRMがようやく自分たちにフィットしたことで何が変わったのかをご紹介します。"
+#. js-lingui-id: Q2HaLj
+msgid "Real customer stories from teams running their business on ENJAZ FORCE: how they migrated, what they customised, and what changed once their CRM finally fit."
+msgstr "ENJAZ FORCEでビジネスを運営しているチームのリアルな導入事例。どのように移行し、何をカスタマイズし、CRMがようやく自分たちにフィットしたことで何が変わったのかをご紹介します。"
 
 #. js-lingui-id: NIwjHh
 #: src/case-studies/case-study-catalog.ts
 msgid "Real Estate"
 msgstr "不動産"
 
-#. js-lingui-id: CH+Ona
 #: src/sections/customers-hero/CustomersHero.tsx
-msgid "Real stories from real teams about how they shaped Twenty to fit their workflow and accelerated their growth."
-msgstr "チームがTwentyをワークフローに合わせてどのように作り変え、成長を加速させたかを伝えるリアルなストーリー。"
+#. js-lingui-id: lJtzEw
+msgid "Real stories from real teams about how they shaped ENJAZ FORCE to fit their workflow and accelerated their growth."
+msgstr "チームがENJAZ FORCEをワークフローに合わせてどのように作り変え、成長を加速させたかを伝えるリアルなストーリー。"
 
 #. js-lingui-id: 5O1eTm
 #: src/sections/pricing-salesfarce/salesfarce-data.ts
@@ -7345,10 +7321,10 @@ msgstr "リアルタイムデータ"
 msgid "Real-time is a state of mind, not a feature."
 msgstr "リアルタイムとは機能ではなく、マインドセットです。"
 
-#. js-lingui-id: /ajiMH
 #: src/sections/affiliate-program/affiliate-audiences.data.ts
-msgid "Recommend Twenty to your clients, even on projects you don't implement."
-msgstr "導入を担当しないプロジェクトでも、クライアントにTwentyをおすすめください。"
+#. js-lingui-id: ZjKAOJ
+msgid "Recommend ENJAZ FORCE to your clients, even on projects you don't implement."
+msgstr "導入を担当しないプロジェクトでも、クライアントにENJAZ FORCEをおすすめください。"
 
 #. js-lingui-id: v5nqef
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -7380,10 +7356,10 @@ msgstr "レコード数"
 msgid "Recovery codes for two-factor authentication"
 msgstr "二要素認証のリカバリーコード"
 
-#. js-lingui-id: duvxlo
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Recurring events from connected Google calendars now stay in sync with Twenty."
-msgstr "接続済みのGoogleカレンダーの定期的なイベントがTwentyと同期された状態に保たれるようになりました。"
+#. js-lingui-id: CCxaOU
+msgid "Recurring events from connected Google calendars now stay in sync with ENJAZ FORCE."
+msgstr "接続済みのGoogleカレンダーの定期的なイベントがENJAZ FORCEと同期された状態に保たれるようになりました。"
 
 #. js-lingui-id: r3Tq0N
 #: src/platform/releases/ReleaseNotes.tsx
@@ -7682,10 +7658,10 @@ msgstr "Saint Lucia 🇱🇨"
 msgid "Saint Vincent 🇻🇨"
 msgstr "Saint Vincent 🇻🇨"
 
-#. js-lingui-id: SYZcC7
 #: src/platform/routing/static-website-routes.ts
-msgid "Sales Cloud Enterprise lists at $175/user/month before support, sandboxes, and AI add-ons. Compare the real cost with Twenty, from $9 per user."
-msgstr "Sales Cloud Enterprise のリスト価格は、サポート・サンドボックス・AI アドオンを含まずに、ユーザー1人あたり月額$175です。ユーザー1人あたり$9〜の Twenty と実際のコストを比較してください。"
+#. js-lingui-id: ThfFnE
+msgid "Sales Cloud Enterprise lists at $175/user/month before support, sandboxes, and AI add-ons. Compare the real cost with ENJAZ FORCE, from $9 per user."
+msgstr "Sales Cloud Enterprise のリスト価格は、サポート・サンドボックス・AI アドオンを含まずに、ユーザー1人あたり月額$175です。ユーザー1人あたり$9〜の ENJAZ FORCE と実際のコストを比較してください。"
 
 #. js-lingui-id: KfBfN6
 #: src/sections/compare/compare-data.ts
@@ -7807,10 +7783,10 @@ msgstr "サンドボックス"
 msgid "São Tomé & Príncipe 🇸🇹"
 msgstr "São Tomé & Príncipe 🇸🇹"
 
-#. js-lingui-id: Tme4Lo
 #: src/platform/routing/static-website-routes.ts
-msgid "SAP Sales Cloud lists at $134/user/month before a year-one implementation project that often exceeds the licenses. Compare with Twenty, from $9 per user."
-msgstr "SAP Sales Cloud のリスト価格は、ライセンスだけでユーザー1人あたり月額$134であり、多くの場合ライセンス費を上回る初年度の導入プロジェクトが必要です。ユーザー1人あたり$9〜の Twenty と比較してください。"
+#. js-lingui-id: ntHG1a
+msgid "SAP Sales Cloud lists at $134/user/month before a year-one implementation project that often exceeds the licenses. Compare with ENJAZ FORCE, from $9 per user."
+msgstr "SAP Sales Cloud のリスト価格は、ライセンスだけでユーザー1人あたり月額$134であり、多くの場合ライセンス費を上回る初年度の導入プロジェクトが必要です。ユーザー1人あたり$9〜の ENJAZ FORCE と比較してください。"
 
 #. js-lingui-id: jv/Hsj
 #: src/sections/compare/compare-data.ts
@@ -7919,14 +7895,10 @@ msgstr "お客様のITに合わせたセキュリティ"
 msgid "See context and credits in AI chat"
 msgstr "AI チャットでコンテキストとクレジットを確認"
 
-#. js-lingui-id: nmVU/t
 #: src/sections/customers-hero/CustomersHero.tsx
-msgid ""
-"See how teams\n"
-"build *on Twenty*"
-msgstr ""
-"チームが\n"
-"*Twenty 上で*どのように構築しているかを見る"
+#. js-lingui-id: 28IIW5
+msgid "\"\"See how teams\n\"\"build *on ENJAZ FORCE*"
+msgstr "\"\"チームが\n\"\"*ENJAZ FORCE 上で*どのように構築しているかを見る"
 
 #. js-lingui-id: aB+XpI
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -7948,10 +7920,10 @@ msgstr "アカウント上のデバイスを確認"
 msgid "See the integrator program"
 msgstr "インテグレータープログラムを見る"
 
-#. js-lingui-id: 8Zhz04
 #: src/sections/compare/ComparePage.tsx
-msgid "See Twenty pricing"
-msgstr "Twenty の料金を見る"
+#. js-lingui-id: qzawm8
+msgid "See ENJAZ FORCE pricing"
+msgstr "ENJAZ FORCE の料金を見る"
 
 #. js-lingui-id: JDp1bg
 #: src/sections/three-cards/product-three-cards-data.ts
@@ -8165,10 +8137,10 @@ msgstr "プロジェクト、スケジュール、予算に関する簡単な概
 msgid "Share call insights"
 msgstr "通話インサイトを共有"
 
-#. js-lingui-id: XawGZE
 #: src/client-brief/client-brief-copy.ts
-msgid "Share your CRM project brief and our team will match you with a certified Twenty partner."
-msgstr "CRM プロジェクトの概要を共有していただければ、弊社チームが認定 Twenty パートナーの中から最適な相手をマッチングします。"
+#. js-lingui-id: fOO8xx
+msgid "Share your CRM project brief and our team will match you with a certified ENJAZ FORCE partner."
+msgstr "CRM プロジェクトの概要を共有していただければ、弊社チームが認定 ENJAZ FORCE パートナーの中から最適な相手をマッチングします。"
 
 #. js-lingui-id: 36Zpp9
 #: src/sections/partner-programs/creator-steps.data.ts
@@ -8195,10 +8167,10 @@ msgstr "Ultimate 未満では共有上限あり"
 msgid "Shift-click selects a range of records in tables, boards and lists, and Cmd-click (Ctrl-click on Windows) adds or removes a single record."
 msgstr "Shift キーを押しながらクリックすると、テーブル、ボード、リストでレコードの範囲を選択でき、Cmd キーを押しながらクリック（Windows では Ctrl キーを押しながらクリック）すると、単一のレコードを追加または削除できます。"
 
-#. js-lingui-id: 3VFzsh
 #: src/sections/helped/helped.data.ts
-msgid "Ship a product on Twenty"
-msgstr "Twentyでプロダクトを出荷"
+#. js-lingui-id: QbxPZD
+msgid "Ship a product on ENJAZ FORCE"
+msgstr "ENJAZ FORCEでプロダクトを出荷"
 
 #. js-lingui-id: Ta0ts5
 #: src/app-preview/terminal/diff/DiffPill.tsx
@@ -8508,10 +8480,10 @@ msgstr "ワークスペースを最大限に活用するための、ステップ
 msgid "Step-by-step workflow logs"
 msgstr "ステップごとのワークフローログ"
 
-#. js-lingui-id: jKt86V
 #: src/sections/faq/Faq.tsx
-msgid "Stop fighting custom. *Start building, with Twenty*"
-msgstr "カスタムとの戦いは終わりにして、*Twenty で構築を始めましょう*"
+#. js-lingui-id: t4cib0
+msgid "Stop fighting custom. *Start building, with ENJAZ FORCE*"
+msgstr "カスタムとの戦いは終わりにして、*ENJAZ FORCE で構築を始めましょう*"
 
 #. js-lingui-id: UCLArd
 #: src/sections/three-cards/ThreeCards.tsx
@@ -8555,15 +8527,15 @@ msgstr "サブドメイン（yourco.twenty.com）"
 msgid "Submit a brief"
 msgstr "案件概要を送信"
 
-#. js-lingui-id: 1LJhtF
 #: src/platform/routing/static-website-routes.ts
-msgid "Submit a Client Brief — Twenty Partners"
-msgstr "クライアントブリーフを送信 — Twenty パートナー"
+#. js-lingui-id: nQT/P8
+msgid "Submit a Client Brief — ENJAZ FORCE Partners"
+msgstr "クライアントブリーフを送信 — ENJAZ FORCE パートナー"
 
-#. js-lingui-id: Tp3Gi6
 #: src/platform/routing/static-website-routes.ts
-msgid "Submit a project brief and get matched with a certified Twenty partner for migration, customisation, and CRM implementation."
-msgstr "プロジェクトブリーフを送信して、移行、カスタマイズ、CRM 導入を支援できる認定 Twenty パートナーとのマッチングを受けましょう。"
+#. js-lingui-id: cA3NeM
+msgid "Submit a project brief and get matched with a certified ENJAZ FORCE partner for migration, customisation, and CRM implementation."
+msgstr "プロジェクトブリーフを送信して、移行、カスタマイズ、CRM 導入を支援できる認定 ENJAZ FORCE パートナーとのマッチングを受けましょう。"
 
 #. js-lingui-id: H5/rZQ
 #: src/partner-application/partner-application-copy.ts
@@ -8606,10 +8578,10 @@ msgstr "スーパーパートナー"
 msgid "Support"
 msgstr "サポート"
 
-#. js-lingui-id: RgtAtw
 #: src/platform/routing/static-website-routes.ts
-msgid "Support | Twenty"
-msgstr "サポート | Twenty"
+#. js-lingui-id: roHABG
+msgid "Support | ENJAZ FORCE"
+msgstr "サポート | ENJAZ FORCE"
 
 #. js-lingui-id: Aq66kg
 #: src/partner-application/data/partner-country-options.ts
@@ -8725,10 +8697,10 @@ msgstr "タスク & アクティビティ"
 msgid "Team size / seats"
 msgstr "チーム規模 / 席数"
 
-#. js-lingui-id: Ye3KKA
 #: src/sections/menu/data/menu.ts
-msgid "Team up with a Twenty expert"
-msgstr "Twentyのエキスパートとチームを組む"
+#. js-lingui-id: 3iGBiL
+msgid "Team up with an ENJAZ FORCE expert"
+msgstr "ENJAZ FORCEのエキスパートとチームを組む"
 
 #. js-lingui-id: 1TcKFc
 #: src/sections/compare/compare-data.ts
@@ -8761,10 +8733,10 @@ msgstr "技術スキル"
 msgid "Tell us about the implementation *"
 msgstr "実装について教えてください *"
 
-#. js-lingui-id: 5aDkVu
 #: src/sections/partner-programs/integrator-steps.data.ts
-msgid "Tell us about your company, the clients you work with and what you have built with Twenty. It takes a few minutes."
-msgstr "貴社、取引先クライアント、そしてTwentyで構築したものについてお聞かせください。数分で完了します。"
+#. js-lingui-id: auM/Cb
+msgid "Tell us about your company, the clients you work with and what you have built with ENJAZ FORCE. It takes a few minutes."
+msgstr "貴社、取引先クライアント、そしてENJAZ FORCEで構築したものについてお聞かせください。数分で完了します。"
 
 #. js-lingui-id: 5N30dV
 #: src/client-brief/client-brief-copy.ts
@@ -8780,15 +8752,15 @@ msgstr ""
 "ご要望をお聞かせください\n"
 "*私たちが最適なパートナーをお探しします*"
 
-#. js-lingui-id: cgFMCg
 #: src/platform/routing/static-website-routes.ts
-msgid "Tell us what you need and get matched with a certified Twenty partner in 48 hours, or browse the directory of agencies and consultants who migrate, customise, and operate the open source CRM."
-msgstr "必要なものをお聞かせいただければ、48時間以内に認定Twentyパートナーとマッチングします。あるいは、オープンソースCRMの移行、カスタマイズ、運用を行う代理店やコンサルタントのディレクトリをご覧ください。"
+#. js-lingui-id: PQ251h
+msgid "Tell us what you need and get matched with a certified ENJAZ FORCE partner in 48 hours, or browse the directory of agencies and consultants who migrate, customise, and operate the open source CRM."
+msgstr "必要なものをお聞かせいただければ、48時間以内に認定ENJAZ FORCEパートナーとマッチングします。あるいは、オープンソースCRMの移行、カスタマイズ、運用を行う代理店やコンサルタントのディレクトリをご覧ください。"
 
-#. js-lingui-id: kjnQvE
 #: src/partners-marketplace/MarketplaceBriefPrompt.tsx
-msgid "Tell us what you need and we'll match you with a certified Twenty partner."
-msgstr "ご要望をお聞かせいただければ、認定 Twenty パートナーの中から最適な相手をマッチングします。"
+#. js-lingui-id: JJjHHQ
+msgid "Tell us what you need and we'll match you with a certified ENJAZ FORCE partner."
+msgstr "ご要望をお聞かせいただければ、認定 ENJAZ FORCE パートナーの中から最適な相手をマッチングします。"
 
 #. js-lingui-id: Hevu8X
 #: src/app-preview/terminal/TerminalToggle.tsx
@@ -8805,10 +8777,10 @@ msgstr "利用規約"
 msgid "Terms of Service"
 msgstr "利用規約"
 
-#. js-lingui-id: BEX1RA
 #: src/platform/routing/static-website-routes.ts
-msgid "Terms of Service | Twenty"
-msgstr "Terms of Service | Twenty"
+#. js-lingui-id: Le5lfm
+msgid "Terms of Service | ENJAZ FORCE"
+msgstr "Terms of Service | ENJAZ FORCE"
 
 #. js-lingui-id: WHDrjh
 #: src/sections/compare/compare-data.ts
@@ -8840,10 +8812,10 @@ msgstr "ありがとうございます。ブリーフを受け取りました。
 msgid "Thanks for applying."
 msgstr "ご応募ありがとうございます。"
 
-#. js-lingui-id: FjkPYg
 #: src/case-studies/case-study-stories.ts
-msgid "That opened the door to something more powerful. Justin built a custom front end that pulls live data from those systems into a single view, tailored to each role. When a proposal is won, what used to require four separate people manually setting up instances across four different tools now happens in a single click, drawing on data collected in Twenty across the full opportunity lifecycle. It is another shift toward higher-value work for clients."
-msgstr "それにより、さらに強力な可能性の扉が開かれました。Justinは、それらのシステムからライブデータを引き出し、役割ごとに最適化された単一ビューにまとめるカスタムフロントエンドを構築しました。提案が受注に変わると、これまでfourつの異なるツールでfour人がそれぞれ手作業でインスタンスをセットアップしていた作業が、ワンクリックで完了します。Twentyに蓄積された、案件ライフサイクル全体のデータを活用しているからです。これもまた、クライアント向けにより高付加価値の仕事にシフトする一歩となりました。"
+#. js-lingui-id: wRPHhf
+msgid "That opened the door to something more powerful. Justin built a custom front end that pulls live data from those systems into a single view, tailored to each role. When a proposal is won, what used to require four separate people manually setting up instances across four different tools now happens in a single click, drawing on data collected in ENJAZ FORCE across the full opportunity lifecycle. It is another shift toward higher-value work for clients."
+msgstr "それにより、さらに強力な可能性の扉が開かれました。Justinは、それらのシステムからライブデータを引き出し、役割ごとに最適化された単一ビューにまとめるカスタムフロントエンドを構築しました。提案が受注に変わると、これまでfourつの異なるツールでfour人がそれぞれ手作業でインスタンスをセットアップしていた作業が、ワンクリックで完了します。ENJAZ FORCEに蓄積された、案件ライフサイクル全体のデータを活用しているからです。これもまた、クライアント向けにより高付加価値の仕事にシフトする一歩となりました。"
 
 #. js-lingui-id: 8S4psU
 #: src/case-studies/case-study-stories.ts
@@ -8954,10 +8926,10 @@ msgstr "違いを生んだのは、まさにこの柔軟性でした。私たち
 msgid "The flexibility to wire this together, without outside help and without fighting the platform, is what made it possible for a single person to stand up and maintain a connected stack across an entire consultancy."
 msgstr "外部の助けも、プラットフォームとの格闘もなしに、これらをつなぎ合わせられる柔軟性こそ、1人の人間がコンサルティング会社全体の接続されたスタックを構築・維持できた理由です。"
 
-#. js-lingui-id: l0eUFC
 #: src/case-studies/case-study-stories.ts
-msgid "The full rollout landed in July 2025. Since then, Nine Dots built a Smart Assistant on top of the system, nudging agents with tasks, reminders, and on-demand market analysis. Some agents never open Twenty directly, yet they are powered by it, outperforming peers on manual processes alone. By Q1 2026, Homeseller had recorded its best sales quarter ever."
-msgstr "本番リリースは2025年7月に完了しました。それ以降、Nine Dotsはシステム上にスマートアシスタントを構築し、タスク、リマインダー、オンデマンドの市場分析でエージェントを後押ししています。中にはTwentyを直接開かないエージェントもいますが、裏側でTwentyに支えられ、手作業中心のプロセスで動く同僚を上回る成果を上げています。2026年第1四半期までに、Homesellerは過去最高の売上四半期を記録しました。"
+#. js-lingui-id: rnZwHD
+msgid "The full rollout landed in July 2025. Since then, Nine Dots built a Smart Assistant on top of the system, nudging agents with tasks, reminders, and on-demand market analysis. Some agents never open ENJAZ FORCE directly, yet they are powered by it, outperforming peers on manual processes alone. By Q1 2026, Homeseller had recorded its best sales quarter ever."
+msgstr "本番リリースは2025年7月に完了しました。それ以降、Nine Dotsはシステム上にスマートアシスタントを構築し、タスク、リマインダー、オンデマンドの市場分析でエージェントを後押ししています。中にはENJAZ FORCEを直接開かないエージェントもいますが、裏側でENJAZ FORCEに支えられ、手作業中心のプロセスで動く同僚を上回る成果を上げています。2026年第1四半期までに、Homesellerは過去最高の売上四半期を記録しました。"
 
 #. js-lingui-id: SW9clW
 #: src/sections/why-twenty-hero/WhyTwentyHero.tsx
@@ -8984,10 +8956,10 @@ msgstr "インターフェースが右から左へのレイアウトのペルシ
 msgid "The interface now mirrors for right-to-left languages, so Arabic and Hebrew workspaces read in their own direction."
 msgstr "インターフェースが右から左へ読む言語に対応してミラー表示されるようになり、アラビア語とヘブライ語のワークスペースをそれぞれの方向で読めるようになりました。"
 
-#. js-lingui-id: ZNzKXV
 #: src/case-studies/case-study-stories.ts
-msgid "The key decision was not to build everything from scratch. Twenty covers the data model, permissions, authentication, and workflow engine, the parts that would have taken months to rebuild, so the team could focus on product-specific logic."
-msgstr "最初からすべてを自前で構築しない、というのが重要な決断でした。Twentyは、データモデル、権限管理、認証、ワークフローエンジンなど、本来なら数か月かけて再構築するような部分をカバーしてくれるため、チームはプロダクト固有のロジックに集中できました。"
+#. js-lingui-id: 2UmjeL
+msgid "The key decision was not to build everything from scratch. ENJAZ FORCE covers the data model, permissions, authentication, and workflow engine, the parts that would have taken months to rebuild, so the team could focus on product-specific logic."
+msgstr "最初からすべてを自前で構築しない、というのが重要な決断でした。ENJAZ FORCEは、データモデル、権限管理、認証、ワークフローエンジンなど、本来なら数か月かけて再構築するような部分をカバーしてくれるため、チームはプロダクト固有のロジックに集中できました。"
 
 #. js-lingui-id: aa8o1y
 #: src/sections/compare/compare-data.ts
@@ -9117,20 +9089,20 @@ msgstr "サイドパネルはコンテンツの上ではなく横に表示され
 msgid "The situation"
 msgstr "状況"
 
-#. js-lingui-id: gXGp3Q
 #: src/sections/menu/data/menu.ts
-msgid "The story behind Twenty"
-msgstr "Twenty のストーリー"
+#. js-lingui-id: dRQUad
+msgid "The story behind ENJAZ FORCE"
+msgstr "ENJAZ FORCE のストーリー"
 
-#. js-lingui-id: axo4rg
 #: src/platform/routing/static-website-routes.ts
-msgid "The terms governing your use of Twenty and its open source CRM services."
-msgstr "Twenty およびそのオープンソース CRM サービスの利用を規定する条項です。"
+#. js-lingui-id: 4asbTY
+msgid "The terms governing your use of ENJAZ FORCE and its open source CRM services."
+msgstr "ENJAZ FORCE およびそのオープンソース CRM サービスの利用を規定する条項です。"
 
-#. js-lingui-id: ITDYrA
 #: src/platform/routing/static-website-routes.ts
-msgid "The terms of the Twenty Partner Program for creators and integrators: qualified referrals, commissions, payouts and how you may promote Twenty."
-msgstr "クリエイターおよびインテグレーター向け Twenty パートナープログラムの規約：有効な紹介、コミッション、支払い、Twenty の宣伝方法について。"
+#. js-lingui-id: 5LrUJp
+msgid "The terms of the ENJAZ FORCE Partner Program for creators and integrators: qualified referrals, commissions, payouts and how you may promote ENJAZ FORCE."
+msgstr "クリエイターおよびインテグレーター向け ENJAZ FORCE パートナープログラムの規約：有効な紹介、コミッション、支払い、ENJAZ FORCE の宣伝方法について。"
 
 #. js-lingui-id: xCAT8U
 #: src/platform/releases/ReleaseNotes.tsx
@@ -9207,10 +9179,10 @@ msgstr "はじめるには"
 msgid "To join"
 msgstr "参加するには"
 
-#. js-lingui-id: ijf9QM
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "To maintain the simplicity of Twenty, we are introducing \"Advanced Settings.\" This option consolidates all settings intended for advanced use cases, often preferred by developers, such as API and function settings or security settings."
-msgstr "Twenty のシンプルさを維持するため、「詳細設定」を導入します。このオプションには、API や関数設定、セキュリティ設定など、主に開発者が利用する高度なユースケース向けの設定を集約しています。"
+#. js-lingui-id: BOXtEd
+msgid "To maintain the simplicity of ENJAZ FORCE, we are introducing \"Advanced Settings.\" This option consolidates all settings intended for advanced use cases, often preferred by developers, such as API and function settings or security settings."
+msgstr "ENJAZ FORCE のシンプルさを維持するため、「詳細設定」を導入します。このオプションには、API や関数設定、セキュリティ設定など、主に開発者が利用する高度なユースケース向けの設定を集約しています。"
 
 #. js-lingui-id: aeKe9G
 #: src/sections/product-feature/TasksVisual/TasksVisual.tsx
@@ -9353,190 +9325,186 @@ msgstr "Turkmenistan 🇹🇲"
 msgid "Tuvalu 🇹🇻"
 msgstr "Tuvalu 🇹🇻"
 
-#. js-lingui-id: O5dAmW
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty | #1 Open Source CRM"
-msgstr "Twenty | #1 Open Source CRM"
+#. js-lingui-id: LBaiHU
+msgid "ENJAZ FORCE | #1 Open Source CRM"
+msgstr "ENJAZ FORCE | #1 Open Source CRM"
 
-#. js-lingui-id: yTS4CJ
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty Apps — Reviewed Apps for the Open Source CRM"
-msgstr "Twenty Apps — オープンソース CRM 向けの審査済みアプリ"
+#. js-lingui-id: yjGdHT
+msgid "ENJAZ FORCE Apps — Reviewed Apps for the Open Source CRM"
+msgstr "ENJAZ FORCE Apps — オープンソース CRM 向けの審査済みアプリ"
 
-#. js-lingui-id: jwNPEV
 #: src/sections/menu/data/menu.ts
-msgid "Twenty apps marketplace"
-msgstr "Twenty アプリマーケットプレイス"
+#. js-lingui-id: w5eJpM
+msgid "ENJAZ FORCE apps marketplace"
+msgstr "ENJAZ FORCE アプリマーケットプレイス"
 
-#. js-lingui-id: NalB1c
 #: src/sections/testimonials/partner-testimonials.data.ts
-msgid "Twenty Apps opens the door to building products, not just implementations. For example, we're developing a WhatsApp Business integration that any Twenty's client could get. That's a recurring revenue stream we wouldn't have if we were just configuring someone else's platform."
-msgstr "Twenty Appsは、単なる実装ではなく「プロダクト」を構築する道を開いてくれます。たとえば、私たちは現在、どのTwentyのクライアントでも利用できるWhatsApp Businessインテグレーションを開発しています。これは、他社プラットフォームの設定を代行しているだけでは決して得られなかった、継続的な収益源です。"
+#. js-lingui-id: vmhH8e
+msgid "ENJAZ FORCE Apps opens the door to building products, not just implementations. For example, we're developing a WhatsApp Business integration that any ENJAZ FORCE's client could get. That's a recurring revenue stream we wouldn't have if we were just configuring someone else's platform."
+msgstr "ENJAZ FORCE Appsは、単なる実装ではなく「プロダクト」を構築する道を開いてくれます。たとえば、私たちは現在、どのENJAZ FORCEのクライアントでも利用できるWhatsApp Businessインテグレーションを開発しています。これは、他社プラットフォームの設定を代行しているだけでは決して得られなかった、継続的な収益源です。"
 
-#. js-lingui-id: fZsVj6
 #: src/case-studies/case-study-stories.ts
-msgid ""
-"Twenty as the\n"
-"*API backbone* of a go-to-market stack"
-msgstr ""
-"Twenty を、Go-to-Market スタックの\n"
-"*API バックボーン*として活用"
+#. js-lingui-id: Hbcu0L
+msgid "\"\"ENJAZ FORCE as the\n\"\"*API backbone* of a go-to-market stack"
+msgstr "\"\"ENJAZ FORCE を、Go-to-Market スタックの\n\"\"*API バックボーン*として活用"
 
-#. js-lingui-id: +w9xZW
 #: src/case-studies/case-study-catalog.ts
-msgid "Twenty as the API backbone of a go-to-market stack"
-msgstr "ゴートゥーマーケットスタックのAPIバックボーンとしてのTwenty"
+#. js-lingui-id: QPmLUM
+msgid "ENJAZ FORCE as the API backbone of a go-to-market stack"
+msgstr "ゴートゥーマーケットスタックのAPIバックボーンとしてのENJAZ FORCE"
 
-#. js-lingui-id: zj0CA+
 #: src/case-studies/case-study-stories.ts
-msgid "Twenty as the API backbone of a go-to-market stack | Elevate Consulting"
-msgstr "ゴートゥーマーケットスタックのAPIバックボーンとしてのTwenty | Elevate Consulting"
+#. js-lingui-id: /WgcSw
+msgid "ENJAZ FORCE as the API backbone of a go-to-market stack | Elevate Consulting"
+msgstr "ゴートゥーマーケットスタックのAPIバックボーンとしてのENJAZ FORCE | Elevate Consulting"
 
-#. js-lingui-id: X1MsVg
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty Creator Program — Earn 20% on Every Referral"
-msgstr "Twenty クリエイタープログラム — 紹介ごとに20%を獲得"
+#. js-lingui-id: IEZTz+
+msgid "ENJAZ FORCE Creator Program — Earn 20% on Every Referral"
+msgstr "ENJAZ FORCE クリエイタープログラム — 紹介ごとに20%を獲得"
 
-#. js-lingui-id: neM1Ol
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty CRM Features — Modern Open Source CRM Platform"
-msgstr "Twenty CRMの機能 — モダンなオープンソースCRMプラットフォーム"
+#. js-lingui-id: RxalZX
+msgid "ENJAZ FORCE CRM Features — Modern Open Source CRM Platform"
+msgstr "ENJAZ FORCE CRMの機能 — モダンなオープンソースCRMプラットフォーム"
 
-#. js-lingui-id: 8zCqPL
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty CRM Pricing — Plans from $9 per User per Month"
-msgstr "Twenty CRMの料金 — ユーザーあたり月額$9からのプラン"
+#. js-lingui-id: Xro11t
+msgid "ENJAZ FORCE CRM Pricing — Plans from $9 per User per Month"
+msgstr "ENJAZ FORCE CRMの料金 — ユーザーあたり月額$9からのプラン"
 
-#. js-lingui-id: D05UQH
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty Customers — How Modern Teams Run Their CRM"
-msgstr "Twentyの顧客 — モダンなチームはこうしてCRMを運用しています"
+#. js-lingui-id: jGBCaQ
+msgid "ENJAZ FORCE Customers — How Modern Teams Run Their CRM"
+msgstr "ENJAZ FORCEの顧客 — モダンなチームはこうしてCRMを運用しています"
 
-#. js-lingui-id: MYHdd/
 #: src/case-studies/case-study-stories.ts
-msgid "Twenty delivers on what CRMs should have always been: fairly priced software with a fully modular and customizable model, a clean and modern UI, granular permissions, automations, enterprise features. A compelling solution with high potential to rightfully disrupt the CRM market."
-msgstr "Twenty は、CRM が本来あるべき姿を体現しています。適正な価格、完全にモジュール化されカスタマイズ可能なモデル、クリーンでモダンな UI、きめ細かな権限設定、自動化、エンタープライズ機能。CRM 市場を正当に変革しうる、高い可能性を秘めた説得力のあるソリューションです。"
+#. js-lingui-id: tZoGtB
+msgid "ENJAZ FORCE delivers on what CRMs should have always been: fairly priced software with a fully modular and customizable model, a clean and modern UI, granular permissions, automations, enterprise features. A compelling solution with high potential to rightfully disrupt the CRM market."
+msgstr "ENJAZ FORCE は、CRM が本来あるべき姿を体現しています。適正な価格、完全にモジュール化されカスタマイズ可能なモデル、クリーンでモダンな UI、きめ細かな権限設定、自動化、エンタープライズ機能。CRM 市場を正当に変革しうる、高い可能性を秘めた説得力のあるソリューションです。"
 
-#. js-lingui-id: JnaRPe
 #: src/sections/product-feature/ImportVisual/ImportVisual.tsx
-msgid "Twenty fields"
-msgstr "Twenty フィールド"
+#. js-lingui-id: ffzTJw
+msgid "ENJAZ FORCE fields"
+msgstr "ENJAZ FORCE フィールド"
 
-#. js-lingui-id: fwep/o
 #: src/case-studies/case-study-stories.ts
-msgid "Twenty gave us the flexibility to model the entire interview lifecycle as custom objects and workflows. We could build something genuinely complex without fighting the platform to do it."
-msgstr "Twenty によって、面接ライフサイクル全体をカスタムオブジェクトとワークフローとしてモデリングできる柔軟性が得られました。プラットフォームと戦うことなく、本当に複雑なものを構築できたのです。"
+#. js-lingui-id: R6N94r
+msgid "ENJAZ FORCE gave us the flexibility to model the entire interview lifecycle as custom objects and workflows. We could build something genuinely complex without fighting the platform to do it."
+msgstr "ENJAZ FORCE によって、面接ライフサイクル全体をカスタムオブジェクトとワークフローとしてモデリングできる柔軟性が得られました。プラットフォームと戦うことなく、本当に複雑なものを構築できたのです。"
 
-#. js-lingui-id: 0qyMhk
 #: src/sections/home-hero/HomeHero.tsx
-msgid "Twenty gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves."
-msgstr "Twentyは、複雑なビジネスニーズに応えるカスタムCRMを構築し、ビジネスの変化にすばやく適応させるためのビルディングブロックを、テクニカルチームに提供します。"
+#. js-lingui-id: +Uv78m
+msgid "ENJAZ FORCE gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves."
+msgstr "ENJAZ FORCEは、複雑なビジネスニーズに応えるカスタムCRMを構築し、ビジネスの変化にすばやく適応させるためのビルディングブロックを、テクニカルチームに提供します。"
 
-#. js-lingui-id: jVhq41
 #: src/sections/testimonials/partner-testimonials.data.ts
-msgid "Twenty gives you the kind of flexibility that actually changes what you can offer your clients. The dev experience is clean, the APIs are open, and when something needs to be customized, you can just do it. There's no fighting the platform."
-msgstr "Twentyは、クライアントに提供できる価値そのものを変えるレベルの柔軟性をもたらしてくれます。開発体験はクリーンで、APIはオープン、何かをカスタマイズする必要が出てきた時も、「ただやればいい」だけです。プラットフォームとの闘いは必要ありません。"
+#. js-lingui-id: x7fxeq
+msgid "ENJAZ FORCE gives you the kind of flexibility that actually changes what you can offer your clients. The dev experience is clean, the APIs are open, and when something needs to be customized, you can just do it. There's no fighting the platform."
+msgstr "ENJAZ FORCEは、クライアントに提供できる価値そのものを変えるレベルの柔軟性をもたらしてくれます。開発体験はクリーンで、APIはオープン、何かをカスタマイズする必要が出てきた時も、「ただやればいい」だけです。プラットフォームとの闘いは必要ありません。"
 
-#. js-lingui-id: lcDb/Z
 #: src/platform/releases/ReleaseNotes.tsx
-msgid "Twenty in Persian"
-msgstr "ペルシャ語版 Twenty"
+#. js-lingui-id: +n3pxd
+msgid "ENJAZ FORCE in Persian"
+msgstr "ペルシャ語版 ENJAZ FORCE"
 
-#. js-lingui-id: x/I85y
 #: src/case-studies/case-study-stories.ts
-msgid "Twenty is not only where CRM data lives. It is the API backbone that makes the rest of the stack possible."
-msgstr "TwentyはCRMデータが存在する場所であるだけでなく、スタック全体を可能にするAPIのバックボーンでもあります。"
+#. js-lingui-id: P3oQ3E
+msgid "ENJAZ FORCE is not only where CRM data lives. It is the API backbone that makes the rest of the stack possible."
+msgstr "ENJAZ FORCEはCRMデータが存在する場所であるだけでなく、スタック全体を可能にするAPIのバックボーンでもあります。"
 
-#. js-lingui-id: zvfdHM
 #: src/case-studies/case-study-stories.ts
-msgid "Twenty is the heart of the system. Everything branches from it."
-msgstr "Twenty はシステムの中心であり、すべてはそこから枝分かれしています。"
+#. js-lingui-id: 18I88q
+msgid "ENJAZ FORCE is the heart of the system. Everything branches from it."
+msgstr "ENJAZ FORCE はシステムの中心であり、すべてはそこから枝分かれしています。"
 
-#. js-lingui-id: K+zzSQ
 #: src/case-studies/case-study-stories.ts
 #: src/case-studies/case-study-catalog.ts
-msgid "Twenty lets us build a CRM around the business and not the business around the CRM."
-msgstr "Twentyなら、ビジネスをCRMに合わせるのではなく、ビジネスに合わせてCRMを構築できます。"
+#. js-lingui-id: n18tKa
+msgid "ENJAZ FORCE lets us build a CRM around the business and not the business around the CRM."
+msgstr "ENJAZ FORCEなら、ビジネスをCRMに合わせるのではなく、ビジネスに合わせてCRMを構築できます。"
 
-#. js-lingui-id: AxT+g4
 #: src/sections/feature-cards/feature-cards.data.ts
-msgid "Twenty makes it simple. It's clean, intuitive, and built to feel like Notion."
-msgstr "Twentyならシンプルです。クリーンで直感的、そしてNotionのような使い心地を目指して設計されています。"
+#. js-lingui-id: BGY6eK
+msgid "ENJAZ FORCE makes it simple. It's clean, intuitive, and built to feel like Notion."
+msgstr "ENJAZ FORCEならシンプルです。クリーンで直感的、そしてNotionのような使い心地を目指して設計されています。"
 
-#. js-lingui-id: mZ3xRm
 #: src/sections/menu/data/menu.ts
-msgid "Twenty partner ecosystem"
-msgstr "Twenty パートナーエコシステム"
+#. js-lingui-id: Ml3HtH
+msgid "ENJAZ FORCE partner ecosystem"
+msgstr "ENJAZ FORCE パートナーエコシステム"
 
-#. js-lingui-id: X1GHuJ
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty Releases — What's New in the Open Source CRM"
-msgstr "Twentyリリース — オープンソースCRMの新着情報"
+#. js-lingui-id: vOBMCf
+msgid "ENJAZ FORCE Releases — What's New in the Open Source CRM"
+msgstr "ENJAZ FORCEリリース — オープンソースCRMの新着情報"
 
-#. js-lingui-id: V1lV7B
 #: src/sections/pricing-plans/plans-data.ts
-msgid "Twenty team support"
-msgstr "Twentyチームサポート"
+#. js-lingui-id: 9ynfOk
+msgid "ENJAZ FORCE team support"
+msgstr "ENJAZ FORCEチームサポート"
 
-#. js-lingui-id: osa7Xg
 #: src/sections/menu/data/menu.ts
-msgid "Twenty user guide preview"
-msgstr "Twenty ユーザーガイド プレビュー"
+#. js-lingui-id: cpSaE5
+msgid "ENJAZ FORCE user guide preview"
+msgstr "ENJAZ FORCE ユーザーガイド プレビュー"
 
-#. js-lingui-id: mMNI6u
 #: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
 #: src/sections/compare/compare-data.ts
-msgid "Twenty vs HubSpot"
-msgstr "Twenty vs HubSpot"
+#. js-lingui-id: /zBxdI
+msgid "ENJAZ FORCE vs HubSpot"
+msgstr "ENJAZ FORCE vs HubSpot"
 
-#. js-lingui-id: 1f7tJr
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty vs HubSpot Pricing — The Real Cost Compared"
-msgstr "Twenty vs HubSpot の料金 — 本当のコスト比較"
+#. js-lingui-id: PWdYa3
+msgid "ENJAZ FORCE vs HubSpot Pricing — The Real Cost Compared"
+msgstr "ENJAZ FORCE vs HubSpot の料金 — 本当のコスト比較"
 
-#. js-lingui-id: PU2vgp
 #: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
 #: src/sections/compare/compare-data.ts
-msgid "Twenty vs Microsoft Dynamics"
-msgstr "Twenty vs Microsoft Dynamics"
+#. js-lingui-id: QP4TF2
+msgid "ENJAZ FORCE vs Microsoft Dynamics"
+msgstr "ENJAZ FORCE vs Microsoft Dynamics"
 
-#. js-lingui-id: YwgbXH
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty vs Microsoft Dynamics Pricing — The Real Cost Compared"
-msgstr "Twenty vs Microsoft Dynamics の料金 — 本当のコスト比較"
+#. js-lingui-id: uKpaVy
+msgid "ENJAZ FORCE vs Microsoft Dynamics Pricing — The Real Cost Compared"
+msgstr "ENJAZ FORCE vs Microsoft Dynamics の料金 — 本当のコスト比較"
 
-#. js-lingui-id: jqVcCJ
 #: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
 #: src/sections/compare/compare-data.ts
-msgid "Twenty vs Pipedrive"
-msgstr "Twenty vs Pipedrive"
+#. js-lingui-id: mGSHiX
+msgid "ENJAZ FORCE vs Pipedrive"
+msgstr "ENJAZ FORCE vs Pipedrive"
 
-#. js-lingui-id: Ure+SU
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty vs Pipedrive Pricing — The Real Cost Compared"
-msgstr "Twenty vs Pipedrive の料金 — 本当のコスト比較"
+#. js-lingui-id: 4RmxNh
+msgid "ENJAZ FORCE vs Pipedrive Pricing — The Real Cost Compared"
+msgstr "ENJAZ FORCE vs Pipedrive の料金 — 本当のコスト比較"
 
-#. js-lingui-id: BpUVzg
 #: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
 #: src/sections/compare/compare-data.ts
-msgid "Twenty vs Salesforce"
-msgstr "Twenty vs Salesforce"
+#. js-lingui-id: LNik8o
+msgid "ENJAZ FORCE vs Salesforce"
+msgstr "ENJAZ FORCE vs Salesforce"
 
-#. js-lingui-id: g9RXI4
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty vs Salesforce Pricing — The Real Cost Compared"
-msgstr "Twenty vs Salesforce の料金 — 本当のコスト比較"
+#. js-lingui-id: dGylJN
+msgid "ENJAZ FORCE vs Salesforce Pricing — The Real Cost Compared"
+msgstr "ENJAZ FORCE vs Salesforce の料金 — 本当のコスト比較"
 
-#. js-lingui-id: AKwcOh
 #: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
 #: src/sections/compare/compare-data.ts
-msgid "Twenty vs SAP Sales Cloud"
-msgstr "Twenty vs SAP Sales Cloud"
+#. js-lingui-id: LNNJZl
+msgid "ENJAZ FORCE vs SAP Sales Cloud"
+msgstr "ENJAZ FORCE vs SAP Sales Cloud"
 
-#. js-lingui-id: 6ix7s6
 #: src/platform/routing/static-website-routes.ts
-msgid "Twenty vs SAP Sales Cloud Pricing — The Real Cost Compared"
-msgstr "Twenty vs SAP Sales Cloud の料金 — 本当のコスト比較"
+#. js-lingui-id: a4yZtz
+msgid "ENJAZ FORCE vs SAP Sales Cloud Pricing — The Real Cost Compared"
+msgstr "ENJAZ FORCE vs SAP Sales Cloud の料金 — 本当のコスト比較"
 
 #. js-lingui-id: EIU345
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -9820,20 +9788,20 @@ msgstr "VPN、独自のAIプロバイダーなど"
 msgid "W3Grads"
 msgstr "W3Grads"
 
-#. js-lingui-id: R8BueT
 #: src/case-studies/case-study-stories.ts
-msgid "W3villa built W3Grads (w3grads.com), an AI-powered mock interview platform for universities and training institutes, using Twenty as its operational backbone."
-msgstr "W3villaは、Twentyを運用の中核として活用し、大学や研修機関向けのAI搭載模擬面接プラットフォームであるW3Grads (w3grads.com) を構築しました。"
+#. js-lingui-id: hIoiyQ
+msgid "W3villa built W3Grads (w3grads.com), an AI-powered mock interview platform for universities and training institutes, using ENJAZ FORCE as its operational backbone."
+msgstr "W3villaは、ENJAZ FORCEを運用の中核として活用し、大学や研修機関向けのAI搭載模擬面接プラットフォームであるW3Grads (w3grads.com) を構築しました。"
 
-#. js-lingui-id: 7hHsoV
 #: src/sections/helped/helped.data.ts
-msgid "W3villa built W3Grads for AI mock interviews at scale, with Twenty as the operational backbone."
-msgstr "W3villaは、スケール可能なAI模擬面接用にW3Gradsを構築し、その運用の中核としてTwentyを採用しました。"
+#. js-lingui-id: nRFNFR
+msgid "W3villa built W3Grads for AI mock interviews at scale, with ENJAZ FORCE as the operational backbone."
+msgstr "W3villaは、スケール可能なAI模擬面接用にW3Gradsを構築し、その運用の中核としてENJAZ FORCEを採用しました。"
 
-#. js-lingui-id: QBOUnd
 #: src/case-studies/case-study-catalog.ts
-msgid "W3villa shipped W3Grads on Twenty for AI interviews, scoring, and institution-scale workflows without rebuilding CRM plumbing."
-msgstr "W3villaは、AIによる面接やスコアリング、組織全体規模のワークフローを、CRMの基盤を作り直すことなく実現するために、Twenty上でW3Gradsを提供しました。"
+#. js-lingui-id: Qiazn4
+msgid "W3villa shipped W3Grads on ENJAZ FORCE for AI interviews, scoring, and institution-scale workflows without rebuilding CRM plumbing."
+msgstr "W3villaは、AIによる面接やスコアリング、組織全体規模のワークフローを、CRMの基盤を作り直すことなく実現するために、ENJAZ FORCE上でW3Gradsを提供しました。"
 
 #. js-lingui-id: 7q5Vjn
 #: src/sections/three-cards/three-cards.data.ts
@@ -9845,15 +9813,15 @@ msgstr "W3villa Technologies"
 msgid "W3villa Technologies set out to solve it properly, not with a workaround, but with a product."
 msgstr "W3villa Technologiesは、場当たり的な回避策ではなく、プロダクトによってきちんと問題を解決しようとしました。"
 
-#. js-lingui-id: 3v2ipf
 #: src/sections/three-cards/three-cards.data.ts
-msgid "W3villa used Twenty as a production-grade framework for the data model, permissions, authentication, and workflow engine they would otherwise have rebuilt themselves."
-msgstr "W3villaは、データモデル、権限管理、認証、そしてワークフローエンジンのプロダクションレベルのフレームワークとしてTwentyを活用し、本来なら自分たちで一から作り直さなければならなかった部分を置き換えました。"
+#. js-lingui-id: T6Ee7u
+msgid "W3villa used ENJAZ FORCE as a production-grade framework for the data model, permissions, authentication, and workflow engine they would otherwise have rebuilt themselves."
+msgstr "W3villaは、データモデル、権限管理、認証、そしてワークフローエンジンのプロダクションレベルのフレームワークとしてENJAZ FORCEを活用し、本来なら自分たちで一から作り直さなければならなかった部分を置き換えました。"
 
-#. js-lingui-id: +uJeMJ
 #: src/sections/partner-lead/PartnerBecomeStrip.tsx
-msgid "Want to *offer* Twenty services?"
-msgstr "Twentyサービスを*提供*したいですか？"
+#. js-lingui-id: EamUmS
+msgid "Want to *offer* ENJAZ FORCE services?"
+msgstr "ENJAZ FORCEサービスを*提供*したいですか？"
 
 #. js-lingui-id: 9cL2b3
 #: src/platform/releases/ReleaseNotes.tsx
@@ -9959,10 +9927,10 @@ msgstr "ウェブサイト"
 msgid "Website or GitHub *"
 msgstr "WebサイトまたはGitHub *"
 
-#. js-lingui-id: KINqeH
 #: src/sections/partner-lead/PartnerServicesExplainer.tsx
-msgid "What a Twenty partner does"
-msgstr "Twentyパートナーのサービス"
+#. js-lingui-id: SoJDKk
+msgid "What an ENJAZ FORCE partner does"
+msgstr "ENJAZ FORCEパートナーのサービス"
 
 #. js-lingui-id: Lx0cVD
 #: src/partners-marketplace/data/partner-scope-options.ts
@@ -10040,10 +10008,10 @@ msgstr ""
 "*SAP Sales Cloud* の\n"
 "本当のコストは？"
 
-#. js-lingui-id: phiBjc
 #: src/sections/faq/faq.data.ts
-msgid "What does Twenty cost?"
-msgstr "Twentyの費用はいくらですか？"
+#. js-lingui-id: AjFaq/
+msgid "What does ENJAZ FORCE cost?"
+msgstr "ENJAZ FORCEの費用はいくらですか？"
 
 #. js-lingui-id: XqkgE8
 #: src/sections/faq/affiliate-program-faq.data.ts
@@ -10066,10 +10034,10 @@ msgstr "2026年4月に予定されている機能こそ、彼が待ち望んで�
 msgid "What is next"
 msgstr "今後の展開"
 
-#. js-lingui-id: tWd6MT
 #: src/case-studies/case-study-stories.ts
-msgid "What is planned is significant. NetZero has a data lake, online forms, and multiple internal systems that he wants to connect to Twenty. The pipes are there; the next step is automations that tie them together."
-msgstr "計画している内容は大きな意味を持ちます。NetZeroにはデータレイク、オンラインフォーム、複数の社内システムがあり、彼はそれらをすべてTwentyと接続したいと考えています。パイプはすでに用意されています。次のステップは、それらをつなぐ自動化です。"
+#. js-lingui-id: 2jxwAw
+msgid "What is planned is significant. NetZero has a data lake, online forms, and multiple internal systems that he wants to connect to ENJAZ FORCE. The pipes are there; the next step is automations that tie them together."
+msgstr "計画している内容は大きな意味を持ちます。NetZeroにはデータレイク、オンラインフォーム、複数の社内システムがあり、彼はそれらをすべてENJAZ FORCEと接続したいと考えています。パイプはすでに用意されています。次のステップは、それらをつなぐ自動化です。"
 
 #. js-lingui-id: w8IA3m
 #: src/partners-marketplace/marketplace-copy.ts
@@ -10086,10 +10054,10 @@ msgstr "これが意味すること"
 msgid "What you cover *"
 msgstr "担当領域 *"
 
-#. js-lingui-id: QFLt0F
 #: src/partner-application/partner-application-copy.ts
-msgid "What you've built in Twenty *"
-msgstr "Twenty で構築した内容 *"
+#. js-lingui-id: Cmswxw
+msgid "What you've built in ENJAZ FORCE *"
+msgstr "ENJAZ FORCE で構築した内容 *"
 
 #. js-lingui-id: 1kfjxX
 #: src/case-studies/case-study-stories.ts
@@ -10155,10 +10123,10 @@ msgstr ""
 msgid "When your CRM is the product"
 msgstr "CRMそのものがプロダクトであるとき"
 
-#. js-lingui-id: Svuneu
 #: src/case-studies/case-study-stories.ts
-msgid "When your CRM is the product: W3Grads on Twenty | W3villa Technologies"
-msgstr "CRMそのものがプロダクトであるとき：W3Grads on Twenty | W3villa Technologies"
+#. js-lingui-id: vmlwnh
+msgid "When your CRM is the product: W3Grads on ENJAZ FORCE | W3villa Technologies"
+msgstr "CRMそのものがプロダクトであるとき：W3Grads on ENJAZ FORCE | W3villa Technologies"
 
 #. js-lingui-id: 2IUg0g
 #: src/sections/compare/compare-data.ts
@@ -10170,10 +10138,10 @@ msgstr "どこに上限やゲートがあるのか"
 msgid "Which plans count?"
 msgstr "対象となるプランはどれですか？"
 
-#. js-lingui-id: bGN8u+
 #: src/case-studies/case-study-stories.ts
-msgid "While NetZero still runs a second CRM in parallel for WhatsApp-heavy operations with farmers in Brazil, they expect to migrate all of it to Twenty as features and the ecosystem grow. Already, their structured, multinational pipeline is powered by Twenty."
-msgstr "NetZeroは依然として、ブラジルの農家向けにWhatsAppを多用するオペレーションのために、第二のCRMを並行稼働させていますが、機能とエコシステムの拡充に伴い、それらすべてをTwentyへ移行していく予定です。すでに、構造化された多国籍のパイプラインはTwentyによって駆動されています。"
+#. js-lingui-id: JnCC62
+msgid "While NetZero still runs a second CRM in parallel for WhatsApp-heavy operations with farmers in Brazil, they expect to migrate all of it to ENJAZ FORCE as features and the ecosystem grow. Already, their structured, multinational pipeline is powered by ENJAZ FORCE."
+msgstr "NetZeroは依然として、ブラジルの農家向けにWhatsAppを多用するオペレーションのために、第二のCRMを並行稼働させていますが、機能とエコシステムの拡充に伴い、それらすべてをENJAZ FORCEへ移行していく予定です。すでに、構造化された多国籍のパイプラインはENJAZ FORCEによって駆動されています。"
 
 #. js-lingui-id: oa2Bs3
 #: src/partner-application/partner-application-copy.ts
@@ -10190,25 +10158,25 @@ msgstr "対象者"
 msgid "Why"
 msgstr "理由"
 
-#. js-lingui-id: mrxgOV
 #: src/sections/menu/data/menu.ts
-msgid "Why teams choose Twenty"
-msgstr "チームが Twenty を選ぶ理由"
+#. js-lingui-id: 0dGbmH
+msgid "Why teams choose ENJAZ FORCE"
+msgstr "チームが ENJAZ FORCE を選ぶ理由"
 
-#. js-lingui-id: 4sOVu+
 #: src/sections/footer/footer.data.ts
-msgid "Why Twenty"
-msgstr "Twenty を選ぶ理由"
+#. js-lingui-id: HG957V
+msgid "Why ENJAZ FORCE"
+msgstr "ENJAZ FORCE を選ぶ理由"
 
-#. js-lingui-id: DH7vVZ
 #: src/platform/routing/static-website-routes.ts
-msgid "Why Twenty — The Open Source CRM Built to Be Customised"
-msgstr "Twenty を選ぶ理由 — カスタマイズのために作られたオープンソースCRM"
+#. js-lingui-id: clcaH7
+msgid "Why ENJAZ FORCE — The Open Source CRM Built to Be Customised"
+msgstr "ENJAZ FORCE を選ぶ理由 — カスタマイズのために作られたオープンソースCRM"
 
-#. js-lingui-id: tetjz4
 #: src/sections/menu/data/menu.ts
-msgid "Why Twenty illustration"
-msgstr "Why Twenty illustration"
+#. js-lingui-id: gn/54Q
+msgid "Why ENJAZ FORCE illustration"
+msgstr "Why ENJAZ FORCE illustration"
 
 #. js-lingui-id: baquqN
 #: src/sections/product-feature/DashboardVisual/data/dashboard-visual-data.ts
@@ -10235,10 +10203,10 @@ msgstr "<0>日時フィールド</0>を使うと、イベント・期限・ア�
 msgid "With the call recorder app, add a Call recordings widget to person, company and opportunity pages to list the recent recorded meetings linked to that record."
 msgstr "通話レコーダーアプリでは、ユーザー、会社、案件のページに通話録音ウィジェットを追加して、そのレコードにリンクされている最近録音された会議を一覧表示できます。"
 
-#. js-lingui-id: OKVlnc
 #: src/case-studies/case-study-stories.ts
-msgid "With Twenty, when a new need appears, he can address it himself: no developer required, no support ticket."
-msgstr "Twentyなら、新たなニーズが生じたとき、彼は自分で対処できます。開発者もサポートチケットも不要です。"
+#. js-lingui-id: duKDu8
+msgid "With ENJAZ FORCE, when a new need appears, he can address it himself: no developer required, no support ticket."
+msgstr "ENJAZ FORCEなら、新たなニーズが生じたとき、彼は自分で対処できます。開発者もサポートチケットも不要です。"
 
 #. js-lingui-id: OX5bbs
 #: src/partner-application/partner-application-copy.ts
@@ -10320,10 +10288,10 @@ msgstr "*本当に使われる*ワークフロー"
 msgid "Workflows that actually get used"
 msgstr "実際に使われるワークフロー"
 
-#. js-lingui-id: k7EuGf
 #: src/sections/faq/PartnerFaq.tsx
-msgid "Working with *a Twenty partner*"
-msgstr "*Twentyパートナー*と働く"
+#. js-lingui-id: nlvXyg
+msgid "Working with *an ENJAZ FORCE partner*"
+msgstr "*ENJAZ FORCEパートナー*と働く"
 
 #. js-lingui-id: pmUArF
 #: src/sections/product-stepper/LayoutVisual/LayoutVisual.tsx
@@ -10408,10 +10376,10 @@ msgstr "Yemen 🇾🇪"
 msgid "Yes"
 msgstr "はい"
 
-#. js-lingui-id: DLTd8S
 #: src/sections/faq/faq.data.ts
-msgid "Yes, with our Apps framework. Scaffold an extension with `npx twenty@latest app init my-app` and ship custom objects, server-side logic functions, React components that render inside Twenty’s UI, AI skills and agents, views, and navigation, all in TypeScript, deployable to any workspace."
-msgstr "はい、Appsフレームワークで可能です。`npx twenty@latest app init my-app` を使って拡張機能のひな型を作成し、カスタムオブジェクト、サーバーサイドのロジック関数、TwentyのUI内でレンダリングされるReactコンポーネント、AIスキルやエージェント、ビューやナビゲーションなどをTypeScriptで実装し、任意のワークスペースへデプロイできます。"
+#. js-lingui-id: zTTVKN
+msgid "Yes, with our Apps framework. Scaffold an extension with `npx twenty@latest app init my-app` and ship custom objects, server-side logic functions, React components that render inside ENJAZ FORCE’s UI, AI skills and agents, views, and navigation, all in TypeScript, deployable to any workspace."
+msgstr "はい、Appsフレームワークで可能です。`npx twenty@latest app init my-app` を使って拡張機能のひな型を作成し、カスタムオブジェクト、サーバーサイドのロジック関数、ENJAZ FORCEのUI内でレンダリングされるReactコンポーネント、AIスキルやエージェント、ビューやナビゲーションなどをTypeScriptで実装し、任意のワークスペースへデプロイできます。"
 
 #. js-lingui-id: yIcBW6
 #: src/sections/faq/faq.data.ts
@@ -10428,15 +10396,15 @@ msgstr "はい。CSVでデータをインポートするか、50,000件を超え
 msgid "Yes. Migration partners move your data out of Salesforce, HubSpot, or spreadsheets, and can own the full cutover for you."
 msgstr "はい。移行パートナーはSalesforce、HubSpot、またはスプレッドシートからデータを移行し、切り替え作業全体をお任せいただけます。"
 
-#. js-lingui-id: DaIKN4
 #: src/sections/faq/partner-faq.data.ts
-msgid "Yes. Some partners specialise in deploying, upgrading, and operating self-hosted Twenty instances on your own infrastructure."
-msgstr "はい。一部のパートナーは、自社のインフラストラクチャ上でセルフホスト型Twentyインスタンスのデプロイ、アップグレード、運用を専門としています。"
+#. js-lingui-id: mHAlOu
+msgid "Yes. Some partners specialise in deploying, upgrading, and operating self-hosted ENJAZ FORCE instances on your own infrastructure."
+msgstr "はい。一部のパートナーは、自社のインフラストラクチャ上でセルフホスト型ENJAZ FORCEインスタンスのデプロイ、アップグレード、運用を専門としています。"
 
-#. js-lingui-id: 8m0eN9
 #: src/sections/faq/faq.data.ts
-msgid "Yes. Twenty is the #1 Open Source CRM on GitHub. You can self-host to fully own your infrastructure, or run it on our managed cloud for a zero-ops setup."
-msgstr "はい。TwentyはGitHub上で#1のオープンソースCRMです。インフラを完全に自社で所有したい場合はセルフホストを、ゼロオペレーションで運用したい場合はマネージドクラウドをご利用いただけます。"
+#. js-lingui-id: xRwt4N
+msgid "Yes. ENJAZ FORCE is the #1 Open Source CRM on GitHub. You can self-host to fully own your infrastructure, or run it on our managed cloud for a zero-ops setup."
+msgstr "はい。ENJAZ FORCEはGitHub上で#1のオープンソースCRMです。インフラを完全に自社で所有したい場合はセルフホストを、ゼロオペレーションで運用したい場合はマネージドクラウドをご利用いただけます。"
 
 #. js-lingui-id: kWJmRL
 #: src/client-brief/client-brief-copy.ts
@@ -10548,15 +10516,15 @@ msgstr "レコードを月次カレンダー表示で可視化できるように
 msgid "You don't buy your deployment pipeline off the shelf. You don't rent your data warehouse from a vendor who decides the schema. You build it, you own it, you iterate on it every week. CRM is going the same way. The teams that treat it as infrastructure they own will compound an advantage every quarter."
 msgstr "標準品としてデプロイメントパイプラインを購入することはありませんし、スキーマをベンダーに決められたデータウェアハウスをレンタルすることもありません。自分たちで構築し、所有し、毎週のように改善を重ねていきます。CRMも同じ方向に向かっています。CRMを自分たちのインフラとして扱うチームは、四半期ごとに複利的な優位性を積み上げていくことになるのです。"
 
-#. js-lingui-id: ioTagD
 #: src/app/[locale]/(site)/partners/creators/page.tsx
-msgid "You implement Twenty *for your clients?*"
-msgstr "クライアントのためにTwentyを*導入していますか？*"
+#. js-lingui-id: vTzlGR
+msgid "You implement ENJAZ FORCE *for your clients?*"
+msgstr "クライアントのためにENJAZ FORCEを*導入していますか？*"
 
-#. js-lingui-id: lcwHh9
 #: src/sections/partner-programs/partner-levels.data.ts
-msgid "You implement Twenty for clients you bring yourself."
-msgstr "自ら紹介したクライアント向けに Twenty を導入します。"
+#. js-lingui-id: PWqMuA
+msgid "You implement ENJAZ FORCE for clients you bring yourself."
+msgstr "自ら紹介したクライアント向けに ENJAZ FORCE を導入します。"
 
 #. js-lingui-id: AUzqeZ
 #: src/platform/releases/ReleaseNotes.tsx
@@ -10568,10 +10536,10 @@ msgstr "ノードの複製、ノードタイプの変更、ワークフロー内
 msgid "Your brief"
 msgstr "あなたのブリーフ"
 
-#. js-lingui-id: SfJVcK
 #: src/sections/enterprise-activate/EnterpriseActivateHero.tsx
-msgid "Your checkout is complete. Follow the steps below to copy your license key into your Twenty instance."
-msgstr "チェックアウトが完了しました。以下の手順に従って、ライセンスキーをTwentyインスタンスにコピーしてください。"
+#. js-lingui-id: 06FQXi
+msgid "Your checkout is complete. Follow the steps below to copy your license key into your ENJAZ FORCE instance."
+msgstr "チェックアウトが完了しました。以下の手順に従って、ライセンスキーをENJAZ FORCEインスタンスにコピーしてください。"
 
 #. js-lingui-id: rcT2v7
 #: src/sections/pricing-plans/plans-data.ts
@@ -10623,10 +10591,10 @@ msgstr "Zambia 🇿🇲"
 msgid "Zero"
 msgstr "Zero"
 
-#. js-lingui-id: ZvEoMq
 #: src/case-studies/case-study-stories.ts
-msgid "Zero manual work at the core. Full automation. Built on Twenty."
-msgstr "コア部分は手作業ゼロ。完全自動化。Twentyの上に構築。"
+#. js-lingui-id: +d/zPp
+msgid "Zero manual work at the core. Full automation. Built on ENJAZ FORCE."
+msgstr "コア部分は手作業ゼロ。完全自動化。ENJAZ FORCEの上に構築。"
 
 #. js-lingui-id: TT3YXb
 #: src/partner-application/data/partner-country-options.ts

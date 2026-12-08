@@ -23,7 +23,7 @@ In una relazione uno-a-molti:
 
 Il lato "uno" è il **genitore**. Il lato "molti" è il **figlio**.
 
-### Relazioni comuni in Twenty {#common-relations-in-twenty}
+### Relazioni comuni in ENJAZ FORCE {#common-relations-in-twenty}
 
 | Relazione             | Lato "uno" (genitore) | Lato "molti" (figlio) |
 | --------------------- | --------------------- | --------------------- |
@@ -43,7 +43,7 @@ Prima di importare, determina quale oggetto è il genitore e quale è il figlio.
 
 ## Passaggio 2: Importa prima i record genitore {#step-2-import-the-parent-records-first}
 
-Il genitore (lato "uno") deve esistere in Twenty prima di potervi fare riferimento.
+Il genitore (lato "uno") deve esistere in ENJAZ FORCE prima di potervi fare riferimento.
 
 **Ordine di importazione:**
 
@@ -75,7 +75,7 @@ Devi fare riferimento al record genitore usando un **identificatore univoco**. O
 
 Se ti serve l'`id`:
 
-1. Esporta i record genitore da Twenty
+1. Esporta i record genitore dan ENJAZ FORCE
 2. L'esportazione include la colonna `id`
 3. Usa questi ID nel file dei record figlio
 
@@ -139,7 +139,7 @@ I domini sono normalizzati prima dell'abbinamento: `https://www.acme.com`, `www.
 5. Completa le restanti mappature
 6. Controlla gli errori e conferma
 
-Twenty collegherà automaticamente ogni record figlio al genitore corrispondente.
+ENJAZ FORCE collegherà automaticamente ogni record figlio al genitore corrispondente.
 
 ## Passaggio 7: Verifica l'importazione {#step-7-verify-the-import}
 
@@ -156,8 +156,8 @@ Dopo l'importazione:
 | **Ordine di importazione errato**         | Importare le Persone prima delle Aziende                                      | Importa sempre prima i genitori, poi i figli                                       |
 | **Più campi univoci**                     | Mappare sia `companyId` che `companyDomain`                                   | Mappa un solo identificatore univoco                                               |
 | **Campo di relazione mancante**           | Il campo di relazione non esiste nel modello dati                             | Crealo in **Impostazioni → Modello dati** prima dell'importazione                  |
-| **Record inesistenti**                    | Il record genitore non esiste in Twenty                                       | Importa prima i record genitore oppure verifica la presenza di errori di battitura |
-| **Discrepanza tra maiuscole e minuscole** | `ACME-01` nel file ma `acme-01` in Twenty (per un campo unico personalizzato) | Assicurati che le maiuscole/minuscole corrispondano esattamente                    |
+| **Record inesistenti**                    | Il record genitore non esiste in ENJAZ FORCE                                       | Importa prima i record genitore oppure verifica la presenza di errori di battitura |
+| **Discrepanza tra maiuscole e minuscole** | `ACME-01` nel file ma `acme-01` in ENJAZ FORCE (per un campo unico personalizzato) | Assicurati che le maiuscole/minuscole corrispondano esattamente                    |
 
 ## Collegamento ai membri del Workspace {#linking-to-workspace-members}
 
@@ -177,7 +177,7 @@ Review proposal,jane@yourcompany.com
 <AccordionGroup>
   <Accordion title="Cosa succede se il mio record genitore non ha un dominio o un'email?">
     Hai due opzioni:
-    1. Usa l'`id` di Twenty (esporta i record genitore per ottenere i loro ID)
+    1. Usa l'`id` di ENJAZ FORCE (esporta i record genitore per ottenere i loro ID)
     2. Crea un campo univoco personalizzato nel tuo modello dati per archiviare un ID esterno dal sistema precedente
   </Accordion>
 

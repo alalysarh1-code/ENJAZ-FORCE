@@ -79,7 +79,7 @@ export default definePostInstallLogicFunction({
   universalIdentifier: LINKEDIN_POST_INSTALL_UNIVERSAL_IDENTIFIER,
   name: 'linkedin-post-install',
   description:
-    'Lets members reply from Twenty in LinkedIn conversations connected before replies existed, and keeps connections made before Selected chats became the default import policy on All chats.',
+    'Lets members reply from ENJAZ FORCE in LinkedIn conversations connected before replies existed, and keeps connections made before Selected chats became the default import policy on All chats.',
   timeoutSeconds: 60,
   shouldRunOnVersionUpgrade: true,
   shouldRunSynchronously: true,

@@ -372,10 +372,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "En noggrant utvald målgrupp av personer"
 
-#. js-lingui-id: TF/ZV2
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "En förvarning innan din Twenty-testperiod avslutas"
+#. js-lingui-id: 1pmA/2
+msgid "A heads up before your ENJAZ FORCE trial ends"
+msgstr "En förvarning innan din ENJAZ FORCE-testperiod avslutas"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2365,10 +2365,10 @@ msgstr "Studsade vid"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Ta med dina företag, kontakter och affärer från valfri CRM-export."
 
-#. js-lingui-id: YYQkoU
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Ta med ditt team till Twenty."
+#. js-lingui-id: dj0Cun
+msgid "Bring your team into ENJAZ FORCE."
+msgstr "Ta med ditt team till ENJAZ FORCE."
 
 #. js-lingui-id: pYD4lD
 #: src/engine/core-modules/web-push/web-push.exception.ts
@@ -8457,10 +8457,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Kopplingstabell som länkar meddelandekanalens meddelandeassociationer till meddelandemappar"
 
-#. js-lingui-id: PviVyk
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Gå med i ditt team på Twenty"
+#. js-lingui-id: NuIgI7
+msgid "Join your team on ENJAZ FORCE"
+msgstr "Gå med i ditt team på ENJAZ FORCE"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -11336,10 +11336,10 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Deltagare"
 
-#. js-lingui-id: kWRulr
 #: src/engine/core-modules/billing/billing.exception.ts
-msgid "Partner codes only apply to new Twenty customers."
-msgstr "Partnerkoder gäller endast nya Twenty-kunder."
+#. js-lingui-id: yZmbqX
+msgid "Partner codes only apply to new ENJAZ FORCE customers."
+msgstr "Partnerkoder gäller endast nyan ENJAZ FORCE-kunder."
 
 #. js-lingui-id: mZg7qC
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-agent-message-standard-flat-field-metadata.util.ts
@@ -14334,10 +14334,10 @@ msgstr "Systemfält kan inte tas bort"
 msgid "System fields cannot be updated"
 msgstr "Systemfält kan inte uppdateras"
 
-#. js-lingui-id: aK2k19
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Systemindex krävs för att Twenty ska fungera och kan inte raderas."
+#. js-lingui-id: 4e6sIL
+msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
+msgstr "Systemindex krävs för att ENJAZ FORCE ska fungera och kan inte raderas."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -15697,11 +15697,11 @@ msgstr "Denna API-nyckel har ingen roll tilldelad."
 msgid "This app has no pending permissions to approve."
 msgstr "Den här appen har inga väntande behörigheter att godkänna."
 
-#. js-lingui-id: zISk4k
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "Den här appen kräver en nyare version av Twenty-servern. Uppgradera din server eller använd en kompatibel appversion."
+#. js-lingui-id: 9kC5Jf
+msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
+msgstr "Den här appen kräver en nyare version av ENJAZ FORCE-servern. Uppgradera din server eller använd en kompatibel appversion."
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -15940,10 +15940,10 @@ msgstr "Denna domän är redan registrerad."
 msgid "This domain is already taken."
 msgstr "Denna domän är redan upptagen."
 
-#. js-lingui-id: IBjn2S
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
-msgid "This domain is used by Twenty itself and cannot be a public domain."
-msgstr "Den här domänen används av Twenty självt och kan inte vara en offentlig domän."
+#. js-lingui-id: 3JTkIW
+msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
+msgstr "Den här domänen används av ENJAZ FORCE självt och kan inte vara en offentlig domän."
 
 #. js-lingui-id: Ukfndw
 #: src/engine/metadata-modules/ai/ai-front-component/ai-front-component.service.ts
@@ -18430,10 +18430,10 @@ msgstr "Webhook hittades inte."
 msgid "Wednesday"
 msgstr "Onsdag"
 
-#. js-lingui-id: TVkCrJ
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Välkommen till Twenty: Bekräfta din e-post"
+#. js-lingui-id: A1dLxP
+msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
+msgstr "Välkommen till ENJAZ FORCE: Bekräfta din e-post"
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
@@ -19603,15 +19603,15 @@ msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Din teammedlem som ansvarar för företagskontot"
 
-#. js-lingui-id: sOfbGC
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Ditt Twenty-abonnemang förnyas snart"
+#. js-lingui-id: AF40H1
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Ditt ENJAZ FORCE-abonnemang förnyas snart"
 
-#. js-lingui-id: qW+K5e
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Din Twenty-testperiod avslutas snart"
+#. js-lingui-id: g0bPs6
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Din ENJAZ FORCE-testperiod avslutas snart"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

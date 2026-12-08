@@ -7,15 +7,15 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Obiectele sunt structuri care îți permit să stochezi date (înregistrări, atribute și valori) specifice organizației tale. Twenty oferă atât obiecte standard, cât și personalizate.
+Obiectele sunt structuri care îți permit să stochezi date (înregistrări, atribute și valori) specifice organizației tale. ENJAZ FORCE oferă atât obiecte standard, cât și personalizate.
 
-Obiectele standard sunt obiecte încorporate cu un set de atribute disponibile pentru toți utilizatorii. Exemple de obiecte standard în Twenty includ Companie și Persoană. Obiectele standard au câmpuri standard care sunt disponibile pentru toți utilizatorii Twenty, cum ar fi Company.name.
+Obiectele standard sunt obiecte încorporate cu un set de atribute disponibile pentru toți utilizatorii. Exemple de obiecte standard în ENJAZ FORCE includ Companie și Persoană. Obiectele standard au câmpuri standard care sunt disponibile pentru toți utilizatorii ENJAZ FORCE, cum ar fi Company.name.
 
 Obiectele personalizate sunt acelea pe care le poți crea pentru a stoca informații unice pentru organizația ta. Nu sunt încorporate; membrii workspace-ului tău pot crea și personaliza obiecte personalizate pentru a deține informații pentru care obiectele standard nu sunt adecvate. Aplicațiile își pot defini și propriile obiecte.
 
 ## Metadate și date {#metadata-and-data}
 
-Twenty păstrează descrierea obiectelor separată de înregistrările lor:
+ENJAZ FORCE păstrează descrierea obiectelor separată de înregistrările lor:
 
 * **Metadatele** se află în schema `core`, partajată de toate spațiile de lucru. Tabelele principale sunt `objectMetadata` și `fieldMetadata`, alături de vizualizări, indexuri, roluri și celelalte entități de metadate. Fiecare rând de metadate aparține unui spațiu de lucru și unei aplicații: aplicația standard, aplicația personalizată a spațiului de lucru sau o aplicație instalată.
 * **Înregistrările** se află într-o schemă Postgres dedicată pentru fiecare spațiu de lucru (`workspace_<id>`). Fiecare obiect are propriul tabel, cu o coloană pentru fiecare câmp (câmpurile compuse, cum ar fi `ADDRESS`, utilizează mai multe coloane). Tabelele obiectelor personalizate au prefixul `_`, de exemplu `_rocket`.

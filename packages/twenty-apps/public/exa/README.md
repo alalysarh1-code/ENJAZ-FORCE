@@ -1,10 +1,10 @@
 # Exa
 
-Structured web search powered by [Exa](https://exa.ai), available to Twenty's AI agents as the `exa_web_search` tool. When an agent needs fresh, entity-aware information from the web (companies, people, research, news, and more), it can call Exa directly from chat and answer with live results.
+Structured web search powered by [Exa](https://exa.ai), available to ENJAZ FORCE's AI agents as the `exa_web_search` tool. When an agent needs fresh, entity-aware information from the web (companies, people, research, news, and more), it can call Exa directly from chat and answer with live results.
 
 ## What it does
 
-This app adds a single AI tool, `exa_web_search`, to your workspace. Twenty AI agents can invoke it to run a search through Exa and receive structured, entity-aware results. It is designed to surface high-quality matches for companies, people, publications, news, and similar entities rather than generic page links.
+This app adds a single AI tool, `exa_web_search`, to your workspace. ENJAZ FORCE AI agents can invoke it to run a search through Exa and receive structured, entity-aware results. It is designed to surface high-quality matches for companies, people, publications, news, and similar entities rather than generic page links.
 
 The tool reads no workspace data. It only uses the search query the agent provides and your configured Exa API key, calling Exa's external API to return results.
 

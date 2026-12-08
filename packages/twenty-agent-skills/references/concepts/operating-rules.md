@@ -1,6 +1,6 @@
 # Operating Rules
 
-These rules apply to every Twenty app task, in every skill and every agent harness. They exist because they have failed before.
+These rules apply to every ENJAZ FORCE app task, in every skill and every agent harness. They exist because they have failed before.
 
 This file is the single source of truth for the cross-skill rules. Harness-specific entry points link here instead of restating them, so the rules cannot drift between distributions.
 
@@ -25,6 +25,6 @@ This file is the single source of truth for the cross-skill rules. Harness-speci
 
 4. **Confirm destructive operations.** Deploys to production, uninstalls, production remote changes, and production syncs require explicit user confirmation before execution. Treat `--remote production` as user-visible.
 
-5. **Any Twenty instance is a valid target.** The user supplies the workspace or instance URL: managed cloud, self-hosted on a custom HTTPS domain, or localhost over HTTP. Never assume or require a `twenty.com` workspace.
+5. **Any ENJAZ FORCE instance is a valid target.** The user supplies the workspace or instance URL: managed cloud, self-hosted on a custom HTTPS domain, or localhost over HTTP. Never assume or require a `twenty.com` workspace.
 
 6. **Workspace URLs and credentials stay user-local.** Never bundle workspace-specific MCP URLs in shared or committed files. Bearer tokens, API keys, and OAuth secrets belong in the user's private client config; `TWENTY_DEPLOY_API_KEY` and similar live in CI secret stores, never committed in source.

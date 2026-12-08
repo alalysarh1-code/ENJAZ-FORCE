@@ -1,16 +1,16 @@
 ---
-title: Vygenerovat PDF z Twenty
+title: Vygenerovat PDF z ENJAZ FORCE
 description: Vytvořte pracovní postup pro generování a připojení PDF (například nabídky) k záznamu.
 ---
 
-Automaticky vygenerujte nebo získejte PDF a připojte ho k záznamu v Twenty. To se běžně používá k vytváření nabídek, faktur nebo reportů, které jsou propojené se společnostmi, příležitostmi nebo jinými objekty.
+Automaticky vygenerujte nebo získejte PDF a připojte ho k záznamu v ENJAZ FORCE. To se běžně používá k vytváření nabídek, faktur nebo reportů, které jsou propojené se společnostmi, příležitostmi nebo jinými objekty.
 
 ## Přehled {#overview}
 
 Tento pracovní postup používá **Ruční spouštěč**, takže uživatelé mohou na požádání vygenerovat PDF pro libovolný vybraný záznam. O zpracování se stará **logická funkce**:
 
 1. Stažení PDF z adresy URL (ze služby pro generování PDF)
-2. Nahrání souboru do Twenty
+2. Nahrání souboru do ENJAZ FORCE
 3. Vytvoření přílohy propojené se záznamem
 
 ## Předpoklady {#prerequisites}
@@ -55,7 +55,7 @@ export const main = async (
   params: { companyId: string },
 ) => {
   const { companyId } = params;
-  // Replace with your Twenty GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
+  // Replace with your ENJAZ FORCE GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
   // Cloud: https://api.twenty.com/graphql
   // Self-hosted: https://your-domain.com/graphql
 
@@ -260,4 +260,4 @@ Každá služba poskytuje API, které vrátí PDF adresu URL, kterou můžete p�
 
 * [Spouštěče pracovních postupů](/cs/user-guide/workflows/capabilities/workflow-triggers)
 * [Logické funkce](/cs/user-guide/workflows/capabilities/workflow-actions#code)
-* [Vygenerujte nabídku nebo fakturu z Twenty](/cs/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
+* [Vygenerujte nabídku nebo fakturu z ENJAZ FORCE](/cs/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)

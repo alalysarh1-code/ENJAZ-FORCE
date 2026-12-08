@@ -1,7 +1,7 @@
 {
   "name": "@twentyhq/slack",
   "version": "1.10.4",
-  "description": "Slack assistant and workflow steps for Twenty",
+  "description": "Slack assistant and workflow steps for ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "twenty": ">=2.63.0",

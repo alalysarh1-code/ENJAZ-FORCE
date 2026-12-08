@@ -48,7 +48,7 @@ export function runTwenty(cliArguments: string[]): Promise<TwentyCliResult> {
 
       reject(
         new Error(
-          `${executable} was not found. Install the Twenty CLI globally, or set TWENTY_CLI to its path.`,
+          `${executable} was not found. Install the ENJAZ FORCE CLI globally, or set TWENTY_CLI to its path.`,
         ),
       );
     });
@@ -60,7 +60,7 @@ export function runTwenty(cliArguments: string[]): Promise<TwentyCliResult> {
         reject(
           new Error(
             `${executable} ${cliArguments.join(' ')} exited with code ${exitCode} without a JSON result. ` +
-              'Check that it is the Twenty CLI (twenty --version), or set TWENTY_CLI to its path.',
+              'Check that it is the ENJAZ FORCE CLI (twenty --version), or set TWENTY_CLI to its path.',
           ),
         );
       }

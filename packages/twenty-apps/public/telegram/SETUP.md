@@ -1,11 +1,11 @@
 # Telegram setup
 
-One Telegram bot serves every workspace of a Twenty server. A server admin
+One Telegram bot serves every workspace of an ENJAZ FORCE server. A server admin
 creates it once.
 
 ## Requirements
 
-- Twenty must be reachable from the internet over HTTPS on port 443, 80, 88 or
+- ENJAZ FORCE must be reachable from the internet over HTTPS on port 443, 80, 88 or
   8443, with a valid certificate. Telegram delivers updates to
   `/webhooks/server/...` and does not support IPv6-only hosts.
 - The app must be installed in the workspace that owns its registration.
@@ -57,7 +57,7 @@ their account with **Connect Telegram** in the command menu.
 
 Telegram has no notion of a workspace, so routing is per Telegram account:
 
-- Starting a connection in Twenty creates a one-time token claimed by that
+- Starting a connection in ENJAZ FORCE creates a one-time token claimed by that
   workspace. The link `https://t.me/<bot>?start=<token>` carries it to the bot.
 - When the account presses **Start**, the workspace claims the Telegram user id
   and saves a Telegram User Link to the member.
@@ -80,6 +80,6 @@ A Telegram account can be claimed by one workspace at a time on a server.
 
   `last_error_message` reports delivery failures. A 401 means the secret
   Telegram holds differs from `TELEGRAM_WEBHOOK_SECRET`: start a connection
-  from Twenty to register it again.
+  from ENJAZ FORCE to register it again.
 - **"This connection link has expired".** Links work once and last 10 minutes.
-  Start a new connection from Twenty.
+  Start a new connection from ENJAZ FORCE.

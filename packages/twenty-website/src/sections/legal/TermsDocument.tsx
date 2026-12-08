@@ -23,8 +23,8 @@ export function TermsDocument() {
         <li>
           You can export your data at any time while you are subscribed. If your
           subscription ends, we keep your data for at least 14 days and warn you
-          by email before deleting it. Because Twenty is open source, you can
-          also leave our cloud and run Twenty on your own servers.
+          by email before deleting it. Because ENJAZ FORCE is open source, you can
+          also leave our cloud and run ENJAZ FORCE on your own servers.
         </li>
         <li>
           The open-source software itself is governed by its open-source
@@ -53,7 +53,7 @@ export function TermsDocument() {
 
       <h2>1. Who we are and what these Terms cover</h2>
       <p>
-        Twenty.com PBC (&ldquo;Twenty&rdquo;, &ldquo;we&rdquo;,
+        Twenty.com PBC (&ldquo;ENJAZ FORCE&rdquo;, &ldquo;we&rdquo;,
         &ldquo;us&rdquo;, &ldquo;our&rdquo;) is a public benefit corporation
         incorporated in Delaware, United States. We build an open-source
         customer relationship management platform.
@@ -73,7 +73,7 @@ export function TermsDocument() {
         </li>
         <li>
           paid subscriptions and license keys that unlock commercial features of
-          the self-hosted edition of Twenty (&ldquo;Self-Hosted
+          the self-hosted edition of ENJAZ FORCE (&ldquo;Self-Hosted
           Subscriptions&rdquo;).
         </li>
       </ul>
@@ -97,7 +97,7 @@ export function TermsDocument() {
 
       <h2>2. Open source and self-hosting</h2>
       <p>
-        Twenty&rsquo;s source code is publicly available at{' '}
+        ENJAZ FORCE&rsquo;s source code is publicly available at{' '}
         <ExternalLink href="https://github.com/twentyhq/twenty">
           github.com/twentyhq/twenty
         </ExternalLink>{' '}
@@ -108,7 +108,7 @@ export function TermsDocument() {
       </p>
       <p>
         These Terms do not limit, replace, or modify any rights granted to you
-        by those software licenses. If you self-host the free edition of Twenty,
+        by those software licenses. If you self-host the free edition of ENJAZ FORCE,
         your use of the software is governed by its open-source licenses, not by
         these Terms; only your use of the Site and of any services we provide to
         you (such as license keys or support) is covered here.
@@ -153,7 +153,7 @@ export function TermsDocument() {
         a role with only the access it needs.
       </p>
       <p>
-        Data in Twenty lives in workspaces. Workspace administrators control who
+        Data in ENJAZ FORCE lives in workspaces. Workspace administrators control who
         is a member of a workspace and what each member can see and do. If you
         join a workspace owned by an organization, that organization controls
         the workspace and its data, including your access to it.
@@ -162,7 +162,7 @@ export function TermsDocument() {
         We will email you about your account and the operation of the Service,
         such as invoices, security notices, and important changes; you will
         receive these for as long as you have an account. We may also send you
-        occasional updates about what is new in Twenty, which you can opt out of
+        occasional updates about what is new in ENJAZ FORCE, which you can opt out of
         at any time using the unsubscribe link they contain. We do not send
         third-party promotions and we do not share your contact details with
         anyone for their marketing.
@@ -419,10 +419,10 @@ export function TermsDocument() {
       <h2>11. Our intellectual property and feedback</h2>
       <p>
         The Service, including its software, design, and content other than
-        Customer Data, belongs to Twenty and its licensors. Other than the
+        Customer Data, belongs to ENJAZ FORCE and its licensors. Other than the
         rights to use the Service granted in these Terms and the rights granted
         by the applicable open-source licenses, no rights in the Service or in
-        our trademarks are granted to you. Please do not use the Twenty name or
+        our trademarks are granted to you. Please do not use the ENJAZ FORCE name or
         logo in a way that suggests endorsement or affiliation without our
         permission; using them to truthfully refer to the open-source project is
         fine.
@@ -455,7 +455,7 @@ export function TermsDocument() {
 
       <h2>13. Publicity</h2>
       <p>
-        We may identify you or your organization as a Twenty customer and
+        We may identify you or your organization as an ENJAZ FORCE customer and
         display your name and logo alongside other customers on our website and
         in our marketing materials. If you would rather not appear there, tell
         us at <a href="mailto:contact@twenty.com">contact@twenty.com</a> and we
@@ -499,8 +499,8 @@ export function TermsDocument() {
       <p>
         Upon termination, your right to use the Cloud Service ends, the
         retention and export terms of Section 4 apply, and we then delete your
-        Customer Data as described in our Privacy Policy. Because Twenty is open
-        source, you can continue running Twenty on your own infrastructure with
+        Customer Data as described in our Privacy Policy. Because ENJAZ FORCE is open
+        source, you can continue running ENJAZ FORCE on your own infrastructure with
         the data you export. Provisions that by their nature should survive
         termination do so, including the retention, export, and deletion
         commitments of Section 4, fees owed for the period before termination,
@@ -588,7 +588,7 @@ export function TermsDocument() {
 
       <h2>20. Changes to the Service or these Terms</h2>
       <p>
-        Twenty evolves continuously and features will change. We will not
+        ENJAZ FORCE evolves continuously and features will change. We will not
         materially degrade the core functionality or the overall security of
         your paid plan during a subscription period; if we ever do and cannot
         promptly restore it, you may terminate and receive a refund of prepaid

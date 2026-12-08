@@ -167,12 +167,12 @@ export function CaseStudyPromo() {
         <TextColumn>
           <Eyebrow>{i18n._(msg`Customer Stories`)}</Eyebrow>
           <Heading size="lg" weight="light">
-            {i18n._(msg`How teams\n*built with Twenty*`)}
+            {i18n._(msg`How teams\n*built with ENJAZ FORCE*`)}
           </Heading>
           <BodyMeasure>
             <Body muted size="sm">
               {i18n._(
-                msg`Meet the teams who shaped Twenty into their own CRM with self-hosted deployments, AI-assisted workflows, and API-first product stacks.`,
+                msg`Meet the teams who shaped ENJAZ FORCE into their own CRM with self-hosted deployments, AI-assisted workflows, and API-first product stacks.`,
               )}
             </Body>
           </BodyMeasure>

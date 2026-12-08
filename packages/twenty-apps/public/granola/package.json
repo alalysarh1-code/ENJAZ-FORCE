@@ -1,7 +1,7 @@
 {
   "name": "@twentyhq/granola",
   "version": "1.1.1",
-  "description": "Sync Granola meeting notes into Twenty Call Recordings",
+  "description": "Sync Granola meeting notes into ENJAZ FORCE Call Recordings",
   "license": "MIT",
   "engines": {
     "node": "^26.5.1",

@@ -11,7 +11,7 @@ export const whatsappHealthCheckHandler =
       status: 'INFO',
       title: 'Each member connects their own WhatsApp account',
       description:
-        'Connect WhatsApp from your app preferences to bring your WhatsApp conversations into Twenty.',
+        'Connect WhatsApp from your app preferences to bring your WhatsApp conversations into ENJAZ FORCE.',
       action: {
         label: 'Open app preferences',
         location: `/settings/app-preferences/${process.env.APPLICATION_ID}`,

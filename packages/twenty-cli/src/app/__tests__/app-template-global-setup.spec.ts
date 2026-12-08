@@ -48,7 +48,7 @@ describe('app template integration setup', () => {
     vi.mocked(fetch).mockRejectedValue(new Error('Connection refused'));
 
     await expect(setup()).rejects.toThrow(
-      'Twenty server is not reachable at http://localhost:2020.',
+      'ENJAZ FORCE server is not reachable at http://localhost:2020.',
     );
     expect(runTwenty).not.toHaveBeenCalled();
   });

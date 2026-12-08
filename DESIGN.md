@@ -1,12 +1,12 @@
 ---
 version: alpha
-name: Twenty
-description: Product UI of Twenty, the open-source CRM. A calm, dense, keyboard-first workspace built from twenty-ui components on a 4px grid.
+name: ENJAZ FORCE
+description: Product UI of ENJAZ FORCE, the open-source CRM. A calm, dense, keyboard-first workspace built from twenty-ui components on a 4px grid.
 ---
 
-# Twenty
+# ENJAZ FORCE
 
-How Twenty's product UI looks and behaves. Read it before building or changing any screen in `twenty-front` or `twenty-ui`.
+How ENJAZ FORCE's product UI looks and behaves. Read it before building or changing any screen in `twenty-front` or `twenty-ui`.
 
 Values live in code: the Display P3 tokens in `packages/twenty-ui/design-tokens`, exposed through `themeCssVariables` as `--t-*` CSS variables. This file cites tokens by their path, such as `font.color.secondary`. Component APIs are documented at [docs.twenty.com/ui](https://docs.twenty.com/ui).
 
@@ -28,7 +28,7 @@ Out of scope: the website, the docs site and marketing visuals. They use other f
 
 ## Overview
 
-Twenty should feel like one calm, unified workspace, closer to Notion than to Salesforce. Apps contribute objects, fields, commands and widgets to that workspace; they never become separate rooms with their own navigation.
+ENJAZ FORCE should feel like one calm, unified workspace, closer to Notion than to Salesforce. Apps contribute objects, fields, commands and widgets to that workspace; they never become separate rooms with their own navigation.
 
 The bar for any new screen is **native**: it looks like it shipped with the product. Native comes from reuse. Build from existing twenty-ui and twenty-front components, copy the **sibling** (the closest screen already doing the same job), and add a new pattern only when no sibling exists.
 
@@ -97,7 +97,7 @@ Everything sits on a 4px grid: `spacing[n]` is `n × 4px`. The usual steps are 2
 
 ## Elevation & Depth
 
-Twenty is mostly flat. Depth comes from surfaces (white panes on the gray frame) and 1px borders.
+ENJAZ FORCE is mostly flat. Depth comes from surfaces (white panes on the gray frame) and 1px borders.
 
 - Each line has one owner. A header owns its bottom border; each row owns its bottom border except the last. Two borders touching is a bug.
 - Cards in a page use an outline, not a shadow.
@@ -105,7 +105,7 @@ Twenty is mostly flat. Depth comes from surfaces (white panes on the gray frame)
 
 ## Shapes
 
-Twenty uses squircles where the browser supports `corner-shape` (Chromium 139+). There the theme doubles the radius tokens, because a squircle needs about twice the radius to read as the same size; other browsers get round corners at the base values.
+ENJAZ FORCE uses squircles where the browser supports `corner-shape` (Chromium 139+). There the theme doubles the radius tokens, because a squircle needs about twice the radius to read as the same size; other browsers get round corners at the base values.
 
 - Squircle the rectangles: buttons, inputs, menus, cards, panels.
 - Keep round things round: avatars, checkboxes, switch handles, chips, tags, pills, dots, spinners. They use `border.radius.smRound`, `mdRound`, `lgRound`, `pill` or `rounded`, which never double.

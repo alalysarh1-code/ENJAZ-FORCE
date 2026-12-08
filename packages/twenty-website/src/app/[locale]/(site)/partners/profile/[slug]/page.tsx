@@ -29,10 +29,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const partner = await getMarketplacePartnerBySlug(slug);
   if (!partner) {
-    return { title: i18n._(msg`Partner not found — Twenty Partners`) };
+    return { title: i18n._(msg`Partner not found — ENJAZ FORCE Partners`) };
   }
   return {
-    title: i18n._(msg`${partner.name} — Twenty Partner`),
+    title: i18n._(msg`${partner.name} — ENJAZ FORCE Partner`),
     description: richTextExcerpt(partner.description, 160),
   };
 }

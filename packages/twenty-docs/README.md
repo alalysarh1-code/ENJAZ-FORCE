@@ -1,6 +1,6 @@
-# Twenty Documentation
+# ENJAZ FORCE Documentation
 
-Official documentation for Twenty CRM, powered by [Mintlify](https://mintlify.com).
+Official documentation for ENJAZ FORCE CRM, powered by [Mintlify](https://mintlify.com).
 
 ## 🌐 Live Site
 
@@ -11,7 +11,7 @@ Visit the documentation at [docs.twenty.com](https://docs.twenty.com)
 This repository contains:
 
 - **Getting Started** - Introduction and core concepts
-- **User Guide** - Complete guide for Twenty users
+- **User Guide** - Complete guide for ENJAZ FORCE users
 - **Developers** - Technical documentation for developers
 - **UI Library** - Guides, primitives, and components
 
@@ -94,7 +94,7 @@ UI guides, component pages, and navigation labels use the existing Crowdin trans
 
 ## 🔗 Links
 
-- [Twenty Website](https://twenty.com)
+- [ENJAZ FORCE Website](https://twenty.com)
 - [GitHub Repository](https://github.com/twentyhq/twenty)
 - [Mintlify Documentation](https://mintlify.com/docs)
 
@@ -109,4 +109,4 @@ To contribute to the documentation:
 
 ## 📄 License
 
-This documentation is part of the Twenty project and is licensed under [AGPL-3.0](../../LICENSE).
+This documentation is part of the ENJAZ FORCE project and is licensed under [AGPL-3.0](../../LICENSE).

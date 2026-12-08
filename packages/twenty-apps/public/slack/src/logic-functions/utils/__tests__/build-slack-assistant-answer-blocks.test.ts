@@ -73,7 +73,7 @@ describe('buildSlackAssistantAnswerBlocks', () => {
     expect(markdownBlock).toEqual({
       type: 'markdown',
       text: expect.stringContaining(
-        `[Read the full answer in Twenty](https://acme.twenty.com/object/slackAssistantRequest/${REQUEST_ID})`,
+        `[Read the full answer in ENJAZ FORCE](https://acme.twenty.com/object/slackAssistantRequest/${REQUEST_ID})`,
       ),
     });
   });
@@ -102,7 +102,7 @@ describe('buildSlackAssistantAnswerBlocks', () => {
     const keptText = text.slice(0, text.indexOf('\n\n_Shortened'));
 
     expect(text).toContain(
-      '_Shortened to fit Slack. The full answer is on this request in Twenty._',
+      '_Shortened to fit Slack. The full answer is on this request in ENJAZ FORCE._',
     );
     expect(responseText.startsWith(keptText)).toBe(true);
     expect(responseText[keptText.length]).toBe('\n');

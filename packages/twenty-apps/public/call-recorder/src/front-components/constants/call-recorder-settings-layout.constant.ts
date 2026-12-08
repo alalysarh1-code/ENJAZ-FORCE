@@ -115,9 +115,9 @@ export const CALL_RECORDER_STYLE_DESCRIPTIONS: Record<
   CallRecorderStyle,
   string
 > = {
-  TWENTY: 'Shows the Twenty logo and name.',
+  TWENTY: 'Shows the ENJAZ FORCE logo and name.',
   WORKSPACE: 'Uses the workspace name and logo from Settings > General.',
-  MINIMAL: 'Shows the word Twenty, no logo.',
+  MINIMAL: 'Shows the word ENJAZ FORCE, no logo.',
   NONE: 'Sends no image. People only see the recorder name.',
 };
 

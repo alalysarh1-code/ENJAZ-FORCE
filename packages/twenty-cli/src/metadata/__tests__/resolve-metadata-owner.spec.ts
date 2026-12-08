@@ -7,7 +7,7 @@ const resolveOwner = createMetadataOwnerResolver({
   applications: [
     {
       id: 'standard-id',
-      name: 'Twenty Standard',
+      name: 'ENJAZ FORCE Standard',
       universalIdentifier: TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER,
     },
     {

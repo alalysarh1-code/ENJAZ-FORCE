@@ -1,6 +1,6 @@
 ---
 title: Concetti
-description: Come funzionano le app Twenty — modello di entità, sandboxing e ciclo di vita dell’installazione.
+description: Come funzionano le app ENJAZ FORCE — modello di entità, sandboxing e ciclo di vita dell’installazione.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -61,7 +61,7 @@ your-app/
 | **Vista**                        | Viste di elenco dei record preconfigurate                                           | [Viste](/it/developers/extend/apps/layout/views)                                                                        |
 | **Voce del menu di navigazione** | Voci della barra laterale personalizzate                                            | [Voci del menu di navigazione](/it/developers/extend/apps/layout/navigation-menu-items)                                 |
 | **Layout di pagina**             | Schede e widget nella pagina dei dettagli di un record                              | [Layout di pagina](/it/developers/extend/apps/layout/page-layouts)                                                      |
-| **Componente front-end**         | UI React in sandbox all’interno di Twenty                                           | [Componenti front-end](/it/developers/extend/apps/layout/front-components)                                              |
+| **Componente front-end**         | UI React in sandbox all’interno di ENJAZ FORCE                                           | [Componenti front-end](/it/developers/extend/apps/layout/front-components)                                              |
 | **Dipendenze condivise**         | Dipendenze condivise dai componenti front-end dell'app, dichiarate in package.json  | [Dipendenze condivise](/it/developers/extend/apps/layout/front-components#sharing-dependencies-across-front-components) |
 | **Voce del menu comandi**        | Azioni rapide e voci Cmd+K                                                          | [Voci del menu comandi](/it/developers/extend/apps/layout/command-menu-items)                                           |
 | **Elemento Menu Impostazioni**   | Voci nel menu delle impostazioni dell'app, ogni rendering di un componente frontale | [Elementi Menu Impostazioni](/it/developers/extend/apps/layout/front-components#settings-menu-items)                    |
@@ -69,7 +69,7 @@ your-app/
 ## Sandboxing
 
 * **Le funzioni logiche** vengono eseguite in processi Node.js isolati sul server. Essi accedono solo ai dati attraverso il client API digitato, che agisce sia come la persona che ha innescato la corsa o come l'app stessa. Vedi [Di chi accede a una chiamata](/it/developers/extend/apps/logic/logic-functions#whose-access-a-call-uses).
-* **I componenti front-end** vengono eseguiti in Web Workers utilizzando il Remote DOM — isolati dalla pagina principale ma renderizzando elementi DOM nativi (non iframe). Comunicano con Twenty tramite un'API host basata sul passaggio di messaggi.
+* **I componenti front-end** vengono eseguiti in Web Workers utilizzando il Remote DOM — isolati dalla pagina principale ma renderizzando elementi DOM nativi (non iframe). Comunicano con ENJAZ FORCE tramite un'API host basata sul passaggio di messaggi.
 * **Le autorizzazioni** vengono applicate a livello di API. Vengono iniettati due token di runtime, entrambi derivati dal ruolo dichiarato con `defineApplicationRole()`; quello predefinito si restringe ulteriormente a ciò che la persona che innesca può fare ogni volta che qualcuno è dietro la corsa.
 
 ## Ciclo di vita dell'app {#app-lifecycle}
@@ -87,11 +87,11 @@ your-app/
 │   generate SDK → [post-install] → … → [uninstall]       │
 ├─────────────────────────────────────────────────────────┤
 │ Publish                                                 │
-│   npm publish → appears in Twenty marketplace           │
+│   npm publish → appears in ENJAZ FORCE marketplace           │
 └─────────────────────────────────────────────────────────┘
 ```
 
-* **`venti app dev`** — guarda i tuoi file sorgente e le modifiche live syncs in un server Twenty collegato. Dopo una sincronizzazione riuscita, rigenera il client API tipizzato quando lo schema o il pacchetto del generatore installato sono cambiati, oppure quando i file del client generati sono mancanti o modificati. Per aggiornare i tipi dopo aver modificato l'area di lavoro nell'interfaccia utente, esegui `twenty app generate-client`.
+* **`venti app dev`** — guarda i tuoi file sorgente e le modifiche live syncs in un server ENJAZ FORCE collegato. Dopo una sincronizzazione riuscita, rigenera il client API tipizzato quando lo schema o il pacchetto del generatore installato sono cambiati, oppure quando i file del client generati sono mancanti o modificati. Per aggiornare i tipi dopo aver modificato l'area di lavoro nell'interfaccia utente, esegui `twenty app generate-client`.
 * **`venti app build`** — compila TypeScript, raggruppa funzioni logiche e componenti frontali con esbuild, e produce un manifesto.
 * **Hook di pre/post-installazione e disinstallazione** — funzioni opzionali che vengono eseguite durante l’installazione o subito prima della rimozione. Vedi [Hook di installazione](/it/developers/extend/apps/config/install-hooks) per i dettagli.
 

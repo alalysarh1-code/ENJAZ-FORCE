@@ -110,7 +110,7 @@ Părțile redate păstrează atributele native, gestionarele, referințele, `cla
 
 ## Elemente obiect și grupate {#object-and-grouped-items}
 
-Elementele pot fi șiruri sau obiecte arbitrare. Utilizați `itemToStringValue` pentru a furniza textul utilizat pentru filtrare, completare și trimiterea formularului. Obiectele cu forma `{ value, label }` își folosesc automat eticheta. Redați aceeași valoare de element furnizată prin Root; nu este necesară nicio formă de element specifică Twenty sau proprietate pentru egalitatea selecției. Autocomplete gestionează intrarea de text, nu o valoare de obiect selectat separată.
+Elementele pot fi șiruri sau obiecte arbitrare. Utilizați `itemToStringValue` pentru a furniza textul utilizat pentru filtrare, completare și trimiterea formularului. Obiectele cu forma `{ value, label }` își folosesc automat eticheta. Redați aceeași valoare de element furnizată prin Root; nu este necesară nicio formă de element specifică ENJAZ FORCE sau proprietate pentru egalitatea selecției. Autocomplete gestionează intrarea de text, nu o valoare de obiect selectat separată.
 
 Pentru date grupate, transmiteți grupuri cu o matrice `items`. Root păstrează tipul elementului pentru `itemToStringValue` și `onItemHighlighted`. Redați elementele copil filtrate ale fiecărui grup prin `Group` și `Collection`:
 
@@ -178,7 +178,7 @@ export const GroupedCityInput = () => (
 
 <StoryEmbed storyId="ui-input-autocomplete-collections--grouped-objects" title="Sugestii de obiecte grupate" height={440} />
 
-`Item.startIcon`, `Item.endIcon` și `Item.description` furnizează conținut suplimentar. Compuneți `Trigger` și `Clear` cu [Button](/ro/ui/primitives/input/button) din Twenty UI prin `render`. `Icon` poate conține o pictogramă din `twenty-ui/icon`. Păstrați `Status` și `Empty` montate în timp ce actualizați elementele lor copil, astfel încât cititoarele de ecran să poată anunța modificările.
+`Item.startIcon`, `Item.endIcon` și `Item.description` furnizează conținut suplimentar. Compuneți `Trigger` și `Clear` cu [Button](/ro/ui/primitives/input/button) din ENJAZ FORCE UI prin `render`. `Icon` poate conține o pictogramă din `twenty-ui/icon`. Păstrați `Status` și `Empty` montate în timp ce actualizați elementele lor copil, astfel încât cititoarele de ecran să poată anunța modificările.
 
 ## Filtrare externă și sugestii de la server {#external-filtering-and-server-suggestions}
 
@@ -229,7 +229,7 @@ Păstrați Root montat când rezultatele sosesc asincron. Controlați `open` ind
 
 ## Compunerea intrării și formulare native {#input-composition-and-native-forms}
 
-`Input` acceptă `size="sm"` sau `size="md"` și utilizează aceleași stiluri ca [Input](/ro/ui/primitives/input/input). Compuneți-l cu o intrare existentă utilizând `render`. Controlul compus își gestionează apoi propriul aspect: `Input` nu adaugă stiluri Input și ignoră `size`, dar transmite în continuare `className`, atributele native, gestionarii de evenimente, ref și atributele de stare. Transmite-le elementului de input propriu-zis. Redă `Input` din Twenty UI pentru a păstra aspectul standard.
+`Input` acceptă `size="sm"` sau `size="md"` și utilizează aceleași stiluri ca [Input](/ro/ui/primitives/input/input). Compuneți-l cu o intrare existentă utilizând `render`. Controlul compus își gestionează apoi propriul aspect: `Input` nu adaugă stiluri Input și ignoră `size`, dar transmite în continuare `className`, atributele native, gestionarii de evenimente, ref și atributele de stare. Transmite-le elementului de input propriu-zis. Redă `Input` din ENJAZ FORCE UI pentru a păstra aspectul standard.
 
 `InputGroup` oferă aspect și o ancoră fără a adăuga borduri câmpului de intrare. Poate conține cipuri sau poate reda un înveliș existent. Folosește [InputGroup](/ro/ui/primitives/input/input-group) prin intermediul prop-ului său `render` atunci când întregul grup are nevoie de stilizarea inputului, așa cum se întâmplă în scenariul sugestiilor de obiecte grupate. Un `Input` fără `render` în interiorul său își elimină propria bordură. Oferiți câmpului de intrare o etichetă accesibilă sau compuneți-l cu [Field](/ro/ui/primitives/input/field).
 

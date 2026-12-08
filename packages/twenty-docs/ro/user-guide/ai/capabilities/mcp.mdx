@@ -1,15 +1,15 @@
 ---
 title: Server MCP
-description: Conectați asistenți AI la spațiul dvs. de lucru Twenty folosind Model Context Protocol.
+description: Conectați asistenți AI la spațiul dvs. de lucru ENJAZ FORCE folosind Model Context Protocol.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Twenty expune un server [MCP](https://modelcontextprotocol.io/) astfel încât asistenții AI — Claude Desktop, Claude Code, Cursor, ChatGPT și alții — să poată citi și scrie datele tale din CRM prin limbaj natural.
+ENJAZ FORCE expune un server [MCP](https://modelcontextprotocol.io/) astfel încât asistenții AI — Claude Desktop, Claude Code, Cursor, ChatGPT și alții — să poată citi și scrie datele tale din CRM prin limbaj natural.
 
-Folosește **URL-ul spațiului de lucru** (URL-ul pe care îl folosești pentru a accesa Twenty) drept punct final MCP. Pe Twenty Cloud, URL-ul spațiului tău de lucru poate fi `https://{mycompany}.twenty.com` sau un domeniu personalizat. Serverul este disponibil la:
+Folosește **URL-ul spațiului de lucru** (URL-ul pe care îl folosești pentru a accesan ENJAZ FORCE) drept punct final MCP. Pe ENJAZ FORCE Cloud, URL-ul spațiului tău de lucru poate fi `https://{mycompany}.twenty.com` sau un domeniu personalizat. Serverul este disponibil la:
 
 | Mediu                | Punct final MCP                                                                |
 | -------------------- | ------------------------------------------------------------------------------ |
@@ -45,7 +45,7 @@ Adaugă asta în configurația clientului tău MCP, înlocuind `{your-workspace-
 
 Atât — nu este necesară nicio cheie API. Când clientul se conectează pentru prima dată, acesta va:
 
-1. Va descoperi metadatele OAuth ale Twenty prin `/.well-known/oauth-protected-resource` și `/.well-known/oauth-authorization-server`
+1. Va descoperi metadatele OAuth ale ENJAZ FORCE prin `/.well-known/oauth-protected-resource` și `/.well-known/oauth-authorization-server`
 2. Se va înregistra ca un client OAuth prin înregistrare dinamică a clientului (RFC 7591)
 3. Îți va deschide browserul pentru a autoriza accesul
 4. Va primi tokenurile și se va conecta la serverul MCP
@@ -80,7 +80,7 @@ Pentru a crea o cheie API, mergi la **Settings → Developers → API → Create
 
 ### 1. Copiază configurația {#1-copy-the-config}
 
-Mergi la **Settings → AI → MCP** în Twenty. Alege metoda de autentificare (OAuth sau Cheie API), copiază fragmentul JSON (va folosi deja URL-ul spațiului tău de lucru) și lipește-l în fișierul de configurare al clientului tău MCP.
+Mergi la **Settings → AI → MCP** în ENJAZ FORCE. Alege metoda de autentificare (OAuth sau Cheie API), copiază fragmentul JSON (va folosi deja URL-ul spațiului tău de lucru) și lipește-l în fișierul de configurare al clientului tău MCP.
 
 | Client             | Locația fișierului de configurare                                                                                                                                                       |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -91,7 +91,7 @@ Mergi la **Settings → AI → MCP** în Twenty. Alege metoda de autentificare (
 
 ### 2. Conectează-te {#2-connect}
 
-Repornește clientul tău MCP (sau reîncarcă configurația). Dacă folosești OAuth, vei fi redirecționat către Twenty pentru a autoriza accesul. Dacă folosești o cheie API, conexiunea este imediată.
+Repornește clientul tău MCP (sau reîncarcă configurația). Dacă folosești OAuth, vei fi redirecționat către ENJAZ FORCE pentru a autoriza accesul. Dacă folosești o cheie API, conexiunea este imediată.
 
 ### 3. Începe să-l folosești {#3-start-using-it}
 
@@ -113,7 +113,7 @@ Odată conectat, serverul MCP listează aceleași instrumente în fiecare spați
 
 Deoarece lista nu depinde de obiectele dvs., rămâne validă pentru clienții care o stochează, cum ar fi aplicațiile publicate într-un director. Instrumentele dintre acestea pe care le vedeți depind în continuare de rolul dvs.
 
-Funcțiile aplicațiilor instalate și instrumentele serverelor MCP pe care le-ați conectat la Twenty diferă în funcție de spațiul de lucru, așa că această listă nu le include. Utilizați modul direct pentru a ajunge la ele.
+Funcțiile aplicațiilor instalate și instrumentele serverelor MCP pe care le-ați conectat lan ENJAZ FORCE diferă în funcție de spațiul de lucru, așa că această listă nu le include. Utilizați modul direct pentru a ajunge la ele.
 
 Lista conține aproximativ o sută de definiții de instrumente. Clienții care încarcă instrumente la cerere, așa cum fac implicit Claude, Claude Code, Codex și ChatGPT, gestionează bine acest lucru. Un client care încarcă de la început fiecare definiție de instrument poate utiliza o mare parte din contextul său: conectați-l în schimb la modul meta.
 
@@ -145,7 +145,7 @@ Conexiunile MCP moștenesc permisiunile utilizatorului autentificat (OAuth) sau 
 
 ## Configurație pentru auto-găzduire {#self-hosted-configuration}
 
-Pentru instanțele auto-găzduite, înlocuiește `{your-workspace-url}` cu URL-ul serverului tău. Asigură-te că `SERVER_URL` din mediul tău corespunde URL-ului public al instanței tale Twenty — acesta este folosit pentru a genera metadatele de descoperire OAuth.
+Pentru instanțele auto-găzduite, înlocuiește `{your-workspace-url}` cu URL-ul serverului tău. Asigură-te că `SERVER_URL` din mediul tău corespunde URL-ului public al instanței tale ENJAZ FORCE — acesta este folosit pentru a genera metadatele de descoperire OAuth.
 
 ```bash
 SERVER_URL=https://twenty.yourcompany.com

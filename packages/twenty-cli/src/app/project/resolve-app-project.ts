@@ -96,7 +96,7 @@ export const resolveAppProject = async ({
       throw new CliError({
         code: 'APP_NOT_FOUND',
         exitCode: EXIT_CODE.USAGE,
-        message: `${appPath} is not a Twenty app: it needs a package.json that depends on twenty-sdk.`,
+        message: `${appPath} is not an ENJAZ FORCE app: it needs a package.json that depends on twenty-sdk.`,
         details: { path: appPath },
       });
     }
@@ -128,7 +128,7 @@ export const resolveAppProject = async ({
   throw new CliError({
     code: 'APP_NOT_FOUND',
     exitCode: EXIT_CODE.USAGE,
-    message: 'No Twenty app found in this folder or its parents.',
+    message: 'No ENJAZ FORCE app found in this folder or its parents.',
     hint:
       candidates.length === 1
         ? `Pass --path ${candidatePaths[0]}`

@@ -59,7 +59,7 @@ export default defineRole({
 Un'app installata dal marketplace, da un tarball o con `twenty app dev` viene eseguita negli spazi di lavoro di altre
 persone, quindi i suoi ruoli descrivono solo ciò che l'app e i suoi agenti possono fare:
 
-* **Solo gli agenti li possiedono.** Twenty memorizza il [ruolo funzione predefinito](#the-default-function-role)
+* **Solo gli agenti li possiedono.** ENJAZ FORCE memorizza il [ruolo funzione predefinito](#the-default-function-role)
   e i ruoli dei tuoi [agenti](#agent-roles) con `canBeAssignedToUsers` e
   `canBeAssignedToApiKeys` impostati su `false`, indipendentemente da ciò che indica la sorgente. Qualsiasi altro `defineRole()` deve
   impostare entrambi su `false`.
@@ -209,7 +209,7 @@ solo quelle confermate:
 ```
 
 <Note>
-  I server precedenti a Twenty 2.68 ignorano queste tre proprietà in un manifesto: dichiara
+  I server precedenti an ENJAZ FORCE 2.68 ignorano queste tre proprietà in un manifesto: dichiara
   `engines.twenty` come `>=2.68.0` in `package.json` quando l'app si basa su di esse.
 </Note>
 
@@ -277,7 +277,7 @@ export default defineRole({
 ```
 
 <Note>
-  I server precedenti a Twenty 2.59 non leggono `recordsPermissions`: dichiara `engines.twenty` come
+  I server precedenti an ENJAZ FORCE 2.59 non leggono `recordsPermissions`: dichiara `engines.twenty` come
   `>=2.59.0` in `package.json` quando la tua app non deve essere installata su di essi.
 </Note>
 
@@ -285,7 +285,7 @@ export default defineRole({
 
 Prima di `recordsPermissions`, un ruolo dichiarava le stesse autorizzazioni con proprietà separate. Continuano
 ad funzionare e `defineRole` stampa un avviso di deprecazione che indica quelle usate da un ruolo. La build
-le invia come sono scritte e Twenty le converte quando sincronizza l'app. Un ruolo non può combinare
+le invia come sono scritte e ENJAZ FORCE le converte quando sincronizza l'app. Un ruolo non può combinare
 `recordsPermissions` con le proprietà di concessione deprecate:
 
 | Deprecato                                                                                                             | Scrivi invece                                                                                |
@@ -304,7 +304,7 @@ Note:
 
 * Assegna a ogni regola, predicato e gruppo un `universalIdentifier` stabile (qualsiasi uuid) — identifica l'entità
   attraverso gli aggiornamenti.
-* I predicati possono fare riferimento a campi di proprietà della tua app o degli oggetti standard di Twenty.
+* I predicati possono fare riferimento a campi di proprietà della tua app o degli oggetti standard di ENJAZ FORCE.
 * La sicurezza a livello di riga è applicata agli spazi di lavoro con il **piano Organization o superiore**. Con altri
   piani le regole dichiarate in un manifest dell'app vengono comunque sincronizzate, semplicemente non vengono applicate.
 * L'API Metadata si comporta diversamente dal manifest in questo caso: senza l'entitlement,
@@ -327,7 +327,7 @@ export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
   label: 'Default function role',
-  description: 'Default role for function Twenty client',
+  description: 'Default role for function ENJAZ FORCE client',
   canUpdateAllSettings: false,
   canBeAssignedToAgents: false,
   canBeAssignedToUsers: false,

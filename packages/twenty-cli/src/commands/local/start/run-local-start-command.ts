@@ -99,6 +99,6 @@ export const runLocalStartCommand: CommandRun<CommandContext> = async ({
 
   return {
     data,
-    human: `Local Twenty is ready at ${data.url}\n${loginHint}`,
+    human: `Local ENJAZ FORCE is ready at ${data.url}\n${loginHint}`,
   };
 };

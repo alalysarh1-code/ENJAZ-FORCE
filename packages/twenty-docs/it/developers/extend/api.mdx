@@ -9,7 +9,7 @@ import { VimeoEmbed } from '/snippets/vimeo-embed.mdx';
 
 ## API con schema per tenant {#schema-per-tenant-apis}
 
-Non esiste un riferimento API statico per Twenty. Ogni spazio di lavoro ha il proprio schema — quando aggiungi un oggetto personalizzato (ad esempio `Invoice`), ottiene immediatamente endpoint REST e GraphQL identici a quelli degli oggetti integrati come `Company` o `Person`. L'API è generata dallo schema, quindi gli endpoint usano direttamente i nomi dei tuoi oggetti e campi — niente ID opachi.
+Non esiste un riferimento API statico per ENJAZ FORCE. Ogni spazio di lavoro ha il proprio schema — quando aggiungi un oggetto personalizzato (ad esempio `Invoice`), ottiene immediatamente endpoint REST e GraphQL identici a quelli degli oggetti integrati come `Company` o `Person`. L'API è generata dallo schema, quindi gli endpoint usano direttamente i nomi dei tuoi oggetti e campi — niente ID opachi.
 
 Il riferimento API specifico del tuo spazio di lavoro si trova nell'**API playground** (vedi [sotto](#api-playground)). Riflette i tuoi oggetti e campi personalizzati e ti consente di eseguire chiamate reali sui tuoi dati.
 
@@ -74,7 +74,7 @@ Una chiave API può fare esattamente ciò che il suo ruolo consente, niente di p
 * **Leggere e scrivere record** (API Core) richiede autorizzazioni sugli oggetti che utilizzi.
 * **Creare o modificare oggetti e campi** (API Metadata) richiede l'autorizzazione delle impostazioni **Modello di dati**. Una chiave il cui ruolo non dispone di tale autorizzazione riceve un errore di autorizzazione nelle chiamate di scrittura a `/rest/metadata/` e `/metadata/`.
 
-Il ruolo integrato **Amministratore** copre entrambi. Su Twenty Cloud, la creazione di ruoli personalizzati per le chiavi API richiede il piano Organization; vedi [Autorizzazioni](/it/user-guide/permissions-access/capabilities/permissions).
+Il ruolo integrato **Amministratore** copre entrambi. Su ENJAZ FORCE Cloud, la creazione di ruoli personalizzati per le chiavi API richiede il piano Organization; vedi [Autorizzazioni](/it/user-guide/permissions-access/capabilities/permissions).
 
 ### Gestisci chiavi API {#manage-api-keys}
 

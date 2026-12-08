@@ -19,11 +19,11 @@ export const APP_INIT_COMMAND_DEFINITION: LocalCommandDefinition = {
     {
       flags: '--display-name <name>',
       description:
-        'Name shown in Twenty (default: derived from the package name)',
+        'Name shown in ENJAZ FORCE (default: derived from the package name)',
     },
     {
       flags: '--description <text>',
-      description: 'Description shown in Twenty',
+      description: 'Description shown in ENJAZ FORCE',
     },
   ],
   examples: [

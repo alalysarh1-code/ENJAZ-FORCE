@@ -10,7 +10,7 @@ export const AUTH_LOGIN_COMMAND_DEFINITION: LocalCommandDefinition = {
     },
     {
       flags: '--url <url>',
-      description: 'Twenty server URL, for example https://acme.twenty.com',
+      description: 'ENJAZ FORCE server URL, for example https://acme.twenty.com',
     },
     {
       flags: '--name <name>',

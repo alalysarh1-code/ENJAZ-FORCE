@@ -111,7 +111,7 @@ describe('granolaPersonalDailyCatchUpHandler', () => {
     });
   });
 
-  it('splits each target into batches at Twenty’s 200-job limit', async () => {
+  it('splits each target into batches at ENJAZ FORCE’s 200-job limit', async () => {
     vi.mocked(listConnections).mockResolvedValue(
       Array.from({ length: 201 }, (_, index) => ({
         ...OWN_CONNECTION,

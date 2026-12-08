@@ -13,7 +13,7 @@ const BUILD_TIME_DEPENDENCY_WARNINGS: Record<string, string> = {
   'twenty-sdk':
     '"twenty-sdk" is listed under "dependencies" in package.json. It is a build-time only tool and should be moved to "devDependencies".',
   'twenty-client-sdk':
-    '"twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by Twenty\'s injected SDK and should be moved to "devDependencies".',
+    '"twenty-client-sdk" is listed under "dependencies" in package.json. It is provided at runtime by ENJAZ FORCE\'s injected SDK and should be moved to "devDependencies".',
 };
 
 export const validatePackageJsonDependencies = async (

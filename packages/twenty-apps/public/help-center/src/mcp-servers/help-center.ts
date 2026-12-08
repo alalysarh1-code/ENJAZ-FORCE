@@ -5,6 +5,6 @@ import { HELP_CENTER_MCP_SERVER_UNIVERSAL_IDENTIFIER } from 'src/constants/unive
 export default defineMcpServer({
   universalIdentifier: HELP_CENTER_MCP_SERVER_UNIVERSAL_IDENTIFIER,
   name: 'help_center',
-  label: 'Twenty Help Center',
+  label: 'ENJAZ FORCE Help Center',
   url: 'https://docs.twenty.com/mcp',
 });

@@ -2,7 +2,7 @@
   "name": "@twentyhq/github",
   "version": "1.0.0",
   "description": "Let your agents and workflows work with GitHub repositories, issues and pull requests.",
-  "author": "Twenty",
+  "author": "ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "twenty": ">=2.64.0",

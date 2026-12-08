@@ -1,6 +1,6 @@
-# Contributing to Twenty CLI
+# Contributing to ENJAZ FORCE CLI
 
-This package is the `twenty` executable in the Twenty monorepo. Its Nx project
+This package is the `twenty` executable in the ENJAZ FORCE monorepo. Its Nx project
 is named `twenty-cli`; its Yarn workspace and npm package are named `twenty`.
 Follow the repository's development instructions and nearby code conventions.
 
@@ -117,7 +117,7 @@ The package checks:
    worker.
 
 Installation requires npm registry access. These commands do not contact a
-Twenty workspace or publish anything. Temporary files are removed afterward. CI
+ENJAZ FORCE workspace or publish anything. Temporary files are removed afterward. CI
 runs the same target for CLI and dependency changes.
 
 ### Verify app publishing
@@ -135,7 +135,7 @@ test token.
 
 Publish the CLI when its changes warrant a release. A server release does not
 require a CLI release; skip versions when the CLI has no changes worth shipping.
-When publishing, aim to align the CLI version with the corresponding Twenty
+When publishing, aim to align the CLI version with the corresponding ENJAZ FORCE
 server, SDK and UI version.
 
 ### Release tags
@@ -175,7 +175,7 @@ Selecting the matching SDK release remains a release step.
 Once the check passes, the script resolves the built app template's
 dependencies, with the versions that `app init` pinned during the check, using
 the repository's Yarn against the public registry, under a 3-day minimum release
-age that exempts the pinned Twenty packages. It then writes
+age that exempts the pinned ENJAZ FORCE packages. It then writes
 `dist/app-template/yarn.lock`.
 
 Apps created with `app init` then install exact, integrity-checked versions,

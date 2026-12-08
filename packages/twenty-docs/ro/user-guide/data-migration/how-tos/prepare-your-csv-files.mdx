@@ -1,6 +1,6 @@
 ---
 title: Pregătiți fișierele CSV
-description: Ghid complet, pas cu pas, pentru a formata datele pentru import în Twenty.
+description: Ghid complet, pas cu pas, pentru a formata datele pentru import în ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -24,7 +24,7 @@ Acest ghid vă ghidează în pregătirea fișierului CSV pentru un import reuși
 
 ## Pasul 2: Descărcați fișierul de mostră {#step-2-download-the-sample-file}
 
-**Acesta este cel mai important pas.** Fișierul de mostră vă arată exact denumirile de coloane și formatul pe care îl așteaptă Twenty.
+**Acesta este cel mai important pas.** Fișierul de mostră vă arată exact denumirile de coloane și formatul pe care îl așteaptă ENJAZ FORCE.
 
 1. Accesați vizualizarea obiectului (Persoane, Companii etc.)
 2. Faceți clic pe **⋮** → **Importați [Obiect]** (de exemplu, **Importați Persoane**)
@@ -35,7 +35,7 @@ Acest ghid vă ghidează în pregătirea fișierului CSV pentru un import reuși
 
 ## Pasul 3: Eliminați valorile duplicate {#step-3-remove-duplicate-values}
 
-Twenty impune unicitatea pentru anumite câmpuri. Valorile duplicate vor provoca erori la import.
+ENJAZ FORCE impune unicitatea pentru anumite câmpuri. Valorile duplicate vor provoca erori la import.
 
 | Obiect                    | Câmpuri unice                                           |
 | ------------------------- | ------------------------------------------------------- |
@@ -47,7 +47,7 @@ Twenty impune unicitatea pentru anumite câmpuri. Valorile duplicate vor provoca
 
 1. Sortați foaia de calcul după câmpul unic (email sau domeniu)
 2. Eliminați sau îmbinați rândurile duplicate
-3. Verificați duplicatele care există deja în Twenty
+3. Verificați duplicatele care există deja în ENJAZ FORCE
 
 <Warning>**Înregistrările șterse temporar sunt luate în calcul pentru unicitate.** Dacă un rând are aceeași valoare unică precum o înregistrare din Meniu de comenzi → Vedeți [Obiect] șterse, importul restaurează acea înregistrare ștearsă cu datele noi. Ștergeți-o permanent mai întâi dacă nu doriți să revină.</Warning>
 
@@ -63,7 +63,7 @@ Tipurile de câmpuri diferite necesită formate specifice. Iată referința comp
 ### Câmpuri e-mail {#email-fields}
 
 * Trebuie să fie într-un format de e-mail valid: `name@domain.com`
-* Trebuie să fie unic (fără duplicate în fișier sau în Twenty)
+* Trebuie să fie unic (fără duplicate în fișier sau în ENJAZ FORCE)
 * Pentru adresele e-mail suplimentare, folosiți acest format în coloana **Emails / Additional Emails**:
 
 ```
@@ -74,7 +74,7 @@ Tipurile de câmpuri diferite necesită formate specifice. Iată referința comp
 
 * Câmpul **Nume domeniu** pentru Companii stochează doar domeniul: `https://www.domain.com/about` este importat ca `domain.com`
 * Mapați domeniul la **Nume domeniu / URL link**. **Nume domeniu / Etichetă link** este opțional
-* Trebuie să fie unic în fișierul dvs. și în Twenty
+* Trebuie să fie unic în fișierul dvs. și în ENJAZ FORCE
 
 ### Câmpuri telefon {#phone-fields}
 
@@ -160,13 +160,13 @@ Folosiți formatul: `RATING_1`, `RATING_2`, `RATING_3`, `RATING_4` sau `RATING_5
 
 Completați ambele coloane:
 
-* **Linkuri / Etichetă link**: `Twenty`
+* **Linkuri / Etichetă link**: `ENJAZ FORCE`
 * **Linkuri / URL link**: `https://twenty.com`
 
 Pentru linkurile secundare, folosiți coloana **Linkuri / Linkuri secundare**:
 
 ```
-[{"url":"https://twenty.com","label":"Twenty"}]
+[{"url":"https://twenty.com","label":"ENJAZ FORCE"}]
 ```
 
 ### Câmpuri JSON {#json-fields}
@@ -179,7 +179,7 @@ Folosiți un format JSON valid:
 
 ### Câmpuri ID {#id-fields}
 
-* **Opțional**: Twenty generează automat ID-uri dacă nu sunt furnizate
+* **Opțional**: ENJAZ FORCE generează automat ID-uri dacă nu sunt furnizate
 * **Format**: UUID (de ex., `c776ee49-f608-4a77-8cc8-6fe96ae1e43f`)
 * **Caz de utilizare**: Includeți ID-ul pentru a actualiza înregistrările existente în loc să creați altele noi
 
@@ -199,7 +199,7 @@ Jane,Doe,jane@widgets.co,https://widgets.co
 
 **Reguli importante pentru relații:**
 
-* Înregistrarea părinte trebuie să existe deja în Twenty
+* Înregistrarea părinte trebuie să existe deja în ENJAZ FORCE
 * Folosiți formatul **URL de domeniu** (`https://domain.com`), nu eticheta
 * Mapați doar UN identificator unic (nu includeți atât `companyId` cât și `companyDomain`)
 * Pentru membrii spațiului de lucru, folosiți **emailul** (nu numele)
@@ -217,7 +217,7 @@ Importați partea "unu" înaintea părții "mulți":
 
 Consultați [Cum să importați relații](/ro/user-guide/data-migration/how-tos/import-relations-between-objects-via-csv) pentru instrucțiuni detaliate.
 
-## Pasul 6: Asigurați-vă că câmpurile există în Twenty {#step-6-ensure-fields-exist-in-twenty}
+## Pasul 6: Asigurați-vă că câmpurile există în ENJAZ FORCE {#step-6-ensure-fields-exist-in-twenty}
 
 Importul creează **înregistrări**, nu **câmpuri**. Toate câmpurile pe care doriți să le importați trebuie să existe deja în modelul de date.
 

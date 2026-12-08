@@ -7,7 +7,7 @@ export const WorkspaceIcon = ({
 }: {
   workspace: Agenda['workspace'] | null;
 }) => {
-  const workspaceName = workspace?.name ?? 'Twenty';
+  const workspaceName = workspace?.name ?? 'ENJAZ FORCE';
 
   return (
     <span aria-hidden="true" className="workspace-avatar">

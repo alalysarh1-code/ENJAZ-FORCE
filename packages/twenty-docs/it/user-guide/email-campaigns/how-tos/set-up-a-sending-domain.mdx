@@ -7,18 +7,18 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Le campagne provengono da un indirizzo sul tuo dominio, ad esempio `news@yourcompany.com`. Prima che Twenty possa inviare messaggi da questo indirizzo, Gmail, Outlook e altri provider devono dimostrare che possiedi il dominio. Aggiungi questa prova come record DNS nel luogo in cui è gestito il tuo dominio.
+Le campagne provengono da un indirizzo sul tuo dominio, ad esempio `news@yourcompany.com`. Prima che ENJAZ FORCE possa inviare messaggi da questo indirizzo, Gmail, Outlook e altri provider devono dimostrare che possiedi il dominio. Aggiungi questa prova come record DNS nel luogo in cui è gestito il tuo dominio.
 
-Creerai l'indirizzo in Twenty, aggiungerai i record DNS e poi li verificherai.
+Creerai l'indirizzo in ENJAZ FORCE, aggiungerai i record DNS e poi li verificherai.
 
 Rispondi solo da una posta in arrivo condivisa, non inviare campagne? È possibile saltare i record di disiscrizione. Vedi [Canali Email](/it/user-guide/calendar-emails/capabilities/email-channels).
 
 <Note>
-  I record di Twenty utilizzano i propri nomi host, ad esempio
+  I record di ENJAZ FORCE utilizzano i propri nomi host, ad esempio
   `twenty-bounce.yourcompany.com` e `links.yourcompany.com`. Non
   modificano i record da cui dipende la tua posta elettronica quotidiana, quindi puoi usare il tuo dominio
   principale. L'unica eccezione è DMARC, che si applica all'intero dominio.
-  Twenty lo suggerisce solo se non ne hai già uno.
+  ENJAZ FORCE lo suggerisce solo se non ne hai già uno.
 </Note>
 
 ## Prima di iniziare {#before-you-start}
@@ -28,27 +28,27 @@ Prima di iniziare, assicurati di disporre di:
 * **Accesso al tuo provider DNS**: l'azienda presso cui gestisci i record del tuo dominio, ad esempio Cloudflare, GoDaddy o Namecheap. Non è sempre l'azienda da cui hai acquistato il dominio.
 * **Il permesso Workspac** sul tuo ruolo in Venti.
 
-## Parte 1: crea l'indirizzo in Twenty {#part-1-create-the-address-in-twenty}
+## Parte 1: crea l'indirizzo in ENJAZ FORCE {#part-1-create-the-address-in-twenty}
 
-Il dominio di invio proviene da un canale email. Se hai già configurato una casella di posta condivisa in Twenty, il dominio è già presente. Passa alla Parte 2.
+Il dominio di invio proviene da un canale email. Se hai già configurato una casella di posta condivisa in ENJAZ FORCE, il dominio è già presente. Passa alla Parte 2.
 
 1. Vai a **Impostazioni → Comunicazione**.
 2. Fai clic su **Aggiungi canale email**.
 
 <img src="/images/user-guide/email-campaigns/channels-list.png" style={{ width: '100%' }} />
 
-3. In **Indirizzo email di origine**, inserisci l'indirizzo che desideri utilizzare, ad esempio `news@yourcompany.com`. Twenty usa la parte dopo `@` come dominio di invio.
+3. In **Indirizzo email di origine**, inserisci l'indirizzo che desideri utilizzare, ad esempio `news@yourcompany.com`. ENJAZ FORCE usa la parte dopo `@` come dominio di invio.
 4. In **Nome visualizzato**, inserisci il nome che le persone vedono nella loro casella di posta, ad esempio `Acme Newsletter`.
 5. Fai clic su **Salva**.
 
 <img src="/images/user-guide/email-campaigns/new-channel-form.png" style={{ width: '100%' }} />
 
-Twenty apre il canale. Scorri fino a **Dominio di invio**. Elenca i record DNS necessari, con un pulsante di copia accanto a ogni valore.
+ENJAZ FORCE apre il canale. Scorri fino a **Dominio di invio**. Elenca i record DNS necessari, con un pulsante di copia accanto a ogni valore.
 
 <img src="/images/user-guide/email-campaigns/sending-domain-records.png" style={{ width: '100%' }} />
 
 <Note>
-  Un dominio può essere verificato in un solo workspace Twenty. Twenty ti informa se
+  Un dominio può essere verificato in un solo workspace ENJAZ FORCE. ENJAZ FORCE ti informa se
   è già utilizzato altrove.
 </Note>
 
@@ -56,11 +56,11 @@ Twenty apre il canale. Scorri fino a **Dominio di invio**. Elenca i record DNS n
 
 | Gruppo                              | Record                                                                                                      | Cosa fa                                                                                                                                                                         |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Autenticazione del dominio**      | Tre record `CNAME` che terminano con `._domainkey`, più un record `MX` e un record `TXT` su `twenty-bounce` | Mostra che Twenty può inviare messaggi per il tuo dominio (DKIM e SPF). I record `twenty-bounce` inviano inoltre i rapporti di mancato recapito a Twenty.                       |
-| **Criterio DMARC**                  | Un record `TXT` su `_dmarc`                                                                                 | Indica ai provider cosa fare con la posta che non supera i controlli. Twenty lo elenca solo se non hai un record DMARC.                                                         |
+| **Autenticazione del dominio**      | Tre record `CNAME` che terminano con `._domainkey`, più un record `MX` e un record `TXT` su `twenty-bounce` | Mostra che ENJAZ FORCE può inviare messaggi per il tuo dominio (DKIM e SPF). I record `twenty-bounce` inviano inoltre i rapporti di mancato recapito an ENJAZ FORCE.                       |
+| **Criterio DMARC**                  | Un record `TXT` su `_dmarc`                                                                                 | Indica ai provider cosa fare con la posta che non supera i controlli. ENJAZ FORCE lo elenca solo se non hai un record DMARC.                                                         |
 | **Link per annullare l'iscrizione** | Due record `CNAME`, su `links` e `_acme-challenge.links`                                                    | Ospita la pagina di annullamento dell'iscrizione e i link tracciati sul tuo dominio, ad esempio `links.yourcompany.com`. Non puoi inviare campagne finché non viene verificato. |
 
-Aggiungi ogni record mostrato da Twenty. Gmail, Yahoo e Outlook rifiutano le email di massa non autenticate.
+Aggiungi ogni record mostrato dan ENJAZ FORCE. Gmail, Yahoo e Outlook rifiutano le email di massa non autenticate.
 
 <Warning>
   Se il tuo dominio dispone già di un record DMARC, mantienilo. Non aggiungerne un altro:
@@ -69,13 +69,13 @@ Aggiungi ogni record mostrato da Twenty. Gmail, Yahoo e Outlook rifiutano le ema
 
 ## Parte 3: aggiungi i record presso il tuo provider DNS {#part-3-add-the-records-at-your-dns-provider}
 
-Per ogni record, aggiungi una nuova voce presso il tuo provider DNS e copia questi valori da Twenty:
+Per ogni record, aggiungi una nuova voce presso il tuo provider DNS e copia questi valori dan ENJAZ FORCE:
 
 * **Tipo**: `CNAME`, `MX` o `TXT`.
 * **Nome**: talvolta denominato **Host**.
 * **Valore**: talvolta denominato **Destinazione**, **Indica**, **Contenuto** o **Risposta**.
 
-Per il record `MX`, Twenty mostra la priorità prima del valore, ad esempio `10 feedback-smtp.eu-central-1.amazonses.com`. La maggior parte dei provider dispone di un campo **Priorità** separato. Inserisci `10` lì e il resto nel valore.
+Per il record `MX`, ENJAZ FORCE mostra la priorità prima del valore, ad esempio `10 feedback-smtp.eu-central-1.amazonses.com`. La maggior parte dei provider dispone di un campo **Priorità** separato. Inserisci `10` lì e il resto nel valore.
 
 <Warning>
   Molti provider aggiungono automaticamente il tuo dominio alla fine di **Nome**. Se il tuo provider
@@ -84,7 +84,7 @@ Per il record `MX`, Twenty mostra la priorità prima del valore, ad esempio `10 
   diventa `twenty-bounce.yourcompany.com.yourcompany.com` e non verrà verificato.
 </Warning>
 
-Segui le istruzioni del tuo provider, utilizzando i valori di Twenty:
+Segui le istruzioni del tuo provider, utilizzando i valori di ENJAZ FORCE:
 
 | Provider           | La relativa guida                                                                                                                                                     | Attenzione a                                                                                                                |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
@@ -113,18 +113,18 @@ Se il tuo provider non è elencato, cerca **DNS**, **record DNS**, **editor di z
 
 ## Parte 4: verifica {#part-4-verify}
 
-Twenty controlla i tuoi record ogni ora. Per controllare ora, fai clic su **Controlla verifica** in **Dominio di invio**.
+ENJAZ FORCE controlla i tuoi record ogni ora. Per controllare ora, fai clic su **Controlla verifica** in **Dominio di invio**.
 
-Le modifiche DNS di solito diventano effettive entro un'ora, ma alcuni provider impiegano fino a 48 ore. Il dominio passa da **In attesa** a **Verificato** quando Twenty trova i record di autenticazione. Anche il **Link per annullare l'iscrizione** deve mostrare **Verificato** prima che tu possa inviare campagne.
+Le modifiche DNS di solito diventano effettive entro un'ora, ma alcuni provider impiegano fino a 48 ore. Il dominio passa da **In attesa** a **Verificato** quando ENJAZ FORCE trova i record di autenticazione. Anche il **Link per annullare l'iscrizione** deve mostrare **Verificato** prima che tu possa inviare campagne.
 
 <img src="/images/user-guide/email-campaigns/sending-domain-verified.png" style={{ width: '100%' }} />
 
-La riga **Criterio DMARC** mostra sempre **Non impostato**. È previsto: Twenty suggerisce il record ma non lo controlla.
+La riga **Criterio DMARC** mostra sempre **Non impostato**. È previsto: ENJAZ FORCE suggerisce il record ma non lo controlla.
 
 ## Risoluzione dei problemi {#troubleshooting}
 
 <Accordion title="Il dominio resta In attesa per ore">
-  Apri il tuo provider DNS e confronta ogni **Nome** con il valore in Twenty.
+  Apri il tuo provider DNS e confronta ogni **Nome** con il valore in ENJAZ FORCE.
   Il problema più comune è che il provider abbia aggiunto il tuo dominio una seconda volta, come
   descritto nella Parte 3. Verifica anche di aver aggiunto i record nel luogo in cui il tuo DNS è
   effettivamente ospitato. I record nel pannello del tuo registrar non producono alcun effetto se i tuoi server dei
@@ -133,7 +133,7 @@ La riga **Criterio DMARC** mostra sempre **Non impostato**. È previsto: Twenty 
 
 <Accordion title="Cloudflare: i record sono presenti ma non vengono mai verificati">
   Imposta ogni `CNAME` su **Solo DNS**. Con la nuvola arancione attiva, Cloudflare
-  restituisce i propri server anziché il valore fornito da Twenty.
+  restituisce i propri server anziché il valore fornito dan ENJAZ FORCE.
 </Accordion>
 
 <Accordion title="Il dominio mostra Non riuscito">
@@ -142,13 +142,13 @@ La riga **Criterio DMARC** mostra sempre **Non impostato**. È previsto: Twenty 
 </Accordion>
 
 <Accordion title="Il dominio mostra Errore temporaneo">
-  Il tuo provider DNS non ha risposto quando Twenty ha effettuato il controllo. Twenty continua a controllare
+  Il tuo provider DNS non ha risposto quando ENJAZ FORCE ha effettuato il controllo. ENJAZ FORCE continua a controllare
   ogni ora, quindi di solito il problema si risolve da solo.
 </Accordion>
 
 <Accordion title="L'autenticazione è verificata, ma il link per annullare l'iscrizione resta In attesa">
   I due record per annullare l'iscrizione vengono controllati separatamente e possono richiedere più tempo perché
-  Twenty crea anche un certificato sicuro per essi. Verifica che entrambi i record `CNAME`
+  ENJAZ FORCE crea anche un certificato sicuro per essi. Verifica che entrambi i record `CNAME`
   esistano, su `links` e `_acme-challenge.links`, quindi attendi fino
   a un'ora.
 </Accordion>

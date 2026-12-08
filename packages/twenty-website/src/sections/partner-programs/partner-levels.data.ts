@@ -32,7 +32,7 @@ export const PARTNER_LEVELS: readonly PartnerLevel[] = [
   {
     label: msg`Level 01`,
     title: msg`Integrator`,
-    tagline: msg`You implement Twenty for clients you bring yourself.`,
+    tagline: msg`You implement ENJAZ FORCE for clients you bring yourself.`,
     headline: msg`20%`,
     headlineSuffix: msg`of seat revenue`,
     perksIntro: msg`Includes`,
@@ -64,12 +64,12 @@ export const PARTNER_LEVELS: readonly PartnerLevel[] = [
       {
         icon: IconBriefcase,
         title: msg`Client briefs`,
-        description: msg`From companies looking for a Twenty partner`,
+        description: msg`From companies looking for an ENJAZ FORCE partner`,
       },
       {
         icon: IconUserCircle,
         title: msg`A directory profile`,
-        description: msg`Listed in the Twenty partner directory`,
+        description: msg`Listed in the ENJAZ FORCE partner directory`,
       },
       {
         icon: IconPercentage,
@@ -77,6 +77,6 @@ export const PARTNER_LEVELS: readonly PartnerLevel[] = [
         description: msg`Clients from briefs do not earn a commission`,
       },
     ],
-    requirement: msg`For partners with extensive experience implementing Twenty`,
+    requirement: msg`For partners with extensive experience implementing ENJAZ FORCE`,
   },
 ];

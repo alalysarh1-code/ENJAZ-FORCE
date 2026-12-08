@@ -14,7 +14,7 @@
 
 ## Billing
 
-Metered in Twenty credits based on the bot's actual recording time, prorated by
+Metered in ENJAZ FORCE credits based on the bot's actual recording time, prorated by
 duration — **$1.00 per recording-hour** (1 credit). No recording — opted out,
 canceled, or no-show — means no charge.
 
@@ -102,5 +102,5 @@ app settings. Webex and GoTo Meeting do not support bot chat messages.
 
 - **Needs a synced calendar + video link** — ad-hoc calls that were never on
   your Google, Outlook, or CalDAV calendar aren't recorded.
-- **Your copy is yours** — Twenty stores its own video, audio, and transcript,
+- **Your copy is yours** — ENJAZ FORCE stores its own video, audio, and transcript,
   so they stay available after the source media expires.

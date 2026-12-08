@@ -13,7 +13,7 @@ export const LOCAL_UPGRADE_COMMAND_DEFINITION: LocalCommandDefinition = {
     {
       name: 'version',
       description:
-        'Twenty version or image tag (default: engines.twenty, then latest)',
+        'ENJAZ FORCE version or image tag (default: engines.twenty, then latest)',
       required: false,
     },
   ],

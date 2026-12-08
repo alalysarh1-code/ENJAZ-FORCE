@@ -7,7 +7,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Funcțiile de logică sunt funcții TypeScript pe partea de server care rulează pe platforma Twenty. Acestea pot fi declanșate de solicitări HTTP, programări cron sau evenimente din baza de date — și pot fi, de asemenea, expuse ca instrumente pentru agenți AI.
+Funcțiile de logică sunt funcții TypeScript pe partea de server care rulează pe platforman ENJAZ FORCE. Acestea pot fi declanșate de solicitări HTTP, programări cron sau evenimente din baza de date — și pot fi, de asemenea, expuse ca instrumente pentru agenți AI.
 
 <AccordionGroup>
 <Accordion title="defineLogicFunction" description="Definiți funcții logice și declanșatoarele acestora">
@@ -85,7 +85,7 @@ Puteți urmări jurnalele cu:
 twenty app logs
 ```
 
-Twenty înlocuiește valoarea fiecărei variabile secrete, așa cum este scrisă sau cu caractere escape JSON, precum și orice are forma unui JSON Web Token (ceea ce include tokenurile de acces pe care le injectează, inclusiv cele din rulări anterioare), cu `[REDACTED]` în jurnalele și erorile unei funcții. O valoare de variabilă mai scurtă de 8 caractere este lăsată așa cum este scrisă. Alte codificări, cum ar fi base64, nu sunt detectate, așa că nu înregistrați un secret într-o altă formă. Datele returnate de o funcție nu sunt modificate.
+ENJAZ FORCE înlocuiește valoarea fiecărei variabile secrete, așa cum este scrisă sau cu caractere escape JSON, precum și orice are forma unui JSON Web Token (ceea ce include tokenurile de acces pe care le injectează, inclusiv cele din rulări anterioare), cu `[REDACTED]` în jurnalele și erorile unei funcții. O valoare de variabilă mai scurtă de 8 caractere este lăsată așa cum este scrisă. Alte codificări, cum ar fi base64, nu sunt detectate, așa că nu înregistrați un secret într-o altă formă. Datele returnate de o funcție nu sunt modificate.
 
 </Note>
 
@@ -192,7 +192,7 @@ Pe gazda spațiului de lucru (`/s/`) și pe rutele serverului, antetele de răsp
 
 #### Unde rulează paginile rutelor
 
-Fiecare răspuns al unei rute conține `X-Content-Type-Options: nosniff`, astfel încât o rută încărcată ca script sau foaie de stil trebuie să declare un tip de conținut JavaScript sau CSS. Majoritatea conțin și o politică de sandbox, care izolează paginile returnate de rutele dvs. de aplicația Twenty și de alte aplicații:
+Fiecare răspuns al unei rute conține `X-Content-Type-Options: nosniff`, astfel încât o rută încărcată ca script sau foaie de stil trebuie să declare un tip de conținut JavaScript sau CSS. Majoritatea conțin și o politică de sandbox, care izolează paginile returnate de rutele dvs. de aplicațian ENJAZ FORCE și de alte aplicații:
 
 ```
 Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads
@@ -203,7 +203,7 @@ O pagină izolată în sandbox păstrează scripturile, formularele, ferestrele 
 | Unde este servită ruta                                                                                          | Antete de răspuns                    | Mediu sandbox |
 | --------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ------------- |
 | `/s/` pe gazda spațiului de lucru și rutele serverului                                                          | Lista de elemente permise de mai sus | Da            |
-| Domeniul funcțiilor spațiului de lucru (`https://\<workspace>.withtwenty.com` pe Twenty Cloud) | Toate                                | Da            |
+| Domeniul funcțiilor spațiului de lucru (`https://\<workspace>.withtwenty.com` pe ENJAZ FORCE Cloud) | Toate                                | Da            |
 | Un domeniu personalizat validat al aplicației dvs.                                                              | Toate                                | Nu            |
 
 Un domeniu personalizat aparține unei singure aplicații. Înregistrați-l în **Setări → Aplicații → aplicația dvs. → Domeniu personalizat**, adăugați înregistrările DNS afișate acolo și așteptați până când este validat. De atunci, `TWENTY_FUNCTIONS_URL` indică spre acesta, astfel încât linkurile create cu `RestApiClient` sau `resolveUrl` utilizează acel domeniu.
@@ -328,7 +328,7 @@ Endpoint-ul este accesibil la:
 POST https://your-twenty-server.com/webhooks/server/:applicationRegistrationId/:resolverLogicFunctionUniversalIdentifier
 ```
 
-Primul segment este ID-ul înregistrării aplicației dvs., iar al doilea este `universalIdentifier` al resolver-ului din manifestul dvs. O rută se rezolvă doar către un resolver al acelei înregistrări, în spațiul de lucru al proprietarului. Când aplicația dvs. înregistrează webhook-ul propriu-zis, construiți URL-ul dintr-o funcție logică folosind `getServerRouteUrl`; Twenty injectează URL-ul de bază al rutelor de server ale aplicației dvs. ca `TWENTY_SERVER_ROUTES_URL`:
+Primul segment este ID-ul înregistrării aplicației dvs., iar al doilea este `universalIdentifier` al resolver-ului din manifestul dvs. O rută se rezolvă doar către un resolver al acelei înregistrări, în spațiul de lucru al proprietarului. Când aplicația dvs. înregistrează webhook-ul propriu-zis, construiți URL-ul dintr-o funcție logică folosind `getServerRouteUrl`; ENJAZ FORCE injectează URL-ul de bază al rutelor de server ale aplicației dvs. ca `TWENTY_SERVER_ROUTES_URL`:
 
 ```ts
 import { getServerRouteUrl } from 'twenty-sdk/utils';
@@ -401,7 +401,7 @@ const handler = async (event: RoutePayload) => {
   comparație în timp constant.
 </Warning>
 
-**Tokenuri Bearer.** Unii furnizori, precum Microsoft Bot Framework, semnează fiecare solicitare cu un JWT în antetul `Authorization` în locul unui antet de semnătură. O rută de server poate lista `authorization` în `forwardedRequestHeaders` pentru a-l primi, iar resolverul îl verifică la fel ca orice altă semnătură. Platforma elimină antetul dacă acesta conține un token emis de Twenty, astfel încât o rută de server nu primește niciodată o sesiune Twenty. `cookie` și `proxy-authorization` nu sunt niciodată redirecționate, iar rutele HTTP nu pot redirecționa niciunul dintre aceste trei anteturi.
+**Tokenuri Bearer.** Unii furnizori, precum Microsoft Bot Framework, semnează fiecare solicitare cu un JWT în antetul `Authorization` în locul unui antet de semnătură. O rută de server poate lista `authorization` în `forwardedRequestHeaders` pentru a-l primi, iar resolverul îl verifică la fel ca orice altă semnătură. Platforma elimină antetul dacă acesta conține un token emis de ENJAZ FORCE, astfel încât o rută de server nu primește niciodată o sesiune ENJAZ FORCE. `cookie` și `proxy-authorization` nu sunt niciodată redirecționate, iar rutele HTTP nu pot redirecționa niciunul dintre aceste trei anteturi.
 
 Pentru semnăturile cererilor, majoritatea furnizorilor semnează cu HMAC-SHA256; părțile care diferă sunt numele headerului, codificarea digestului și șirul de payload semnat. Câteva exemple:
 
@@ -693,14 +693,14 @@ Funcțiile ajutătoare SDK care accesează propriile resurse ale aplicației dvs
 
 Funcțiile logice pot fi expuse în două locuri, fiecare cu propriul declanșator:
 
-* **`toolTriggerSettings`** — face funcția descoperibilă de către funcționalitățile AI ale Twenty (chat, MCP, apelarea de funcții). Folosește JSON Schema standard, formatul pe care LLM-urile îl înțeleg nativ.
-* **`workflowActionTriggerSettings`** — determină ca funcția să apară ca un pas în constructorul vizual de fluxuri de lucru. Folosește `InputSchema` bogat al Twenty, astfel încât constructorul să poată afișa editori de câmp adecvați, selectoare de variabile și etichete.
+* **`toolTriggerSettings`** — face funcția descoperibilă de către funcționalitățile AI ale ENJAZ FORCE (chat, MCP, apelarea de funcții). Folosește JSON Schema standard, formatul pe care LLM-urile îl înțeleg nativ.
+* **`workflowActionTriggerSettings`** — determină ca funcția să apară ca un pas în constructorul vizual de fluxuri de lucru. Folosește `InputSchema` bogat al ENJAZ FORCE, astfel încât constructorul să poată afișa editori de câmp adecvați, selectoare de variabile și etichete.
 
 O funcție poate opta pentru una, cealaltă sau ambele. Acestea stau alături de `cronTriggerSettings`, `eventTriggerSettings` și `httpRouteTriggerSettings` — același tipar, aceeași formă.
 
 <Note>
   **Relația cu acțiunea Code din fluxul de lucru.** Acțiunea integrată **Code** din
-  constructorul de fluxuri de lucru este ea însăși o funcție logică — Twenty creează câte una pentru fiecare pas Code
+  constructorul de fluxuri de lucru este ea însăși o funcție logică — ENJAZ FORCE creează câte una pentru fiecare pas Code
   și afișează editorul acesteia inline. `workflowActionTriggerSettings` este modul în care
   transformați acel cod inline, de unică folosință, într-o acțiune **reutilizabilă**: definiți funcția
   o singură dată în aplicația dvs. și devine selectabilă în orice flux de lucru, în loc să fie
@@ -744,7 +744,7 @@ export default defineLogicFunction({
 Puncte cheie:
 
 * O funcție poate combina suprafețele — declară atât `toolTriggerSettings`, cât și `workflowActionTriggerSettings` pentru a o expune atât în chat, cât și în constructorul de fluxuri de lucru.
-* `toolTriggerSettings.inputSchema` și `workflowActionTriggerSettings.inputSchema` sunt ambele opționale. Când sunt omise, generatorul de manifest le deduce din codul sursă al handlerului (JSON Schema pentru instrumentul AI, `InputSchema` al Twenty pentru acțiunea de flux de lucru). Furnizează unul în mod explicit atunci când dorești o tipizare mai bogată — de exemplu, cu câmpuri compatibile cu `FieldMetadataType`, precum `CURRENCY` sau `RELATION` pentru constructorul de fluxuri de lucru, sau cu câmpuri `description` pe care agentul AI le poate citi:
+* `toolTriggerSettings.inputSchema` și `workflowActionTriggerSettings.inputSchema` sunt ambele opționale. Când sunt omise, generatorul de manifest le deduce din codul sursă al handlerului (JSON Schema pentru instrumentul AI, `InputSchema` al ENJAZ FORCE pentru acțiunea de flux de lucru). Furnizează unul în mod explicit atunci când dorești o tipizare mai bogată — de exemplu, cu câmpuri compatibile cu `FieldMetadataType`, precum `CURRENCY` sau `RELATION` pentru constructorul de fluxuri de lucru, sau cu câmpuri `description` pe care agentul AI le poate citi:
 
 ```ts
 export default defineLogicFunction({
@@ -768,7 +768,7 @@ export default defineLogicFunction({
 });
 ```
 
-Pentru a declara parametrii **o singură dată** și a deservi ambele suprafețe, definește o singură schemă JSON (`InputJsonSchema`) și convertește-o pentru acțiunea din fluxul de lucru cu `jsonSchemaToInputSchema` din `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` primește direct schema JSON, în timp ce `workflowActionTriggerSettings.inputSchema` necesită `InputSchema` al Twenty:
+Pentru a declara parametrii **o singură dată** și a deservi ambele suprafețe, definește o singură schemă JSON (`InputJsonSchema`) și convertește-o pentru acțiunea din fluxul de lucru cu `jsonSchemaToInputSchema` din `twenty-sdk/logic-function`. `toolTriggerSettings.inputSchema` primește direct schema JSON, în timp ce `workflowActionTriggerSettings.inputSchema` necesită `InputSchema` al ENJAZ FORCE:
 
 ```ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -899,7 +899,7 @@ Atât `input`, cât și `output` sunt tipizate ca `Record\<string, unknown>`, a�
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `label`        | Numele afișat pentru acțiune în selectorul de pași al constructorului de fluxuri de lucru. Implicit, este `name` al funcției.                                                                     |
 | `icon`         | Pictograma afișată lângă acțiune (un nume `tabler-icons`, de ex. `IconBuilding`).                                                                                                                 |
-| `inputSchema`  | `InputSchema` avansat al Twenty — ceea ce constructorul afișează ca câmpuri configurabile (cu selectoare de variabile). Opțional; dedus din handler atunci când este omis.                        |
+| `inputSchema`  | `InputSchema` avansat al ENJAZ FORCE — ceea ce constructorul afișează ca câmpuri configurabile (cu selectoare de variabile). Opțional; dedus din handler atunci când este omis.                        |
 | `outputSchema` | Declară structura returnată de handler, astfel încât **pașii următori să poată mapa la câmpurile de ieșire ale acesteia**. Opțional; fără acesta, ieșirea este expusă ca o singură valoare opacă. |
 
 Reunind totul — o funcție expusă ca o acțiune de flux de lucru, cu o ieșire declarată astfel încât pașii următori să poată face referire la `taskId`:
@@ -1032,7 +1032,7 @@ const handler = async (params: { parentMessageId?: string }) => {
 </Note>
 
 <Note>
-**Adrese de serviciu.** `isWorkEmail(address)` din `twenty-sdk/email` diferențiază o adresă de companie de una personală, folosind aceeași listă de furnizori de e-mail gratuit și temporar pe care o utilizează Twenty. Are propria intrare deoarece lista respectivă are aproximativ 240 KB, astfel încât doar funcțiile care o importă o includ în pachet:
+**Adrese de serviciu.** `isWorkEmail(address)` din `twenty-sdk/email` diferențiază o adresă de companie de una personală, folosind aceeași listă de furnizori de e-mail gratuit și temporar pe care o utilizează ENJAZ FORCE. Are propria intrare deoarece lista respectivă are aproximativ 240 KB, astfel încât doar funcțiile care o importă o includ în pachet:
 
 ```ts
 import { isWorkEmail } from 'twenty-sdk/email';
@@ -1051,7 +1051,7 @@ Domeniul este comparat exact așa cum este scris, deci mai întâi transformă a
 
 ## Verificare de sănătate a aplicației. {#health-check}
 
-Declară o verificare de sănătate cu `defineHealthCheck` pentru a raporta dacă aplicația ta poate rula efectiv. Este pentru lucruri pe care numai aplicația le poate ști: o cheie prezentă, dar revocată, un cont cu planul greșit, un webhook care nu a fost niciodată înregistrat. Ceea ce Twenty poate vedea singur — o variabilă obligatorie pe care nimeni nu a completat-o — este acoperit de [`isRequired`](/ro/developers/extend/apps/config/application) și nu necesită cod.
+Declară o verificare de sănătate cu `defineHealthCheck` pentru a raporta dacă aplicația ta poate rula efectiv. Este pentru lucruri pe care numai aplicația le poate ști: o cheie prezentă, dar revocată, un cont cu planul greșit, un webhook care nu a fost niciodată înregistrat. Ceea ce ENJAZ FORCE poate vedea singur — o variabilă obligatorie pe care nimeni nu a completat-o — este acoperit de [`isRequired`](/ro/developers/extend/apps/config/application) și nu necesită cod.
 
 Rulează pe partea de server, deci citește variabile secrete ca orice altă funcție logică. O verificare a spațiului de lucru nu are pe nimeni în spatele ei, deci handler-ul nu are nevoie de argumente.
 
@@ -1087,9 +1087,9 @@ Rezultatul este o uniune discriminată, nu un boolean:
 | `status`      | Da                                     | `OK` atunci când nu există nimic de raportat, altfel `SUCCESS`, `INFO`, `WARNING`, `ERROR` sau `NEUTRAL`                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `titlu`       | Pentru fiecare stare, cu excepția `OK` | Prima linie a bannerului de pe pagina de setări a aplicației                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `description` | Nu                                     | O a doua linie sub titlu, despre ce trebuie făcut în această privință                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| `acțiune`     | Nu                                     | `{ label, location }` pentru butonul bannerului. `location` este locul către care redirecționează butonul: o cale din Twenty, cum ar fi `/settings/billing`, opțional cu un hash pentru a selecta o filă, sau doar un hash, cum ar fi `#variables`, pentru a merge la o filă a propriei pagini de setări. Adăugați `/` și o secțiune la hash-ul acelei file, cum ar fi `#general/connections` pentru conexiunile aplicației, pentru a derula la acea secțiune și a o evidenția; omiteți locația pentru a ajunge la fila de configurare a aplicației |
+| `acțiune`     | Nu                                     | `{ label, location }` pentru butonul bannerului. `location` este locul către care redirecționează butonul: o cale din ENJAZ FORCE, cum ar fi `/settings/billing`, opțional cu un hash pentru a selecta o filă, sau doar un hash, cum ar fi `#variables`, pentru a merge la o filă a propriei pagini de setări. Adăugați `/` și o secțiune la hash-ul acelei file, cum ar fi `#general/connections` pentru conexiunile aplicației, pentru a derula la acea secțiune și a o evidenția; omiteți locația pentru a ajunge la fila de configurare a aplicației |
 
-`OK` nu afișează deloc un banner; orice altă stare redă titlul într-un banner colorat în funcție de aceasta, așa că alege-o pe cea care corespunde măsurii în care persoana trebuie să acționeze. Stările sunt propriile `ApplicationHealthStatus` ale Twenty, astfel încât șirul simplu și membrul enum sunt interschimbabile:
+`OK` nu afișează deloc un banner; orice altă stare redă titlul într-un banner colorat în funcție de aceasta, așa că alege-o pe cea care corespunde măsurii în care persoana trebuie să acționeze. Stările sunt propriile `ApplicationHealthStatus` ale ENJAZ FORCE, astfel încât șirul simplu și membrul enum sunt interschimbabile:
 
 ```ts
 import { ApplicationHealthStatus } from 'twenty-sdk/define';
@@ -1100,11 +1100,11 @@ return {
 };
 ```
 
-Twenty rulează verificarea când se deschide pagina de setări a aplicației și afișează rezultatul acolo într-un banner. Nu se stochează nimic, astfel încât ceea ce raportezi este întotdeauna ceea ce a returnat verificarea tocmai efectuată.
+ENJAZ FORCE rulează verificarea când se deschide pagina de setări a aplicației și afișează rezultatul acolo într-un banner. Nu se stochează nimic, astfel încât ceea ce raportezi este întotdeauna ceea ce a returnat verificarea tocmai efectuată.
 
-O verificare care aruncă o excepție, expiră sau returnează o structură pe care Twenty nu o poate citi este tratată ca fiind **necunoscută**, niciodată ca o eroare, și nu se afișează niciun banner. O indisponibilitate a unui serviciu terț nu ar trebui să coloreze în roșu fiecare aplicație instalată — dacă ar face-o, oamenii ar învăța să ignore semnalul.
+O verificare care aruncă o excepție, expiră sau returnează o structură pe care ENJAZ FORCE nu o poate citi este tratată ca fiind **necunoscută**, niciodată ca o eroare, și nu se afișează niciun banner. O indisponibilitate a unui serviciu terț nu ar trebui să coloreze în roșu fiecare aplicație instalată — dacă ar face-o, oamenii ar învăța să ignore semnalul.
 
-Locația trebuie să rămână în Twenty, deci începe cu `/` sau `#`: una externă, relativă la protocol sau relativă își pierde butonul în loc să devină o redirecționare în altă parte. Butonul este, de asemenea, eliminat atunci când aplicația nu raportează nicio locație și nu are nicio filă de configurare la care să revină, astfel încât o verificare a unei aplicații fără variabile și fără elemente de meniu de setări îi afișează titlul fără un buton inactiv.
+Locația trebuie să rămână în ENJAZ FORCE, deci începe cu `/` sau `#`: una externă, relativă la protocol sau relativă își pierde butonul în loc să devină o redirecționare în altă parte. Butonul este, de asemenea, eliminat atunci când aplicația nu raportează nicio locație și nu are nicio filă de configurare la care să revină, astfel încât o verificare a unei aplicații fără variabile și fără elemente de meniu de setări îi afișează titlul fără un buton inactiv.
 
 ### Verificarea configurației fiecărui membru
 
@@ -1137,7 +1137,7 @@ export default defineHealthCheck({
 O verificare a membrului rulează atunci când un membru deschide aplicația în pagina sa de **preferințe Apps**, iar numai acel membru îi vede bannerul. Rulează ca acel membru: handler-ul primește `{ userWorkspaceId }` din sesiunea autentificată, iar variabilele cu domeniu de utilizator își păstrează valorile. Obiectul parametrului și ID-ul sunt obligatorii pentru acest mod. Nu rulează în setările aplicației pentru spațiul de lucru. Transmiteți `userWorkspaceId` la `listConnections()` pentru ca aceasta să returneze numai conexiunile acelui membru. O conexiune a cărei reîmprospătare a tokenului eșuează este omisă din listă, deci „nicio conexiune” acoperă și „reconectare”. Un buton fără `location` duce la fila Prezentare generală a aplicației din pagina respectivă.
 
 <Note>
-  Verificările membrilor necesită Twenty 2.55.0 sau o versiune ulterioară. **Preferințele Apps** nu sunt încă activate
+  Verificările membrilor necesită ENJAZ FORCE 2.55.0 sau o versiune ulterioară. **Preferințele Apps** nu sunt încă activate
   în fiecare spațiu de lucru: acolo unde nu sunt, o verificare a membrului nu rulează niciodată.
 </Note>
 
@@ -1162,7 +1162,7 @@ await createTimelineActivity({
 });
 ```
 
-Twenty convertește identificatorii universali în ID-urile metadatelor specifice instalării, validează că tipul de activitate pe cronologie aparține aplicației apelante și captează metadatele sale de prezentare în noua activitate.
+ENJAZ FORCE convertește identificatorii universali în ID-urile metadatelor specifice instalării, validează că tipul de activitate pe cronologie aparține aplicației apelante și captează metadatele sale de prezentare în noua activitate.
 
 Parametrii de intrare obligatorii sunt `timelineActivityTypeUniversalIdentifier`, `targetObjectUniversalIdentifier` și `targetRecordId`. De asemenea, puteți furniza `happensAt` și `properties`. `happensAt` controlează poziția și ora afișată a evenimentului pe cronologie; în mod implicit, este momentul creării.
 
@@ -1183,7 +1183,7 @@ Rolul funcției logice trebuie să aibă permisiunea de scriere pentru obiectul 
 
 ## Clienți API tipizați (twenty-client-sdk) {#typed-api-clients-twenty-client-sdk}
 
-Pachetul `twenty-client-sdk` oferă doi clienți GraphQL tipați pentru a interacționa cu API-ul Twenty din funcțiile de logică și componentele Front.
+Pachetul `twenty-client-sdk` oferă doi clienți GraphQL tipați pentru a interacționa cu API-ul ENJAZ FORCE din funcțiile de logică și componentele Front.
 
 | Client              | Importați                    | Endpoint                                                            | Generat?                                    |
 | ------------------- | ---------------------------- | ------------------------------------------------------------------- | ------------------------------------------- |
@@ -1318,7 +1318,7 @@ const { objects } = await metadataClient.query({
 
 #### Încărcarea fișierelor
 
-`MetadataApiClient` include o metodă `uploadFile` pentru atașarea fișierelor la câmpuri de tip fișier. Fișierul ajunge direct în stocarea de fișiere a Twenty: API-ul emite o destinație de încărcare, clientul trimite octeții acolo, apoi API-ul confirmă încărcarea.
+`MetadataApiClient` include o metodă `uploadFile` pentru atașarea fișierelor la câmpuri de tip fișier. Fișierul ajunge direct în stocarea de fișiere an ENJAZ FORCE: API-ul emite o destinație de încărcare, clientul trimite octeții acolo, apoi API-ul confirmă încărcarea.
 
 ```ts
 import { MetadataApiClient } from 'twenty-client-sdk/metadata';
@@ -1352,10 +1352,10 @@ Puncte cheie:
 </AccordionGroup>
 
 <Note>
-  Când codul dvs. rulează pe Twenty (funcții de logică sau componente Front), platforma injectează acreditările ca variabile de mediu:
+  Când codul dvs. rulează pe ENJAZ FORCE (funcții de logică sau componente Front), platforma injectează acreditările ca variabile de mediu:
 
-* `TWENTY_API_URL` — URL-ul de bază al API-ului Twenty
-* `TWENTY_INTERNAL_API_URL`: adresa privată a Twenty. Numai funcțiile logice și numai atunci când operatorul setează `SERVER_INTERNAL_URL`, de exemplu, în spatele unui proxy de autentificare. Clienții îl folosesc automat, inclusiv `RestApiClient.resolveUrl`. Dacă apelezi API-ul direct, folosește-l când este setat și revino la `TWENTY_API_URL`. Construiește linkurile pe care le oferi browserelor sau altor servicii, precum URL-urile webhook, folosind `TWENTY_API_URL` sau `getServerRouteUrl`.
+* `TWENTY_API_URL` — URL-ul de bază al API-ului ENJAZ FORCE
+* `TWENTY_INTERNAL_API_URL`: adresa privată an ENJAZ FORCE. Numai funcțiile logice și numai atunci când operatorul setează `SERVER_INTERNAL_URL`, de exemplu, în spatele unui proxy de autentificare. Clienții îl folosesc automat, inclusiv `RestApiClient.resolveUrl`. Dacă apelezi API-ul direct, folosește-l când este setat și revino la `TWENTY_API_URL`. Construiește linkurile pe care le oferi browserelor sau altor servicii, precum URL-urile webhook, folosind `TWENTY_API_URL` sau `getServerRouteUrl`.
 * `TWENTY_APP_ACCESS_TOKEN` — Cheie cu durată scurtă pentru accesul implicit: rolul unei persoane se intersectează cu cel al aplicației dvs. atunci când cineva se află în spatele execuției, iar rolul propriu al aplicației dvs. atunci când nu se află nimeni. Persoana este cea care a declanșat execuția într-o funcție logică sau cea care privește pagina într-o componentă front-end.
 * `TWENTY_APP_APPLICATION_ACCESS_TOKEN` — Cheie cu durată scurtă, limitată numai la rolul propriu al aplicației dvs. Numai funcții logice, injectată întotdeauna acolo și utilizată de `runAs: 'application'`.
 

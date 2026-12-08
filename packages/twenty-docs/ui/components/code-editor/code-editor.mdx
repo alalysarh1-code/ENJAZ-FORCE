@@ -1,6 +1,6 @@
 ---
 title: CodeEditor
-description: Edit and display code in a Monaco editor styled with the Twenty theme.
+description: Edit and display code in a Monaco editor styled with the ENJAZ FORCE theme.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -11,7 +11,7 @@ import CodeEditorHeaderReference from '/snippets/ui/generated/components/code-ed
 
 ## Overview
 
-`CodeEditor` renders a [Monaco](https://microsoft.github.io/monaco-editor/) editor that follows the Twenty theme in light and dark mode. `CodeEditorHeader` adds a bar above it for a title, tabs, or actions. Both come from `twenty-ui/components/code-editor`, a separate entry point, so the rest of Twenty UI works without Monaco.
+`CodeEditor` renders a [Monaco](https://microsoft.github.io/monaco-editor/) editor that follows the ENJAZ FORCE theme in light and dark mode. `CodeEditorHeader` adds a bar above it for a title, tabs, or actions. Both come from `twenty-ui/components/code-editor`, a separate entry point, so the rest of ENJAZ FORCE UI works without Monaco.
 
 <StoryEmbed
   storyId="ui-components-codeeditor--display"
@@ -80,9 +80,9 @@ export const PayloadEditor = () => {
 
 `CodeEditorProps` includes the installed Monaco React editor contract. `onChange(value, event)` receives the content (`string | undefined`) and the original `IModelContentChangedEvent`, including changed ranges, version and undo/redo details. Guard an undefined value at the boundary where your application requires a string.
 
-`beforeMount(monaco)` runs after the Twenty theme is defined and before editor creation. `onMount(editor, monaco)` receives the editor instance after the selected theme is applied. `onValidate(markers)` receives Monaco diagnostics unchanged. `overrideServices` passes through to editor creation.
+`beforeMount(monaco)` runs after the ENJAZ FORCE theme is defined and before editor creation. `onMount(editor, monaco)` receives the editor instance after the selected theme is applied. `onValidate(markers)` receives Monaco diagnostics unchanged. `overrideServices` passes through to editor creation.
 
-A Twenty `Loader` shows until Monaco loads. Pass `loading` to customize that content, or set `isLoading` to keep it visible while your own data loads. `isLoading` unmounts an existing editor and follows Monaco React's model disposal rules.
+An ENJAZ FORCE `Loader` shows until Monaco loads. Pass `loading` to customize that content, or set `isLoading` to keep it visible while your own data loads. `isLoading` unmounts an existing editor and follows Monaco React's model disposal rules.
 
 ## Models and values
 
@@ -105,11 +105,11 @@ export const FileEditor = () => (
 
 ## Native integration
 
-`ref` points to the outer Twenty group div, which uses `display: contents` by default. This keeps the Monaco section in the parent's sizing and flex layout. The outer div has no measurable layout box.
+`ref` points to the outer ENJAZ FORCE group div, which uses `display: contents` by default. This keeps the Monaco section in the parent's sizing and flex layout. The outer div has no measurable layout box.
 
 Use `containerProps` for the outer div's native attributes, event handlers, class and style. Background, border, padding and dimensions require overriding its `display`. Prefer Monaco React's `wrapperProps` section for layout styles and a measurable native ref. `className` targets the editor-container div inside that section; use `onMount` for the Monaco editor instance.
 
-The Monaco React section contains its own loading content until the editor is ready. During initial bundled Monaco configuration or `isLoading`, Twenty renders a separate loader without `wrapperProps` or `className`. The outer `containerProps` and `ref` remain available in these states.
+The Monaco React section contains its own loading content until the editor is ready. During initial bundled Monaco configuration or `isLoading`, ENJAZ FORCE renders a separate loader without `wrapperProps` or `className`. The outer `containerProps` and `ref` remain available in these states.
 
 ```tsx
 import { useRef } from 'react';
@@ -173,9 +173,9 @@ Monaco React enables `automaticLayout` by default. If you disable it in `options
 
 Pass a localized `resizeLabel` to name the resize handle for screen readers.
 
-Twenty supplies font, formatting, scrollbar, minimap and padding defaults. `contentPadding="comfortable"` also widens the gap between line numbers and code. Caller `options` replace the corresponding defaults, including the whole `padding` object and `lineDecorationsWidth`.
+ENJAZ FORCE supplies font, formatting, scrollbar, minimap and padding defaults. `contentPadding="comfortable"` also widens the gap between line numbers and code. Caller `options` replace the corresponding defaults, including the whole `padding` object and `lineDecorationsWidth`.
 
-An explicit `theme` takes precedence over `options.theme`; otherwise the editor follows Twenty's light or dark theme. Define custom Monaco themes in `beforeMount`. Monaco themes are global, so changing one affects other Monaco editors on the same page. `transparentBackground` controls the Twenty wrapper appearance independently.
+An explicit `theme` takes precedence over `options.theme`; otherwise the editor follows ENJAZ FORCE's light or dark theme. Define custom Monaco themes in `beforeMount`. Monaco themes are global, so changing one affects other Monaco editors on the same page. `transparentBackground` controls the ENJAZ FORCE wrapper appearance independently.
 
 ## Validation
 

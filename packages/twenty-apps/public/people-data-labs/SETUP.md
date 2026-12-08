@@ -1,6 +1,6 @@
 # People Data Labs: self-hosting setup
 
-This guide is for Twenty **server admins**. It covers the People Data Labs API
+This guide is for ENJAZ FORCE **server admins**. It covers the People Data Labs API
 key the app needs.
 
 ## Server variables

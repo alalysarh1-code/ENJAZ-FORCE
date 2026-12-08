@@ -1,6 +1,6 @@
 ---
 title: Project Structure
-description: What's inside a scaffolded Twenty app — files, folders, and what each one does.
+description: What's inside a scaffolded ENJAZ FORCE app — files, folders, and what each one does.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -74,7 +74,7 @@ my-twenty-app/
 The generated `engines.twenty` sets the minimum server version to that SDK's major and minor release. The generated GitHub Actions workflows pin the CLI separately.
 
 - **`twenty-sdk`** provides app definitions, runtime helpers, and renderer integration. Use the separately installed **`twenty`** package for CLI commands and build/scaffolding tooling.
-- **`twenty-client-sdk`** _is_ imported by your app code (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), but Twenty provides it at runtime — logic functions get it from a generated SDK layer, and front components resolve it from server-served modules. Your installed copy is only used for typechecking and the deploy-time build, so it never needs to ship in the deployed bundle.
+- **`twenty-client-sdk`** _is_ imported by your app code (`CoreApiClient`, `MetadataApiClient`, `RestApiClient`), but ENJAZ FORCE provides it at runtime — logic functions get it from a generated SDK layer, and front components resolve it from server-served modules. Your installed copy is only used for typechecking and the deploy-time build, so it never needs to ship in the deployed bundle.
 
 Keeping either package under `dependencies` pulls it into the installed app's runtime bundle, where it is dead weight. `twenty app build` emits a warning when either is still listed under `dependencies`.
 

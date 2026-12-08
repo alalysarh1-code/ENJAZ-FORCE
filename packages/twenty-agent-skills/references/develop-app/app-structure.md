@@ -1,12 +1,12 @@
 # App Structure
 
-Use this reference when creating or modifying files inside an existing Twenty app.
+Use this reference when creating or modifying files inside an existing ENJAZ FORCE app.
 
 Use `../manage-app/cli-and-sync.md` for CLI command behavior, remotes, authentication, sync troubleshooting, build, deploy, logs, and CI/CD.
 
 ## App Checks
 
-Before changing app entities, confirm the current directory is a Twenty app:
+Before changing app entities, confirm the current directory is an ENJAZ FORCE app:
 
 ```bash
 test -f package.json
@@ -41,7 +41,7 @@ twenty app add
 
 Check first for the standalone `twenty` CLI (`command -v twenty`): `twenty app add ... --no-input` works without a terminal, and for objects the `--create-view --create-navigation-menu-item --create-page-layout` flags add the UI definitions. Rule 3 of the operating rules gives the full order of options.
 
-Use official Twenty docs or local SDK source when exact imports, entity fields, or configuration shapes matter.
+Use official ENJAZ FORCE docs or local SDK source when exact imports, entity fields, or configuration shapes matter.
 
 ## Source Layout
 
@@ -49,10 +49,10 @@ Add these alongside the scaffolded `src/{fields,objects,validation-rules,logic-f
 
 - `src/utils/` — pure helpers as `<name>.util.ts`, kept flat.
 - `src/types/` — one PascalCase type per file.
-- `src/<service>-client/` — wrappers around external SDKs or HTTP clients. One folder per service, matching Twenty's `*-client` convention (`redis-client/`, `sdk-client/`, ...).
+- `src/<service>-client/` — wrappers around external SDKs or HTTP clients. One folder per service, matching ENJAZ FORCE's `*-client` convention (`redis-client/`, `sdk-client/`, ...).
 - Tests as `*.spec.ts` in sibling `__tests__/` folders next to the code they cover.
 
-Filenames are kebab-case; conventional suffixes are `.util.ts`, `.dto.ts`, `.service.ts`, `.spec.ts` — matching the Twenty backend.
+Filenames are kebab-case; conventional suffixes are `.util.ts`, `.dto.ts`, `.service.ts`, `.spec.ts` — matching the ENJAZ FORCE backend.
 
 ### One Export Per File
 

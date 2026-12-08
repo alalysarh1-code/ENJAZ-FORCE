@@ -96,7 +96,7 @@ export function ComparePage({
             />
             <Button
               href="/pricing"
-              label={i18n._(msg`See Twenty pricing`)}
+              label={i18n._(msg`See ENJAZ FORCE pricing`)}
               variant="outlined"
             />
           </CtaRow>

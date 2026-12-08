@@ -330,7 +330,7 @@ describe('ingestLinkedinMessages', () => {
     );
   });
 
-  it('skips a group chat where nobody is in Twenty, even with All chats', async () => {
+  it('skips a group chat where nobody is in ENJAZ FORCE, even with All chats', async () => {
     await expect(ingest({ chat: GROUP_CHAT })).resolves.toMatchObject({
       ingestedMessageCount: 0,
     });
@@ -354,7 +354,7 @@ describe('ingestLinkedinMessages', () => {
     expect(mocks.ingestMessages).not.toHaveBeenCalled();
   });
 
-  it('imports a selected group chat even when nobody in it is in Twenty', async () => {
+  it('imports a selected group chat even when nobody in it is in ENJAZ FORCE', async () => {
     resolveCounterpartsLikeUnipile();
 
     await expect(
@@ -398,7 +398,7 @@ describe('ingestLinkedinMessages', () => {
     expect(mocks.ingestMessages).toHaveBeenCalledTimes(1);
   });
 
-  it('skips chats with nobody already in Twenty with Contacts only', async () => {
+  it('skips chats with nobody already in ENJAZ FORCE with Contacts only', async () => {
     await expect(
       ingest({
         settings: {

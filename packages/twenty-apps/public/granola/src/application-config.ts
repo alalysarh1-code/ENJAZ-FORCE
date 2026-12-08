@@ -12,7 +12,7 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.png',
-  author: 'Twenty',
+  author: 'ENJAZ FORCE',
   category: 'Productivity',
   websiteUrl: 'https://www.granola.ai',
   termsUrl: 'https://www.twenty.com/terms',

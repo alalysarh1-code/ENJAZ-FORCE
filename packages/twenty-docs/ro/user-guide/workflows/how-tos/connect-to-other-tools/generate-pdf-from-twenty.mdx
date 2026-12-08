@@ -1,5 +1,5 @@
 ---
-title: Generați un PDF din Twenty
+title: Generați un PDF din ENJAZ FORCE
 description: Creați un flux de lucru pentru a genera și atașa un PDF (de exemplu, o ofertă) la o înregistrare.
 ---
 
@@ -7,12 +7,12 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Generați sau preluați automat un PDF și atașați-l la o înregistrare în Twenty. Aceasta este utilizată frecvent pentru a crea oferte, facturi sau rapoarte care sunt asociate cu Companii, Oportunități sau alte obiecte.
+Generați sau preluați automat un PDF și atașați-l la o înregistrare în ENJAZ FORCE. Aceasta este utilizată frecvent pentru a crea oferte, facturi sau rapoarte care sunt asociate cu Companii, Oportunități sau alte obiecte.
 
 Acest flux de lucru folosește un **Manual Trigger** pentru ca utilizatorii să poată genera un PDF la cerere pentru orice înregistrare selectată. O **funcție logică** se ocupă de:
 
 1. Descărcarea PDF-ului dintr-un URL (de la un serviciu de generare PDF)
-2. Încărcarea fișierului în Twenty
+2. Încărcarea fișierului în ENJAZ FORCE
 3. Crearea unui atașament asociat înregistrării
 
 ## Cerințe {#prerequisites}
@@ -57,7 +57,7 @@ export const main = async (
   params: { companyId: string },
 ) => {
   const { companyId } = params;
-  // Replace with your Twenty GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
+  // Replace with your ENJAZ FORCE GraphQL endpoints (/metadata for metadata and files or /graphql for your records)
   // Cloud: https://api.twenty.com/graphql
   // Self-hosted: https://your-domain.com/graphql
 
@@ -319,6 +319,6 @@ Fiecare serviciu furnizează un API care returnează un URL PDF, pe care apoi î
 
 * [Declanșatoare ale fluxurilor de lucru](/ro/user-guide/workflows/capabilities/workflow-triggers)
 * [Funcții logice](/ro/user-guide/workflows/capabilities/workflow-actions#code)
-* [Generați o ofertă sau o factură din Twenty](/ro/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
+* [Generați o ofertă sau o factură din ENJAZ FORCE](/ro/user-guide/workflows/how-tos/connect-to-other-tools/generate-quote-or-invoice-from-twenty)
 
 <PageBanner illustration="card-page-tutorial-documents" />

@@ -65,8 +65,8 @@ export default async function CreatorProgramPage({
         <PartnerHero
           visualImageUrl={CREATORS_HERO_IMAGE_URL}
           badge={msg`Beta`}
-          heading={msg`Become a\n*Twenty creator*`}
-          body={msg`Create content or run a community. Earn 20% on every team you bring to Twenty, every month for a year.`}
+          heading={msg`Become a\n*ENJAZ FORCE creator*`}
+          body={msg`Create content or run a community. Earn 20% on every team you bring to ENJAZ FORCE, every month for a year.`}
           stats={CREATOR_HERO_STATS}
           statsNote={msg`Commission on Cloud Organization and Enterprise plans`}
           actions={
@@ -103,7 +103,7 @@ export default async function CreatorProgramPage({
           ]}
         />
         <ProgramStripSection
-          heading={msg`You implement Twenty *for your clients?*`}
+          heading={msg`You implement ENJAZ FORCE *for your clients?*`}
           action={
             <Button
               href="/partners/integrators"

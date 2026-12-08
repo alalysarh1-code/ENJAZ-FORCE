@@ -46,7 +46,7 @@ describe('parseTeamsAssistantRequest', () => {
   it('should strip the bot mention and keep other mentions as plain names', () => {
     const parsed = parseTeamsAssistantRequest(
       buildPayload({
-        text: '<at>Twenty</at> assign the Acme deal to <at>John Smith</at>\n',
+        text: '<at>ENJAZ FORCE</at> assign the Acme deal to <at>John Smith</at>\n',
         conversation: {
           id: '19:channel@thread.tacv2;messageid=1699999999999',
           conversationType: 'channel',
@@ -54,7 +54,7 @@ describe('parseTeamsAssistantRequest', () => {
         entities: [
           {
             type: 'mention',
-            text: '<at>Twenty</at>',
+            text: '<at>ENJAZ FORCE</at>',
             mentioned: { id: BOT_ID.toUpperCase() },
           },
           {
@@ -75,11 +75,11 @@ describe('parseTeamsAssistantRequest', () => {
   it('should keep line breaks and indentation in the request', () => {
     const parsed = parseTeamsAssistantRequest(
       buildPayload({
-        text: '<at>Twenty</at> import these leads:\nname,email\n  Jane,jane@acme.com',
+        text: '<at>ENJAZ FORCE</at> import these leads:\nname,email\n  Jane,jane@acme.com',
         entities: [
           {
             type: 'mention',
-            text: '<at>Twenty</at>',
+            text: '<at>ENJAZ FORCE</at>',
             mentioned: { id: BOT_ID },
           },
         ],
@@ -94,11 +94,11 @@ describe('parseTeamsAssistantRequest', () => {
   it('should close the gap left by a bot mention in the middle of a sentence', () => {
     const parsed = parseTeamsAssistantRequest(
       buildPayload({
-        text: 'hey <at>Twenty</at> list my open deals',
+        text: 'hey <at>ENJAZ FORCE</at> list my open deals',
         entities: [
           {
             type: 'mention',
-            text: '<at>Twenty</at>',
+            text: '<at>ENJAZ FORCE</at>',
             mentioned: { id: BOT_ID },
           },
         ],
@@ -112,11 +112,11 @@ describe('parseTeamsAssistantRequest', () => {
     expect(
       parseTeamsAssistantRequest(
         buildPayload({
-          text: '<at>Twenty</at> ',
+          text: '<at>ENJAZ FORCE</at> ',
           entities: [
             {
               type: 'mention',
-              text: '<at>Twenty</at>',
+              text: '<at>ENJAZ FORCE</at>',
               mentioned: { id: BOT_ID },
             },
           ],

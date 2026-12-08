@@ -110,7 +110,7 @@ Autocomplete.Root
 
 ## عناصر الكائنات والعناصر المجمّعة {#object-and-grouped-items}
 
-يمكن أن تكون العناصر سلاسل نصية أو كائنات عشوائية. استخدم `itemToStringValue` لتوفير النص المستخدم للتصفية والإكمال وإرسال النموذج. تستخدم الكائنات التي على هيئة `{ value, label }` تسميتها تلقائيًا. اعرض قيمة العنصر نفسها المتوفرة عبر Root؛ لا يلزم شكل عنصر خاص بـ Twenty أو خاصية لمساواة التحديد. يدير Autocomplete إدخال النص بدلًا من قيمة كائن محدد منفصلة.
+يمكن أن تكون العناصر سلاسل نصية أو كائنات عشوائية. استخدم `itemToStringValue` لتوفير النص المستخدم للتصفية والإكمال وإرسال النموذج. تستخدم الكائنات التي على هيئة `{ value, label }` تسميتها تلقائيًا. اعرض قيمة العنصر نفسها المتوفرة عبر Root؛ لا يلزم شكل عنصر خاص بـ ENJAZ FORCE أو خاصية لمساواة التحديد. يدير Autocomplete إدخال النص بدلًا من قيمة كائن محدد منفصلة.
 
 للبيانات المجمّعة، مرر مجموعات تتضمن مصفوفة `items`. يحافظ Root على نوع العنصر لـ `itemToStringValue` و`onItemHighlighted`. اعرض العناصر الأبناء المُصفّاة لكل مجموعة عبر `Group` و`Collection`:
 
@@ -178,7 +178,7 @@ export const GroupedCityInput = () => (
 
 <StoryEmbed storyId="ui-input-autocomplete-collections--grouped-objects" title="اقتراحات الكائنات المجمّعة" height={440} />
 
-يوفر `Item.startIcon` و`Item.endIcon` و`Item.description` محتوى داعمًا. ركّب `Trigger` و`Clear` مع [Button](/ar/ui/primitives/input/button) من Twenty UI عبر `render`. يمكن أن يحتوي `Icon` على أيقونة من `twenty-ui/icon`. أبقِ `Status` و`Empty` مُثبَّتين أثناء تحديث العناصر الأبناء حتى تتمكن قارئات الشاشة من الإعلان عن التغييرات.
+يوفر `Item.startIcon` و`Item.endIcon` و`Item.description` محتوى داعمًا. ركّب `Trigger` و`Clear` مع [Button](/ar/ui/primitives/input/button) من ENJAZ FORCE UI عبر `render`. يمكن أن يحتوي `Icon` على أيقونة من `twenty-ui/icon`. أبقِ `Status` و`Empty` مُثبَّتين أثناء تحديث العناصر الأبناء حتى تتمكن قارئات الشاشة من الإعلان عن التغييرات.
 
 ## التصفية الخارجية واقتراحات الخادم {#external-filtering-and-server-suggestions}
 
@@ -229,7 +229,7 @@ export const CityPrefixInput = () => {
 
 ## تركيب الإدخال والنماذج الأصلية {#input-composition-and-native-forms}
 
-يقبل `Input` ‎`size="sm"` أو `size="md"` ويستخدم الأنماط نفسها المستخدمة في [Input](/ar/ui/primitives/input/input). ركّبه مع إدخال موجود باستخدام `render`. يصبح التحكم المُركّب بعد ذلك مسؤولًا عن مظهره: لا يضيف `Input` أي أنماط لـ Input ويتجاهل `size`، لكنه يمرّر `className` والسمات الأصلية والمعالجات والمرجع وسمات الحالة الخاصة بك. مرّرها إلى عنصر الإدخال الفعلي. اعرض `Input` الخاص بـ Twenty للحفاظ على المظهر القياسي.
+يقبل `Input` ‎`size="sm"` أو `size="md"` ويستخدم الأنماط نفسها المستخدمة في [Input](/ar/ui/primitives/input/input). ركّبه مع إدخال موجود باستخدام `render`. يصبح التحكم المُركّب بعد ذلك مسؤولًا عن مظهره: لا يضيف `Input` أي أنماط لـ Input ويتجاهل `size`، لكنه يمرّر `className` والسمات الأصلية والمعالجات والمرجع وسمات الحالة الخاصة بك. مرّرها إلى عنصر الإدخال الفعلي. اعرض `Input` الخاص بـ ENJAZ FORCE للحفاظ على المظهر القياسي.
 
 يوفر `InputGroup` تخطيطًا ومرساة من دون إضافة حدود لحقل الإدخال. يمكن أن يحتوي على شرائح أو يعرض غلافًا موجودًا. استخدم [InputGroup](/ar/ui/primitives/input/input-group) عبر الخاصية `render` الخاصة به عندما تحتاج المجموعة كاملةً إلى تنسيق الإدخال، كما في مثال اقتراحات الكائنات المجمّعة. يفقد `Input` بدون `render` داخله حدوده الخاصة. امنح حقل الإدخال تسمية متاحة أو ركّبه مع [Field](/ar/ui/primitives/input/field).
 

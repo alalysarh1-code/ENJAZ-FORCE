@@ -1,28 +1,28 @@
 ---
 name: manage-app
-description: Use when the user wants to manage or troubleshoot tooling, remotes, sync, build, deploy, logs, CI/CD, or operational workflows for an existing Twenty app.
+description: Use when the user wants to manage or troubleshoot tooling, remotes, sync, build, deploy, logs, CI/CD, or operational workflows for an existing ENJAZ FORCE app.
 ---
 
 # When To Use
 
-Pick this skill when the user wants to operate, troubleshoot, or ship an existing Twenty app — anything between "I have an app" and "it runs in production". Representative triggers:
+Pick this skill when the user wants to operate, troubleshoot, or ship an existing ENJAZ FORCE app — anything between "I have an app" and "it runs in production". Representative triggers:
 
 - "sync my app changes to the server"
-- "deploy my Twenty app to production"
+- "deploy my ENJAZ FORCE app to production"
 - "check the logs for my logic function"
-- "switch to a different Twenty remote / instance"
+- "switch to a different ENJAZ FORCE remote / instance"
 - "add a new remote for staging"
-- "set up CI/CD for my Twenty app"
+- "set up CI/CD for my ENJAZ FORCE app"
 - "troubleshoot a failed deploy / sync / build"
 - "uninstall my app from production"
-- "run tests for my Twenty app"
+- "run tests for my ENJAZ FORCE app"
 - "run my logic function manually for testing"
 
 Do not use this skill to scaffold (use `create-app`), to change app entities or code (use `develop-app`), to prepare marketplace assets (use `publish-app`), or to query workspace records (use `use-twenty-mcp`).
 
 # Boundaries
 
-For background on how Twenty apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every Twenty app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
+For background on how ENJAZ FORCE apps work — the SDK packages, remotes, sync lifecycle, and rendering model — read `../../references/concepts/how-apps-work.md`. Cross-skill operating rules that apply to every ENJAZ FORCE app task are in `../../references/concepts/operating-rules.md`; they are authoritative and not restated per skill.
 
 Do not scaffold a new app here. Use `$create-app` when the app does not exist.
 
@@ -34,7 +34,7 @@ Do not retrieve CRM records here. Use `$use-twenty-mcp` for workspace data retri
 
 # Operating Rules
 
-First confirm the current directory is a Twenty app:
+First confirm the current directory is an ENJAZ FORCE app:
 
 ```bash
 test -f package.json
@@ -63,7 +63,7 @@ Do not run integration tests against the dev instance on `http://localhost:2020`
 
 # Remotes
 
-A remote is a Twenty server that the app can sync or deploy to. Credentials are managed by the standalone CLI. Use `twenty auth login` and `twenty remote list`.
+A remote is an ENJAZ FORCE server that the app can sync or deploy to. Credentials are managed by the standalone CLI. Use `twenty auth login` and `twenty remote list`.
 
 Common commands:
 
@@ -71,7 +71,7 @@ Common commands:
 # Add a remote interactively.
 twenty auth login
 
-# Connect to a local Twenty server.
+# Connect to a local ENJAZ FORCE server.
 twenty auth login --url http://localhost:2020
 
 # Add a remote non-interactively.
@@ -171,7 +171,7 @@ Build before deploy when the user asks for release readiness or when debugging p
 twenty app build
 ```
 
-Publish an app to npm, or publish privately to a configured Twenty server registry:
+Publish an app to npm, or publish privately to a configured ENJAZ FORCE server registry:
 
 ```bash
 twenty app publish

@@ -1,13 +1,13 @@
 ---
 title: Componentes de frontend
-description: Crea componentes de React que se renderizan dentro de la UI de Twenty con aislamiento en entorno sandbox.
+description: Crea componentes de React que se renderizan dentro de la UI de ENJAZ FORCE con aislamiento en entorno sandbox.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Resumen {#overview}
 
-Los componentes de frontend son componentes de React que se renderizan directamente dentro de la UI de Twenty. Se ejecutan en un **Web Worker aislado** usando Remote DOM: tu código se ejecuta dentro de un iframe de origen opaco y aislado (sandboxed), pero su interfaz de usuario sigue renderizándose de forma nativa en la página en lugar de quedar confinada a ese iframe.
+Los componentes de frontend son componentes de React que se renderizan directamente dentro de la UI de ENJAZ FORCE. Se ejecutan en un **Web Worker aislado** usando Remote DOM: tu código se ejecuta dentro de un iframe de origen opaco y aislado (sandboxed), pero su interfaz de usuario sigue renderizándose de forma nativa en la página en lugar de quedar confinada a ese iframe.
 
 <Warning>
   Los componentes de Front todavía están en desarrollo activo. Tu código se ejecuta contra un DOM parcial, no una página real del navegador, por lo que los usos avanzados pueden fallar, a menudo de forma silenciosa. Consulta [Limitaciones actuales](#current-limitations).
@@ -15,7 +15,7 @@ Los componentes de frontend son componentes de React que se renderizan directame
 
 ## Dónde se pueden usar los componentes de front {#where-front-components-can-be-used}
 
-Los componentes de front pueden renderizarse en cuatro ubicaciones dentro de Twenty:
+Los componentes de front pueden renderizarse en cuatro ubicaciones dentro de ENJAZ FORCE:
 
 * **Panel lateral** — Los componentes de front no headless se abren en el panel lateral derecho. Este es el comportamiento predeterminado cuando un componente de front se activa desde el menú de comandos.
 * **Widgets (tableros y páginas de registros)** — Los componentes de front pueden incrustarse como widgets dentro de los [diseños de página](/es/developers/extend/apps/layout/page-layouts). Al configurar un tablero o el diseño de una página de registro, los usuarios pueden agregar un widget de componente de front.
@@ -40,7 +40,7 @@ const HelloWorld = () => {
   return (
     <div style={{ padding: '20px', fontFamily: 'sans-serif' }}>
       <h1>Hello from my app!</h1>
-      <p>This component renders inside Twenty.</p>
+      <p>This component renders inside ENJAZ FORCE.</p>
     </div>
   );
 };
@@ -141,7 +141,7 @@ El elemento del menú apunta al componente de frontend en lugar de al componente
 
 Cada elemento se renderiza como una pestaña en la página de la aplicación, en **Configuración > Aplicaciones**, después de **General**, según el orden de `position`.
 
-Declara tantos como necesites. El elemento propio **General** de Twenty — actualización automática, URL de la aplicación y conexiones — siempre aparece primero y no puede ser anulado por una aplicación; la URL de la aplicación solo se muestra cuando la aplicación tiene funciones activadas por HTTP.
+Declara tantos como necesites. El elemento propio **General** de ENJAZ FORCE — actualización automática, URL de la aplicación y conexiones — siempre aparece primero y no puede ser anulado por una aplicación; la URL de la aplicación solo se muestra cuando la aplicación tiene funciones activadas por HTTP.
 
 ### Campos {#fields}
 
@@ -227,7 +227,7 @@ export default defineFrontComponent({
 });
 ```
 
-Como el componente devuelve `null`, Twenty omite renderizar un contenedor para él — no aparece espacio vacío en el diseño. El componente sigue teniendo acceso a todos los hooks y a la API de comunicación con el host.
+Como el componente devuelve `null`, ENJAZ FORCE omite renderizar un contenedor para él — no aparece espacio vacío en el diseño. El componente sigue teniendo acceso a todos los hooks y a la API de comunicación con el host.
 
 ## Componentes Command del SDK {#sdk-command-components}
 
@@ -358,7 +358,7 @@ Los componentes de front se ejecutan en el navegador dentro de un Web Worker ais
 
 Una función de lógica declarada con `httpRouteTriggerSettings` es accesible por HTTP en su ruta. `RestApiClient` trata las rutas que comienzan con `/s/` como rutas de la aplicación, las resuelve a la URL desde la que se sirven tus funciones y las autentica con `TWENTY_APP_ACCESS_TOKEN`.
 
-> **En Twenty Cloud, las funciones de lógica activadas por HTTP se sirven en un dominio dedicado por espacio de trabajo** en `https://\<your-workspace-subdomain>.withtwenty.com\<path>`. Para clientes externos, copia la URL exacta desde la configuración de **HTTP trigger** de la función o desde la pestaña **Settings** de la aplicación.
+> **En ENJAZ FORCE Cloud, las funciones de lógica activadas por HTTP se sirven en un dominio dedicado por espacio de trabajo** en `https://\<your-workspace-subdomain>.withtwenty.com\<path>`. Para clientes externos, copia la URL exacta desde la configuración de **HTTP trigger** de la función o desde la pestaña **Settings** de la aplicación.
 
 Un componente de front sin interfaz (headless) puede ejecutar la llamada al montar mediante el componente `Command` y luego desmontarse automáticamente:
 
@@ -387,7 +387,7 @@ export default defineFrontComponent({
 });
 ```
 
-La ruta que se pasa a `RestApiClient` es el `httpRouteTriggerSettings.path` de la función lógica, con el prefijo `/s`. Mantén `isAuthRequired: true`; el `TWENTY_APP_ACCESS_TOKEN` que Twenty crea para tu componente autentica la solicitud:
+La ruta que se pasa a `RestApiClient` es el `httpRouteTriggerSettings.path` de la función lógica, con el prefijo `/s`. Mantén `isAuthRequired: true`; el `TWENTY_APP_ACCESS_TOKEN` que ENJAZ FORCE crea para tu componente autentica la solicitud:
 
 ```ts src/logic-functions/fetch-prs.logic-function.ts
 import { defineLogicFunction } from 'twenty-sdk/define';
@@ -416,9 +416,9 @@ export default defineLogicFunction({
   de la aplicación. Dado que las variables de aplicación secretas nunca se exponen a los componentes de front, mantén las claves de API y otra lógica confidencial en la función de lógica, no en el componente de front.
 </Note>
 
-### Llamar a la API REST de Twenty {#calling-the-twenty-rest-api}
+### Llamar a la API REST de ENJAZ FORCE {#calling-the-twenty-rest-api}
 
-Para llamar a rutas HTTP de la aplicación o leer y escribir registros de Twenty desde un componente de interfaz, utiliza `RestApiClient` de `twenty-client-sdk/rest`. Envía las rutas `/s/...` a la URL base de las funciones de tu espacio de trabajo y cualquier otra ruta, incluidas `/rest/...`, a `TWENTY_API_URL`.
+Para llamar a rutas HTTP de la aplicación o leer y escribir registros de ENJAZ FORCE desde un componente de interfaz, utiliza `RestApiClient` de `twenty-client-sdk/rest`. Envía las rutas `/s/...` a la URL base de las funciones de tu espacio de trabajo y cualquier otra ruta, incluidas `/rest/...`, a `TWENTY_API_URL`.
 
 Siempre actúa como la persona que está mirando la página. `runAs: 'application'` es una opción exclusiva de las funciones lógicas: un componente nunca recibe el propio token de tu aplicación, por lo que solicitarlo aquí genera un error. Coloca el trabajo que necesita el acceso propio de la aplicación detrás de una función lógica y llama a esa en su lugar.
 
@@ -675,14 +675,14 @@ Las siguientes variables de sistema siempre están disponibles a través de `pro
 
 | Variable                  | Descripción                                                                                                                                                                                                                |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `TWENTY_API_URL`          | URL base de la API principal de Twenty                                                                                                                                                                                     |
+| `TWENTY_API_URL`          | URL base de la API principal de ENJAZ FORCE                                                                                                                                                                                     |
 | `TWENTY_APP_ACCESS_TOKEN` | Token de corta duración limitado al rol de la persona que ha iniciado sesión, en intersección con el de tu aplicación, por lo que un componente nunca puede hacer más de lo que puede hacer la persona que lo está mirando |
 
 ### `TWENTY_FUNCTIONS_URL`
 
-Twenty también inyecta `TWENTY_FUNCTIONS_URL` en los componentes de interfaz y en las funciones lógicas: la URL base desde la que se sirven las funciones de lógica activadas por HTTP de tu aplicación.
+ENJAZ FORCE también inyecta `TWENTY_FUNCTIONS_URL` en los componentes de interfaz y en las funciones lógicas: la URL base desde la que se sirven las funciones de lógica activadas por HTTP de tu aplicación.
 
-Existe porque esa URL no siempre es el propio servidor de Twenty. En Twenty Cloud, las rutas de la aplicación se sirven en un dominio dedicado por espacio de trabajo (`https://\<your-workspace-subdomain>.withtwenty.com`, o el dominio público principal de la aplicación cuando se configure uno) para que las respuestas definidas por la aplicación se ejecuten en su propio origen en lugar de en el origen de la aplicación de Twenty. Las instancias autoalojadas y locales sirven las rutas de la aplicación bajo el prefijo `/s` en el propio servidor y es posible que no establezcan la variable en absoluto. Dado que la URL base varía por espacio de trabajo y por instancia, tu código no puede codificarla de forma rígida: el servidor inyecta el valor correcto en tiempo de ejecución.
+Existe porque esa URL no siempre es el propio servidor de ENJAZ FORCE. En ENJAZ FORCE Cloud, las rutas de la aplicación se sirven en un dominio dedicado por espacio de trabajo (`https://\<your-workspace-subdomain>.withtwenty.com`, o el dominio público principal de la aplicación cuando se configure uno) para que las respuestas definidas por la aplicación se ejecuten en su propio origen en lugar de en el origen de la aplicación de ENJAZ FORCE. Las instancias autoalojadas y locales sirven las rutas de la aplicación bajo el prefijo `/s` en el propio servidor y es posible que no establezcan la variable en absoluto. Dado que la URL base varía por espacio de trabajo y por instancia, tu código no puede codificarla de forma rígida: el servidor inyecta el valor correcto en tiempo de ejecución.
 
 Rara vez necesitas leerla directamente. Llama a tus rutas a través de `RestApiClient` con una ruta con el prefijo `/s/` y el cliente resuelve la URL por ti: elimina el prefijo `/s` y apunta a `TWENTY_FUNCTIONS_URL`, recurriendo a `\<TWENTY_API_URL>/s` cuando la variable no está establecida. Utiliza `resolveUrl('/s/\<path>')` para obtener la URL absoluta sin enviar una solicitud, por ejemplo, para un enlace. Lee la variable directamente solo cuando construyas una URL manualmente:
 
@@ -706,7 +706,7 @@ Los componentes de frontend pueden activar la navegación, los modales y las not
 | `setToolCallArguments(arguments)`                  | En la tarjeta de aprobación de una herramienta, reemplace los argumentos que **Aprobar** envió. Ignorado fuera de una aprobación pendiente                                                  |
 | `uploadFile(file, { fieldMetadataId, fileName? })` | Sube un `Blob` a un campo FILES; se resuelve en `{ status: 'uploaded', file: { fileId, path, url, size, mimeType } }` o `{ status: 'failed', reason: 'invalid-params' \| 'upload-failed' }` |
 
-Use `openCommandConfirmationModal` de `twenty-sdk/front-component` para los cuadros de diálogo. Acepta opciones estructuradas de título, subtítulo y botón, y se resuelve como `'confirm'` o `'cancel'`. Twenty se encarga del modal, la gestión del foco, el cierre y el desplazamiento de la página. Los componentes de frontend no deben renderizar directamente elementos `Dialog`, `AlertDialog`, `dialog` nativos ni ventanas emergentes nativas del navegador. Proporcionar un contenedor de portal local no implica que se admita la modalidad directa propiedad de la aplicación.
+Use `openCommandConfirmationModal` de `twenty-sdk/front-component` para los cuadros de diálogo. Acepta opciones estructuradas de título, subtítulo y botón, y se resuelve como `'confirm'` o `'cancel'`. ENJAZ FORCE se encarga del modal, la gestión del foco, el cierre y el desplazamiento de la página. Los componentes de frontend no deben renderizar directamente elementos `Dialog`, `AlertDialog`, `dialog` nativos ni ventanas emergentes nativas del navegador. Proporcionar un contenedor de portal local no implica que se admita la modalidad directa propiedad de la aplicación.
 
 Aquí tienes un ejemplo que usa la API del host para mostrar un snackbar y cerrar el panel lateral después de que una acción finaliza:
 
@@ -788,7 +788,7 @@ export default defineFrontComponent({
 });
 ```
 
-Twenty almacena los valores en nombre de tu aplicación, por lo que una escritura se aplica localmente de inmediato y se guarda en segundo plano. Las lecturas nunca esperan al host. Nada se sincroniza: los valores no siguen al usuario a otro navegador o máquina, así que usa el [almacenamiento de clave-valor](/es/developers/extend/apps/logic/key-value-store) de una función de lógica para cualquier cosa que deba sobrevivir a un cambio de dispositivo.
+ENJAZ FORCE almacena los valores en nombre de tu aplicación, por lo que una escritura se aplica localmente de inmediato y se guarda en segundo plano. Las lecturas nunca esperan al host. Nada se sincroniza: los valores no siguen al usuario a otro navegador o máquina, así que usa el [almacenamiento de clave-valor](/es/developers/extend/apps/logic/key-value-store) de una función de lógica para cualquier cosa que deba sobrevivir a un cambio de dispositivo.
 
 Las escrituras están limitadas y cada límite cuenta caracteres en lugar de bytes: las claves tienen como máximo 512 caracteres, un solo valor como máximo 262.144 caracteres y cada almacenamiento como máximo 1.048.576 caracteres por aplicación y usuario. Una escritura que excede un límite lanza un `QuotaExceededError`, como la API del navegador.
 
@@ -949,15 +949,15 @@ Algunas cosas que debes saber:
 Los componentes de frontend admiten varios enfoques de estilos. Puedes usar:
 
 * **Estilos en línea** — `style={{ color: 'red' }}`
-* **Componentes de UI de Twenty**: la propia biblioteca de componentes de Twenty; consulta [Uso de los componentes de UI de Twenty](#using-twenty-ui-components) más abajo
+* **Componentes de UI de ENJAZ FORCE**: la propia biblioteca de componentes de ENJAZ FORCE; consulta [Uso de los componentes de UI de ENJAZ FORCE](#using-twenty-ui-components) más abajo
 * **Emotion** — CSS-in-JS con `@emotion/react`
 * **Styled-components** — patrones de `styled.div`
 * **Tailwind CSS** — clases utilitarias
 * **Cualquier librería CSS-in-JS** compatible con React
 
-## Uso de los componentes de UI de Twenty {#using-twenty-ui-components}
+## Uso de los componentes de UI de ENJAZ FORCE {#using-twenty-ui-components}
 
-Twenty distribuye su biblioteca de componentes como el paquete [`twenty-ui`](https://www.npmjs.com/package/twenty-ui). Prefiere sus controles y tokens de tema para dar a los componentes front la misma apariencia e interacciones que el resto de Twenty. Explora los [componentes compartidos](/es/ui/components/overview) y las [primitivas](/es/ui/primitives/overview) para ver ejemplos, props y API de composición.
+ENJAZ FORCE distribuye su biblioteca de componentes como el paquete [`twenty-ui`](https://www.npmjs.com/package/twenty-ui). Prefiere sus controles y tokens de tema para dar a los componentes front la misma apariencia e interacciones que el resto de ENJAZ FORCE. Explora los [componentes compartidos](/es/ui/components/overview) y las [primitivas](/es/ui/primitives/overview) para ver ejemplos, props y API de composición.
 
 ### Instalación {#installation}
 
@@ -967,7 +967,7 @@ Las nuevas aplicaciones creadas con `twenty app init` ya incluyen `twenty-ui`. P
 yarn add -D twenty-ui@2.51.0
 ```
 
-`twenty-ui` se incluye en el momento de la compilación, ya sea en cada componente front o en el [paquete de dependencias compartidas](#sharing-dependencies-across-front-components) de tu aplicación. Twenty carga las hojas de estilo de los componentes y del tema, y aplica el esquema de color activo del espacio de trabajo. No necesitas importar `twenty-ui/style.css`, las hojas de estilo del tema ni añadir un `ThemeProvider` raíz como lo harías en una aplicación independiente de React.
+`twenty-ui` se incluye en el momento de la compilación, ya sea en cada componente front o en el [paquete de dependencias compartidas](#sharing-dependencies-across-front-components) de tu aplicación. ENJAZ FORCE carga las hojas de estilo de los componentes y del tema, y aplica el esquema de color activo del espacio de trabajo. No necesitas importar `twenty-ui/style.css`, las hojas de estilo del tema ni añadir un `ThemeProvider` raíz como lo harías en una aplicación independiente de React.
 
 ### Importar componentes {#importing-components}
 
@@ -1000,7 +1000,7 @@ Pasa `alignItemWithTrigger={false}` a `Select.Positioner`. Alinear el elemento s
 
 Usa [`Dropdown`](/es/ui/components/navigation/dropdown) de `twenty-ui/components/navigation` para menús de acciones, selectores de opciones y paneles de formularios no modales. Usa `enqueueSnackbar` de `twenty-sdk/front-component` para las notificaciones del anfitrión.
 
-Las API independientes `Dialog` y `AlertDialog` también son exportadas por Twenty UI, pero se prohíbe su uso directo en los componentes de frontend. Use la [API de comunicación del host](#host-communication-api) para los cuadros de diálogo.
+Las API independientes `Dialog` y `AlertDialog` también son exportadas por ENJAZ FORCE UI, pero se prohíbe su uso directo en los componentes de frontend. Use la [API de comunicación del host](#host-communication-api) para los cuadros de diálogo.
 
 Estos puntos de entrada no requieren Monaco. El punto de entrada independiente `twenty-ui/components/code-editor` depende de Monaco, cuyo cargador de scripts no es compatible con el sandbox de componentes frontales, por lo que `CodeEditor` no puede volverse interactivo allí.
 
@@ -1054,7 +1054,7 @@ Cada icono con nombre se optimiza con tree-shaking, por lo que importar unos poc
 
 ### Temas y tokens de tema {#theming-and-theme-tokens}
 
-Los componentes de UI de Twenty coinciden automáticamente con el tema claro y oscuro del espacio de trabajo. El renderizador aplica el esquema de color activo en el anfitrión, y los componentes resuelven sus variables CSS con respecto a él.
+Los componentes de UI de ENJAZ FORCE coinciden automáticamente con el tema claro y oscuro del espacio de trabajo. El renderizador aplica el esquema de color activo en el anfitrión, y los componentes resuelven sus variables CSS con respecto a él.
 
 Para usar los mismos tokens de diseño en tus propios estilos en línea, llama a `useTheme()` dentro del cuerpo del componente. En los componentes frontales, devuelve referencias de variables CSS de forma predeterminada, por lo que los estilos siguen el tema activo del anfitrión sin un `ThemeProvider` local:
 
@@ -1109,7 +1109,7 @@ El posicionamiento desde `getBoundingClientRect` y la observación de tamaño me
 
 `matchMedia()` evalúa `width`, `height`, `orientation`, `-webkit-device-pixel-ratio`, `resolution`, `hover`, `pointer` y `prefers-color-scheme`, en la forma `min-`/`max-`, la forma de intervalo de nivel 4 (`(width >= 600px)`, `(400px \<= width \<= 800px)`) y la forma sin valor (`(width)`). Los anchos, las alturas y `orientation` describen **la caja de tu widget**, no la ventana gráfica del navegador, por lo que siguen `document.body.clientWidth` en lugar de `window.innerWidth`, y `em` y `rem` equivalen a 16px. `hover` y `pointer` describen la entrada principal del dispositivo del usuario. Cualquier otra condición se considera desconocida, como los navegadores tratan las características desconocidas: el elemento separado por comas en el que aparece se evalúa como `false`, incluso bajo `not`, a menos que el resto de ese elemento ya determine el resultado, como en `not print and (prefers-reduced-motion: reduce)`. Esto abarca las características desconocidas y la sintaxis que este analizador no implementa dentro de una condición, como los grupos anidados tipo `((min-width: 600px))`, `not` dentro de un grupo y valores `calc()`. Un `or` entre condiciones hace que su elemento sea `false`. Los constructores `MediaQueryList` y `MediaQueryListEvent` tampoco se exponen, por lo que las comprobaciones `instanceof` con ellos lanzan un `ReferenceError`.
 
-Dado que esa hoja de estilos llega a la página real, el host evalúa una regla `@media (min-width: ...)` con respecto a la ventana gráfica del navegador, mientras que `matchMedia('(min-width: ...)')` responde para la caja de tu widget. Para que CSS siga la misma caja que ve tu JavaScript, declara tu propio `container-type` en un contenedor envolvente y consúltalo: una regla `@container` sin uno se resuelve con respecto al contenedor host más cercano, no a tu widget. La misma separación se aplica al esquema de colores, donde una hoja de estilos `@media (prefers-color-scheme: dark)` sigue la preferencia del navegador y del SO, mientras que `matchMedia('(prefers-color-scheme: dark)')` sigue el tema seleccionado en Twenty, así que aplica estilos usando tokens de `useTheme()` cuando ambos deban coincidir.
+Dado que esa hoja de estilos llega a la página real, el host evalúa una regla `@media (min-width: ...)` con respecto a la ventana gráfica del navegador, mientras que `matchMedia('(min-width: ...)')` responde para la caja de tu widget. Para que CSS siga la misma caja que ve tu JavaScript, declara tu propio `container-type` en un contenedor envolvente y consúltalo: una regla `@container` sin uno se resuelve con respecto al contenedor host más cercano, no a tu widget. La misma separación se aplica al esquema de colores, donde una hoja de estilos `@media (prefers-color-scheme: dark)` sigue la preferencia del navegador y del SO, mientras que `matchMedia('(prefers-color-scheme: dark)')` sigue el tema seleccionado en ENJAZ FORCE, así que aplica estilos usando tokens de `useTheme()` cuando ambos deban coincidir.
 
 La altura que se te proporciona también corresponde a tu propia caja y, dependiendo de dónde te monte el host, esa caja puede dimensionarse según tu propio contenido. La ramificación del diseño según `min-height`, `max-height` u `orientation` puede entonces retroalimentarse y oscilar. Prefiere consultas basadas en el ancho o `@container` con `container-type: inline-size` para tomar decisiones de diseño.
 
@@ -1154,7 +1154,7 @@ Un `ref` te da un elemento sandbox, no un `HTMLElement`.
 
 `element.classList` funciona, respaldado por el atributo `class`: `add`, `remove`, `toggle`, `replace`, `contains`, `item`, `length`, `value` y la iteración se comportan como lo hacen en un navegador, y `className` se mantiene sincronizado. `element.dataset` funciona de la misma manera, respaldado por los atributos `data-*`; escribe los nombres `data-*` en minúsculas, ya que el sandbox conserva los nombres de los atributos tal como se escribieron en lugar de convertirlos a minúsculas como lo hace un navegador.
 
-Los portales del cuerpo pueden extenderse hasta 200px más allá de cada borde de tu componente, incluso fuera del marco de desplazamiento de un widget. Las superposiciones más grandes se recortan a esta área, así que proporciona a los menús largos su propio contenedor de desplazamiento. La navegación con teclado en las listas de Twenty UI, como Autocomplete y Select, muestra la opción resaltada dentro de ese contenedor. Las API nativas de capa superior, como `showModal()`, `showPopover()` y `requestFullscreen()`, están bloqueadas.
+Los portales del cuerpo pueden extenderse hasta 200px más allá de cada borde de tu componente, incluso fuera del marco de desplazamiento de un widget. Las superposiciones más grandes se recortan a esta área, así que proporciona a los menús largos su propio contenedor de desplazamiento. La navegación con teclado en las listas de ENJAZ FORCE UI, como Autocomplete y Select, muestra la opción resaltada dentro de ese contenedor. Las API nativas de capa superior, como `showModal()`, `showPopover()` y `requestFullscreen()`, están bloqueadas.
 
 ### Eventos {#events}
 
@@ -1174,17 +1174,17 @@ Los escuchadores de `document` reciben los eventos que cruzan desde tu component
 
 Cada elemento reenvía sus propias propiedades al DOM del host (`href` en `a`, `src`/`alt` en `img`, `value`/`placeholder`/`disabled` en `input`, etc.), además de un conjunto común en cada elemento: `id`, `className`, `style`, `title`, `tabIndex`, `role`, `draggable` y cualquier atributo `aria-*` / `data-*` (con guiones, por lo que `ariaLabel` se descarta). Cualquier cosa fuera de eso se descarta silenciosamente, así que expresa el estado personalizado como `data-*`.
 
-El CSS del componente, ya sea desde `import './styles.css'`, CSS-in-JS o un elemento `style`, se inyecta en el `head` de la página del host **sin ámbito**. Así que los nombres de clase colisionan con los de Twenty (ponles un prefijo y nunca escribas `div { ... }` como selectores), y `@media` coincide con la ventana del navegador en lugar de con tu widget (usa `@container` con tu propio `container-type`). Las props de `style` en línea no se ven afectadas.
+El CSS del componente, ya sea desde `import './styles.css'`, CSS-in-JS o un elemento `style`, se inyecta en el `head` de la página del host **sin ámbito**. Así que los nombres de clase colisionan con los de ENJAZ FORCE (ponles un prefijo y nunca escribas `div { ... }` como selectores), y `@media` coincide con la ventana del navegador en lugar de con tu widget (usa `@container` con tu propio `container-type`). Las props de `style` en línea no se ven afectadas.
 
 ### Almacenamiento y red {#storage-and-network}
 
-`localStorage` y `sessionStorage` son proporcionados por Twenty en lugar del navegador: el componente se ejecuta en un worker en un origen opaco, por lo que el host almacena los valores en nombre de tu aplicación. Consulta [almacenamiento](#storage) para ver su ámbito y límites. IndexedDB, las cookies, la Cache API y `BroadcastChannel` siguen sin estar disponibles. Para mantener el estado entre dispositivos, llama a una [función de lógica](/es/developers/extend/apps/logic/logic-functions) y usa su [almacenamiento de clave-valor](/es/developers/extend/apps/logic/key-value-store).
+`localStorage` y `sessionStorage` son proporcionados por ENJAZ FORCE en lugar del navegador: el componente se ejecuta en un worker en un origen opaco, por lo que el host almacena los valores en nombre de tu aplicación. Consulta [almacenamiento](#storage) para ver su ámbito y límites. IndexedDB, las cookies, la Cache API y `BroadcastChannel` siguen sin estar disponibles. Para mantener el estado entre dispositivos, llama a una [función de lógica](/es/developers/extend/apps/logic/logic-functions) y usa su [almacenamiento de clave-valor](/es/developers/extend/apps/logic/key-value-store).
 
 `fetch` funciona, con matices:
 
-* Las llamadas a la API de Twenty y a las rutas de tu aplicación se hacen por proxy a través del host, así que da prioridad a [`RestApiClient`](#calling-the-twenty-rest-api). En las llamadas con proxy, `AbortSignal` y las demás opciones de `RequestInit` se descartan, y solo se admiten cuerpos de tipo `string` y `URLSearchParams`.
+* Las llamadas a la API de ENJAZ FORCE y a las rutas de tu aplicación se hacen por proxy a través del host, así que da prioridad a [`RestApiClient`](#calling-the-twenty-rest-api). En las llamadas con proxy, `AbortSignal` y las demás opciones de `RequestInit` se descartan, y solo se admiten cuerpos de tipo `string` y `URLSearchParams`.
 * Otros orígenes salen del sandbox con `Origin: null`, por lo que una API de terceros responde solo si envía `Access-Control-Allow-Origin: *`. Llámala desde una función de lógica en su lugar.
-* `fetch('/rest/people')` nunca se hace coincidir con la API de Twenty, porque el sandbox no tiene URL de página contra la que resolver una ruta relativa.
+* `fetch('/rest/people')` nunca se hace coincidir con la API de ENJAZ FORCE, porque el sandbox no tiene URL de página contra la que resolver una ruta relativa.
 
 ### Selección de archivos {#file-selection}
 
@@ -1196,9 +1196,9 @@ Las URL de objetos creadas por el worker asignadas a `img.src` admiten vistas pr
 
 Declara `microphone`, `camera` o ambos en la matriz `requestedCapabilities` que se pasa a `defineApplication()` para que estas capacidades aparezcan durante la instalación. La aprobación se aplica a todo el espacio de trabajo y requiere un miembro que pueda administrar aplicaciones.
 
-Si una aplicación instalada llama a `navigator.mediaDevices.getUserMedia()` sin el acceso requerido, Twenty pausa la captura y muestra un cuadro de diálogo de aprobación. Esto también admite aplicaciones antiguas sin declaraciones de capacidades. Los miembros que no pueden administrar aplicaciones deben pedir a un administrador del espacio de trabajo que apruebe el acceso. Cancelar el cuadro de diálogo rechaza la solicitud antes de que se soliciten los permisos del navegador o del sistema operativo.
+Si una aplicación instalada llama a `navigator.mediaDevices.getUserMedia()` sin el acceso requerido, ENJAZ FORCE pausa la captura y muestra un cuadro de diálogo de aprobación. Esto también admite aplicaciones antiguas sin declaraciones de capacidades. Los miembros que no pueden administrar aplicaciones deben pedir a un administrador del espacio de trabajo que apruebe el acceso. Cancelar el cuadro de diálogo rechaza la solicitud antes de que se soliciten los permisos del navegador o del sistema operativo.
 
-Las actualizaciones de paquetes conservan las autorizaciones existentes del espacio de trabajo y no conceden automáticamente acceso adicional a medios. Las aplicaciones de desarrollo sincronizadas localmente reciben las capacidades declaradas en su manifiesto. Una vez aprobado el acceso, Twenty no vuelve a solicitarlo para cada captura, pero los permisos del navegador y del sistema operativo siguen aplicándose.
+Las actualizaciones de paquetes conservan las autorizaciones existentes del espacio de trabajo y no conceden automáticamente acceso adicional a medios. Las aplicaciones de desarrollo sincronizadas localmente reciben las capacidades declaradas en su manifiesto. Una vez aprobado el acceso, ENJAZ FORCE no vuelve a solicitarlo para cada captura, pero los permisos del navegador y del sistema operativo siguen aplicándose.
 
 Un punto naranja en la cabecera del espacio de trabajo indica una captura activa. Pase el cursor sobre el punto o selecciónelo para ver las aplicaciones que usan el micrófono o la cámara y detener su captura. Las solicitudes pendientes aparecen como un punto delineado con un control de cancelación.
 
@@ -1206,7 +1206,7 @@ Un punto naranja en la cabecera del espacio de trabajo indica una captura activa
 
 ### Sitios web incrustados con acceso a medios {#embedded-websites-with-media-access}
 
-Para incrustar una herramienta de teléfono o video, declare su origen HTTPS en [`requestedIframeMediaPermissions`](/es/developers/extend/apps/config/application#embedded-website-media-access) de su aplicación, con el acceso al micrófono y a la cámara configurados por separado. La instalación de la aplicación concede estos sitios web al espacio de trabajo. Las actualizaciones de las aplicaciones publicadas conservan las concesiones existentes y no conceden automáticamente acceso adicional a medios. Las aplicaciones de desarrollo sincronizadas localmente reciben automáticamente los sitios web declarados en su manifiesto. Un miembro que puede administrar aplicaciones puede aprobar nuevas solicitudes desde la pestaña **General** de la aplicación instalada, en **Acceso a medios de sitios web incrustados** > **Revisar acceso a medios**. Esta aprobación utiliza una confirmación nativa del navegador que muestra la aplicación, los orígenes de los sitios web y el acceso solicitado al micrófono o la cámara. Twenty lee los sitios web autorizados cuando se carga una pestaña, por lo que debe recargar las pestañas abiertas de Twenty después de la instalación o aprobación.
+Para incrustar una herramienta de teléfono o video, declare su origen HTTPS en [`requestedIframeMediaPermissions`](/es/developers/extend/apps/config/application#embedded-website-media-access) de su aplicación, con el acceso al micrófono y a la cámara configurados por separado. La instalación de la aplicación concede estos sitios web al espacio de trabajo. Las actualizaciones de las aplicaciones publicadas conservan las concesiones existentes y no conceden automáticamente acceso adicional a medios. Las aplicaciones de desarrollo sincronizadas localmente reciben automáticamente los sitios web declarados en su manifiesto. Un miembro que puede administrar aplicaciones puede aprobar nuevas solicitudes desde la pestaña **General** de la aplicación instalada, en **Acceso a medios de sitios web incrustados** > **Revisar acceso a medios**. Esta aprobación utiliza una confirmación nativa del navegador que muestra la aplicación, los orígenes de los sitios web y el acceso solicitado al micrófono o la cámara. ENJAZ FORCE lee los sitios web autorizados cuando se carga una pestaña, por lo que debe recargar las pestañas abiertas de ENJAZ FORCE después de la instalación o aprobación.
 
 Solicite las funciones correspondientes en el iframe:
 
@@ -1220,7 +1220,7 @@ Solicite las funciones correspondientes en el iframe:
 />
 ```
 
-Para video, use `allow="microphone; camera"` y declare ambos para el origen. Twenty solo delega los medios concedidos a su aplicación para ese origen. Los miembros deben seleccionar el control **Habilitar** de la incrustación y aprobar una confirmación nativa del navegador que muestre la aplicación, el origen del sitio web y el acceso solicitado al micrófono o la cámara antes de que reciba acceso a medios. Los permisos del navegador y del sistema operativo siguen aplicándose. `srcDoc` y las incrustaciones en el propio origen de Twenty no pueden recibir esta delegación. Los widgets de diseño de página `IFRAME` definidos por la aplicación usan los orígenes concedidos de su aplicación propietaria y el mismo flujo de confirmación.
+Para video, use `allow="microphone; camera"` y declare ambos para el origen. ENJAZ FORCE solo delega los medios concedidos a su aplicación para ese origen. Los miembros deben seleccionar el control **Habilitar** de la incrustación y aprobar una confirmación nativa del navegador que muestre la aplicación, el origen del sitio web y el acceso solicitado al micrófono o la cámara antes de que reciba acceso a medios. Los permisos del navegador y del sistema operativo siguen aplicándose. `srcDoc` y las incrustaciones en el propio origen de ENJAZ FORCE no pueden recibir esta delegación. Los widgets de diseño de página `IFRAME` definidos por la aplicación usan los orígenes concedidos de su aplicación propietaria y el mismo flujo de confirmación.
 
 Las incrustaciones habilitadas aparecen en el mismo indicador de encabezado que la captura nativa, con **Acceso al micrófono habilitado** o **Acceso a la cámara habilitado** en lugar de afirmar que la grabación está activa. El indicador permanece visible mientras el acceso está habilitado, incluso si la incrustación está oculta. **Deshabilitar** descarga el iframe y lo vuelve a cargar con los medios bloqueados. La captura de la aplicación mediante `getUserMedia()` sigue informando la captura real y conserva su propio control **Detener**.
 

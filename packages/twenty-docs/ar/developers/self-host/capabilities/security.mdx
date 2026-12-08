@@ -1,6 +1,6 @@
 ---
 title: تأمين مثيلك
-description: أبقِ Twenty بعيدًا عن الإنترنت العام وافتح فقط المسارات القليلة التي تحتاجها تكاملاتك.
+description: أبقِ ENJAZ FORCE بعيدًا عن الإنترنت العام وافتح فقط المسارات القليلة التي تحتاجها تكاملاتك.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,7 +9,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## نظرة عامة {#overview}
 
-يحتوي نظام إدارة علاقات العملاء لديك على عملائك وصفقاتك ورسائلك الإلكترونية وتقويمك. عندما يصدر إصلاح أمني في إصدار من Twenty، يشير الإصلاح نفسه إلى المهاجمين حيث ينبغي أن يبحثوا، ويكون كل مثيل لم يُرقَّ بعد هدفًا.
+يحتوي نظام إدارة علاقات العملاء لديك على عملائك وصفقاتك ورسائلك الإلكترونية وتقويمك. عندما يصدر إصلاح أمني في إصدار من ENJAZ FORCE، يشير الإصلاح نفسه إلى المهاجمين حيث ينبغي أن يبحثوا، ويكون كل مثيل لم يُرقَّ بعد هدفًا.
 
 الترقية سريعًا هي الحل الحقيقي، لكن معظم المثيلات المستضافة ذاتيًا تعمل بإصدارات متأخرة ببضعة إصدارات. أفضل حماية إلى أن تلحق بالركب بسيطة: **تأكد من أنه لا يمكن لأي شخص على الإنترنت الوصول إلى مثيلك من الأساس.**
 
@@ -28,7 +28,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 يغطي كل مسار كل ما يندرج تحته. افتح المنطقتين العامة والخاصة بالذكاء الاصطناعي السحابي فقط إذا كنت تستخدم الميزات الموجودة خلفهما، راجع [المسارات العامة](#public-paths). وإلا، فأبقِ المثيل بأكمله خاصًا. لا تحتاج مساعدات الذكاء الاصطناعي التي تعمل على أجهزة كمبيوتر فريقك، مثل Claude Code، إلى فتح أي شيء، راجع [عملاء الذكاء الاصطناعي](#ai-clients-mcp).
 
 <Note>
-**ما ستتخلى عنه:** لا يمكن لأدوات الأتمتة المستضافة التي تستدعي واجهة Twenty API من سحابتهم الخاصة (Zapier وMake وn8n Cloud) الوصول إلى مثيل خاص. شغّلها داخل شبكتك بدلًا من ذلك (يعمل n8n المستضاف ذاتيًا جيدًا)، أو استخدم [سير عمل Twenty](/ar/user-guide/workflows/overview). لا تجعل `/graphql` أو `/rest` عامين للتحايل على ذلك: فالتطبيق نفسه يعمل على نقاط النهاية هذه، لذا فإن كشفها يكشف كل شيء.
+**ما ستتخلى عنه:** لا يمكن لأدوات الأتمتة المستضافة التي تستدعي واجهة ENJAZ FORCE API من سحابتهم الخاصة (Zapier وMake وn8n Cloud) الوصول إلى مثيل خاص. شغّلها داخل شبكتك بدلًا من ذلك (يعمل n8n المستضاف ذاتيًا جيدًا)، أو استخدم [سير عمل ENJAZ FORCE](/ar/user-guide/workflows/overview). لا تجعل `/graphql` أو `/rest` عامين للتحايل على ذلك: فالتطبيق نفسه يعمل على نقاط النهاية هذه، لذا فإن كشفها يكشف كل شيء.
 </Note>
 
 ## اختر إعدادًا {#choose-a-setup}
@@ -58,10 +58,10 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## الخيار 1: Tailscale {#option-1-tailscale}
 
-تضع [Tailscale](https://tailscale.com) خادمك وأجهزة فريقك على شبكة خاصة. يحصل Twenty على عنوان HTTPS لا يعمل إلا للأشخاص الموجودين على تلك الشبكة.
+تضع [Tailscale](https://tailscale.com) خادمك وأجهزة فريقك على شبكة خاصة. يحصل ENJAZ FORCE على عنوان HTTPS لا يعمل إلا للأشخاص الموجودين على تلك الشبكة.
 
 <Steps>
-  <Step title="اربط Twenty بـ localhost">
+  <Step title="اربط ENJAZ FORCE بـ localhost">
     في `docker-compose.yml`، غيّر تعيين منفذ `server` بحيث لا يمكن الوصول إلى الحاوية إلا من الخادم نفسه:
 
     ```yaml
@@ -78,12 +78,12 @@ import { CardTitle } from "/snippets/card-title.mdx"
     sudo tailscale up --hostname=twenty
     ```
   </Step>
-  <Step title="قدّم Twenty عبر HTTPS">
+  <Step title="قدّم ENJAZ FORCE عبر HTTPS">
     ```bash
     sudo tailscale serve --bg 3000
     ```
 
-    أصبح Twenty الآن متاحًا على `https://twenty.\<your-tailnet>.ts.net`، مع شهادة تديرها Tailscale. إذا طلب منك الأمر ذلك، فعّل شهادات HTTPS لشبكة tailnet الخاصة بك في وحدة تحكم المشرف.
+    أصبح ENJAZ FORCE الآن متاحًا على `https://twenty.\<your-tailnet>.ts.net`، مع شهادة تديرها Tailscale. إذا طلب منك الأمر ذلك، فعّل شهادات HTTPS لشبكة tailnet الخاصة بك في وحدة تحكم المشرف.
   </Step>
   <Step title="حدّث SERVER_URL">
     ```ini
@@ -104,7 +104,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## الخيار 2: Cloudflare Tunnel وAccess {#option-2-cloudflare-tunnel-and-access}
 
-يربط [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) خادمك بـ Cloudflare عبر اتصال صادر، لذا لا تكون أي منافذ مفتوحة على الخادم. يطلب [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) من فريقك بعد ذلك تسجيل الدخول باستخدام موفر الهوية لديك قبل وصول أي طلب إلى Twenty.
+يربط [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) خادمك بـ Cloudflare عبر اتصال صادر، لذا لا تكون أي منافذ مفتوحة على الخادم. يطلب [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) من فريقك بعد ذلك تسجيل الدخول باستخدام موفر الهوية لديك قبل وصول أي طلب إلى ENJAZ FORCE.
 
 <Steps>
   <Step title="احمِ اسم المضيف باستخدام Access">
@@ -123,8 +123,8 @@ import { CardTitle } from "/snippets/card-title.mdx"
   <Step title="أنشئ نفقًا">
     في لوحة معلومات Cloudflare Zero Trust، أنشئ نفقًا، واختر **Docker** كالبيئة وانسخ الرمز المميز. أضف اسم مضيف عامًا، `crm.example.com`، يشير إلى `http://server:3000`.
   </Step>
-  <Step title="شغّل cloudflared بجانب Twenty">
-    أضف هذه الخدمة إلى `docker-compose.yml` وأزل قسم `ports` من `server`. يصل cloudflared إلى Twenty عبر شبكة Docker، لذا لا يحتاج الخادم إلى نشر أي منفذ.
+  <Step title="شغّل cloudflared بجانب ENJAZ FORCE">
+    أضف هذه الخدمة إلى `docker-compose.yml` وأزل قسم `ports` من `server`. يصل cloudflared إلى ENJAZ FORCE عبر شبكة Docker، لذا لا يحتاج الخادم إلى نشر أي منفذ.
 
     ```yaml
     services:
@@ -153,7 +153,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## الخيار 3: الوكيل العكسي الخاص بك {#option-3-your-own-reverse-proxy}
 
-إذا كنت تشغّل بالفعل وكيلاً عكسيًا، فأضف عناوين IP لمكتبك أو VPN إلى قائمة السماح للتطبيق وافتح المسارات العامة فقط. اربط Twenty بـ localhost أولًا، كما في [الخيار 1](#option-1-tailscale)، حتى لا يتجاوز أي شيء الوكيل.
+إذا كنت تشغّل بالفعل وكيلاً عكسيًا، فأضف عناوين IP لمكتبك أو VPN إلى قائمة السماح للتطبيق وافتح المسارات العامة فقط. اربط ENJAZ FORCE بـ localhost أولًا، كما في [الخيار 1](#option-1-tailscale)، حتى لا يتجاوز أي شيء الوكيل.
 
 <Tabs>
   <Tab title="Caddy">
@@ -220,7 +220,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
     }
     ```
 
-    ترويسات `Host` و`X-Forwarded-Proto` مطلوبة: ينشئ Twenty عناوين URL لاكتشاف OAuth وMCP منهما، وبدونهما يعلن عن `http://127.0.0.1:3000`. تظهر عناوين IP لفريقك في موقع MCP أيضًا، لذلك يستمر عمل عملاء الذكاء الاصطناعي المحليين. يضبط Caddy هذه الترويسات تلقائيًا.
+    ترويسات `Host` و`X-Forwarded-Proto` مطلوبة: ينشئ ENJAZ FORCE عناوين URL لاكتشاف OAuth وMCP منهما، وبدونهما يعلن عن `http://127.0.0.1:3000`. تظهر عناوين IP لفريقك في موقع MCP أيضًا، لذلك يستمر عمل عملاء الذكاء الاصطناعي المحليين. يضبط Caddy هذه الترويسات تلقائيًا.
   </Tab>
 </Tabs>
 
@@ -237,26 +237,26 @@ import { CardTitle } from "/snippets/card-title.mdx"
 | `/webhooks/google`, `/webhooks/microsoft` | Google وMicrosoft                                      | فعّلت المزامنة الفورية لصناديق البريد والتقويمات (انظر أدناه)       |
 | `/webhooks/messaging`                     | Amazon SES، Resend                                     | ترسل بريدًا إلكترونيًا عبر SES أو Resend وتريد أحداث التسليم        |
 | `/emailing`                               | الأشخاص الذين يتلقون رسائل البريد الإلكتروني الخاصة بك | ترسل حملات بريد إلكتروني (روابط إلغاء الاشتراك، وتتبع الفتح والنقر) |
-| `/mcp`, `/oauth`, `/.well-known`          | Claude، ChatGPT                                        | تضيف Twenty كموصل، راجع [عملاء الذكاء الاصطناعي](#ai-clients-mcp)   |
+| `/mcp`, `/oauth`, `/.well-known`          | Claude، ChatGPT                                        | تضيف ENJAZ FORCE كموصل، راجع [عملاء الذكاء الاصطناعي](#ai-clients-mcp)   |
 
-افتراضيًا، يستطلع Twenty صناديق البريد والتقويمات، لذا لا يتصل Google وMicrosoft بمثيلك مطلقًا. لا يفعلان ذلك إلا إذا ضبطت `IS_CONNECTED_ACCOUNT_WEBHOOK_SUBSCRIPTION_ENABLED=true`.
+افتراضيًا، يستطلع ENJAZ FORCE صناديق البريد والتقويمات، لذا لا يتصل Google وMicrosoft بمثيلك مطلقًا. لا يفعلان ذلك إلا إذا ضبطت `IS_CONNECTED_ACCOUNT_WEBHOOK_SUBSCRIPTION_ENABLED=true`.
 
 كيفية حماية كل مسار عام:
 
 * لا تتحقق **خطافات ويب مهام سير العمل** إلا من وجود مساحة العمل ومهمة سير العمل. يمكن لأي شخص يعرف عنوان URL تشغيل مهمة سير العمل، لذا تعامل مع عنوان URL كسِر وتحقق من الحمولة في مهمة سير العمل قبل اتخاذ إجراء بشأنها.
 * تكون **مسارات التطبيق والدوال المنطقية** عامة ما لم يكن المسار يتطلب مصادقة (`isAuthRequired`). بالنسبة إلى المسارات العامة، تحقق من هوية المستدعي في التعليمات البرمجية الخاصة بك، مثلًا باستخدام توقيع خدمة الإرسال.
-* يتحقق Twenty من **خطافات ويب Google وMicrosoft وSES وResend** باستخدام توقيع الموفر أو رمزه المميز.
+* يتحقق ENJAZ FORCE من **خطافات ويب Google وMicrosoft وSES وResend** باستخدام توقيع الموفر أو رمزه المميز.
 * لا يمكن أن تسجل **روابط البريد الإلكتروني** إلا فتحًا أو نقرة أو إلغاء اشتراك للمستلم الذي أُرسلت إليه.
 
 ## عملاء الذكاء الاصطناعي (MCP) {#ai-clients-mcp}
 
-يُعد مساعدو الذكاء الاصطناعي إحدى الطرق الرئيسية التي سيستخدم بها فريقك Twenty، عبر [خادم MCP](/ar/user-guide/ai/capabilities/mcp) الخاص به. يعتمد ما تحتاج إلى فتحه على مكان تشغيل المساعد، وليس على المساعد الذي هو عليه.
+يُعد مساعدو الذكاء الاصطناعي إحدى الطرق الرئيسية التي سيستخدم بها فريقك ENJAZ FORCE، عبر [خادم MCP](/ar/user-guide/ai/capabilities/mcp) الخاص به. يعتمد ما تحتاج إلى فتحه على مكان تشغيل المساعد، وليس على المساعد الذي هو عليه.
 
 ### العملاء المحليون: لا شيء لفتحه {#local-clients-nothing-to-open}
 
-يتصل Claude Code وCodex CLI وCursor والأدوات الأخرى التي تعمل على جهاز الكمبيوتر الخاص بك بـ Twenty من ذلك الكمبيوتر. إذا كان موجودًا على tailnet أو VPN الخاص بك، فإنها تصل إلى `/mcp` بالطريقة نفسها التي يصل بها متصفحك إلى التطبيق. هذا هو الإعداد الأكثر أمانًا، لذا فضّله عندما تستطيع.
+يتصل Claude Code وCodex CLI وCursor والأدوات الأخرى التي تعمل على جهاز الكمبيوتر الخاص بك بـ ENJAZ FORCE من ذلك الكمبيوتر. إذا كان موجودًا على tailnet أو VPN الخاص بك، فإنها تصل إلى `/mcp` بالطريقة نفسها التي يصل بها متصفحك إلى التطبيق. هذا هو الإعداد الأكثر أمانًا، لذا فضّله عندما تستطيع.
 
-يُعد Claude Desktop الاستثناء: تعمل الموصلات المضافة في **الإعدادات → الموصلات** في سحابة Anthropic، حتى في تطبيق سطح المكتب. للحفاظ على الاتصال محليًا، أضف Twenty كخادم MCP محلي في `claude_desktop_config.json` بدلًا من ذلك:
+يُعد Claude Desktop الاستثناء: تعمل الموصلات المضافة في **الإعدادات → الموصلات** في سحابة Anthropic، حتى في تطبيق سطح المكتب. للحفاظ على الاتصال محليًا، أضف ENJAZ FORCE كخادم MCP محلي في `claude_desktop_config.json` بدلًا من ذلك:
 
 ```json
 {
@@ -280,7 +280,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 تتحقق قائمة سماح عناوين IP من الشبكة التي يأتي منها الطلب، وليس ممن أرسله. يمكن لأي شخص لديه حساب Claude أو ChatGPT إضافة عنوان URL الخاص بك كموصل وإرسال طلبات إلى هذه المسارات.
 </Warning>
 
-ما يمنعهم هو تسجيل الدخول. للحصول على رمز مميز، يجب على المستخدم تسجيل الدخول في صفحة `/authorize` الخاصة بـ Twenty، التي تظل في المنطقة الخاصة. يمكن لشخص خارج شبكتك بدء تدفق الاتصال لكنه لا يستطيع إكماله، ويرفض `/mcp` كل طلب دون رمز مميز صالح.
+ما يمنعهم هو تسجيل الدخول. للحصول على رمز مميز، يجب على المستخدم تسجيل الدخول في صفحة `/authorize` الخاصة بـ ENJAZ FORCE، التي تظل في المنطقة الخاصة. يمكن لشخص خارج شبكتك بدء تدفق الاتصال لكنه لا يستطيع إكماله، ويرفض `/mcp` كل طلب دون رمز مميز صالح.
 
 ما يبقى مكشوفًا هو التعليمة البرمجية التي تعمل قبل تسجيل الدخول: اكتشاف OAuth وتسجيل العميل (`/oauth/register`) ونقطة نهاية الرمز المميز. تضيّق قائمة السماح ذلك: لا تستطيع أدوات الفحص على مستوى الإنترنت الوصول إلى هذه المسارات مباشرةً، ويجب أن تأتي الطلبات عبر بنية Claude أو ChatGPT الأساسية. لا يجعل ذلك تلك التعليمة البرمجية آمنة بمفرده، لذا تظل الترقيات مهمة.
 
@@ -298,7 +298,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## الوظائف المنطقية {#logic-functions}
 
-تستدعي دوال المنطق واجهة برمجة تطبيقات Twenty عبر `SERVER_URL`، لذا فإن النسخة الخاصة تحظرها مثل أي مستدعٍ آخر خارج شبكتك. اضبط `SERVER_INTERNAL_URL` على عنوان خاص للخادم لكي تتجاوز الوكيل. مع Docker Compose، استخدم اسم خدمة الخادم واضبطه على خدمتي `server` و`worker`:
+تستدعي دوال المنطق واجهة برمجة تطبيقات ENJAZ FORCE عبر `SERVER_URL`، لذا فإن النسخة الخاصة تحظرها مثل أي مستدعٍ آخر خارج شبكتك. اضبط `SERVER_INTERNAL_URL` على عنوان خاص للخادم لكي تتجاوز الوكيل. مع Docker Compose، استخدم اسم خدمة الخادم واضبطه على خدمتي `server` و`worker`:
 
 ```yaml
 services:
@@ -338,7 +338,7 @@ curl -si -X POST https://crm.example.com/mcp | grep -i www-authenticate
 ## قائمة التحقق الأساسية {#baseline-checklist}
 
 <Check>لم يتم نشر Postgres وRedis. لا ينشرهما `docker-compose.yml` الافتراضي؛ حافظ على ذلك إذا عدّلته.</Check>
-<Check>لا شيء يتجاوز الوكيل أو النفق الخاص بك. مع وكيل على المضيف، يُربط منفذ Twenty بـ `127.0.0.1`. مع cloudflared في Docker، لا تنشر خدمة `server` أي منفذ. يكتب Docker قواعد جدار الحماية الخاصة به، لذا تتجاوز المنافذ التي ينشرها `ufw` وجدران حماية المضيف المشابهة.</Check>
+<Check>لا شيء يتجاوز الوكيل أو النفق الخاص بك. مع وكيل على المضيف، يُربط منفذ ENJAZ FORCE بـ `127.0.0.1`. مع cloudflared في Docker، لا تنشر خدمة `server` أي منفذ. يكتب Docker قواعد جدار الحماية الخاصة به، لذا تتجاوز المنافذ التي ينشرها `ufw` وجدران حماية المضيف المشابهة.</Check>
 <Check>الأسرار طويلة وعشوائية، وأنت تعرف كيفية [تدويرها](/ar/developers/self-host/capabilities/key-rotation).</Check>
 <Check>يستخدم أعضاء مساحة العمل SSO أو المصادقة الثنائية.</Check>
 <Check>تُنسخ قاعدة البيانات احتياطيًا وفق جدول زمني، وقد اختبرت عملية استعادة.</Check>

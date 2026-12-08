@@ -99,7 +99,7 @@ describe('MCP Controller (integration)', () => {
         expect(res.body.result.protocolVersion).toBe('2025-06-18');
         expect(res.body.result.capabilities).toBeDefined();
         expect(res.body.result.serverInfo).toBeDefined();
-        expect(res.body.result.serverInfo.name).toBe('Twenty MCP Server');
+        expect(res.body.result.serverInfo.name).toBe('ENJAZ FORCE MCP Server');
         expect(typeof res.body.result.instructions).toBe('string');
       });
   });
@@ -484,7 +484,7 @@ describe('MCP Controller (integration)', () => {
         ttlMs: 60_000,
         cacheScope: 'private',
         _meta: {
-          'io.modelcontextprotocol/serverInfo': { name: 'Twenty MCP Server' },
+          'io.modelcontextprotocol/serverInfo': { name: 'ENJAZ FORCE MCP Server' },
         },
       });
       expect(typeof res.body.result.instructions).toBe('string');

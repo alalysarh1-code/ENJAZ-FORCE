@@ -1,6 +1,6 @@
 ---
 title: Trabajos en segundo plano
-description: Puede delegar el trabajo prolongado o sujeto a limitaciones de tasa a los workers de Twenty encolando otra ejecución de una función lógica en lugar de hacerlo todo en el mismo flujo.
+description: Puede delegar el trabajo prolongado o sujeto a limitaciones de tasa a los workers de ENJAZ FORCE encolando otra ejecución de una función lógica en lugar de hacerlo todo en el mismo flujo.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -9,7 +9,7 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 
 La ejecución de una función lógica está limitada por su `timeoutSeconds` (900 segundos como máximo). Cualquier cosa que no pueda terminar en esa ventana — una resincronización completa, una distribución por registro, una API de terceros que impone límites de tasa — debe dividirse en ejecuciones más pequeñas.
 
-`enqueueJobs` hace exactamente eso: solicita a los workers de Twenty que ejecuten más tarde una de las funciones lógicas de tu aplicación, una vez por carga útil, cada ejecución en su propio proceso con su propio presupuesto de tiempo de espera. La llamada devuelve de inmediato.
+`enqueueJobs` hace exactamente eso: solicita a los workers de ENJAZ FORCE que ejecuten más tarde una de las funciones lógicas de tu aplicación, una vez por carga útil, cada ejecución en su propio proceso con su propio presupuesto de tiempo de espera. La llamada devuelve de inmediato.
 
 ```text
   ┌─────────────────┐  enqueueJobs(...)  ┌──────────────┐   ┌────────────────────┐
@@ -87,7 +87,7 @@ await enqueueJobs({
 });
 ```
 
-Un identificador tiene como máximo 128 caracteres entre letras, dígitos, `_`, `.` o `-`, y no puede haber dos trabajos en una llamada que compartan uno. Pasa `payloads` o `jobs`, pero nunca ambos. Cuando omites `jobId`, Twenty genera uno.
+Un identificador tiene como máximo 128 caracteres entre letras, dígitos, `_`, `.` o `-`, y no puede haber dos trabajos en una llamada que compartan uno. Pasa `payloads` o `jobs`, pero nunca ambos. Cuando omites `jobId`, ENJAZ FORCE genera uno.
 
 Un `jobId` también es una clave de idempotencia: encolar un identificador que la cola aún conserva se acepta, pero **no** inicia una segunda ejecución, y `getJobs` sigue informando de la primera. Esto hace que reintentar el encolado sea seguro. Dos advertencias: la garantía solo dura mientras se conserve el trabajo, por lo que el mismo identificador puede iniciar una nueva ejecución una vez que se haya eliminado el original; además, los identificadores se comparten entre todas las aplicaciones de un espacio de trabajo, así que añade un prefijo a los tuyos si una colisión fuera importante.
 
@@ -119,7 +119,7 @@ La ejecución encolada hereda el usuario activo de la función que la puso en co
 
 Los trabajos en cola residen en la memoria hasta que terminan, por lo que cada espacio de trabajo y cada aplicación solo pueden ocupar una parte de la memoria de la cola que otros dejan libre. Un solo trabajo también está limitado a 5 MB de carga útil serializada. Estos límites solo se aplican en servidores que los habilitan (`IS_REDIS_MEMORY_FAIRNESS_ENABLED`).
 
-`enqueueJobs` informa de lo que usó cada llamada. Estos campos requieren Twenty 2.57.0 o una versión posterior, que también es la versión mínima del servidor del SDK:
+`enqueueJobs` informa de lo que usó cada llamada. Estos campos requieren ENJAZ FORCE 2.57.0 o una versión posterior, que también es la versión mínima del servidor del SDK:
 
 | Campo            | Qué contiene                                                                                                                                                                                          |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -137,7 +137,7 @@ Mantén las cargas útiles pequeñas: pasa los identificadores de los registros 
 
 ## Reintentar un fallo transitorio
 
-Twenty no vuelve a intentar todas las excepciones del código de la aplicación. Un error ordinario lanzado se trata como un fallo permanente. Para un fallo transitorio, una función lógica en cola puede solicitar hasta tres reintentos lanzando `RetryableLogicFunctionError`.
+ENJAZ FORCE no vuelve a intentar todas las excepciones del código de la aplicación. Un error ordinario lanzado se trata como un fallo permanente. Para un fallo transitorio, una función lógica en cola puede solicitar hasta tres reintentos lanzando `RetryableLogicFunctionError`.
 
 ```ts
 import {
@@ -159,7 +159,7 @@ export const handler = async (
 };
 ```
 
-Lanza `RetryableLogicFunctionError` directamente cuando sea posible. Si lo extiendes, no sustituyas su `name`: Twenty reconoce el nombre serializado `RetryableLogicFunctionError` en todos los entornos de ejecución.
+Lanza `RetryableLogicFunctionError` directamente cuando sea posible. Si lo extiendes, no sustituyas su `name`: ENJAZ FORCE reconoce el nombre serializado `RetryableLogicFunctionError` en todos los entornos de ejecución.
 
 `retryCount` es `0` para la ejecución inicial y aumenta solo cuando el código de la aplicación solicita un reintento. `maxRetries` es como máximo `3` y puede ser menor cuando el trabajo en cola tiene un límite general de reintentos más bajo. Los fallos de la plataforma no aumentan `retryCount`, aunque siguen consumiendo el presupuesto general de seguridad de la cola.
 

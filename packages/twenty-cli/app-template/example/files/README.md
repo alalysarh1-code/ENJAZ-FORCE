@@ -1,4 +1,4 @@
-# My Twenty App
+# My ENJAZ FORCE App
 
 Describe your app in one or two sentences.
 
@@ -37,7 +37,7 @@ Select `publish.yml` as the workflow.
    ```
 
 Publishing with provenance is also how you prove ownership when claiming your
-app in a Twenty marketplace.
+app in an ENJAZ FORCE marketplace.
 
 ## Changelog
 
@@ -45,6 +45,6 @@ Notable changes are documented in [CHANGELOG.md](CHANGELOG.md).
 
 ## Learn more
 
-- [Twenty Apps documentation](https://docs.twenty.com/developers/extend/apps/getting-started/quick-start)
-- [Twenty CLI reference](https://docs.twenty.com/developers/extend/apps/operations/cli)
+- [ENJAZ FORCE Apps documentation](https://docs.twenty.com/developers/extend/apps/getting-started/quick-start)
+- [ENJAZ FORCE CLI reference](https://docs.twenty.com/developers/extend/apps/operations/cli)
 - [Discord](https://discord.gg/cx5n4Jzs57)

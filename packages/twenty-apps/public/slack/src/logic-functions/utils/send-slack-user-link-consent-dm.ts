@@ -41,7 +41,7 @@ export const sendSlackUserLinkConsentDm = async (
     const consentMessage: SlackPostMessageInput = {
       slackChannelId: channelId,
       messageText:
-        'A Twenty admin asked to link your Slack account. Approve or decline it here.',
+        'An ENJAZ FORCE admin asked to link your Slack account. Approve or decline it here.',
       messageBlocks: buildSlackUserLinkConsentBlocks({
         memberName,
         slackTeamId,

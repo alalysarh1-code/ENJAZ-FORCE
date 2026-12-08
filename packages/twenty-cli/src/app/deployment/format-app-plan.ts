@@ -336,7 +336,7 @@ export const formatAppPlanActions = ({
   stream?: NodeJS.WriteStream;
 }) => {
   if (actions.length === 0) {
-    return 'No changes. Twenty metadata matches your manifest.';
+    return 'No changes. ENJAZ FORCE metadata matches your manifest.';
   }
 
   const { primaryActions, cascadesByRoot } = groupAppPlanCascades(actions);
@@ -352,7 +352,7 @@ export const formatAppPlanActions = ({
     .filter(isDefined);
 
   return [
-    boldText('Twenty will perform the following actions:', stream),
+    boldText('ENJAZ FORCE will perform the following actions:', stream),
     '',
     blocks.join('\n\n'),
     '',

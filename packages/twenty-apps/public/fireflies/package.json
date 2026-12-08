@@ -1,7 +1,7 @@
 {
   "name": "@twentyhq/fireflies",
   "version": "0.4.1",
-  "description": "Fireflies call-transcript connector for Twenty",
+  "description": "Fireflies call-transcript connector for ENJAZ FORCE",
   "license": "MIT",
   "engines": {
     "node": "^26.5.1",

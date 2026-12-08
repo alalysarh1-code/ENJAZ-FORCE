@@ -59,7 +59,7 @@ export default defineRole({
 O aplicație instalată din marketplace, dintr-o arhivă tar sau cu `twenty app dev` rulează în spațiile de lucru ale altor
 persoane, astfel că rolurile sale descriu doar ce pot face aplicația și agenții săi:
 
-* **Doar agenții le dețin.** Twenty stochează [rolul funcțional implicit](#the-default-function-role)
+* **Doar agenții le dețin.** ENJAZ FORCE stochează [rolul funcțional implicit](#the-default-function-role)
   și rolurile [agenților](#agent-roles) dvs. cu `canBeAssignedToUsers` și
   `canBeAssignedToApiKeys` setate la `false`, indiferent de ce spune sursa. Orice alt `defineRole()` trebuie
   să le seteze pe ambele la `false`.
@@ -208,7 +208,7 @@ numai pe cele confirmate:
 ```
 
 <Note>
-  Serverele mai vechi decât Twenty 2.68 ignoră aceste trei proprietăți dintr-un manifest: declarați
+  Serverele mai vechi decât ENJAZ FORCE 2.68 ignoră aceste trei proprietăți dintr-un manifest: declarați
   `engines.twenty` ca `>=2.68.0` în `package.json` atunci când aplicația dvs. se bazează pe ele.
 </Note>
 
@@ -276,7 +276,7 @@ export default defineRole({
 ```
 
 <Note>
-  Serverele mai vechi decât Twenty 2.59 nu citesc `recordsPermissions`: declară `engines.twenty` ca
+  Serverele mai vechi decât ENJAZ FORCE 2.59 nu citesc `recordsPermissions`: declară `engines.twenty` ca
   `>=2.59.0` în `package.json` atunci când aplicația ta nu trebuie să se instaleze pe acestea.
 </Note>
 
@@ -284,7 +284,7 @@ export default defineRole({
 
 Înainte de `recordsPermissions`, un rol declara aceleași permisiuni cu proprietăți separate. Acestea
 încă funcționează, iar `defineRole` afișează un avertisment de depreciere care le numește pe cele pe care le utilizează un rol. Procesul de compilare
-le trimite așa cum sunt scrise, iar Twenty le convertește când sincronizează aplicația. Un rol nu poate combina
+le trimite așa cum sunt scrise, iar ENJAZ FORCE le convertește când sincronizează aplicația. Un rol nu poate combina
 `recordsPermissions` cu proprietățile de acordare învechite:
 
 | Învechit                                                                                                              | Scrie în schimb                                                                             |
@@ -303,7 +303,7 @@ Notițe:
 
 * Oferă fiecărei reguli, fiecărui predicat și fiecărui grup un `universalIdentifier` stabil (orice uuid) — acesta este cheia entității
   de-a lungul actualizărilor.
-* Predicatele pot face referire la câmpuri deținute de aplicația ta sau de obiectele standard ale Twenty.
+* Predicatele pot face referire la câmpuri deținute de aplicația ta sau de obiectele standard ale ENJAZ FORCE.
 * Securitatea la nivel de rând este aplicată pentru spațiile de lucru din **planul Organization sau unul superior**. În alte
   planuri, regulile declarate într-un manifest de aplicație se sincronizează în continuare, dar pur și simplu nu sunt aplicate.
 * API-ul Metadata se comportă diferit față de manifest aici: fără drept,
@@ -326,7 +326,7 @@ export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
   label: 'Default function role',
-  description: 'Default role for function Twenty client',
+  description: 'Default role for function ENJAZ FORCE client',
   canUpdateAllSettings: false,
   canBeAssignedToAgents: false,
   canBeAssignedToUsers: false,

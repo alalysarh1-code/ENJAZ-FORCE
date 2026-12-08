@@ -7,15 +7,15 @@ const SLACK_APP_SETTINGS_URL =
   'https://acme.twenty.com/settings/applications/application-1';
 
 describe('buildSlackAccessDeniedText', () => {
-  it('should say that linking happens in Twenty and name the path when no link is available', () => {
+  it('should say that linking happens in ENJAZ FORCE and name the path when no link is available', () => {
     const text = buildSlackAccessDeniedText({
       reason: 'NOT_A_MEMBER',
       slackAppSettingsUrl: undefined,
     });
 
-    expect(text).toContain('Linking happens in Twenty, not in Slack.');
+    expect(text).toContain('Linking happens in ENJAZ FORCE, not in Slack.');
     expect(text).toContain(
-      'open Settings > Apps > Slack in Twenty and link them from the Settings tab',
+      'open Settings > Apps > Slack in ENJAZ FORCE and link them from the Settings tab',
     );
     expect(text).not.toContain('](');
   });
@@ -27,7 +27,7 @@ describe('buildSlackAccessDeniedText', () => {
     });
 
     expect(text).toContain(
-      `open [Settings > Apps > Slack](${SLACK_APP_SETTINGS_URL}) in Twenty`,
+      `open [Settings > Apps > Slack](${SLACK_APP_SETTINGS_URL}) in ENJAZ FORCE`,
     );
   });
 
@@ -38,10 +38,10 @@ describe('buildSlackAccessDeniedText', () => {
     });
 
     expect(text).toContain(
-      'Full Slack members are linked automatically when their Slack email matches their Twenty email.',
+      'Full Slack members are linked automatically when their Slack email matches their ENJAZ FORCE email.',
     );
     expect(text).toContain(
-      'Guests, Slack Connect users and anyone whose emails differ need a Twenty admin',
+      'Guests, Slack Connect users and anyone whose emails differ need an ENJAZ FORCE admin',
     );
   });
 

@@ -25,7 +25,7 @@ describe('isUniqueViolationError', () => {
     expect(isUniqueViolationError(42)).toBe(false);
   });
 
-  it("detects Twenty's user-friendly duplicate phrasing in graphQLErrors", () => {
+  it("detects ENJAZ FORCE's user-friendly duplicate phrasing in graphQLErrors", () => {
     expect(
       isUniqueViolationError({
         message: 'Response not successful',

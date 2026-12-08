@@ -20,9 +20,9 @@ cat databases_backup.sql | docker exec -i {db_container_name_or_id} psql -U {pos
 
 If you use Docker Compose, follow these steps:
 
-1. Stop Twenty: `docker compose down`
+1. Stop ENJAZ FORCE: `docker compose down`
 2. Change the `TAG` value in the `.env` file next to your `docker-compose.yml`
-3. Start Twenty: `docker compose up -d`
+3. Start ENJAZ FORCE: `docker compose up -d`
 
 The server runs all required upgrade migrations automatically on startup. No manual command is needed.
 
@@ -34,21 +34,21 @@ For Redis Enterprise or Azure Managed Redis deployments that report `CROSSSLOT` 
 
 For example, `engine:workspace:flatObjectMetadataMaps:123:hash` becomes `{twenty-cache}:engine:workspace:flatObjectMetadataMaps:123:hash` only when that prefix is configured. `cache:flush` automatically uses the configured prefix.
 
-Changing the prefix switches to a separate cache namespace. Stop all Twenty servers and workers before changing it, then restart them with the same value. Existing entries under the previous prefix remain untouched. If you reuse a previously used prefix, run `yarn command:prod cache:flush` with that value before restarting to remove stale entries. Rolling deployments with different prefix values are not supported.
+Changing the prefix switches to a separate cache namespace. Stop all ENJAZ FORCE servers and workers before changing it, then restart them with the same value. Existing entries under the previous prefix remain untouched. If you reuse a previously used prefix, run `yarn command:prod cache:flush` with that value before restarting to remove stale entries. Rolling deployments with different prefix values are not supported.
 
 ## Upgrading to v2.34+ — PostgreSQL 15 minimum
 
-Twenty v2.34 requires PostgreSQL 15 or newer. The official Docker Compose configuration uses PostgreSQL 16. If your instance connects to an externally managed database, upgrade it before starting the v2.34 server.
+ENJAZ FORCE v2.34 requires PostgreSQL 15 or newer. The official Docker Compose configuration uses PostgreSQL 16. If your instance connects to an externally managed database, upgrade it before starting the v2.34 server.
 
 ## Cross-version upgrades (v1.23+)
 
-Starting from **v1.23**, Twenty supports cross-version upgrades. You can jump directly from any supported version to the latest release without stepping through each intermediate version.
+Starting from **v1.23**, ENJAZ FORCE supports cross-version upgrades. You can jump directly from any supported version to the latest release without stepping through each intermediate version.
 
 For example, upgrading from v1.23 straight to v2.0 is fully supported.
 
 ## Upgrading to v2.5+ — at-rest encryption envelope
 
-Starting in **v2.5**, Twenty stores at-rest secrets (OAuth tokens, application variables, signing-key private keys, sensitive config values, TOTP secrets) inside a versioned `enc:v2:` envelope encrypted with `ENCRYPTION_KEY` (or `APP_SECRET` if `ENCRYPTION_KEY` is unset).
+Starting in **v2.5**, ENJAZ FORCE stores at-rest secrets (OAuth tokens, application variables, signing-key private keys, sensitive config values, TOTP secrets) inside a versioned `enc:v2:` envelope encrypted with `ENCRYPTION_KEY` (or `APP_SECRET` if `ENCRYPTION_KEY` is unset).
 
 The first boot on v2.5 runs slow upgrade commands that **backfill** existing rows into the new envelope. They are idempotent — interrupting and restarting the server resumes from where it left off — but they can take a while on large databases. You can monitor progress with `upgrade:status`.
 

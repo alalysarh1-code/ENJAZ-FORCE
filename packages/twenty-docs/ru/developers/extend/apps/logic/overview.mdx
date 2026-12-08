@@ -1,6 +1,6 @@
 ---
 title: Обзор
-description: Серверный TypeScript, который выполняется внутри Twenty — запускается HTTP-маршрутами, расписаниями cron, событиями базы данных, инструментами ИИ или действиями рабочих процессов.
+description: Серверный TypeScript, который выполняется внутри ENJAZ FORCE — запускается HTTP-маршрутами, расписаниями cron, событиями базы данных, инструментами ИИ или действиями рабочих процессов.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
@@ -8,7 +8,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 
 ## Что покрывает логический слой {#what-the-logic-layer-covers}
 
-**Логический слой** приложения Twenty — это код, который *выполняется* — серверные обработчики TypeScript, реагирующие на HTTP-запросы, расписания cron и изменения записей; навыки ИИ и агенты, работающие внутри рабочего пространства; подключения (OAuth или пользовательский процесс входа), позволяющие вашим функциям действовать от имени пользователя в сторонних сервисах; а также каналы обмена сообщениями, которые переносят внешний почтовый ящик в Twenty.
+**Логический слой** приложения ENJAZ FORCE — это код, который *выполняется* — серверные обработчики TypeScript, реагирующие на HTTP-запросы, расписания cron и изменения записей; навыки ИИ и агенты, работающие внутри рабочего пространства; подключения (OAuth или пользовательский процесс входа), позволяющие вашим функциям действовать от имени пользователя в сторонних сервисах; а также каналы обмена сообщениями, которые переносят внешний почтовый ящик в ENJAZ FORCE.
 
 ```text
             ┌─ HTTP route      ──┐
@@ -20,7 +20,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
             └────────────────────┘                │
                                                   ▼
                                   ┌────────────────────────────┐
-                                  │ Twenty API (records)       │
+                                  │ ENJAZ FORCE API (records)       │
                                   │ Third-party API            │
                                   │   (via Connection token)   │
                                   └────────────────────────────┘
@@ -47,7 +47,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
   </Card>
   <Card href="/ru/developers/extend/apps/logic/messaging-channels" img="/images/user-guide/halftone/card-page-messaging-channels.svg">
     <CardTitle>Каналы обмена сообщениями</CardTitle>
-    Привлечение разговоров любого провайдера к записям Twenty's Message and Message Thread — включая обсуждение и удаление дублирования.
+    Привлечение разговоров любого провайдера к записям ENJAZ FORCE's Message and Message Thread — включая обсуждение и удаление дублирования.
   </Card>
   <Card href="/ru/developers/extend/apps/logic/inbox" img="/images/user-guide/halftone/card-page-messaging-channels.svg">
     <CardTitle>Входящие</CardTitle>
@@ -76,7 +76,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 | **HTTP-маршрут**               | Запрос попадает на вашу конечную точку `/s/\<path>` | `httpRouteTriggerSettings`      |
 | **Cron**                       | Срабатывает выражение CRON                                           | `cronTriggerSettings`           |
 | **Событие базы данных**        | Запись рабочего пространства создается, обновляется или удаляется    | `databaseEventTriggerSettings`  |
-| **Инструмент ИИ**              | Возможность Twenty AI решает вызвать вашу функцию                    | `toolTriggerSettings`           |
+| **Инструмент ИИ**              | Возможность ENJAZ FORCE AI решает вызвать вашу функцию                    | `toolTriggerSettings`           |
 | **Действие рабочего процесса** | Шаг рабочего процесса вызывает вашу функцию                          | `workflowActionTriggerSettings` |
 
 Функции выполняются в изолированных процессах Node.js в песочнице и получают доступ к рабочему пространству через типизированный клиент API с областью действия, ограниченной ролью, объявленной в [`defineApplication()`](/ru/developers/extend/apps/config/application).
@@ -84,7 +84,7 @@ import { CardTitle } from "/snippets/card-title.mdx"
 <Note>
 **Хуки времени установки** — код, который выполняется до или после установки, — используют то же окружение выполнения, но свои собственные функции `define*` и находятся в разделе [Config → Install Hooks](/ru/developers/extend/apps/config/install-hooks).
 
-[**Проверка работоспособности**](/ru/developers/extend/apps/logic/logic-functions#health-check) также использует его совместно. Приложение объявляет одну проверку без триггера. По умолчанию Twenty вызывает свой обработчик без аргументов при открытии настроек приложения рабочего пространства. Установите `runOnUserPreferences: true`, чтобы вместо этого запускать его на странице настроек приложений участника с обязательным `userWorkspaceId`.
+[**Проверка работоспособности**](/ru/developers/extend/apps/logic/logic-functions#health-check) также использует его совместно. Приложение объявляет одну проверку без триггера. По умолчанию ENJAZ FORCE вызывает свой обработчик без аргументов при открытии настроек приложения рабочего пространства. Установите `runOnUserPreferences: true`, чтобы вместо этого запускать его на странице настроек приложений участника с обязательным `userWorkspaceId`.
 </Note>
 
 <PageBanner illustration="section-apps-logic" />

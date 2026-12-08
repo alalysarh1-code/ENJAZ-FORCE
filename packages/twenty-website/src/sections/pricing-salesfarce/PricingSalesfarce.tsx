@@ -17,15 +17,15 @@ import { SALESFARCE_DATA } from './salesfarce-data';
 import { SalesfarceFlow } from './SalesfarceFlow';
 
 const COMPARE_LINKS = [
-  { label: msg`Twenty vs HubSpot`, href: '/compare-pricing/hubspot' },
-  { label: msg`Twenty vs Salesforce`, href: '/compare-pricing/salesforce' },
+  { label: msg`ENJAZ FORCE vs HubSpot`, href: '/compare-pricing/hubspot' },
+  { label: msg`ENJAZ FORCE vs Salesforce`, href: '/compare-pricing/salesforce' },
   {
-    label: msg`Twenty vs SAP Sales Cloud`,
+    label: msg`ENJAZ FORCE vs SAP Sales Cloud`,
     href: '/compare-pricing/sap-sales-cloud',
   },
-  { label: msg`Twenty vs Pipedrive`, href: '/compare-pricing/pipedrive' },
+  { label: msg`ENJAZ FORCE vs Pipedrive`, href: '/compare-pricing/pipedrive' },
   {
-    label: msg`Twenty vs Microsoft Dynamics`,
+    label: msg`ENJAZ FORCE vs Microsoft Dynamics`,
     href: '/compare-pricing/microsoft-dynamics',
   },
 ];

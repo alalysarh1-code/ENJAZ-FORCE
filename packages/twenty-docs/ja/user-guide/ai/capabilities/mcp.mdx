@@ -1,13 +1,13 @@
 ---
 title: MCP サーバー
-description: Model Context Protocol を使用して、AI アシスタントを Twenty ワークスペースに接続します。
+description: Model Context Protocol を使用して、AI アシスタントを ENJAZ FORCE ワークスペースに接続します。
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
-Twenty は [MCP](https://modelcontextprotocol.io/) サーバーを公開し、Claude Desktop、Claude Code、Cursor、ChatGPT などの AI アシスタントが自然言語で CRM データを読み書きできるようにします。
+ENJAZ FORCE は [MCP](https://modelcontextprotocol.io/) サーバーを公開し、Claude Desktop、Claude Code、Cursor、ChatGPT などの AI アシスタントが自然言語で CRM データを読み書きできるようにします。
 
-MCP エンドポイントとして、あなたの**ワークスペース URL**（Twenty にアクセスするために使用している URL）を使用します。 Twenty Cloud では、ワークスペース URL は `https://{mycompany}.twenty.com` またはカスタムドメインの場合があります。 サーバーは次の場所で利用できます:
+MCP エンドポイントとして、あなたの**ワークスペース URL**（ENJAZ FORCE にアクセスするために使用している URL）を使用します。 ENJAZ FORCE Cloud では、ワークスペース URL は `https://{mycompany}.twenty.com` またはカスタムドメインの場合があります。 サーバーは次の場所で利用できます:
 
 | 環境         | MCP エンドポイント                                                                |
 | ---------- | -------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ MCP クライアントの設定に次を追加し、`{your-workspace-url}` を�
 
 以上です — API キーは不要です。 クライアントが初回接続する際には、次を実行します:
 
-1. `/.well-known/oauth-protected-resource` および `/.well-known/oauth-authorization-server` を通じて Twenty の OAuth メタデータを検出する
+1. `/.well-known/oauth-protected-resource` および `/.well-known/oauth-authorization-server` を通じて ENJAZ FORCE の OAuth メタデータを検出する
 2. 動的クライアント登録（RFC 7591）を通じて自らを OAuth クライアントとして登録する
 3. アクセスを許可するためにブラウザーを開く
 4. トークンを受け取り、MCP サーバーに接続する
@@ -76,7 +76,7 @@ API キーを作成するには、**Settings → MCP & APIs → API → + Create
 
 ### 1. 構成をコピー
 
-Twenty で **Settings → MCP & APIs → MCP** に移動します。 認証方法（OAuth または API Key）を選択し、JSON スニペットをコピーして（ワークスペース URL は既に反映されています）、MCP クライアントの設定ファイルに貼り付けます。
+ENJAZ FORCE で **Settings → MCP & APIs → MCP** に移動します。 認証方法（OAuth または API Key）を選択し、JSON スニペットをコピーして（ワークスペース URL は既に反映されています）、MCP クライアントの設定ファイルに貼り付けます。
 
 | クライアント             | 設定ファイルの場所                                                                                                                                           |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -87,7 +87,7 @@ Twenty で **Settings → MCP & APIs → MCP** に移動します。 認証方�
 
 ### 2. 接続
 
-MCP クライアントを再起動します（または設定を再読み込みします）。 OAuth を使用している場合、アクセス許可のために Twenty にリダイレクトされます。 API キーを使用する場合は、すぐに接続されます。
+MCP クライアントを再起動します（または設定を再読み込みします）。 OAuth を使用している場合、アクセス許可のために ENJAZ FORCE にリダイレクトされます。 API キーを使用する場合は、すぐに接続されます。
 
 ### 3. 使い始める
 
@@ -99,7 +99,7 @@ AI アシスタントに CRM とやり取りするよう依頼してください
 
 ## 利用可能なツール
 
-接続されると、MCP サーバーは Twenty API を反映したツールを公開します。 推奨されるワークフローは次のとおりです:
+接続されると、MCP サーバーは ENJAZ FORCE API を反映したツールを公開します。 推奨されるワークフローは次のとおりです:
 
 1. **`learn_tools`** — 特定のツールの入力スキーマを取得する
 2. **`execute_tool`** — ツールを実行する
@@ -115,7 +115,7 @@ MCP 接続は、認証済みユーザー（OAuth）の権限、または API キ
 
 ## セルフホスト構成
 
-セルフホストのインスタンスでは、`{your-workspace-url}` をサーバーの URL に置き換えてください。 環境の `SERVER_URL` が Twenty インスタンスの公開 URL と一致していることを確認してください — これは OAuth のディスカバリ メタデータの生成に使用されます。
+セルフホストのインスタンスでは、`{your-workspace-url}` をサーバーの URL に置き換えてください。 環境の `SERVER_URL` が ENJAZ FORCE インスタンスの公開 URL と一致していることを確認してください — これは OAuth のディスカバリ メタデータの生成に使用されます。
 
 ```bash
 SERVER_URL=https://twenty.yourcompany.com

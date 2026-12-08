@@ -1,18 +1,18 @@
 ---
 title: Canali di messaggistica
-description: Porta le conversazioni da qualsiasi provider nei record Message e Message Thread di Twenty.
+description: Porta le conversazioni da qualsiasi provider nei record Message e Message Thread di ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Un **canale di messaggistica** consente alla tua app di inserire le conversazioni da un provider esterno — LinkedIn, WhatsApp, SMS, una casella di posta in-app — negli stessi record `Message` e `Message Thread` che Twenty usa per l'email. Le conversazioni importate vengono visualizzate nei record Person, Company e Opportunity delle persone che vi partecipano, nella cronologia e nella ricerca, senza un'interfaccia utente personalizzata.
+Un **canale di messaggistica** consente alla tua app di inserire le conversazioni da un provider esterno — LinkedIn, WhatsApp, SMS, una casella di posta in-app — negli stessi record `Message` e `Message Thread` che ENJAZ FORCE usa per l'email. Le conversazioni importate vengono visualizzate nei record Person, Company e Opportunity delle persone che vi partecipano, nella cronologia e nella ricerca, senza un'interfaccia utente personalizzata.
 
-Il modello dei messaggi di Twenty è deliberatamente neutrale rispetto al canale: un messaggio ha partecipanti, testo, un timestamp e una conversazione; un partecipante ha un `handle` e un collegamento facoltativo a una Person. Nessun elemento è specifico dell'email. Un canale è ciò che associa un flusso di tali messaggi a un account presso un provider.
+Il modello dei messaggi di ENJAZ FORCE è deliberatamente neutrale rispetto al canale: un messaggio ha partecipanti, testo, un timestamp e una conversazione; un partecipante ha un `handle` e un collegamento facoltativo a una Person. Nessun elemento è specifico dell'email. Un canale è ciò che associa un flusso di tali messaggi a un account presso un provider.
 
 <Note>
-**Beta — e potrebbe non essere ancora attiva nella tua istanza.** I canali di messaggistica gestiti dall'app sono nuovi; l'API descritta qui potrebbe cambiare e potrebbe non essere disponibile nella versione di Twenty in esecuzione. Verifica che `createMessageChannel` esista nel tuo SDK prima di basarti su di esso.
+**Beta — e potrebbe non essere ancora attiva nella tua istanza.** I canali di messaggistica gestiti dall'app sono nuovi; l'API descritta qui potrebbe cambiare e potrebbe non essere disponibile nella versione di ENJAZ FORCE in esecuzione. Verifica che `createMessageChannel` esista nel tuo SDK prima di basarti su di esso.
 </Note>
 
 ## Prerequisiti {#prerequisites}
@@ -47,7 +47,7 @@ export const linkedinRegisterConnectionHandler = async (payload: {
 
 ### `handle`
 
-L'identità dell'account **come viene denominata dal provider** — un URN membro di LinkedIn, un numero di telefono E.164, un ID utente con ambito workspace. Twenty lo tratta come opaco. È ciò rispetto a cui confronti i payload in entrata e ciò che determina se un messaggio importato è in entrata o in uscita.
+L'identità dell'account **come viene denominata dal provider** — un URN membro di LinkedIn, un numero di telefono E.164, un ID utente con ambito workspace. ENJAZ FORCE lo tratta come opaco. È ciò rispetto a cui confronti i payload in entrata e ciò che determina se un messaggio importato è in entrata o in uscita.
 
 Scegli l'identificatore più stabile offerto dal provider. Un handle che cambia quando l'utente si rinomina dividerà la sua cronologia tra due canali.
 
@@ -66,12 +66,12 @@ Il membro proprietario della connessione sottostante legge sempre integralmente 
 Scegli in base a quanto sono private le comunicazioni del provider, non in base a ciò che è comodo visualizzare. Le caselle di posta personali (messaggi diretti LinkedIn, WhatsApp personale) richiedono `METADATA`; quelle condivise (una casella di posta del supporto, un numero del team) richiedono `SHARE_EVERYTHING`.
 
 <Warning>
-`visibility` è l'unica barriera tra le conversazioni private di un membro e il resto del workspace. Twenty ti obbliga deliberatamente a specificarlo invece di ereditare un valore predefinito che potrebbe condividere troppo.
+`visibility` è l'unica barriera tra le conversazioni private di un membro e il resto del workspace. ENJAZ FORCE ti obbliga deliberatamente a specificarlo invece di ereditare un valore predefinito che potrebbe condividere troppo.
 </Warning>
 
 ## Acquisizione dei messaggi {#ingesting-messages}
 
-Una volta che il canale esiste, `ingestMessages` vi scrive le conversazioni. Il threading, la deduplicazione, l'associazione al canale e la privacy per messaggio vengono gestiti lato server — lo stesso percorso usato dall'importazione email di Twenty.
+Una volta che il canale esiste, `ingestMessages` vi scrive le conversazioni. Il threading, la deduplicazione, l'associazione al canale e la privacy per messaggio vengono gestiti lato server — lo stesso percorso usato dall'importazione email di ENJAZ FORCE.
 
 ```ts src/logic-functions/handlers/linkedin-inbound-handler.ts
 import { ingestMessages } from 'twenty-sdk/logic-function';
@@ -156,7 +156,7 @@ Gli allegati seguono la `visibility` del canale come il corpo del messaggio: a m
 
 ### Collegamento dei partecipanti alle Persone {#linking-participants-to-people}
 
-Un partecipante non collegato porta la conversazione alla pagina senza record, quindi ogni partecipante dovrebbe finire collegato a una Persona. Ci sono due modi per arrivarci: lasciare che Twenty faccia corrispondere gli handle a un campo persona, oppure risolvere autonomamente la persona.
+Un partecipante non collegato porta la conversazione alla pagina senza record, quindi ogni partecipante dovrebbe finire collegato a una Persona. Ci sono due modi per arrivarci: lasciare che ENJAZ FORCE faccia corrispondere gli handle a un campo persona, oppure risolvere autonomamente la persona.
 
 #### Corrispondenza su un campo persona {#match-on-a-person-field}
 
@@ -180,7 +180,7 @@ Qualsiasi campo persona attivo di tipo email, telefoni, link o testo funziona, i
 * **collega ogni partecipante che lasci non collegato** alla persona il cui campo contiene quel valore, prima i valori principali, poi la persona più vecchia.
 * **associa nuovamente quando le persone cambiano**: l'aggiunta del valore a una persona collega le sue conversazioni passate, mentre la sua rimozione le dissocia.
 
-Un `personId` che passi ha comunque la precedenza, anche quando qualcun altro acquisisce o perde successivamente quel valore. Il campo viene impostato una sola volta, alla creazione; se viene eliminato o disattivato, l'acquisizione nel canale viene rifiutata anziché memorizzare handle che Twenty non può più normalizzare.
+Un `personId` che passi ha comunque la precedenza, anche quando qualcun altro acquisisce o perde successivamente quel valore. Il campo viene impostato una sola volta, alla creazione; se viene eliminato o disattivato, l'acquisizione nel canale viene rifiutata anziché memorizzare handle che ENJAZ FORCE non può più normalizzare.
 
 Scegli handle che siano sia stabili sia memorizzati nei contatti. Per LinkedIn, ciò significa l'URL del profilo pubblico anziché l'URN del membro; conserva la tua mappatura se hai bisogno dell'URN per chiamare il provider.
 
@@ -201,7 +201,7 @@ participants: [
 
 Risolvi l'ID nel modo in cui l'identità del tuo provider è archiviata — usando `Person.linkedinLink` o un campo di identità aggiunto dalla tua app con [`defineField`](/it/developers/extend/apps/data/extending-objects). Gli ID sconosciuti vengono rifiutati subito anziché essere memorizzati come collegamenti pendenti.
 
-Una volta collegato un partecipante, Twenty crea le destinazioni del thread e la conversazione viene visualizzata nella pagina del record di quella Persona e in quella della sua azienda, esattamente come avviene per un thread email.
+Una volta collegato un partecipante, ENJAZ FORCE crea le destinazioni del thread e la conversazione viene visualizzata nella pagina del record di quella Persona e in quella della sua azienda, esattamente come avviene per un thread email.
 
 È accettato anche `workspaceMemberId`, per un partecipante che è membro di questo spazio di lavoro anziché un contatto. Serve **solo per l'attribuzione**: le destinazioni del thread vengono create esclusivamente da `personId` — come per le email — quindi un partecipante collegato solo a un membro dello spazio di lavoro viene visualizzato nel thread ma non associa la conversazione ad alcuna pagina di record. Passa `personId` quando vuoi che il thread venga associato a una pagina di record.
 
@@ -230,7 +230,7 @@ export default defineMessagingProvider({
 });
 ```
 
-`conversationStyle` imposta il modo in cui Twenty dispone le conversazioni del provider: `'chat'` mostra bolle di messaggi raggruppate per mittente, come un'app di messaggistica, e `'email'` mostra il layout del thread email. Senza di esso, i canali dell'app mantengono il layout della chat. Richiede `"engines": { "twenty": ">=2.58.0" }`.
+`conversationStyle` imposta il modo in cui ENJAZ FORCE dispone le conversazioni del provider: `'chat'` mostra bolle di messaggi raggruppate per mittente, come un'app di messaggistica, e `'email'` mostra il layout del thread email. Senza di esso, i canali dell'app mantengono il layout della chat. Richiede `"engines": { "twenty": ">=2.58.0" }`.
 
 Associalo a un canale quando crei il canale o in seguito con `updateMessageChannel` (il passaggio di `null` annulla l'associazione):
 
@@ -271,7 +271,7 @@ export const linkedinSendMessageHandler = async ({
 
 Il payload contiene `messagingProviderName`, il `threadExternalId` della conversazione così come è stato importato, il `text`, l'`idempotencyKey` e i `recipients`: i partecipanti all'ultimo messaggio del thread diversi dall'identificativo del canale stesso, in modo che non venga inviato alcun messaggio a chi ha partecipato solo a uno scambio precedente. Preferisci la conversazione del provider ai `recipients` quando la sua API invia a un ID conversazione. Restituisce l'ID del provider per il messaggio inviato come `externalId`.
 
-Il `conversationStyle` del payload corrisponde a quello del provider (`'chat'` quando non ne dichiara alcuno). Con `'email'` (ad esempio un'app che sincronizza Outlook o Gmail), i membri rispondono invece con il compositore di email e il payload contiene anche un blocco `email`: l'`subject`, il corpo in rich text compilato in `html`, i destinatari `cc` e `bcc` e `inReplyToExternalId`, l'`externalId` del messaggio a cui si sta rispondendo quando Twenty lo conosce. `recipients` sono quindi gli indirizzi `To` scelti dal membro e `text` è la versione in testo normale del corpo. Richiede `"engines": { "twenty": ">=2.58.0" }`.
+Il `conversationStyle` del payload corrisponde a quello del provider (`'chat'` quando non ne dichiara alcuno). Con `'email'` (ad esempio un'app che sincronizza Outlook o Gmail), i membri rispondono invece con il compositore di email e il payload contiene anche un blocco `email`: l'`subject`, il corpo in rich text compilato in `html`, i destinatari `cc` e `bcc` e `inReplyToExternalId`, l'`externalId` del messaggio a cui si sta rispondendo quando ENJAZ FORCE lo conosce. `recipients` sono quindi gli indirizzi `To` scelti dal membro e `text` è la versione in testo normale del corpo. Richiede `"engines": { "twenty": ">=2.58.0" }`.
 
 Quando nell'area di lavoro sono abilitati gli allegati ai messaggi, un membro può allegare file a una risposta e la risposta potrebbe quindi avere un `text` vuoto. La mutazione accetta quindi anche `attachments`, al massimo 20, ciascuno con l'`id` di un file caricato come allegato email e il relativo `name`. Il `payload` elenca tali elementi in `attachments` e contiene un array vuoto per una risposta con solo testo. Ciascuno ha un `filename`, un `contentType`, una `size` in byte e un `downloadUrl`: un link firmato che la funzione recupera per ottenere il file, in modo che i byte non transitino mai nel payload. Verifica `size` rispetto al limite del provider prima di scaricare e genera un errore quando il provider non può consegnare un file anziché inviare solo il testo, in modo che il membro veda che la risposta non riesce:
 
@@ -287,15 +287,15 @@ const files = await Promise.all(
 
 `attachments` richiede `"engines": { "twenty": ">=2.59.0" }`.
 
-Twenty registra quindi la risposta nella conversazione come messaggio in uscita dal canale, con gli stessi destinatari e i relativi allegati, così viene visualizzata immediatamente. Quando il tuo webhook recapita in seguito lo stesso messaggio, la sua importazione con quell'`externalId` non cambia nulla.
+ENJAZ FORCE registra quindi la risposta nella conversazione come messaggio in uscita dal canale, con gli stessi destinatari e i relativi allegati, così viene visualizzata immediatamente. Quando il tuo webhook recapita in seguito lo stesso messaggio, la sua importazione con quell'`externalId` non cambia nulla.
 
 La funzione viene eseguita all'interno della richiesta `sendAppChannelMessage`. Se genera un'eccezione o non restituisce alcun `externalId`, la mutazione non riesce e non viene registrato nulla.
 
-Una volta che la funzione restituisce un valore, Twenty conserva la consegna per 24 ore per il membro, il canale, il thread e l'`idempotencyKey`. Se la registrazione della risposta non riesce, la mutazione non riesce e ritentandola con la stessa chiave viene registrata la risposta recapitata senza richiamare la funzione; un nuovo tentativo di una risposta già registrata la restituisce. Un nuovo tentativo mentre la prima chiamata sta ancora inviando attende che termini. Una nuova chiave corrisponde a una nuova risposta. La tua funzione può comunque essere chiamata due volte per una risposta se il client ritenta con una nuova chiave o dopo queste 24 ore, oppure se la funzione stessa non riesce dopo che il provider ha accettato il messaggio; inoltra quindi `idempotencyKey` al provider quando la sua API supporta invii idempotenti. Un canale con `isSyncEnabled: false` rifiuta le risposte senza chiamare la tua funzione. Un canale senza provider di messaggistica, oppure il cui provider non dispone di `sendMessageLogicFunctionUniversalIdentifier` o non esiste più, non può inviare messaggi; le relative conversazioni rimangono invariate. Richiede `"engines": { "twenty": ">=2.52.0" }`.
+Una volta che la funzione restituisce un valore, ENJAZ FORCE conserva la consegna per 24 ore per il membro, il canale, il thread e l'`idempotencyKey`. Se la registrazione della risposta non riesce, la mutazione non riesce e ritentandola con la stessa chiave viene registrata la risposta recapitata senza richiamare la funzione; un nuovo tentativo di una risposta già registrata la restituisce. Un nuovo tentativo mentre la prima chiamata sta ancora inviando attende che termini. Una nuova chiave corrisponde a una nuova risposta. La tua funzione può comunque essere chiamata due volte per una risposta se il client ritenta con una nuova chiave o dopo queste 24 ore, oppure se la funzione stessa non riesce dopo che il provider ha accettato il messaggio; inoltra quindi `idempotencyKey` al provider quando la sua API supporta invii idempotenti. Un canale con `isSyncEnabled: false` rifiuta le risposte senza chiamare la tua funzione. Un canale senza provider di messaggistica, oppure il cui provider non dispone di `sendMessageLogicFunctionUniversalIdentifier` o non esiste più, non può inviare messaggi; le relative conversazioni rimangono invariate. Richiede `"engines": { "twenty": ">=2.52.0" }`.
 
 ## Contrassegnare le conversazioni come lette {#marking-threads-as-read}
 
-Twenty non mantiene alcuno stato di lettura per i messaggi dell'app, ma può informare il provider quando un membro legge una conversazione in Twenty, affinché il provider la contrassegni come letta a monte. Dichiara un `markThreadAsReadLogicFunctionUniversalIdentifier` sul provider di messaggistica:
+ENJAZ FORCE non mantiene alcuno stato di lettura per i messaggi dell'app, ma può informare il provider quando un membro legge una conversazione in ENJAZ FORCE, affinché il provider la contrassegni come letta a monte. Dichiara un `markThreadAsReadLogicFunctionUniversalIdentifier` sul provider di messaggistica:
 
 ```ts src/messaging-providers/linkedin-messaging.ts
 export default defineMessagingProvider({
@@ -318,7 +318,7 @@ export const linkedinMarkThreadAsReadHandler = async ({
 };
 ```
 
-Quando il proprietario dell'account del canale apre una delle sue conversazioni, Twenty chiama la mutation `markAppChannelThreadAsRead`, che esegue la tua funzione con `messagingProviderName`, `connectedAccountId`, `messageChannelId` e `threadExternalId` della conversazione. Il relativo valore restituito viene ignorato. I membri con cui l'account è condiviso non lo attivano mai e le chiamate per lo stesso membro e thread vengono ignorate per 30 secondi, quindi riaprire una conversazione non richiama il provider. La chiamata viene eseguita al meglio: il thread si apre indipendentemente da ciò che fa la funzione. Un provider senza `markThreadAsReadLogicFunctionUniversalIdentifier` non viene mai chiamato. Richiede `"engines": { "twenty": ">=2.59.0" }`.
+Quando il proprietario dell'account del canale apre una delle sue conversazioni, ENJAZ FORCE chiama la mutation `markAppChannelThreadAsRead`, che esegue la tua funzione con `messagingProviderName`, `connectedAccountId`, `messageChannelId` e `threadExternalId` della conversazione. Il relativo valore restituito viene ignorato. I membri con cui l'account è condiviso non lo attivano mai e le chiamate per lo stesso membro e thread vengono ignorate per 30 secondi, quindi riaprire una conversazione non richiama il provider. La chiamata viene eseguita al meglio: il thread si apre indipendentemente da ciò che fa la funzione. Un provider senza `markThreadAsReadLogicFunctionUniversalIdentifier` non viene mai chiamato. Richiede `"engines": { "twenty": ">=2.59.0" }`.
 
 ## Avvio delle conversazioni {#starting-conversations}
 
@@ -360,9 +360,9 @@ export const linkedinStartConversationHandler = async ({
 };
 ```
 
-Ogni destinatario include il proprio `personId`, il proprio `displayName` e l'`handle` che la persona ha già su questo canale quando Twenty ne conosce uno da messaggi precedenti, oppure `null`. Risolvi autonomamente la persona sul provider quando è `null`, ad esempio da un campo del record Person.
+Ogni destinatario include il proprio `personId`, il proprio `displayName` e l'`handle` che la persona ha già su questo canale quando ENJAZ FORCE ne conosce uno da messaggi precedenti, oppure `null`. Risolvi autonomamente la persona sul provider quando è `null`, ad esempio da un campo del record Person.
 
-Restituisci l'`externalId` del messaggio inviato e il `threadExternalId` della nuova conversazione, utilizzando lo stesso ID del thread usato dall'ingestione affinché i messaggi successivi arrivino nello stesso thread. Restituisci l'`handle` di ciascun destinatario in `recipients`, a meno che il payload non lo contenesse già: Twenty registra il messaggio come messaggio in uscita dal canale a quell'handle, collegato alla Persona, e apre il nuovo thread. Le risposte passano quindi attraverso la tua funzione `sendMessageLogicFunctionUniversalIdentifier`, come di consueto.
+Restituisci l'`externalId` del messaggio inviato e il `threadExternalId` della nuova conversazione, utilizzando lo stesso ID del thread usato dall'ingestione affinché i messaggi successivi arrivino nello stesso thread. Restituisci l'`handle` di ciascun destinatario in `recipients`, a meno che il payload non lo contenesse già: ENJAZ FORCE registra il messaggio come messaggio in uscita dal canale a quell'handle, collegato alla Persona, e apre il nuovo thread. Le risposte passano quindi attraverso la tua funzione `sendMessageLogicFunctionUniversalIdentifier`, come di consueto.
 
 I tentativi, l'idempotenza e gli errori si comportano come per le [risposte](#sending-replies), in base alla persona anziché al thread. Un canale il cui provider non dispone di `startConversationLogicFunctionUniversalIdentifier`, oppure utilizza lo stile di conversazione `'email'`, rifiuta la mutazione e la voce "Nuovo messaggio" elenca solo i canali che possono avviare conversazioni. Richiede `"engines": { "twenty": ">=2.66.0" }`.
 
@@ -389,13 +389,13 @@ await updateMessageChannel({ id: channel.id, isSyncEnabled: false });
 
 La modifica di `visibility` tramite `updateMessageChannel` ridefinisce l'ambito di ogni messaggio già importato nel canale, non solo di quelli successivi. L'acquisizione in un canale con `isSyncEnabled: false` viene rifiutata, quindi mettere in pausa un canale interrompe il flusso senza eliminare nulla.
 
-La tua app vede solamente i canali creati sulle proprie connessioni. I canali appartenenti ad altre app e i canali email di Twenty sono invisibili all'app.
+La tua app vede solamente i canali creati sulle proprie connessioni. I canali appartenenti ad altre app e i canali email di ENJAZ FORCE sono invisibili all'app.
 
 Un canale è inoltre accessibile solo dalla persona tramite la cui connessione comunica, quando tale connessione è privata per quella persona. Un'esecuzione attivata da un altro membro dell'area di lavoro non può vederlo, modificarlo o acquisirvi dati; un'esecuzione senza nessuno alle spalle — un cron, un webhook, un hook di installazione — agisce come l'applicazione e raggiunge ogni canale posseduto dall'app.
 
 ## Cartelle {#folders}
 
-Alcuni provider suddividono un account in sottoflussi: caselle di posta in un helpdesk condiviso, numeri in un account WhatsApp, canali in uno spazio di lavoro Slack. Dichiarali come **cartelle** nel canale, gli stessi record che Twenty utilizza per le cartelle delle caselle di posta e le etichette di Gmail, e contrassegna ogni messaggio con le cartelle a cui appartiene.
+Alcuni provider suddividono un account in sottoflussi: caselle di posta in un helpdesk condiviso, numeri in un account WhatsApp, canali in uno spazio di lavoro Slack. Dichiarali come **cartelle** nel canale, gli stessi record che ENJAZ FORCE utilizza per le cartelle delle caselle di posta e le etichette di Gmail, e contrassegna ogni messaggio con le cartelle a cui appartiene.
 
 Le cartelle sono facoltative. Un canale senza cartelle funziona esattamente come descritto sopra.
 
@@ -501,7 +501,7 @@ Ogni cartella ha un flag `isSynced`. I membri attivano e disattivano le cartelle
 Una nuova cartella inizia sincronizzata, a meno che non passi `isSynced: false`. Omettere `isSynced` in una sincronizzazione successiva conserva il valore archiviato, quindi un aggiornamento del provider non reimposta mai ciò che un membro ha scelto. La tua app può comunque impostare il flag passando il valore a `syncMessageFolders`.
 
 <Note>
-`isSynced` è **indicativo** nei canali dell'app: Twenty lo archivia ma non filtra l'importazione in base a esso, e non viene eseguito alcun backfill di una cartella quando viene attivata. La tua app lo legge con `listMessageFolders` (filtrato per `messageChannelId`, oppure in tutti i suoi canali quando viene chiamato senza filtro), ignora i messaggi delle cartelle non sincronizzate ed esegue il backfill di una cartella quando viene sincronizzata.
+`isSynced` è **indicativo** nei canali dell'app: ENJAZ FORCE lo archivia ma non filtra l'importazione in base a esso, e non viene eseguito alcun backfill di una cartella quando viene attivata. La tua app lo legge con `listMessageFolders` (filtrato per `messageChannelId`, oppure in tutti i suoi canali quando viene chiamato senza filtro), ignora i messaggi delle cartelle non sincronizzate ed esegue il backfill di una cartella quando viene sincronizzata.
 </Note>
 
 ```ts
@@ -563,9 +563,9 @@ L'eliminazione di un canale elimina i messaggi importati tramite esso e qualsias
 
 ## Cosa non fa un canale {#what-a-channel-does-not-do}
 
-* **Non viene sottoposto a polling.** La pipeline di importazione di Twenty esegue il polling dei provider di caselle di posta tramite un cron. I canali dell'app funzionano solo tramite push: nulla recupera dati per tuo conto, quindi la tua app è responsabile dell'inserimento dei messaggi, tramite una route webhook o una funzione logica cron.
+* **Non viene sottoposto a polling.** La pipeline di importazione di ENJAZ FORCE esegue il polling dei provider di caselle di posta tramite un cron. I canali dell'app funzionano solo tramite push: nulla recupera dati per tuo conto, quindi la tua app è responsabile dell'inserimento dei messaggi, tramite una route webhook o una funzione logica cron.
 * **Non avvia conversazioni autonomamente.** Le risposte vengono inviate a un thread esistente tramite un [provider di messaggistica](#sending-replies); un primo messaggio a una nuova persona richiede un [`startConversationLogicFunctionUniversalIdentifier`](#starting-conversations) sul provider.
-* **Risolve i contatti solo tramite un campo dichiarato.** Senza di esso, Twenty non può stabilire a chi appartiene un URN LinkedIn, quindi i canali dell'app [collegano esplicitamente i partecipanti durante l'acquisizione](#resolve-the-person-yourself).
-* **Non crea contatti.** La creazione automatica di Twenty ricava persone e aziende dai domini email, il che è privo di significato per la maggior parte dei provider, quindi è disattivata per i canali delle app. Crea tu stesso la Persona, quindi passa il relativo `personId`.
+* **Risolve i contatti solo tramite un campo dichiarato.** Senza di esso, ENJAZ FORCE non può stabilire a chi appartiene un URN LinkedIn, quindi i canali dell'app [collegano esplicitamente i partecipanti durante l'acquisizione](#resolve-the-person-yourself).
+* **Non crea contatti.** La creazione automatica di ENJAZ FORCE ricava persone e aziende dai domini email, il che è privo di significato per la maggior parte dei provider, quindi è disattivata per i canali delle app. Crea tu stesso la Persona, quindi passa il relativo `personId`.
 
 <PageBanner illustration="card-page-messaging-channels" />

@@ -12,7 +12,7 @@ import AlertDialogReference from '/snippets/ui/generated/surfaces/alert-dialog.m
 
 استخدم `AlertDialog` لقرار يقطع سير العمل الحالي، مثل تأكيد الحذف. يوفّر دلالات `alertdialog`، وإدارة التركيز، وتأكيدًا أو إلغاءً صريحًا.
 
-هذا المكوّن الأساسي مخصّص لواجهات Twenty UI المستقلة والواجهات التي يملكها المضيف. يجب على مكوّنات الواجهة طلب تأكيد عبر [واجهة برمجة تطبيقات مربع حوار المضيف SDK](/ar/developers/extend/apps/layout/front-components#host-communication-api). يُحظر استخدام `Dialog` و`AlertDialog` ومربعات حوار المتصفح الأصلية مباشرةً داخل عارض المكوّن الأمامي.
+هذا المكوّن الأساسي مخصّص لواجهات ENJAZ FORCE UI المستقلة والواجهات التي يملكها المضيف. يجب على مكوّنات الواجهة طلب تأكيد عبر [واجهة برمجة تطبيقات مربع حوار المضيف SDK](/ar/developers/extend/apps/layout/front-components#host-communication-api). يُحظر استخدام `Dialog` و`AlertDialog` ومربعات حوار المتصفح الأصلية مباشرةً داخل عارض المكوّن الأمامي.
 
 <StoryEmbed storyId="ui-surfaces-alertdialog--display" title="مثال AlertDialog" height={440} />
 
@@ -146,7 +146,7 @@ export const DeleteConfirmation = ({ onDelete }: DeleteConfirmationProps) => {
 
 ## التركيب باستخدام الأزرار {#compose-with-buttons}
 
-استخدم `render` لمنح عناصر التحكم في التشغيل والإغلاق تنسيق أزرار Twenty UI. توفر أجزاء مربع الحوار معالجات التفاعل وrefs الخاصة بها للأزرار.
+استخدم `render` لمنح عناصر التحكم في التشغيل والإغلاق تنسيق أزرار ENJAZ FORCE UI. توفر أجزاء مربع الحوار معالجات التفاعل وrefs الخاصة بها للأزرار.
 
 ```tsx
 import { Button } from 'twenty-ui/primitives/input';

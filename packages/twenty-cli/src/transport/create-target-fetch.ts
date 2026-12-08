@@ -118,7 +118,7 @@ export const createRedirectError = ({
     message: `${url.origin} answered with a redirect (${response.status}), and redirects are not followed.`,
     hint: isDefined(redirectOrigin)
       ? `It redirects to ${redirectOrigin}. If that is the right server, use it as the API URL.`
-      : 'Check that the API URL points at the Twenty server itself.',
+      : 'Check that the API URL points at the ENJAZ FORCE server itself.',
     details: {
       status: response.status,
       redirectOrigin: redirectOrigin ?? null,

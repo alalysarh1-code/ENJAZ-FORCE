@@ -73,7 +73,7 @@ Puntos clave:
 * `roleUniversalIdentifier` (opcional) vincula el agente a un rol que define tu aplicación. Ese rol no debe otorgar más que el rol de la aplicación, o la compilación falla; consulta [Roles de agente](/es/developers/extend/apps/config/roles#agent-roles).
 * `modelConfiguration` (opcional) activa las herramientas nativas del modelo, como lo hace la página de configuración del agente: `{ webSearch: { enabled: true }, twitterSearch: { enabled: true } }`. Cada herramienta solo funciona con los modelos que la admiten. Omítelo para mantenerlas desactivadas.
 * `triggers` (opcional) ejecuta el agente por sí solo, según una programación o cuando cambian los registros. Consulta [Activadores del agente](#agent-triggers).
-* `isSystem` (opcional, el valor predeterminado es `false`) oculta el agente de las listas de agentes, como los agentes que Twenty crea para los pasos de IA de flujo de trabajo. Solo cambia lo que se muestra: los agentes de una aplicación solo se pueden cambiar mediante la aplicación, independientemente de lo que indique esta marca.
+* `isSystem` (opcional, el valor predeterminado es `false`) oculta el agente de las listas de agentes, como los agentes que ENJAZ FORCE crea para los pasos de IA de flujo de trabajo. Solo cambia lo que se muestra: los agentes de una aplicación solo se pueden cambiar mediante la aplicación, independientemente de lo que indique esta marca.
 
 #### Activadores del agente
 
@@ -151,7 +151,7 @@ Notas sobre el esquema:
   Los servidores MCP están en beta y aún no están disponibles: puedes declararlos, pero los espacios de trabajo no pueden usar sus herramientas hasta que se lance la función.
 </Warning>
 
-Usa `defineMcpServer()` para incluir un servidor MCP remoto (HTTP transmisible) con tu aplicación, para que la IA del espacio de trabajo pueda usar sus herramientas sin sincronizar esos datos con Twenty:
+Usa `defineMcpServer()` para incluir un servidor MCP remoto (HTTP transmisible) con tu aplicación, para que la IA del espacio de trabajo pueda usar sus herramientas sin sincronizar esos datos con ENJAZ FORCE:
 
 ```ts src/mcp-servers/github.ts
 import { defineMcpServer } from 'twenty-sdk/define';
@@ -172,7 +172,7 @@ export default defineMcpServer({
 Puntos clave:
 * `name` está en snake_case (letras minúsculas, dígitos y guiones bajos, comienza con una letra y tiene como máximo 32 caracteres) y es único en el espacio de trabajo. Sirve de prefijo para los nombres de las herramientas del servidor.
 * `url` debe ser una URL HTTP o HTTPS.
-* `connectionProvider` (opcional) hace referencia a un [proveedor de conexión](/es/developers/extend/apps/logic/connections) declarado por la misma aplicación. Las llamadas envían el token de acceso de esa conexión como un token Bearer. Omítelo para un servidor público. Un servidor que publica su propia configuración de OAuth utiliza un proveedor de `oauth-discovery` cuyo `resourceUrl` es la URL del servidor (Twenty 2.59.0 o posterior).
+* `connectionProvider` (opcional) hace referencia a un [proveedor de conexión](/es/developers/extend/apps/logic/connections) declarado por la misma aplicación. Las llamadas envían el token de acceso de esa conexión como un token Bearer. Omítelo para un servidor público. Un servidor que publica su propia configuración de OAuth utiliza un proveedor de `oauth-discovery` cuyo `resourceUrl` es la URL del servidor (ENJAZ FORCE 2.59.0 o posterior).
 * La URL no puede cambiar en una versión posterior mientras el mismo proveedor de conexión permanezca vinculado. Cambiar la URL implica vincular un proveedor diferente al mismo tiempo, por lo que los tokens nunca se envían a otro host.
 * Los espacios de trabajo pueden desactivar el servidor; una versión posterior de la aplicación conserva esa elección.
 * Requiere `"engines": { "twenty": ">=2.53.0" }`.
@@ -294,7 +294,7 @@ const { result } = await runAgent({
 
 ### Continuar una conversación
 
-Pasa un `thread` y Twenty mantiene la conversación por ti: cada llamada envía solo
+Pasa un `thread` y ENJAZ FORCE mantiene la conversación por ti: cada llamada envía solo
 la nueva entrada, y el agente ve los turnos anteriores, incluidos los resultados que
 devolvieron sus herramientas. Usa como clave cualquier identificador estable de tu lado, como un canal de Slack
 y una marca de tiempo de hilo:
@@ -544,7 +544,7 @@ const { text } = await ai.generate({
 
 `sendInboxMessage()` publica un mensaje de tu aplicación en los chats de uno o más
 miembros del espacio de trabajo. Puede terminar en una llamada a una herramienta a la que el miembro responde desde el chat,
-después de lo cual la conversación continúa con el asistente de Twenty. Consulta
+después de lo cual la conversación continúa con el asistente de ENJAZ FORCE. Consulta
 [Inbox](/es/developers/extend/apps/logic/inbox) para conocer sus opciones, las funciones auxiliares de menciones
 y cómo publicar desde un componente de front-end.
 

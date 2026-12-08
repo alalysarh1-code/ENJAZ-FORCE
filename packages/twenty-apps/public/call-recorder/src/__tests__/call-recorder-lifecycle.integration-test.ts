@@ -4505,7 +4505,7 @@ describe('call recorder app lifecycle (integration)', () => {
       expect(recall.deletedBotIds).toEqual([]);
     });
 
-    it('carries a cancellation job past a recording the Twenty API rejects', async () => {
+    it('carries a cancellation job past a recording the ENJAZ FORCE API rejects', async () => {
       const callRecordingId = await createPendingCallRecording({
         recordingRequestStatus: 'CANCELED',
         externalBotId: 'recall-bot-beside-a-rejected-recording',

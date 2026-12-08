@@ -9,7 +9,7 @@
    `https://<your-twenty-host>/auth/apps/callback`.
 3. Create a client secret. Set `MICROSOFT_CLIENT_ID` and
    `MICROSOFT_CLIENT_SECRET` on the Teams application registration in
-   Twenty. Use the secret **Value**, not its ID.
+   ENJAZ FORCE. Use the secret **Value**, not its ID.
 4. Add the Microsoft Graph delegated permissions below and obtain administrator
    consent where required by your organization.
 
@@ -23,7 +23,7 @@
 
 The connection also requests `openid`, `profile`, `email`, and `offline_access`
 for account identity and refresh tokens. It uses the authorization code flow
-with PKCE through Twenty's connection provider. A permission added after a
+with PKCE through ENJAZ FORCE's connection provider. A permission added after a
 connection was created, such as `User.ReadBasic.All`, only takes effect once
 that connection is reconnected.
 
@@ -78,7 +78,7 @@ have not been tested. GCC High and DoD tenants are not supported.
 1. In the Azure Bot resource, set the messaging endpoint to
    `https://<your-twenty-host>/webhooks/server/<application-registration-id>/c78db1b1-a0ec-4183-9edd-63299ab5a477`
    and enable the Microsoft Teams channel. See [where to find the application
-   registration id](#application-registration-id). The Twenty server must be
+   registration id](#application-registration-id). The ENJAZ FORCE server must be
    reachable from the internet over HTTPS.
 2. Build the Teams app package and install it for your users. From a checkout
    of this directory (`packages/twenty-apps/public/teams`):
@@ -135,17 +135,17 @@ Assistant Request only once the sender is matched to a workspace member, so
 messages from unlinked accounts are not stored. Requests recorded before this
 behavior shipped keep their text.
 
-## Twenty registration and shared webhook
+## ENJAZ FORCE registration and shared webhook
 
 The transcript webhook uses a server route shared by all installations on a
-Twenty instance. Its resolver runs in the application's **owner workspace**.
+ENJAZ FORCE instance. Its resolver runs in the application's **owner workspace**.
 Before users connect Microsoft accounts:
 
 1. After publishing and catalog sync, [claim the
    app](https://docs.twenty.com/developers/extend/apps/operations/publishing#claiming-your-app)
    in **Settings → Developers → Apps** using `@twentyhq/teams`. This requires
    npm provenance from the public GitHub repository and an authorized GitHub
-   owner. Ownership is separate on each Twenty instance.
+   owner. Ownership is separate on each ENJAZ FORCE instance.
 2. Open the registration under **My apps**, then set `MICROSOFT_CLIENT_ID` and
    `MICROSOFT_CLIENT_SECRET` in **Config → Server Variables**.
 3. In **Distribution**, choose **See on marketplace** and install the app in
@@ -165,7 +165,7 @@ setup](https://docs.twenty.com/developers/extend/apps/operations/publishing#sett
 
 Server route URLs have the form
 `https://<your-twenty-host>/webhooks/server/<application-registration-id>/<logic-function-id>`.
-The application registration id is specific to each Twenty instance. To find
+The application registration id is specific to each ENJAZ FORCE instance. To find
 it, open the registration under **Settings → Developers → Apps → My apps**: it
 is the last segment of that page's URL,
 `/settings/developers/apps/<application-registration-id>`.
@@ -189,7 +189,7 @@ Transcript imports are on by default. Connecting an account creates a Microsoft
 Graph subscription to the transcripts of the meetings that account organizes.
 Graph delivers its notifications to
 `https://<your-twenty-host>/webhooks/server/<application-registration-id>/d62e36e1-82bb-4f78-b2ab-54a31faaafab`,
-a URL the app builds itself, so the Twenty server must be reachable from the
+a URL the app builds itself, so the ENJAZ FORCE server must be reachable from the
 internet over HTTPS. New
 transcripts then import automatically into Call Recordings as Microsoft
 publishes them. If upgrading from a development build with transcript imports
@@ -205,7 +205,7 @@ transcript, such as one that Microsoft had not published about two and a half
 hours after the meeting or whose import keeps failing.
 
 Transcripts link to the meeting's calendar event when that calendar is synced in
-Twenty. An occurrence of a recurring meeting links to the series' event.
+ENJAZ FORCE. An occurrence of a recurring meeting links to the series' event.
 
 AI summaries are off by default. Turn on **Enable transcript summaries** in
 **Settings > Applications > Teams > Settings** to summarize each Call
@@ -220,21 +220,21 @@ requires **Enable transcript summaries** to be on.
 1. Schedule a Teams meeting with the connected account, join it at its
    scheduled time, start transcription, speak, and end the meeting. Microsoft
    publishes the transcript a few minutes later.
-2. Ask the Twenty AI assistant to list your Teams transcripts, or add the
+2. Ask the ENJAZ FORCE AI assistant to list your Teams transcripts, or add the
    **List My Teams Transcripts** action to a workflow. The result carries one
    entry per transcript with the meeting subject, the Graph meeting ID, and the
    transcript ID.
 3. Ask the assistant to sync one of them, or add **Sync Teams Transcript** to
    the workflow with that `meetingId` and `transcriptId`. The transcript appears
    as a Call Recording named after the meeting subject, linked to the meeting's
-   calendar event when Twenty has synced it.
+   calendar event when ENJAZ FORCE has synced it.
 
 Both actions use your own connection first and fall back to a workspace-shared
 one. Optional `startDateTime` and `endDateTime` select the meeting window,
 which defaults to the last 31 days; `nextPageUrl` continues a paginated result.
 
 Syncing the same transcript again updates the same Call Recording. A Call
-Recording deleted in Twenty stays deleted. If Microsoft is still processing the
+Recording deleted in ENJAZ FORCE stays deleted. If Microsoft is still processing the
 transcript, the recording is saved as Processing; sync it again later.
 
 References: [Microsoft authorization code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow)
@@ -300,21 +300,21 @@ twenty app build
 
 Install the standalone CLI with `npm install -g twenty`.
 
-Installation tests use a disposable Twenty workspace. Configure
+Installation tests use a disposable ENJAZ FORCE workspace. Configure
 `TWENTY_API_URL` and `TWENTY_API_KEY` for that workspace, then run `yarn test`.
 The test setup installs and uninstalls the application; do not use the shared QA
 workspace. Public apps use the monorepo CI workflows.
 
 ## Release checklist
 
-- Deploy the Twenty server changes that add Teams to the featured and
+- Deploy the ENJAZ FORCE server changes that add Teams to the featured and
   billing-exempt application lists **before publishing and the first catalog
   sync**. Publishing the npm package alone does not make imports free. Listing
   is set when the catalog first creates the registration; a later catalog sync
   does not change an existing registration's listing status.
 - Confirm the release version in `package.json`, run the development checks
   above, and inspect the built package before publishing with npm provenance.
-  Publish through the Twenty CLI so the manifest and built files are included.
+  Publish through the ENJAZ FORCE CLI so the manifest and built files are included.
 - Complete [registration and shared-webhook setup](#twenty-registration-and-shared-webhook).
   Confirm the app appears in the marketplace and that its owner
   workspace and Microsoft OAuth credentials are configured.
@@ -342,7 +342,7 @@ workspace. Public apps use the monorepo CI workflows.
 - `Microsoft Teams is not connected`: the requesting user has no personal
   connection and the workspace has no shared one.
 - `Microsoft Teams chat is taken by another workspace`: another workspace on
-  this Twenty instance claimed the same Microsoft tenant first, so chat
+  this ENJAZ FORCE instance claimed the same Microsoft tenant first, so chat
   activities route there. Disconnect Microsoft Teams in that workspace, then
   remove and add the workspace connection here to claim the tenant.
 - `GraphAccessToTranscriptsDisabled`: enable Microsoft Graph transcript access

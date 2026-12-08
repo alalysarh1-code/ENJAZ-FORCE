@@ -3,7 +3,7 @@ title: Relações
 description: Conecte objetos entre si com relações bidirecionais MANY_TO_ONE / ONE_TO_MANY.
 ---
 
-As relações conectam dois objetos entre si. No Twenty, as relações são sempre **bidirecionais** — cada relação tem dois lados, e cada lado é declarado como um campo que faz referência ao outro.
+As relações conectam dois objetos entre si. No ENJAZ FORCE, as relações são sempre **bidirecionais** — cada relação tem dois lados, e cada lado é declarado como um campo que faz referência ao outro.
 
 | Tipo de relação | Descrição                                                         | Tem chave estrangeira? |
 | --------------- | ----------------------------------------------------------------- | ---------------------- |
@@ -104,11 +104,11 @@ export default defineField({
 });
 ```
 
-`RECIPIENT_FIELD_ID` deve identificar uma relação `MANY_TO_ONE` ou morph no objeto de junção. Isso informa ao Twenty qual registro relacionado é o destino quando um recurso como [distribuição de atividade da linha do tempo](/pt/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) percorre a junção.
+`RECIPIENT_FIELD_ID` deve identificar uma relação `MANY_TO_ONE` ou morph no objeto de junção. Isso informa ao ENJAZ FORCE qual registro relacionado é o destino quando um recurso como [distribuição de atividade da linha do tempo](/pt/developers/extend/apps/data/timeline-activity-types#automatic-and-explicit-events) percorre a junção.
 
 ## Relacionando a objetos padrão {#relating-to-standard-objects}
 
-Para criar uma relação com um objeto integrado do Twenty (Person, Company, etc.), use `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`:
+Para criar uma relação com um objeto integrado do ENJAZ FORCE (Person, Company, etc.), use `STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS`:
 
 ```ts src/fields/person-on-self-hosting-user.field.ts
 import {

@@ -187,7 +187,7 @@ export function EnterpriseActivateClient() {
             </Heading>
             <Body size="sm">
               {i18n._(
-                msg`Copy this key and paste it into your Twenty self-hosted instance settings.`,
+                msg`Copy this key and paste it into your ENJAZ FORCE self-hosted instance settings.`,
               )}
             </Body>
             <KeyBlock>
@@ -223,7 +223,7 @@ export function EnterpriseActivateClient() {
               <li>
                 <Body size="sm">
                   {i18n._(
-                    msg`Open your Twenty self-hosted instance Settings → Admin Panel → Organization.`,
+                    msg`Open your ENJAZ FORCE self-hosted instance Settings → Admin Panel → Organization.`,
                   )}
                 </Body>
               </li>

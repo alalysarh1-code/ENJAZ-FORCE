@@ -6,21 +6,21 @@ export function SupportDocument() {
   return (
     <>
       <p>
-        Need help with Twenty? Here&rsquo;s how to reach us, whether
-        you&rsquo;re on Twenty Cloud or hosting it yourself.
+        Need help with ENJAZ FORCE? Here&rsquo;s how to reach us, whether
+        you&rsquo;re on ENJAZ FORCE Cloud or hosting it yourself.
       </p>
 
       <h2>Getting help</h2>
       <p>
-        You don&rsquo;t need a Twenty account to contact us. Email{' '}
+        You don&rsquo;t need an ENJAZ FORCE account to contact us. Email{' '}
         <a href="mailto:contact@twenty.com">contact@twenty.com</a> and
         we&rsquo;ll get back to you.
       </p>
 
-      <h3>Twenty Cloud</h3>
+      <h3>ENJAZ FORCE Cloud</h3>
       <p>
         If you&rsquo;re on{' '}
-        <ExternalLink href={SITE_URLS.appWelcome}>Twenty Cloud</ExternalLink>,
+        <ExternalLink href={SITE_URLS.appWelcome}>ENJAZ FORCE Cloud</ExternalLink>,
         open Settings and select Support to reach us, or email{' '}
         <a href="mailto:contact@twenty.com">contact@twenty.com</a> with your
         workspace URL so we can find your account.
@@ -28,7 +28,7 @@ export function SupportDocument() {
 
       <h3>Self-hosted</h3>
       <p>
-        If you host Twenty yourself, start with the{' '}
+        If you host ENJAZ FORCE yourself, start with the{' '}
         <ExternalLink href={SITE_URLS.docsSelfHost}>
           self-hosting documentation
         </ExternalLink>
@@ -44,7 +44,7 @@ export function SupportDocument() {
       <p>When you report a problem, tell us:</p>
       <ul>
         <li>
-          Whether you&rsquo;re on Twenty Cloud or self-hosted (and the version,
+          Whether you&rsquo;re on ENJAZ FORCE Cloud or self-hosted (and the version,
           if self-hosted).
         </li>
         <li>
@@ -69,7 +69,7 @@ export function SupportDocument() {
         See our{' '}
         <LocalizedLink href="/privacy-policy">Privacy Policy</LocalizedLink> and{' '}
         <LocalizedLink href="/terms">Terms of Service</LocalizedLink> for how we
-        handle your data and the terms that govern your use of Twenty. For
+        handle your data and the terms that govern your use of ENJAZ FORCE. For
         security disclosures, see our{' '}
         <ExternalLink href={SITE_URLS.trustCenter}>Trust Center</ExternalLink>.
       </p>

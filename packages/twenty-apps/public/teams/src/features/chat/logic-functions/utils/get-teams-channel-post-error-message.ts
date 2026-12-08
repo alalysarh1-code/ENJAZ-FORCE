@@ -8,7 +8,7 @@ export const getTeamsChannelPostErrorMessage = (error: unknown): string => {
 
   switch (error.status) {
     case 403:
-      return 'The Twenty app is not in the team that owns this channel. Add the Twenty app to the team in Teams, then try again.';
+      return 'The ENJAZ FORCE app is not in the team that owns this channel. Add the ENJAZ FORCE app to the team in Teams, then try again.';
     case 404:
       return 'Teams could not find this channel. Check the channel link, or copy it again from Teams.';
     default:

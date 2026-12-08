@@ -10,8 +10,8 @@ export function GoogleUserDataDocument() {
       </p>
 
       <p>
-        This page explains how Twenty.com PBC (“<strong>Twenty</strong>”)
-        handles the information it receives from Google APIs on Twenty Cloud
+        This page explains how Twenty.com PBC (“<strong>ENJAZ FORCE</strong>”)
+        handles the information it receives from Google APIs on ENJAZ FORCE Cloud
         when you sign in with Google or connect a Google account (“
         <strong>Google user data</strong>”). It is part of our{' '}
         <LocalizedLink href="/privacy-policy">Privacy Policy</LocalizedLink> and
@@ -20,10 +20,10 @@ export function GoogleUserDataDocument() {
 
       <p>
         <strong>
-          Twenty uses Google user data obtained through Google APIs solely to
+          ENJAZ FORCE uses Google user data obtained through Google APIs solely to
           provide or improve user-facing features of the Service.
         </strong>{' '}
-        Twenty’s use and transfer of information received from Google APIs to
+        ENJAZ FORCE’s use and transfer of information received from Google APIs to
         any other app will adhere to the{' '}
         <ExternalLink href="https://developers.google.com/terms/api-services-user-data-policy">
           Google API Services User Data Policy
@@ -34,7 +34,7 @@ export function GoogleUserDataDocument() {
       <p>
         We only access Google user data after you grant permission on Google’s
         consent screen, and only for the features you choose to use. If you use
-        Twenty on a self-hosted server, the operator of that server connects it
+        ENJAZ FORCE on a self-hosted server, the operator of that server connects it
         to their own Google Cloud project and is responsible for the Google user
         data it accesses.
       </p>
@@ -52,7 +52,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>How we use it:</strong>
             {
-              ' to create and authenticate your Twenty account. Signing in with Google does not store any Google access token.'
+              ' to create and authenticate your ENJAZ FORCE account. Signing in with Google does not store any Google access token.'
             }
           </p>
         </li>
@@ -61,7 +61,7 @@ export function GoogleUserDataDocument() {
       <h2>Email (Gmail)</h2>
 
       <p>
-        This section applies when you connect a Google account to Twenty to sync
+        This section applies when you connect a Google account to ENJAZ FORCE to sync
         your email.
       </p>
 
@@ -70,7 +70,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Data we access:</strong>
             {
-              ' the email addresses of the connected account and its emails: senders and recipients, subject, text body, date, conversation thread, labels, and the name, type, and size of attachments. Attachment contents are not copied to Twenty; they are retrieved from Gmail when a user opens them.'
+              ' the email addresses of the connected account and its emails: senders and recipients, subject, text body, date, conversation thread, labels, and the name, type, and size of attachments. Attachment contents are not copied to ENJAZ FORCE; they are retrieved from Gmail when a user opens them.'
             }
           </p>
         </li>
@@ -78,7 +78,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>How we use it:</strong>
             {
-              ' to show your emails in Twenty alongside the people, companies, and other records they relate to, and to create contacts and companies from the people you exchange with, where you have enabled it.'
+              ' to show your emails in ENJAZ FORCE alongside the people, companies, and other records they relate to, and to create contacts and companies from the people you exchange with, where you have enabled it.'
             }
           </p>
         </li>
@@ -86,7 +86,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Actions on your behalf:</strong>
             {
-              ' Twenty sends emails and creates drafts in your Gmail account only when you ask it to, for example by sending an email from a record or through a workflow you set up.'
+              ' ENJAZ FORCE sends emails and creates drafts in your Gmail account only when you ask it to, for example by sending an email from a record or through a workflow you set up.'
             }
           </p>
         </li>
@@ -102,7 +102,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Deletion:</strong>
             {
-              ' disconnecting the account stops the sync and deletes its access and refresh tokens from Twenty; the emails already synced remain in your workspace. Deleting the account and its synced data permanently deletes the account, its tokens, and the emails synced from it, except those also synced from another connected account.'
+              ' disconnecting the account stops the sync and deletes its access and refresh tokens from ENJAZ FORCE; the emails already synced remain in your workspace. Deleting the account and its synced data permanently deletes the account, its tokens, and the emails synced from it, except those also synced from another connected account.'
             }
           </p>
         </li>
@@ -111,7 +111,7 @@ export function GoogleUserDataDocument() {
       <h2>Calendar (Google Calendar)</h2>
 
       <p>
-        This section applies when you connect a Google account to Twenty to sync
+        This section applies when you connect a Google account to ENJAZ FORCE to sync
         your calendar.
       </p>
 
@@ -128,7 +128,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>How we use it:</strong>
             {
-              ' to show your events in Twenty alongside the people, companies, and other records they relate to, and to create contacts and companies from their participants, where you have enabled it.'
+              ' to show your events in ENJAZ FORCE alongside the people, companies, and other records they relate to, and to create contacts and companies from their participants, where you have enabled it.'
             }
           </p>
         </li>
@@ -136,7 +136,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Actions on your behalf:</strong>
             {
-              ' Twenty creates an event in your Google Calendar only when you create one from Twenty.'
+              ' ENJAZ FORCE creates an event in your Google Calendar only when you create one from ENJAZ FORCE.'
             }
           </p>
         </li>
@@ -152,7 +152,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Deletion:</strong>
             {
-              ' disconnecting the account stops the sync and deletes its access and refresh tokens from Twenty; the events already synced remain in your workspace. Deleting the account and its synced data permanently deletes the account, its tokens, and the events synced from it, except those also synced from another connected account.'
+              ' disconnecting the account stops the sync and deletes its access and refresh tokens from ENJAZ FORCE; the events already synced remain in your workspace. Deleting the account and its synced data permanently deletes the account, its tokens, and the events synced from it, except those also synced from another connected account.'
             }
           </p>
         </li>
@@ -170,7 +170,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Data we access:</strong>
             {
-              ' the name and email address of the connected account and, for the meetings you organize, read-only access to conference records, transcripts, the notes that Gemini writes in Google Docs, and the recording files that Meet saves in Google Drive. Twenty does not access any other document or file in your Google Docs or Google Drive.'
+              ' the name and email address of the connected account and, for the meetings you organize, read-only access to conference records, transcripts, the notes that Gemini writes in Google Docs, and the recording files that Meet saves in Google Drive. ENJAZ FORCE does not access any other document or file in your Google Docs or Google Drive.'
             }
           </p>
         </li>
@@ -186,7 +186,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>AI summaries:</strong>
             {
-              ' when a call has a transcript but no Gemini notes, the transcript is sent to the AI model provider configured for your workspace, solely to generate the summary shown to you in Twenty. Each user can turn AI summaries off for their own calls in the Meet app’s settings.'
+              ' when a call has a transcript but no Gemini notes, the transcript is sent to the AI model provider configured for your workspace, solely to generate the summary shown to you in ENJAZ FORCE. Each user can turn AI summaries off for their own calls in the Meet app’s settings.'
             }
           </p>
         </li>
@@ -202,7 +202,7 @@ export function GoogleUserDataDocument() {
           <p>
             <strong>Deletion:</strong>
             {
-              ' disconnecting the account stops the import. Call recordings already imported are records of your workspace: they remain after you disconnect and can be deleted from Twenty at any time.'
+              ' disconnecting the account stops the import. Call recordings already imported are records of your workspace: they remain after you disconnect and can be deleted from ENJAZ FORCE at any time.'
             }
           </p>
         </li>
@@ -214,19 +214,19 @@ export function GoogleUserDataDocument() {
         Google user data is not used for advertising, including retargeting,
         personalized, or interest-based advertising, for marketing, for
         profiling for advertising purposes, to determine creditworthiness or for
-        lending purposes, or for any unrelated business purpose. Twenty does not
+        lending purposes, or for any unrelated business purpose. ENJAZ FORCE does not
         sell Google user data and does not transfer it to advertising platforms,
         data brokers, or information resellers.
       </p>
 
       <p>
-        Twenty does not use Google user data to develop, improve, or train
+        ENJAZ FORCE does not use Google user data to develop, improve, or train
         generalized or non-personalized artificial intelligence or machine
         learning models, and does not transfer it to any third party for that
         purpose. When you or your workspace use an AI feature on Google user
         data, for example an AI agent that reads a record, the content needed
         for that request is sent to the AI model provider configured for your
-        workspace, solely to generate the result shown to you in Twenty.
+        workspace, solely to generate the result shown to you in ENJAZ FORCE.
       </p>
 
       <h2>Sharing</h2>
@@ -273,7 +273,7 @@ export function GoogleUserDataDocument() {
       <h2>Human Access</h2>
 
       <p>
-        Twenty personnel do not read Google user data unless (a) we have your
+        ENJAZ FORCE personnel do not read Google user data unless (a) we have your
         affirmative agreement to view specific data, for example when you ask
         our support team to investigate an issue in your workspace; (b) it is
         necessary for security purposes, such as investigating a bug or abuse;
@@ -283,7 +283,7 @@ export function GoogleUserDataDocument() {
       </p>
 
       <p>
-        A limited number of authorized Twenty personnel have the technical means
+        A limited number of authorized ENJAZ FORCE personnel have the technical means
         to access workspace data: while the “Allow Support Team Access” setting
         is enabled for a workspace, our support team can sign in to it as one of
         its members, and designated administrators can export a workspace’s
@@ -300,7 +300,7 @@ export function GoogleUserDataDocument() {
         described in our{' '}
         <LocalizedLink href="/privacy-policy">Privacy Policy</LocalizedLink> and
         is encrypted in transit and at rest. The Google access and refresh
-        tokens that let Twenty sync your account are stored encrypted.
+        tokens that let ENJAZ FORCE sync your account are stored encrypted.
       </p>
 
       <p>
@@ -313,7 +313,7 @@ export function GoogleUserDataDocument() {
 
       <p>
         {
-          'Disconnecting or deleting a Google account in Twenty removes the tokens Twenty holds, but Twenty may remain listed among the apps with access to your Google Account. You can remove that access at any time from your '
+          'Disconnecting or deleting a Google account in ENJAZ FORCE removes the tokens ENJAZ FORCE holds, but ENJAZ FORCE may remain listed among the apps with access to your Google Account. You can remove that access at any time from your '
         }
         <ExternalLink href="https://myaccount.google.com/connections">
           Google Account settings

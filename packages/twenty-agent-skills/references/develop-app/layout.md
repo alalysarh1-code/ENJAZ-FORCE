@@ -1,6 +1,6 @@
 # Layout
 
-Use this reference for Twenty app views, navigation, page layouts, page layout tabs, front component registration, and settings menu items. Use `standalone-pages.md` when a page layout is meant to host a full-page custom UI.
+Use this reference for ENJAZ FORCE app views, navigation, page layouts, page layout tabs, front component registration, and settings menu items. Use `standalone-pages.md` when a page layout is meant to host a full-page custom UI.
 
 ## Views And Navigation
 
@@ -10,7 +10,7 @@ When changing views:
 
 - Put the most common workflow first.
 - Use concise names that match the data model.
-- Keep list, board, and detail surfaces consistent with existing Twenty patterns.
+- Keep list, board, and detail surfaces consistent with existing ENJAZ FORCE patterns.
 - Avoid creating navigation entries for low-frequency admin tasks unless users need repeated access.
 
 ## Page Layouts

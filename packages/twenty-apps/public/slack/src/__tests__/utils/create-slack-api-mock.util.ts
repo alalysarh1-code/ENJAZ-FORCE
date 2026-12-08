@@ -380,7 +380,7 @@ export const createSlackApiMock = ({
         return HttpResponse.json({
           ok: true,
           url: 'https://twenty-test.slack.com/',
-          team: 'Twenty Test',
+          team: 'ENJAZ FORCE Test',
           team_id: teamId,
           user: 'twenty',
           user_id: botUserId,

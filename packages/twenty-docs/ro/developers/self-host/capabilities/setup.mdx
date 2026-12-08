@@ -8,10 +8,10 @@ import { PageBanner } from "/snippets/page-banner.mdx"
 ## Prezentare generală {#overview}
 
 <Warning>
-**Prima instalare?** Urmați [ghidul de instalare Docker Compose](/ro/developers/self-host/capabilities/docker-compose) pentru a rula Twenty, apoi reveniți aici pentru configurare.
+**Prima instalare?** Urmați [ghidul de instalare Docker Compose](/ro/developers/self-host/capabilities/docker-compose) pentru a rulan ENJAZ FORCE, apoi reveniți aici pentru configurare.
 </Warning>
 
-Twenty oferă **două moduri de configurare** pentru a se potrivi nevoilor diferite de implementare:
+ENJAZ FORCE oferă **două moduri de configurare** pentru a se potrivi nevoilor diferite de implementare:
 
 **Acces la panoul de administrare:** Doar utilizatorii cu privilegii de administrator (`canAccessFullAdminPanel: true`) pot accesa interfața de configurare.
 
@@ -23,7 +23,7 @@ IS_CONFIG_VARIABLES_IN_DB_ENABLED=true  # default
 
 **Majoritatea configurărilor se fac prin UI** după instalare:
 
-1. Accesați instanța dumneavoastră Twenty (de obicei `http://localhost:3000`)
+1. Accesați instanța dumneavoastră ENJAZ FORCE (de obicei `http://localhost:3000`)
 2. Mergeți la **Setări → Panou Administrator → Configurare**
 3. Configurați integrările, e-mailul, stocarea și multe altele
 4. Schimbările intră în vigoare imediat (în termen de 15 secunde pentru implementări cu mai multe containere)
@@ -52,14 +52,14 @@ Unele setări de infrastructură, cum ar fi conexiunile la baze de date (`PG_DAT
 
 ## Chei de criptare {#encryption-keys}
 
-Twenty folosește două chei de criptare disponibile doar prin variabile de mediu:
+ENJAZ FORCE folosește două chei de criptare disponibile doar prin variabile de mediu:
 
 | Variabilă                 | Scop                                                                                                                                                                             | Obligatoriu                                                                                         |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | `ENCRYPTION_KEY`          | Cheia principală folosită pentru a cripta secretele în repaus (token-uri OAuth, variabile de aplicație, chei private de semnare, secrete TOTP, valori de configurare sensibile). | Da, pentru instalările noi (instalările vechi se pot baza în schimb pe `APP_SECRET` — vezi mai jos) |
 | `FALLBACK_ENCRYPTION_KEY` | Cheie folosită doar pentru verificare. Setată în timpul unei rotații la *precedenta* `ENCRYPTION_KEY` astfel încât rândurile existente să rămână decriptabile.                   | Doar în timpul rotației                                                                             |
 
-Pentru compatibilitate cu versiunile anterioare, dacă `ENCRYPTION_KEY` nu este setată, Twenty revine la `APP_SECRET` pentru criptarea în repaus — respectând comportamentul moștenit pentru implementările mai vechi. Instalările noi ar trebui să seteze întotdeauna o `ENCRYPTION_KEY` dedicată.
+Pentru compatibilitate cu versiunile anterioare, dacă `ENCRYPTION_KEY` nu este setată, ENJAZ FORCE revine la `APP_SECRET` pentru criptarea în repaus — respectând comportamentul moștenit pentru implementările mai vechi. Instalările noi ar trebui să seteze întotdeauna o `ENCRYPTION_KEY` dedicată.
 
 Generează valori cu `openssl rand -base64 32` și stochează-le într-un loc sigur (un manager de secrete, configurație sigilată etc.). Pierderea `ENCRYPTION_KEY` înseamnă pierderea accesului la fiecare secret stocat în baza de date.
 
@@ -80,7 +80,7 @@ IS_CONFIG_VARIABLES_IN_DB_ENABLED=false
 
 ## Mod cu mai multe spații de lucru {#multi-workspace-mode}
 
-În mod implicit, Twenty rulează în **modul cu un singur spațiu de lucru** — ideal pentru majoritatea implementărilor auto-găzduite în care aveți nevoie de o singură instanță CRM pentru organizația dvs.
+În mod implicit, ENJAZ FORCE rulează în **modul cu un singur spațiu de lucru** — ideal pentru majoritatea implementărilor auto-găzduite în care aveți nevoie de o singură instanță CRM pentru organizația dvs.
 
 ### Modul cu un singur spațiu de lucru (implicit) {#single-workspace-mode-default}
 
@@ -88,7 +88,7 @@ IS_CONFIG_VARIABLES_IN_DB_ENABLED=false
 IS_MULTIWORKSPACE_ENABLED=false  # default
 ```
 
-* Un spațiu de lucru pentru fiecare instanță Twenty
+* Un spațiu de lucru pentru fiecare instanță ENJAZ FORCE
 * Primul utilizator devine automat administrator cu privilegii complete (`canImpersonate` și `canAccessFullAdminPanel`)
 * Înregistrările noi sunt dezactivate după crearea primului spațiu de lucru
 * Structură URL simplă: `https://your-domain.com`
@@ -100,7 +100,7 @@ IS_MULTIWORKSPACE_ENABLED=true
 DEFAULT_SUBDOMAIN=app  # default value
 ```
 
-Activați modul cu mai multe spații de lucru pentru implementări de tip SaaS, în care mai multe echipe independente au nevoie de propriile spații de lucru pe aceeași instanță Twenty.
+Activați modul cu mai multe spații de lucru pentru implementări de tip SaaS, în care mai multe echipe independente au nevoie de propriile spații de lucru pe aceeași instanță ENJAZ FORCE.
 
 **Diferențe cheie față de modul cu un singur spațiu de lucru:**
 
@@ -156,7 +156,7 @@ Fără o cheie valabilă de întreprindere (`ENTERPRISE_KEY`), o instanță poat
    * `https://{your-domain}/auth/google/redirect` (pentru SSO)
    * `https://{your-domain}/auth/google-apis/get-access-token` (pentru integrări)
 
-### Configurați în Twenty {#configure-in-twenty}
+### Configurați în ENJAZ FORCE {#configure-in-twenty}
 
 1. Mergeți la **Setări → Panou Administrator → Configurare**
 2. Găsește secțiunea **GOOGLE_AUTH**
@@ -193,7 +193,7 @@ Dacă aplicația dvs. este în modul de test, va trebui să adăugați utilizato
 ## Integrare Microsoft 365 {#microsoft-365-integration}
 
 <Warning>
-Utilizatorii trebuie să aibă un [Licență Microsoft 365](https://admin.microsoft.com/Adminportal/Home) pentru a putea utiliza API-ul Calendar și Mesagerie. Nu vor putea sincroniza contul lor pe Twenty fără una.
+Utilizatorii trebuie să aibă un [Licență Microsoft 365](https://admin.microsoft.com/Adminportal/Home) pentru a putea utiliza API-ul Calendar și Mesagerie. Nu vor putea sincroniza contul lor pe ENJAZ FORCE fără una.
 </Warning>
 
 ### Creați un proiect în Microsoft Azure {#create-a-project-in-microsoft-azure}
@@ -214,7 +214,7 @@ Va trebui să creați un proiect în [Microsoft Azure](https://portal.azure.com/
 * Graph Microsoft: offline_access
 
 <Note>
-Toate aceste permisiuni sunt necesare, chiar dacă doriți doar să sincronizați e-mailuri și evenimente din calendar. Twenty solicită întotdeauna "Mail.ReadWrite", "Mail.Send" și "Calendars.ReadWrite" atunci când un utilizator își conectează contul, astfel încât permisiunile doar de citire, precum "Mail.Read" sau "Calendars.Read", nu sunt suficiente.
+Toate aceste permisiuni sunt necesare, chiar dacă doriți doar să sincronizați e-mailuri și evenimente din calendar. ENJAZ FORCE solicită întotdeauna "Mail.ReadWrite", "Mail.Send" și "Calendars.ReadWrite" atunci când un utilizator își conectează contul, astfel încât permisiunile doar de citire, precum "Mail.Read" sau "Calendars.Read", nu sunt suficiente.
 </Note>
 
 <Note>
@@ -228,7 +228,7 @@ Trebuie să adăugați următoarele URI-uri de redirecționare în proiectul dvs
 * `https://{your-domain}/auth/microsoft/redirect` dacă doriți să utilizați SSO Microsoft
 * `https://{your-domain}/auth/microsoft-apis/get-access-token`
 
-### Configurați în Twenty {#configure-in-twenty-2}
+### Configurați în ENJAZ FORCE {#configure-in-twenty-2}
 
 1. Mergeți la **Setări → Panou Administrator → Configurare**
 2. Găsiți secțiunea **MICROSOFT_AUTH**
@@ -292,7 +292,7 @@ O sarcină este facturată până când se finalizează sau eșuează definitiv,
 
 ## Conexiuni de ieșire către gazde interne {#outbound-connections-to-internal-hosts}
 
-În mod implicit, Twenty refuză conexiunile de ieșire către adrese IP private/interne (protecție SSRF). Aceasta acoperă acțiunile fluxurilor de lucru HTTP, webhookurile, furnizorii de identitate SSO și conexiunile IMAP/SMTP/CalDAV. Dacă furnizorul de identitate, serverul de e-mail sau serverul de calendar rulează într-o rețea privată, enumerați numele de gazdă sau literalul IP al acestuia:
+În mod implicit, ENJAZ FORCE refuză conexiunile de ieșire către adrese IP private/interne (protecție SSRF). Aceasta acoperă acțiunile fluxurilor de lucru HTTP, webhookurile, furnizorii de identitate SSO și conexiunile IMAP/SMTP/CalDAV. Dacă furnizorul de identitate, serverul de e-mail sau serverul de calendar rulează într-o rețea privată, enumerați numele de gazdă sau literalul IP al acestuia:
 
 ```bash
 OUTBOUND_HTTP_ALLOWED_INTERNAL_HOSTS=keycloak,mail.internal,192.168.1.10
@@ -355,7 +355,7 @@ Această listă nu acoperă atașamentele de fișiere AI: imaginile și PDF-uril
 ## Stocare S3 {#s3-storage}
 
 <Warning>
-În mod implicit, Twenty stochează fișierele încărcate în sistemul de fișiere local. Pentru implementări în producție, utilizați S3 sau un serviciu compatibil cu S3 (MinIO, DigitalOcean Spaces etc.). pentru a vă asigura că fișierele persistă între repornirile containerelor și se scalează pe mai multe instanțe de server.
+În mod implicit, ENJAZ FORCE stochează fișierele încărcate în sistemul de fișiere local. Pentru implementări în producție, utilizați S3 sau un serviciu compatibil cu S3 (MinIO, DigitalOcean Spaces etc.). pentru a vă asigura că fișierele persistă între repornirile containerelor și se scalează pe mai multe instanțe de server.
 </Warning>
 
 Setați `STORAGE_TYPE=S_3` și configurați variabilele `STORAGE_S3_*` prin panoul de administrare sau `.env`.
@@ -430,11 +430,11 @@ O încărcare este mai întâi scrisă într-o cale în așteptare, validată, a
 
 ### Endpoint și adresare {#endpoint-and-addressing}
 
-Twenty utilizează întotdeauna adresarea în stil cale, astfel încât solicitările ajung la `https://endpoint/bucket/key`. Pentru AWS S3 nativ, lăsați `STORAGE_S3_ENDPOINT` nesetat: SDK-ul construiește `https://s3.{region}.amazonaws.com` din `STORAGE_S3_REGION`, motiv pentru care o regiune introdusă greșit apare ca o eroare DNS, nu ca o eroare S3. Setați endpointul numai pentru servicii compatibile cu S3 sau când serverul accesează S3 printr-un endpoint de interfață VPC.
+ENJAZ FORCE utilizează întotdeauna adresarea în stil cale, astfel încât solicitările ajung la `https://endpoint/bucket/key`. Pentru AWS S3 nativ, lăsați `STORAGE_S3_ENDPOINT` nesetat: SDK-ul construiește `https://s3.{region}.amazonaws.com` din `STORAGE_S3_REGION`, motiv pentru care o regiune introdusă greșit apare ca o eroare DNS, nu ca o eroare S3. Setați endpointul numai pentru servicii compatibile cu S3 sau când serverul accesează S3 printr-un endpoint de interfață VPC.
 
 ### CORS
 
-Când `STORAGE_S3_PRESIGNED_URL_ENABLED` este `true`, browserele comunică direct cu bucketul. Descărcările sunt solicitări `GET`, iar încărcările sunt solicitări `PUT` care conțin un antet `Content-Type`, ceea ce face ca browserul să trimită mai întâi o solicitare preflight. Prin urmare, politica CORS a bucketului trebuie să permită originea Twenty, ambele metode și acel antet:
+Când `STORAGE_S3_PRESIGNED_URL_ENABLED` este `true`, browserele comunică direct cu bucketul. Descărcările sunt solicitări `GET`, iar încărcările sunt solicitări `PUT` care conțin un antet `Content-Type`, ceea ce face ca browserul să trimită mai întâi o solicitare preflight. Prin urmare, politica CORS a bucketului trebuie să permită originean ENJAZ FORCE, ambele metode și acel antet:
 
 ```json
 [
@@ -455,7 +455,7 @@ Eșecurile de încărcare ajung în interfață ca o eroare generică. Eroarea S
 
 ## Funcții logice și interpretor de cod
 
-Twenty acceptă funcții logice pentru fluxuri de lucru și interpretorul de cod pentru analiza datelor cu AI. Ambele rulează cod furnizat de utilizator și necesită o configurare explicită din motive de securitate.
+ENJAZ FORCE acceptă funcții logice pentru fluxuri de lucru și interpretorul de cod pentru analiza datelor cu AI. Ambele rulează cod furnizat de utilizator și necesită o configurare explicită din motive de securitate.
 
 ### Valori implicite de securitate {#security-defaults}
 
@@ -518,7 +518,7 @@ LOGIC_FUNCTION_TYPE=DISABLED  # default when NODE_ENV=production
 Conducătorul E2B are nevoie de `E2B_API_KEY`.
 
 <Note>
-Când utilizați `LOGIC_FUNCTION_TYPE=DISABLED` sau `CODE_INTERPRETER_TYPE=DISABLED`, orice încercare de execuție va returna o eroare. Acest lucru este util dacă doriți să rulați Twenty fără aceste capabilități.
+Când utilizați `LOGIC_FUNCTION_TYPE=DISABLED` sau `CODE_INTERPRETER_TYPE=DISABLED`, orice încercare de execuție va returna o eroare. Acest lucru este util dacă doriți să rulați ENJAZ FORCE fără aceste capabilități.
 </Note>
 
 ## API și interfața front-end pe gazde separate {#api-and-front-end-on-separate-hosts}
@@ -545,6 +545,6 @@ subdomenii diferite), setați, de asemenea, `AUTH_COOKIE_SAME_SITE=none`, ceea c
 Cu multi-workspace activat, nu listați aici fiecare subdomeniu de workspace.
 În schimb, direcționați căile API (`/graphql`, `/metadata`, `/rest`, `/auth/`,
 `/client-config`, `/file`) către back-end pe fiecare hostname de workspace, astfel încât fiecare
-workspace să rămână de aceeași origine — acesta este modul în care rulează Twenty Cloud.
+workspace să rămână de aceeași origine — acesta este modul în care rulează ENJAZ FORCE Cloud.
 
 <PageBanner illustration="dev-self-host" />

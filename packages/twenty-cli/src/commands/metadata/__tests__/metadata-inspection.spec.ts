@@ -80,7 +80,7 @@ const RELATION = {
 const APPLICATIONS = [
   {
     id: 'standard-id',
-    name: 'Twenty',
+    name: 'ENJAZ FORCE',
     universalIdentifier: TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER,
   },
   { id: 'app-id', name: 'Billing', universalIdentifier: 'billing-app' },

@@ -65,7 +65,7 @@ const APPLICATIONS_RESPONSE = {
     findManyApplications: [
       {
         id: 'standard-id',
-        name: 'Twenty Standard',
+        name: 'ENJAZ FORCE Standard',
         universalIdentifier: TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER,
       },
       {

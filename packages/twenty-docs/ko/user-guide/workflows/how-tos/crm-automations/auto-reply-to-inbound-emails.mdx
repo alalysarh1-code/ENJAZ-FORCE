@@ -9,7 +9,7 @@ description: AI를 사용해 수신 이메일을 분류하고 스레드형 답�
 
 모든 이메일에는 숨겨진 `Message-ID` 헤더가 있으며, 이는 발신자의 메일 서버가 부여하는 고유한 식별자입니다. 이메일에 회신할 때, 메일 클라이언트는 해당 지문을 참조하는 `In-Reply-To` 헤더를 설정합니다. Gmail, Outlook 및 기타 모든 클라이언트가 메시지를 스레드로 묶는 방식입니다.
 
-Twenty에서는 그 지문이 Message 객체의 `headerMessageId`로 저장됩니다. 워크플로우가 이를 가져와 Send Email 작업의 In-Reply-To 필드에 전달합니다.
+ENJAZ FORCE에서는 그 지문이 Message 객체의 `headerMessageId`로 저장됩니다. 워크플로우가 이를 가져와 Send Email 작업의 In-Reply-To 필드에 전달합니다.
 
 ## 워크플로우 구성
 
@@ -21,7 +21,7 @@ Twenty에서는 그 지문이 Message 객체의 `headerMessageId`로 저장됩�
 
 **When a Record is Created**를 선택하고 **Messages**를 선택하세요.
 
-이메일이 Twenty에 도착할 때마다 이 트리거가 실행됩니다.
+이메일이 ENJAZ FORCE에 도착할 때마다 이 트리거가 실행됩니다.
 
 <img src="/images/user-guide/workflows/auto-reply/workflow-overview.png" style={{width:'100%'}} />
 
@@ -116,6 +116,6 @@ Gmail은 제목 줄을 사용하여 메시지를 스레드로 그룹화합니다
 
 ## 확장 아이디어
 
-* **VIP에게만 회신** — 발신자의 도메인을 확인하거나 Twenty의 연락처로 존재하는지 확인하는 분기를 추가하세요
+* **VIP에게만 회신** — 발신자의 도메인을 확인하거나 ENJAZ FORCE의 연락처로 존재하는지 확인하는 분기를 추가하세요
 * **의도별 라우팅** — 영업 문의와 지원 요청을 다르게 처리하도록 별도의 AI Agent 프롬프트를 사용하세요
 * **회신 전 정보 보강** — 보다 개인화된 회신을 위해 발신자의 회사나 거래 이력을 AI 프롬프트에 포함하도록 Search Records 단계를 추가하세요

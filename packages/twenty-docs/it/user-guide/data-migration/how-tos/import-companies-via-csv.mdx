@@ -1,13 +1,13 @@
 ---
 title: Importa aziende tramite CSV
-description: Guida completa passo per passo all'importazione di aziende in Twenty.
+description: Guida completa passo per passo all'importazione di aziende in ENJAZ FORCE.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Panoramica {#overview}
 
-Questa guida ti accompagna nell'importazione delle tue aziende in Twenty. **Le aziende dovrebbero essere importate per prime** perché Persone e Opportunità si collegano alle Aziende.
+Questa guida ti accompagna nell'importazione delle tue aziende in ENJAZ FORCE. **Le aziende dovrebbero essere importate per prime** perché Persone e Opportunità si collegano alle Aziende.
 
 ## Prima di Iniziare {#before-you-start}
 
@@ -93,11 +93,11 @@ Widget Co,widgets.co,New York,USA,50
 
 1. Fai clic su **Seleziona file**
 2. Scegli il tuo file CSV, XLSX o XLS
-3. Attendi che Twenty analizzi il tuo file
+3. Attendi che ENJAZ FORCE analizzi il tuo file
 
 ## Passo 4: Mappa le tue colonne {#step-4-map-your-columns}
 
-Twenty tenta automaticamente di associare le tue colonne ai campi. Verifica e regola:
+ENJAZ FORCE tenta automaticamente di associare le tue colonne ai campi. Verifica e regola:
 
 1. **Controlla le mappature automatiche** — verifica che siano corrette
 2. **Correggi le mappature errate** — fai clic sul menu a discesa per selezionare il campo corretto
@@ -115,8 +115,8 @@ Twenty tenta automaticamente di associare le tue colonne ai campi. Verifica e re
 
 Se hai campi Selezione o Multiselezione:
 
-1. Twenty mostra i tuoi valori insieme alle opzioni esistenti
-2. Abbina ogni valore nel tuo file a un'opzione di Twenty
+1. ENJAZ FORCE mostra i tuoi valori insieme alle opzioni esistenti
+2. Abbina ogni valore nel tuo file a un'opzione di ENJAZ FORCE
 
 <Note>
 I valori che corrispondono al **nome API di un'opzione** o all'esatta etichetta di visualizzazione sono abbinati automaticamente. Per visualizzarli, apri il campo in **Impostazioni → Modello dati**, quindi scegli **Mostra valori API** dal menu **⋮** accanto a **Opzioni**.
@@ -124,7 +124,7 @@ I valori che corrispondono al **nome API di un'opzione** o all'esatta etichetta 
 
 ## Passo 6: Rivedi e correggi gli errori {#step-6-review-and-fix-errors}
 
-Prima di completare l'importazione, Twenty convalida i tuoi dati:
+Prima di completare l'importazione, ENJAZ FORCE convalida i tuoi dati:
 
 1. Fai clic su **Passaggi successivi**
 2. Le righe con errori sono evidenziate in **giallo**
@@ -159,7 +159,7 @@ Ora puoi importare record collegati alle Aziende:
 Per aggiornare le aziende invece di crearne di nuove:
 
 1. Includi nel file la colonna `domain` o `id`
-2. Twenty abbina i record tramite questo identificatore univoco
+2. ENJAZ FORCE abbina i record tramite questo identificatore univoco
 3. Le aziende esistenti vengono aggiornate; quelle nuove vengono create
 
 Per i dettagli, vedi [Come aggiornare i record esistenti](/it/user-guide/data-migration/how-tos/update-existing-records-via-import).
@@ -168,7 +168,7 @@ Per i dettagli, vedi [Come aggiornare i record esistenti](/it/user-guide/data-mi
 
 <AccordionGroup>
   <Accordion title="Perché due Aziende non possono avere lo stesso dominio?">
-    Il dominio è un identificatore univoco in Twenty. Questo evita aziende duplicate e garantisce che la sincronizzazione delle email colleghi correttamente i messaggi all'azienda giusta.
+    Il dominio è un identificatore univoco in ENJAZ FORCE. Questo evita aziende duplicate e garantisce che la sincronizzazione delle email colleghi correttamente i messaggi all'azienda giusta.
   </Accordion>
 
   <Accordion title="Cosa succede se ho aziende senza dominio?">
@@ -180,7 +180,7 @@ Per i dettagli, vedi [Come aggiornare i record esistenti](/it/user-guide/data-mi
   </Accordion>
 
   <Accordion title="Cosa succede se importo un dominio già esistente?">
-    Se includi un identificatore univoco (dominio o id) che corrisponde a un'azienda esistente, Twenty aggiorna quell'azienda invece di crearne un duplicato.
+    Se includi un identificatore univoco (dominio o id) che corrisponde a un'azienda esistente, ENJAZ FORCE aggiorna quell'azienda invece di crearne un duplicato.
   </Accordion>
 
   <Accordion title="Come risolvo gli errori &#x22;dominio duplicato&#x22;?">

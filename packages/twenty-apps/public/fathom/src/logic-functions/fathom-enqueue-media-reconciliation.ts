@@ -23,7 +23,7 @@ export default defineLogicFunction({
   universalIdentifier: FATHOM_ENQUEUE_MEDIA_RECONCILIATION_UNIVERSAL_IDENTIFIER,
   name: 'fathom-enqueue-media-reconciliation',
   description:
-    'Enqueues the daily Fathom media reconciliation at a stable workspace-specific delay to spread Twenty API traffic.',
+    'Enqueues the daily Fathom media reconciliation at a stable workspace-specific delay to spread ENJAZ FORCE API traffic.',
   timeoutSeconds: 30,
   handler: fathomEnqueueMediaReconciliationHandler,
   cronTriggerSettings: {

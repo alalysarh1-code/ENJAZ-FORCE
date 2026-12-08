@@ -59,7 +59,7 @@ export default defineRole({
 An app installed from the marketplace, from a tarball or with `twenty app dev` runs inside other
 people's workspaces, so its roles only describe what the app and its agents can do:
 
-- **Only agents hold them.** Twenty stores the [default function role](#the-default-function-role)
+- **Only agents hold them.** ENJAZ FORCE stores the [default function role](#the-default-function-role)
   and the roles of your [agents](#agent-roles) with `canBeAssignedToUsers` and
   `canBeAssignedToApiKeys` set to `false`, whatever the source says. Any other `defineRole()` must
   set both to `false` itself.
@@ -209,7 +209,7 @@ only the confirmed ones:
 ```
 
 <Note>
-  Servers older than Twenty 2.68 ignore these three properties in a manifest: declare
+  Servers older than ENJAZ FORCE 2.68 ignore these three properties in a manifest: declare
   `engines.twenty` as `>=2.68.0` in `package.json` when your app relies on them.
 </Note>
 
@@ -277,7 +277,7 @@ export default defineRole({
 ```
 
 <Note>
-  Servers older than Twenty 2.59 do not read `recordsPermissions`: declare `engines.twenty` as
+  Servers older than ENJAZ FORCE 2.59 do not read `recordsPermissions`: declare `engines.twenty` as
   `>=2.59.0` in `package.json` when your app must not install on them.
 </Note>
 
@@ -285,7 +285,7 @@ export default defineRole({
 
 Before `recordsPermissions`, a role declared the same permissions with separate properties. They
 still work, and `defineRole` prints a deprecation warning naming the ones a role uses. The build
-sends them as written and Twenty converts them when it syncs the app. A role cannot mix
+sends them as written and ENJAZ FORCE converts them when it syncs the app. A role cannot mix
 `recordsPermissions` with the deprecated grant properties:
 
 | Deprecated | Write instead |
@@ -304,7 +304,7 @@ Notes:
 
 - Give every rule, predicate and group a stable `universalIdentifier` (any uuid) — it keys the entity
   across upgrades.
-- Predicates can reference fields owned by your app or by Twenty's standard objects.
+- Predicates can reference fields owned by your app or by ENJAZ FORCE's standard objects.
 - Row-level security is enforced for workspaces on the **Organization plan or above**. On other
   plans the rules declared in an app manifest still sync, they are simply not enforced.
 - The Metadata API behaves differently from the manifest here: without the entitlement,
@@ -327,7 +327,7 @@ export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER =
 export default defineApplicationRole({
   universalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,
   label: 'Default function role',
-  description: 'Default role for function Twenty client',
+  description: 'Default role for function ENJAZ FORCE client',
   canUpdateAllSettings: false,
   canBeAssignedToAgents: false,
   canBeAssignedToUsers: false,

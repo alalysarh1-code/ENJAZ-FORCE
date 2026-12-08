@@ -128,7 +128,7 @@ The shorthand accepts Dropdown's `open`, `defaultOpen`, `onOpenChange`, `onEscap
 
 `popupProps` accepts all `Dropdown.Content` props except `children`, including popup native attributes, `ref`, `render`, positioning, portal destination, accessible names, and `keepMounted`. In composed usage, pass them directly to `Dropdown.Content`.
 
-Keep dropdown IDs, focus stacks, field metadata, persistence, and editing lifecycle in the host adapter. Twenty's frontend adapter uses stable country codes for picker identifiers and converts explicit selections back to existing source country-name values. Its stored empty string maps to picker `null`; unmatched legacy values stay stored until an explicit selection changes them. Translated display labels do not become stored country names. Applications with another storage format should make the conversion in their adapter as well.
+Keep dropdown IDs, focus stacks, field metadata, persistence, and editing lifecycle in the host adapter. ENJAZ FORCE's frontend adapter uses stable country codes for picker identifiers and converts explicit selections back to existing source country-name values. Its stored empty string maps to picker `null`; unmatched legacy values stay stored until an explicit selection changes them. Translated display labels do not become stored country names. Applications with another storage format should make the conversion in their adapter as well.
 
 Native form submission, reset, `required`, `readOnly`, and Field integration for this custom picker remain deferred.
 

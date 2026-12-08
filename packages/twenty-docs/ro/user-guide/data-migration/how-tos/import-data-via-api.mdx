@@ -1,13 +1,13 @@
 ---
 title: Importați date prin API
-description: Când și cum să utilizați API-urile Twenty pentru importuri de date la scară mare.
+description: Când și cum să utilizați API-urile ENJAZ FORCE pentru importuri de date la scară mare.
 ---
 
 import { PageBanner } from "/snippets/page-banner.mdx"
 
 ## Prezentare generală {#overview}
 
-Twenty oferă atât **GraphQL**, cât și **API-uri REST** pentru importul programatic de date. Utilizați API-ul când importul CSV nu este practic pentru volumul dvs. de date sau când aveți nevoie de importuri automate, recurente.
+ENJAZ FORCE oferă atât **GraphQL**, cât și **API-uri REST** pentru importul programatic de date. Utilizați API-ul când importul CSV nu este practic pentru volumul dvs. de date sau când aveți nevoie de importuri automate, recurente.
 
 ## Când să utilizați importul prin API {#when-to-use-api-import}
 
@@ -25,7 +25,7 @@ Twenty oferă atât **GraphQL**, cât și **API-uri REST** pentru importul progr
 
 ## Limitări de rată API {#api-rate-limits}
 
-Twenty impune limitări de rată pentru a asigura stabilitatea sistemului:
+ENJAZ FORCE impune limitări de rată pentru a asigura stabilitatea sistemului:
 
 | Limită                                            | Valoare                       |
 | ------------------------------------------------- | ----------------------------- |
@@ -63,7 +63,7 @@ Oricine are cheia dvs. API poate accesa și modifica datele din spațiul dvs. de
 
 ### Pasul 2: Alegeți API-ul {#step-2-choose-your-api}
 
-Twenty acceptă două tipuri de API:
+ENJAZ FORCE acceptă două tipuri de API:
 
 | API         | Cel mai potrivit pentru                                               | Documentație                               |
 | ----------- | --------------------------------------------------------------------- | ------------------------------------------ |
@@ -79,7 +79,7 @@ Ambele API-uri acceptă:
 
 ### Pasul 3: Creați-vă câmpurile personalizate {#step-3-create-your-custom-fields}
 
-Dacă vechiul dvs. CRM are proprietăți personalizate, recreați-le în Twenty înainte de a importa înregistrările. Pentru mai mult de câteva, automatizați procesul cu API-ul Metadata în loc să le adăugați manual — consultați [Creați câmpuri cu API-ul Metadata](/ro/developers/extend/api#create-fields-with-the-metadata-api).
+Dacă vechiul dvs. CRM are proprietăți personalizate, recreați-le în ENJAZ FORCE înainte de a importa înregistrările. Pentru mai mult de câteva, automatizați procesul cu API-ul Metadata în loc să le adăugați manual — consultați [Creați câmpuri cu API-ul Metadata](/ro/developers/extend/api#create-fields-with-the-metadata-api).
 
 ### Pasul 4: Planificați ordinea de import {#step-4-plan-your-import-order}
 
@@ -109,7 +109,7 @@ La fel ca la importurile CSV, **ordinea contează** pentru relații:
 
 * Curățați și validați datele înainte de import
 * Verificați ca câmpurile obligatorii să fie completate
-* Verificați că formatele corespund cerințelor Twenty (consultați [Maparea câmpurilor](/ro/user-guide/data-migration/capabilities/field-mapping))
+* Verificați că formatele corespund cerințelor ENJAZ FORCE (consultați [Maparea câmpurilor](/ro/user-guide/data-migration/capabilities/field-mapping))
 
 ### Jurnalizați totul {#log-everything}
 
@@ -120,7 +120,7 @@ La fel ca la importurile CSV, **ordinea contează** pentru relații:
 ### Testați mai întâi {#test-first}
 
 * Testați cu un lot mic (10-20 de înregistrări)
-* Verificați că datele apar corect în Twenty
+* Verificați că datele apar corect în ENJAZ FORCE
 * Apoi rulați importul complet
 
 ### Upsert pentru a evita duplicatele {#upsert-to-avoid-duplicates}

@@ -84,7 +84,7 @@ export const fetchWithRateLimitRetry: typeof fetch = async (input, options) => {
 
     if (attempt >= MAX_ATTEMPTS || totalWaitMs + delayMs > MAX_TOTAL_WAIT_MS) {
       throw new RetryableLogicFunctionError(
-        '[call-recorder] Twenty API rate limit retry budget exhausted',
+        '[call-recorder] ENJAZ FORCE API rate limit retry budget exhausted',
       );
     }
 

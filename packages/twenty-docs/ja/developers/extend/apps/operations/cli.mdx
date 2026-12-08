@@ -18,7 +18,7 @@ description: 関数の実行、ログのストリーミング、アプリのイ�
 | `dev:translations-extract`                      | 翻訳可能な文字列を `locales/` カタログに抽出                                   | [翻訳](/ja/developers/extend/apps/operations/translations)                                                |
 | `dev:catalog-sync`                              | マーケットプレイスのカタログ同期をトリガー                                          | [公開](/ja/developers/extend/apps/operations/publishing#how-marketplace-discovery-works)                |
 | `app:publish` / `app:install` / `app:uninstall` | リリースライフサイクル                                                    | [公開](/ja/developers/extend/apps/operations/publishing) とこのページ                                         |
-| `docker:*`                                      | ローカルの Twenty サーバーコンテナを管理                                       | [ローカルサーバー](/ja/developers/extend/apps/getting-started/local-server)                                   |
+| `docker:*`                                      | ローカルの ENJAZ FORCE サーバーコンテナを管理                                       | [ローカルサーバー](/ja/developers/extend/apps/getting-started/local-server)                                   |
 | `remote:*`                                      | サーバー接続を管理                                                      | このページ                                                                                              |
 
 すべてのコマンドは、デフォルトではない特定のリモートを対象にするために `-r, --remote \<name>` を受け付けます。
@@ -59,18 +59,18 @@ yarn twenty dev:function:logs -u e56d363b-0bdc-4d8a-a393-6f0d1c75bdcf
 ```
 
 <Note>
-これは Docker コンテナのログを表示する `yarn twenty docker:logs` とは異なります。 `yarn twenty dev:function:logs` は、Twenty サーバーからアプリの関数実行ログを表示します。
+これは Docker コンテナのログを表示する `yarn twenty docker:logs` とは異なります。 `yarn twenty dev:function:logs` は、ENJAZ FORCE サーバーからアプリの関数実行ログを表示します。
 </Note>
 
 ## 型付きクライアントを生成する（`yarn twenty dev:generate-client`）
 
-アプリをビルドしたり同期したりすることなく、アクティブなリモートのスキーマから型付き API クライアント（`twenty-client-sdk`）を再生成します。 これを使用すると、別リポジトリにあるバックエンドサービスのような、Twenty インスタンスと通信する任意のプロジェクトで型付きクライアントを取得できます：
+アプリをビルドしたり同期したりすることなく、アクティブなリモートのスキーマから型付き API クライアント（`twenty-client-sdk`）を再生成します。 これを使用すると、別リポジトリにあるバックエンドサービスのような、ENJAZ FORCE インスタンスと通信する任意のプロジェクトで型付きクライアントを取得できます：
 
 ```bash filename="Terminal"
-# In your project (no Twenty app definition required)
+# In your project (no ENJAZ FORCE app definition required)
 yarn add twenty-sdk twenty-client-sdk
 
-# Connect to the Twenty instance to generate the client from
+# Connect to the ENJAZ FORCE instance to generate the client from
 yarn twenty remote:add
 
 # Generate the typed client into node_modules/twenty-client-sdk
@@ -102,13 +102,13 @@ yarn twenty app:uninstall --yes
 
 ## リモートの管理
 
-**remote** とは、アプリが接続する Twenty サーバーのことです。 セットアップ中に、スキャフォルダーが自動的にリモートを作成します。 リモートはいつでも追加や切り替えができます。
+**remote** とは、アプリが接続する ENJAZ FORCE サーバーのことです。 セットアップ中に、スキャフォルダーが自動的にリモートを作成します。 リモートはいつでも追加や切り替えができます。
 
 ```bash filename="Terminal"
 # Add a new remote (opens a browser for OAuth login)
 yarn twenty remote:add
 
-# Connect to a local Twenty server (auto-detects port 2020 or 3000)
+# Connect to a local ENJAZ FORCE server (auto-detects port 2020 or 3000)
 yarn twenty remote:add --local
 
 # Add a remote non-interactively (useful for CI)

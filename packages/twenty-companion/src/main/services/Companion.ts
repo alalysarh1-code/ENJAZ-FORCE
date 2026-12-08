@@ -415,7 +415,7 @@ export class Companion {
         await this.markHandled(meeting.id);
         this.notify(
           i18n._('Your next meeting is starting'),
-          i18n._('{title}. Open Twenty to join when you are ready.', {
+          i18n._('{title}. Open ENJAZ FORCE to join when you are ready.', {
             title: meeting.title,
           }),
         );

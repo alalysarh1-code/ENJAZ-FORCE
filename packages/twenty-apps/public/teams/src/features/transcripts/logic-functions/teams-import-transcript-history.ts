@@ -13,7 +13,7 @@ export default defineLogicFunction({
   universalIdentifier: TEAMS_IMPORT_TRANSCRIPT_HISTORY_UNIVERSAL_IDENTIFIER,
   name: 'teams-import-transcript-history',
   description:
-    'Imports the Teams transcripts on one calendar page of a history import window into Call Recordings, skipping recordings that are complete or deleted in Twenty, then queues the next page a minute later.',
+    'Imports the Teams transcripts on one calendar page of a history import window into Call Recordings, skipping recordings that are complete or deleted in ENJAZ FORCE, then queues the next page a minute later.',
   timeoutSeconds: TEAMS_IMPORT_TRANSCRIPT_HISTORY_TIMEOUT_SECONDS,
   handler: teamsImportTranscriptHistoryHandler,
 });

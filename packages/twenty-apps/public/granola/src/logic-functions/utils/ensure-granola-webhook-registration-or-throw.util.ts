@@ -26,7 +26,7 @@ export const ensureGranolaWebhookRegistrationOrThrow =
     const apiKey = process.env[GRANOLA_API_KEY_ENV_VAR_NAME]?.trim();
     const apiUrl = process.env.TWENTY_API_URL;
     if (!isNonEmptyString(apiKey) || !isNonEmptyString(apiUrl)) {
-      throw new Error('Granola API key and Twenty server URL are required.');
+      throw new Error('Granola API key and ENJAZ FORCE server URL are required.');
     }
     const client = createGranolaClientOrThrow({ apiKey });
     const apiKeyFingerprint = getGranolaApiKeyFingerprint(apiKey);
