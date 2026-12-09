@@ -10,8 +10,8 @@ on:
   push:
     branches: ['main']
     paths:
-      - 'packages/twenty-website/**'
-      - '!packages/twenty-website/src/locales/**'
+      - 'packages/enjaz-force-website/**'
+      - '!packages/enjaz-force-website/src/locales/**'
       - '.github/crowdin-website.yml'
       - '.github/workflows/website-i18n-push.yaml'
 
@@ -40,7 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config --global user.name 'github-actions'
-          git config --global user.email 'github-actions@twenty.com'
+          git config --global user.email 'github-actions@enjaz-force.com'
           # The branch only holds regenerable output, so restart it from main when
           # there is no open PR to keep or when keeping it would conflict with main
           if [ "$(gh pr list --head i18n-website --base main --state open --json number --jq length)" = 0 ]; then
@@ -54,15 +54,15 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Build dependencies
-        run: npx nx build twenty-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Extract website translations
-        run: npx nx run twenty-website:lingui:extract
+        run: npx nx run enjaz-force-website:lingui:extract
 
       - name: Check and commit extracted files
         id: check_extract_changes
         run: |
-          git add packages/twenty-website/src/locales
+          git add packages/enjaz-force-website/src/locales
           if ! git diff --staged --quiet --exit-code; then
             git commit -m "chore: extract website translations"
             echo "changes_detected=true" >> $GITHUB_OUTPUT
@@ -71,12 +71,12 @@ jobs:
           fi
 
       - name: Compile website translations
-        run: npx nx run twenty-website:lingui:compile
+        run: npx nx run enjaz-force-website:lingui:compile
 
       - name: Check and commit compiled files
         id: check_compile_changes
         run: |
-          git add packages/twenty-website/src/locales/generated
+          git add packages/enjaz-force-website/src/locales/generated
           if ! git diff --staged --quiet --exit-code; then
             git commit -m "chore: compile website translations"
             echo "changes_detected=true" >> $GITHUB_OUTPUT
@@ -98,7 +98,7 @@ jobs:
           upload_translations: true
           download_translations: false
           localization_branch_name: i18n-website
-          base_url: 'https://twenty.api.crowdin.com'
+          base_url: 'https://enjaz-force.api.crowdin.com'
           config: '.github/crowdin-website.yml'
         env:
           # Website translations project
@@ -115,5 +115,5 @@ jobs:
       branch: i18n-website
       title: 'i18n - website translations'
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

@@ -1,0 +1,28 @@
+{
+  "name": "minimal-app",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {
+    "node": "^26.5.1",
+    "npm": "please-use-yarn",
+    "yarn": ">=4.0.2"
+  },
+  "packageManager": "yarn@4.9.2",
+  "scripts": {
+    "enjaz-force": "enjaz-force",
+    "lint": "oxlint -c .oxlintrc.json .",
+    "lint:fix": "oxlint --fix -c .oxlintrc.json ."
+  },
+  "dependencies": {
+    "enjaz-force-sdk": "latest",
+    "enjaz-force-client-sdk": "latest",
+    "enjaz-force-ui": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24.7.2",
+    "@types/react": "^19.0.2",
+    "react": "^19.0.2",
+    "oxlint": "^0.16.0"
+  }
+}

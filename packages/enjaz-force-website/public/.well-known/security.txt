@@ -1,0 +1,5 @@
+Contact: https://github.com/enjaz-force/enjaz-force/issues/new
+Contact: security@enjaz-force.com
+Preferred-Languages: en
+Canonical: https://enjaz-force.com/.well-known/security.txt
+Policy: https://github.com/enjaz-force/enjaz-force/security/policy

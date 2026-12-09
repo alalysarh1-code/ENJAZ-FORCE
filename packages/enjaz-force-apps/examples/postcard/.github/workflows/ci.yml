@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request: {}
+
+permissions:
+  contents: read
+
+env:
+  ENJAZ_FORCE_VERSION: latest
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Spawn ENJAZ FORCE test instance
+        id: enjaz-force
+        uses: enjaz-force/enjaz-force/.github/actions/spawn-enjaz-force-app-dev-test@main
+        with:
+          enjaz-force-version: ${{ env.ENJAZ_FORCE_VERSION }}
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: yarn
+
+      - name: Install dependencies
+        run: yarn install --immutable
+
+      - name: Run integration tests
+        run: yarn test
+        env:
+          ENJAZ_FORCE_API_URL: ${{ steps.enjaz-force.outputs.server-url }}
+          ENJAZ_FORCE_API_KEY: ${{ steps.enjaz-force.outputs.api-key }}

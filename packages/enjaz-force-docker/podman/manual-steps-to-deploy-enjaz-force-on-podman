@@ -1,0 +1,71 @@
+#!/bin/bash
+set -e
+if [ ! -f "$(dirname "$0")/.env" ]; then
+    echo "Error: .env file not found"
+    exit 1
+fi
+source "$(dirname "$0")/.env"
+
+## steps to cleanup and start over from scratch - useful when testing
+#podman pod stop enjaz-force-pod
+#podman pod rm enjaz-force-pod
+#podman volume rm enjaz-force-db-data enjaz-force-server-data enjaz-force-redis-data
+# end of cleanup
+
+podman volume create enjaz-force-db-data
+podman volume create enjaz-force-server-data
+podman volume create enjaz-force-redis-data
+
+podman pod create --name enjaz-force-pod -p 127.0.0.1:8080:3000
+
+podman run -d --pod enjaz-force-pod --name enjaz-force-db \
+  -e POSTGRES_DB=enjaz-force \
+  -e POSTGRES_USER=enjaz-force \
+  -e POSTGRES_PASSWORD="$POSTGRES_PASSWORD" \
+  -v enjaz-force-db-data:/var/lib/postgresql/data:Z \
+  docker.io/library/postgres:16
+
+podman run -d --pod enjaz-force-pod --name enjaz-force-redis \
+  -v enjaz-force-redis-data:/data:Z \
+  docker.io/library/redis:8
+
+podman run -d --pod enjaz-force-pod --name enjaz-force-server \
+  -e NODE_PORT=3000 \
+  -e SERVER_URL="$SERVER_URL" \
+  -e PG_DATABASE_URL="postgresql://enjaz-force:$POSTGRES_PASSWORD@enjaz-force-db:5432/enjaz-force" \
+  -e REDIS_URL="redis://enjaz-force-redis:6379" \
+  -e APP_SECRET="$APP_SECRET" \
+  -e NODE_ENV=production \
+  -e LOG_LEVEL=info \
+  -v enjaz-force-server-data:/app/docker-data:Z \
+  docker.io/enjaz-force/enjaz-force:latest
+
+podman run -d --pod enjaz-force-pod --name enjaz-force-worker \
+  --init \
+  -e SERVER_URL="$SERVER_URL" \
+  -e PG_DATABASE_URL="postgresql://enjaz-force:$POSTGRES_PASSWORD@enjaz-force-db:5432/enjaz-force" \
+  -e REDIS_URL="redis://enjaz-force-redis:6379" \
+  -e APP_SECRET="$APP_SECRET" \
+  -e DISABLE_DB_MIGRATIONS=true \
+  -e NODE_ENV=production \
+  -e LOG_LEVEL=info \
+  -v enjaz-force-server-data:/app/docker-data:Z \
+  docker.io/enjaz-force/enjaz-force:latest \
+  yarn worker:prod
+
+# wait some time, check status
+sleep 30
+podman ps --pod -f name=enjaz-force-pod
+
+
+mkdir -p ~/.config/systemd/user
+if [ ! -f "enjaz-force.service" ]; then
+    echo "Error: enjaz-force.service file not found"
+    exit 1
+fi
+cp enjaz-force.service ~/.config/systemd/user
+
+systemctl --user daemon-reload
+systemctl --user enable enjaz-force.service
+systemctl --user start enjaz-force.service
+

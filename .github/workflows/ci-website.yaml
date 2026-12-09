@@ -20,10 +20,10 @@ jobs:
       files: |
         package.json
         yarn.lock
-        packages/twenty-website/**
-        packages/twenty-oxlint-rules/**
-        packages/twenty-shared/**
-        packages/twenty-ui/**
+        packages/enjaz-force-website/**
+        packages/enjaz-force-oxlint-rules/**
+        packages/enjaz-force-shared/**
+        packages/enjaz-force-ui/**
   website-task:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
@@ -62,16 +62,16 @@ jobs:
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - name: Install dependencies
         uses: ./.github/actions/yarn-install
-      - name: Build workspace dependencies (twenty-shared, twenty-ui)
-        run: npx nx run-many -t build -p twenty-shared twenty-ui
+      - name: Build workspace dependencies (enjaz-force-shared, enjaz-force-ui)
+        run: npx nx run-many -t build -p enjaz-force-shared enjaz-force-ui
       - name: Build Worker
-        working-directory: packages/twenty-website
+        working-directory: packages/enjaz-force-website
         env:
           # Skew protection (open-next.config.ts) bakes a deployment id into the build.
           DEPLOYMENT_ID: dpl-ci-${{ github.run_id }}-${{ github.run_attempt }}
         run: npx opennextjs-cloudflare build
       - name: Smoke test Worker
-        working-directory: packages/twenty-website
+        working-directory: packages/enjaz-force-website
         run: node scripts/smoke-test-worker.mjs
   ci-website-status-check:
     if: always() && !cancelled()

@@ -1,0 +1,45 @@
+{
+  "name": "enjaz-force",
+  "version": "0.1.0",
+  "description": "Create, operate, develop, publish, and query ENJAZ FORCE apps through Codex.",
+  "author": {
+    "name": "ENJAZ FORCE PBC",
+    "url": "https://enjaz-force.com/"
+  },
+  "homepage": "https://docs.enjaz-force.com/",
+  "repository": "https://github.com/enjaz-force/enjaz-force",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "enjaz-force",
+    "mcp",
+    "oauth",
+    "crm",
+    "apps",
+    "scaffolding",
+    "cli",
+    "enjaz-force-sdk",
+    "publishing"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ENJAZ FORCE",
+    "shortDescription": "Create, develop, publish, and query apps",
+    "longDescription": "Scaffold, develop, deploy, and publish ENJAZ FORCE apps end-to-end. Five focused skills cover app creation, entity development (objects, fields, logic, layouts, front components), remote/sync/deploy operations, marketplace publishing assets, and workspace data retrieval via MCP. The bundled ENJAZ FORCE docs MCP server keeps guidance current, and the setup helper wires per-user workspace MCP with OAuth in one command.",
+    "developerName": "ENJAZ FORCE PBC",
+    "category": "Coding",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://enjaz-force.com/",
+    "privacyPolicyURL": "https://enjaz-force.com/privacy-policy",
+    "termsOfServiceURL": "https://enjaz-force.com/terms",
+    "defaultPrompt": [
+      "Create and run a new ENJAZ FORCE app",
+      "Push an ENJAZ FORCE app to production",
+      "Develop an ENJAZ FORCE app feature"
+    ],
+    "brandColor": "#000000",
+    "composerIcon": "./assets/enjaz-force-logo.svg",
+    "logo": "./assets/enjaz-force-logo.png",
+    "screenshots": []
+  }
+}

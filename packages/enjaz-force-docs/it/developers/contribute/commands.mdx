@@ -1,0 +1,82 @@
+---
+title: Comandi
+description: Comandi utili per sviluppare ENJAZ FORCE.
+---
+
+import { PageBanner } from "/snippets/page-banner.mdx"
+
+## Panoramica {#overview}
+
+I comandi possono essere eseguiti dalla radice del repository usando `npx nx`. Usa `npx nx run {project}:{command}` per specificare esplicitamente il target.
+
+## Avviare l'app {#starting-the-app}
+
+```bash
+npx nx start enjaz-force-front          # Frontend dev server (http://localhost:3001)
+npx nx start enjaz-force-server         # Backend server (http://localhost:3000)
+npx nx run enjaz-force-server:worker    # Background worker
+```
+
+## Database
+
+```bash
+npx nx database:reset enjaz-force-server                          # Reset and seed database
+npx nx run enjaz-force-server:database:migrate                    # Run migrations
+npx nx run enjaz-force-server:database:migrate:generate --name <name> --type <fast|slow>  # Generate a migration
+```
+
+## Linting
+
+```bash
+npx nx lint:diff-with-main enjaz-force-front    # Lint changed files (fastest)
+npx nx lint:diff-with-main enjaz-force-server
+npx nx lint enjaz-force-front --configuration=fix  # Auto-fix
+```
+
+## Controllo dei tipi {#type-checking}
+
+```bash
+npx nx typecheck enjaz-force-front
+npx nx typecheck enjaz-force-server
+```
+
+## Testing
+
+```bash
+# Frontend
+npx nx test enjaz-force-front                          # Jest unit tests
+npx nx storybook:build enjaz-force-front               # Build Storybook
+npx nx storybook:test enjaz-force-front                # Storybook tests
+
+# Backend
+npx nx test enjaz-force-server                         # Unit tests
+npx nx run enjaz-force-server:test:integration         # Integration tests
+npx nx run enjaz-force-server:test:integration:with-db-reset  # Integration with DB reset
+
+# Single file (fastest)
+npx jest path/to/test.test.ts --config=packages/{project}/jest.config.mjs
+```
+
+## GraphQL
+
+```bash
+npx nx run enjaz-force-front:graphql:generate                        # Regenerate types
+npx nx run enjaz-force-front:graphql:generate --configuration=metadata  # Metadata schema
+```
+
+## Traduzioni {#translations}
+
+```bash
+npx nx run enjaz-force-front:lingui:extract   # Extract strings
+npx nx run enjaz-force-front:lingui:compile   # Compile translations
+```
+
+## Compilazione {#build}
+
+```bash
+npx nx build enjaz-force-shared   # Must be built first
+npx nx build enjaz-force-front
+npx nx build enjaz-force-server
+```
+
+<PageBanner illustration="card-page-cli" />

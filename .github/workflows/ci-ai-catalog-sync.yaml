@@ -17,7 +17,7 @@ jobs:
       body: ${{ steps.body.outputs.body }}
     env:
       NODE_OPTIONS: '--max-old-space-size=4096'
-      CATALOG_DIR: packages/twenty-server/src/engine/metadata-modules/ai/ai-models
+      CATALOG_DIR: packages/enjaz-force-server/src/engine/metadata-modules/ai/ai-models
     steps:
       - name: Checkout
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -28,13 +28,13 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Build dependencies
-        run: npx nx build twenty-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Run catalog sync
         env:
           ARTIFICIAL_ANALYSIS_API_KEY: ${{ secrets.ARTIFICIAL_ANALYSIS_API_KEY }}
         run: |
-          npx nx run twenty-server:ts-node-no-deps-transpile-only -- \
+          npx nx run enjaz-force-server:ts-node-no-deps-transpile-only -- \
             ./scripts/ai-catalog-sync/index.ts --report "${RUNNER_TEMP}/coverage.md"
 
       - name: Check for changes
@@ -78,7 +78,7 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         run: |
           git config user.name 'github-actions'
-          git config user.email 'github-actions@twenty.com'
+          git config user.email 'github-actions@enjaz-force.com'
           git switch -c chore/ai-catalog-sync
           git add "$CATALOG_DIR"
           git commit -m 'chore: sync AI model catalog'
@@ -94,5 +94,5 @@ jobs:
       title: 'chore: sync AI model catalog'
       body: ${{ needs.sync-catalog.outputs.body }}
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

@@ -1,0 +1,15 @@
+export const FRONT_COMPONENT_UI_IMPORTS = [
+  'enjaz-force-ui/primitives/input',
+  'enjaz-force-ui/primitives/data-display',
+  'enjaz-force-ui/primitives/feedback',
+  'enjaz-force-ui/primitives/layout',
+  'enjaz-force-ui/primitives/navigation',
+  'enjaz-force-ui/primitives/surfaces',
+  'enjaz-force-ui/primitives/typography',
+  'enjaz-force-ui/components/data-display',
+  'enjaz-force-ui/components/input',
+  'enjaz-force-ui/icon',
+  'enjaz-force-ui/theme',
+  'enjaz-force-ui/style.css',
+  'enjaz-force-ui/theme-light.css',
+];

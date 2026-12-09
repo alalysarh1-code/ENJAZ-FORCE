@@ -1,0 +1,20 @@
+{
+  "name": "enjaz-force-local",
+  "interface": {
+    "displayName": "ENJAZ FORCE Local"
+  },
+  "plugins": [
+    {
+      "name": "enjaz-force",
+      "category": "Coding",
+      "source": {
+        "source": "local",
+        "path": "./packages/enjaz-force-agent-skills/dist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

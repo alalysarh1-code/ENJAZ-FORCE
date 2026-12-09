@@ -47,7 +47,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config --global user.name 'github-actions'
-          git config --global user.email 'github-actions@twenty.com'
+          git config --global user.email 'github-actions@enjaz-force.com'
           # The branch only holds regenerable output, so restart it from main when
           # there is no open PR to keep or when keeping it would conflict with main
           if [ "$(gh pr list --head i18n-website --base main --state open --json number --jq length)" = 0 ]; then
@@ -60,8 +60,8 @@ jobs:
       - name: Install dependencies
         uses: ./.github/actions/yarn-install
 
-      - name: Build twenty-shared
-        run: npx nx build twenty-shared
+      - name: Build enjaz-force-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Stash any changes before pulling translations
         run: |
@@ -72,7 +72,7 @@ jobs:
       # catalogs that reach the repo are already correct rather than a cycle behind.
       - name: Normalize translations in Crowdin
         if: inputs.force_pull == true || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: npx tsx packages/twenty-utils/crowdin-normalizer/normalize-crowdin-translations.ts --project=4 --format=po --apply || echo "::warning::translation normalization failed (non-blocking)"
+        run: npx tsx packages/enjaz-force-utils/crowdin-normalizer/normalize-crowdin-translations.ts --project=4 --format=po --apply || echo "::warning::translation normalization failed (non-blocking)"
         env:
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
 
@@ -85,7 +85,7 @@ jobs:
           download_translations: true
           export_only_approved: false
           localization_branch_name: i18n-website
-          base_url: 'https://twenty.api.crowdin.com'
+          base_url: 'https://enjaz-force.api.crowdin.com'
           auto_approve_imported: false
           import_eq_suggestions: false
           download_sources: false
@@ -109,14 +109,14 @@ jobs:
         run: sudo chown -R runner:docker .
 
       - name: Normalize downloaded catalogs to lingui format
-        run: npx nx run twenty-website:lingui:extract
+        run: npx nx run enjaz-force-website:lingui:extract
 
       - name: Compile website translations
         id: compile_translations
         run: |
-          npx nx run twenty-website:lingui:compile
+          npx nx run enjaz-force-website:lingui:compile
           git status
-          git add packages/twenty-website/src/locales
+          git add packages/enjaz-force-website/src/locales
           if ! git diff --staged --quiet --exit-code; then
             git commit -m "chore: compile website translations"
             echo "changes_detected=true" >> $GITHUB_OUTPUT
@@ -139,5 +139,5 @@ jobs:
       branch: i18n-website
       title: 'i18n - website translations'
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

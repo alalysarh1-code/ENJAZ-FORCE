@@ -1,0 +1,1 @@
+export const ENJAZ_FORCE_STANDARD_APPLICATION_NAME = 'Standard';

@@ -1,0 +1,76 @@
+---
+title: Příkazy
+description: Užitečné příkazy pro vývoj ENJAZ FORCE.
+---
+
+Příkazy je možné spouštět z kořene repozitáře pomocí `npx nx`. Pro explicitní cílení použijte `npx nx run {project}:{command}`.
+
+## Spuštění aplikace
+
+```bash
+npx nx start enjaz-force-front          # Frontend dev server (http://localhost:3001)
+npx nx start enjaz-force-server         # Backend server (http://localhost:3000)
+npx nx run enjaz-force-server:worker    # Background worker
+```
+
+## Databáze
+
+```bash
+npx nx database:reset enjaz-force-server                          # Reset and seed database
+npx nx run enjaz-force-server:database:migrate:prod               # Run migrations
+npx nx run enjaz-force-server:database:migrate:generate --name <name> --type <fast|slow>  # Generate a migration
+```
+
+## Lintování
+
+```bash
+npx nx lint:diff-with-main enjaz-force-front    # Lint changed files (fastest)
+npx nx lint:diff-with-main enjaz-force-server
+npx nx lint enjaz-force-front --configuration=fix  # Auto-fix
+```
+
+## Kontrola typů
+
+```bash
+npx nx typecheck enjaz-force-front
+npx nx typecheck enjaz-force-server
+```
+
+## Testování
+
+```bash
+# Frontend
+npx nx test enjaz-force-front                          # Jest unit tests
+npx nx storybook:build enjaz-force-front               # Build Storybook
+npx nx storybook:test enjaz-force-front                # Storybook tests
+
+# Backend
+npx nx run enjaz-force-server:test:unit                # Unit tests
+npx nx run enjaz-force-server:test:integration         # Integration tests
+npx nx run enjaz-force-server:test:integration:with-db-reset  # Integration with DB reset
+
+# Single file (fastest)
+npx jest path/to/test.test.ts --config=packages/{project}/jest.config.mjs
+```
+
+## GraphQL
+
+```bash
+npx nx run enjaz-force-front:graphql:generate                        # Regenerate types
+npx nx run enjaz-force-front:graphql:generate --configuration=metadata  # Metadata schema
+```
+
+## Překlady
+
+```bash
+npx nx run enjaz-force-front:lingui:extract   # Extract strings
+npx nx run enjaz-force-front:lingui:compile   # Compile translations
+```
+
+## Sestavení
+
+```bash
+npx nx build enjaz-force-shared   # Must be built first
+npx nx build enjaz-force-front
+npx nx build enjaz-force-server
+```

@@ -21,10 +21,10 @@ jobs:
         package.json
         yarn.lock
         .github/workflows/ci-emails.yaml
-        packages/twenty-emails/**
-        packages/twenty-oxlint-rules/scripts/check-unlocalized-strings.mjs
-        packages/twenty-oxlint-rules/scripts/filter-unlocalized-strings.mjs
-        packages/twenty-oxlint-rules/.oxlintrc.i18n.json
+        packages/enjaz-force-emails/**
+        packages/enjaz-force-oxlint-rules/scripts/check-unlocalized-strings.mjs
+        packages/enjaz-force-oxlint-rules/scripts/filter-unlocalized-strings.mjs
+        packages/enjaz-force-oxlint-rules/.oxlintrc.i18n.json
   emails-test:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
@@ -37,18 +37,18 @@ jobs:
           fetch-depth: 10
       - name: Install dependencies
         uses: ./.github/actions/yarn-install
-      - name: Lint twenty-emails
-        run: npx nx lint twenty-emails
-      - name: Build twenty-emails
-        run: npx nx build twenty-emails
+      - name: Lint enjaz-force-emails
+        run: npx nx lint enjaz-force-emails
+      - name: Build enjaz-force-emails
+        run: npx nx build enjaz-force-emails
       - name: Extract translations (lingui)
-        run: npx nx run twenty-emails:lingui:extract
+        run: npx nx run enjaz-force-emails:lingui:extract
       - name: Compile translations (lingui)
-        run: npx nx run twenty-emails:lingui:compile
+        run: npx nx run enjaz-force-emails:lingui:compile
       - name: Run email tests
         run: |
           # Start the email server in the background
-          npx nx run twenty-emails:start &
+          npx nx run enjaz-force-emails:start &
           SERVER_PID=$!
 
           # Wait for server to start

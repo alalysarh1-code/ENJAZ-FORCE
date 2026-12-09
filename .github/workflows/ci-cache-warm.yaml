@@ -29,12 +29,12 @@ jobs:
         uses: ./.github/actions/restore-cache
         with:
           key: ${{ env.SERVER_BUILD_CACHE_KEY }}
-      - name: Build twenty-shared
-        run: npx nx build twenty-shared
+      - name: Build enjaz-force-shared
+        run: npx nx build enjaz-force-shared
       - name: Server / Write .env
-        run: npx nx reset:env twenty-server
+        run: npx nx reset:env enjaz-force-server
       - name: Server / Build
-        run: npx nx build twenty-server
+        run: npx nx build enjaz-force-server
       - name: Save server build cache
         uses: ./.github/actions/save-cache
         with:

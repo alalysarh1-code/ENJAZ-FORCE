@@ -1,0 +1,11 @@
+#!/bin/bash
+set -e
+
+mkdir -p ~/.config/systemd/user
+[ -f enjaz-force.service ] || { echo "Error: enjaz-force.service not found"; exit 1; }
+cp enjaz-force.service ~/.config/systemd/user
+
+
+systemctl --user daemon-reload
+systemctl --user enable enjaz-force.service
+systemctl --user start enjaz-force.service

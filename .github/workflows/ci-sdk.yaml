@@ -18,13 +18,13 @@ jobs:
     uses: ./.github/workflows/changed-files.yaml
     with:
       files: |
-        packages/twenty-sdk/**
-        packages/twenty-client-sdk/**
-        packages/twenty-server/**
-        packages/twenty-ui/**
+        packages/enjaz-force-sdk/**
+        packages/enjaz-force-client-sdk/**
+        packages/enjaz-force-server/**
+        packages/enjaz-force-ui/**
         .github/workflows/ci-sdk.yaml
-        !packages/twenty-sdk/package.json
-        !packages/twenty-client-sdk/package.json
+        !packages/enjaz-force-sdk/package.json
+        !packages/enjaz-force-client-sdk/package.json
   sdk-test:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
@@ -41,7 +41,7 @@ jobs:
       - name: Install dependencies
         uses: ./.github/actions/yarn-install
       - name: Build
-        run: npx nx build twenty-sdk
+        run: npx nx build enjaz-force-sdk
       - name: Run ${{ matrix.task }} task
         uses: ./.github/actions/nx-affected
         with:

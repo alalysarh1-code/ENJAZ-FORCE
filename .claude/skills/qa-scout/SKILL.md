@@ -108,7 +108,7 @@ unfinished file, because a checkpoint no scenario has failed in is silence.
   "headline": "one sentence, user language",
   "prNumber": 12345,
   "scenarios": [{ "name": "...", "result": "pass | fail", "notes": "..." }],
-  "suspects": ["packages/twenty-server/src/..."],
+  "suspects": ["packages/enjaz-force-server/src/..."],
   "newLogErrors": 0
 }
 ```
@@ -152,4 +152,4 @@ unfinished file, because a checkpoint no scenario has failed in is silence.
 Start the stack (`yarn start` or the e2e recipe), then from the repo root run
 Claude Code with the Playwright MCP configured and ask for `/qa-scout`, giving
 it a PR number plus paths for context and output. Same contract applies; use
-`packages/twenty-e2e-testing/.env.example` for the local URLs and credentials.
+`packages/enjaz-force-e2e-testing/.env.example` for the local URLs and credentials.

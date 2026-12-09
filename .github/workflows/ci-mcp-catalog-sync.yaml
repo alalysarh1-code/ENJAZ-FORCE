@@ -15,7 +15,7 @@ jobs:
     outputs:
       changed: ${{ steps.changes.outputs.changed }}
     env:
-      CATALOG_DIR: packages/twenty-server/src/engine/core-modules/application/application-bundled/mcp-servers
+      CATALOG_DIR: packages/enjaz-force-server/src/engine/core-modules/application/application-bundled/mcp-servers
     steps:
       - name: Checkout
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -26,11 +26,11 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Build dependencies
-        run: npx nx build twenty-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Run catalog sync
         run: |
-          npx nx run twenty-server:ts-node-no-deps-transpile-only -- \
+          npx nx run enjaz-force-server:ts-node-no-deps-transpile-only -- \
             ./scripts/mcp-catalog-sync/index.ts
 
       - name: Check for changes
@@ -47,7 +47,7 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         run: |
           git config user.name 'github-actions'
-          git config user.email 'github-actions@twenty.com'
+          git config user.email 'github-actions@enjaz-force.com'
           git switch -c chore/mcp-catalog-sync
           git add "$CATALOG_DIR"
           git commit -m 'chore: sync MCP server catalog'
@@ -69,5 +69,5 @@ jobs:
 
         **Please review before merging**: a changed URL points agents at a different server, and a bumped version upgrades the app in every workspace that installed it.
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

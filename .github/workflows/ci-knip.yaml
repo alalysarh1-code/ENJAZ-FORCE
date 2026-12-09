@@ -24,12 +24,12 @@ jobs:
         nx.json
         package.json
         yarn.lock
-        packages/twenty-front/**
-        packages/twenty-oxlint-rules/**
-        packages/twenty-front-component-renderer/**
-        packages/twenty-server/**
-        packages/twenty-shared/**
-        packages/twenty-ui/**
+        packages/enjaz-force-front/**
+        packages/enjaz-force-oxlint-rules/**
+        packages/enjaz-force-front-component-renderer/**
+        packages/enjaz-force-server/**
+        packages/enjaz-force-shared/**
+        packages/enjaz-force-ui/**
   knip:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
@@ -51,9 +51,9 @@ jobs:
         package.json
         yarn.lock
         packages/**
-        !packages/twenty-apps/**
-        !packages/twenty-docs/**
-        !packages/twenty-front-component-renderer/**
+        !packages/enjaz-force-apps/**
+        !packages/enjaz-force-docs/**
+        !packages/enjaz-force-front-component-renderer/**
   knip-dependencies:
     needs: dependencies-changed-files-check
     if: needs.dependencies-changed-files-check.outputs.any_changed == 'true'
@@ -64,8 +64,8 @@ jobs:
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - name: Install dependencies
         uses: ./.github/actions/yarn-install
-      - name: Build twenty-shared
-        run: npx nx build twenty-shared
+      - name: Build enjaz-force-shared
+        run: npx nx build enjaz-force-shared
       - name: Run knip on every workspace's dependencies
         env:
           CI: false

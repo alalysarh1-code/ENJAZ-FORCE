@@ -15,7 +15,7 @@ on:
     outputs:
       has-previous-timings:
         value: ${{ jobs.server-integration-test-timings.outputs.available }}
-    # Okta SSO test tenant used by packages/twenty-server/test/integration/sso
+    # Okta SSO test tenant used by packages/enjaz-force-server/test/integration/sso
     secrets:
       OKTA_SSO_TEST_CLIENT_SECRET:
         required: false
@@ -105,7 +105,7 @@ jobs:
         image: clickhouse/clickhouse-server:25.8.8
         env:
           CLICKHOUSE_PASSWORD: clickhousePassword
-          CLICKHOUSE_URL: "http://default:clickhousePassword@localhost:8123/twenty"
+          CLICKHOUSE_URL: "http://default:clickhousePassword@localhost:8123/enjaz-force"
         ports:
           - 8123:8123
           - 9000:9000
@@ -117,7 +117,7 @@ jobs:
     env:
       NODE_ENV: test
       ANALYTICS_ENABLED: true
-      CLICKHOUSE_URL: "http://default:clickhousePassword@localhost:8123/twenty"
+      CLICKHOUSE_URL: "http://default:clickhousePassword@localhost:8123/enjaz-force"
       CLICKHOUSE_PASSWORD: clickhousePassword
       SHARD_COUNTER: 24
       INTEGRATION_TEST_DB_RESET_STATUS_FILE: ${{ github.workspace }}/.cache/integration-db-reset-status
@@ -155,12 +155,12 @@ jobs:
         with:
           key: ${{ env.SERVER_BUILD_CACHE_KEY }}
       - name: Server / Build
-        run: npx nx build twenty-server
+        run: npx nx build enjaz-force-server
       - name: Server / Create Test DB
         run: |
           PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -d postgres -c 'CREATE DATABASE "test";'
       - name: Run ClickHouse migrations
-        run: npx nx clickhouse:migrate twenty-server
+        run: npx nx clickhouse:migrate enjaz-force-server
       - name: Server / Reset Test DB in background
         env:
           RESET_LOG_FILE: ${{ github.workspace }}/.cache/integration-db-reset.log
@@ -168,7 +168,7 @@ jobs:
         run: |
           mkdir -p "$(dirname "$INTEGRATION_TEST_DB_RESET_STATUS_FILE")"
           {
-            if npx nx database:reset twenty-server --excludeTaskDependencies > "$RESET_LOG_FILE" 2>&1; then
+            if npx nx database:reset enjaz-force-server --excludeTaskDependencies > "$RESET_LOG_FILE" 2>&1; then
               echo ready > "$INTEGRATION_TEST_DB_RESET_STATUS_FILE.tmp"
             else
               echo failed > "$INTEGRATION_TEST_DB_RESET_STATUS_FILE.tmp"
@@ -181,7 +181,7 @@ jobs:
         with:
           key: v4-jest-server-integration-${{ github.ref_name }}-${{ github.sha }}
           restore-keys: v4-jest-server-integration-${{ github.ref_name }}-
-          path: .cache/jest/packages/twenty-server-integration
+          path: .cache/jest/packages/enjaz-force-server-integration
       - name: Download integration test timings
         if: needs.server-integration-test-timings.outputs.available == 'true'
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -202,7 +202,7 @@ jobs:
         env:
           INTEGRATION_TEST_TIMINGS_FILE: ${{ github.workspace }}/.cache/integration-test-timings/timings.json
           INTEGRATION_TEST_TIMINGS_OUTPUT_FILE: ${{ github.workspace }}/.cache/integration-test-timings-output/shard-${{ matrix.shard }}.json
-        run: npx nx run twenty-server:test:integration --shard=${{ matrix.shard }}/${{ env.SHARD_COUNTER }}
+        run: npx nx run enjaz-force-server:test:integration --shard=${{ matrix.shard }}/${{ env.SHARD_COUNTER }}
       - name: Upload integration test timings
         if: always() && inputs.record-timings
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -230,4 +230,4 @@ jobs:
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0 (save)
         with:
           key: ${{ steps.restore-jest-cache.outputs.cache-primary-key }}
-          path: .cache/jest/packages/twenty-server-integration
+          path: .cache/jest/packages/enjaz-force-server-integration

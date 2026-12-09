@@ -1,0 +1,150 @@
+{
+  "folders": [
+    {
+      "name": "ROOT",
+      "path": "../"
+    },
+    {
+      "name": "packages/enjaz-force-docker",
+      "path": "../packages/enjaz-force-docker"
+    },
+    {
+      "name": "packages/enjaz-force-front",
+      "path": "../packages/enjaz-force-front"
+    },
+    {
+      "name": "packages/enjaz-force-ui",
+      "path": "../packages/enjaz-force-ui"
+    },
+    {
+      "name": "packages/enjaz-force-emails",
+      "path": "../packages/enjaz-force-emails"
+    },
+    {
+      "name": "packages/enjaz-force-shared",
+      "path": "../packages/enjaz-force-shared"
+    },
+    {
+      "name": "packages/enjaz-force-server",
+      "path": "../packages/enjaz-force-server"
+    },
+    {
+      "name": "packages/enjaz-force-utils",
+      "path": "../packages/enjaz-force-utils"
+    },
+    {
+      "name": "packages/enjaz-force-zapier",
+      "path": "../packages/enjaz-force-zapier"
+    },
+    {
+      "name": "packages/enjaz-force-oxlint-rules",
+      "path": "../packages/enjaz-force-oxlint-rules"
+    },
+    {
+      "name": "packages/enjaz-force-e2e-testing",
+      "path": "../packages/enjaz-force-e2e-testing"
+    },
+    {
+      "name": "packages/enjaz-force-docs",
+      "path": "../packages/enjaz-force-docs"
+    },
+    {
+      "name": "packages/create-enjaz-force-app",
+      "path": "../packages/create-enjaz-force-app"
+    },
+    {
+      "name": "packages/enjaz-force-apps",
+      "path": "../packages/enjaz-force-apps"
+    },
+    {
+      "name": "packages/enjaz-force-claude-skills",
+      "path": "../packages/enjaz-force-claude-skills"
+    },
+    {
+      "name": "packages/enjaz-force-cli",
+      "path": "../packages/enjaz-force-cli"
+    },
+    {
+      "name": "packages/enjaz-force-client-sdk",
+      "path": "../packages/enjaz-force-client-sdk"
+    },
+    {
+      "name": "packages/enjaz-force-front-component-renderer",
+      "path": "../packages/enjaz-force-front-component-renderer"
+    },
+    {
+      "name": "packages/enjaz-force-sdk",
+      "path": "../packages/enjaz-force-sdk"
+    },
+    {
+      "name": "packages/enjaz-force-website",
+      "path": "../packages/enjaz-force-website"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false,
+    "files.eol": "auto",
+    "[typescript]": {
+      "editor.formatOnSave": true,
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.codeActionsOnSave": {
+        "source.fixAll.oxc": "explicit",
+        "source.addMissingImports": "always"
+      }
+    },
+    "[javascript]": {
+      "editor.formatOnSave": true,
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.codeActionsOnSave": {
+        "source.fixAll.oxc": "explicit",
+        "source.addMissingImports": "always"
+      }
+    },
+    "[typescriptreact]": {
+      "editor.formatOnSave": true,
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.codeActionsOnSave": {
+        "source.fixAll.oxc": "explicit",
+        "source.addMissingImports": "always"
+      }
+    },
+    "[json]": {
+      "editor.formatOnSave": true
+    },
+    "javascript.format.enable": false,
+    "typescript.format.enable": false,
+    "cSpell.enableFiletypes": [
+      "!javascript",
+      "!json",
+      "!typescript",
+      "!typescriptreact",
+      "md",
+      "mdx"
+    ],
+    "cSpell.words": [
+      "enjaz-force"
+    ],
+    "typescript.preferences.importModuleSpecifier": "non-relative",
+    "[javascript][typescript][typescriptreact]": {
+      "editor.codeActionsOnSave": {
+        "source.fixAll.oxc": "explicit",
+        "source.addMissingImports": "always"
+      }
+    },
+    "search.exclude": {
+      "**/.yarn": true,
+    },
+    "files.exclude": {
+      "packages/": true
+    },
+    "oxc.lint.enable": true,
+    "jest.runMode": "on-demand",
+    "jest.disabledWorkspaceFolders": [
+      "ROOT",
+      "packages/enjaz-force-zapier",
+      "packages/enjaz-force-docker",
+      "packages/enjaz-force-utils",
+      "packages/enjaz-force-postgres"
+    ]
+  }
+}

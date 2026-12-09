@@ -1,0 +1,13 @@
+## Base documentation
+
+- Documentation: https://docs.enjaz-force.com/developers/extend/apps/getting-started
+- Rich app example: https://github.com/enjaz-force/enjaz-force/tree/main/packages/enjaz-force-apps/fixtures/rich-app
+
+## UUID requirement
+
+- All generated UUIDs must be valid UUID v4.
+
+## Common Pitfalls
+
+- Creating a view without a navigationMenuItem associated. This will make the view unavailable on the left sidebar.
+- Creating a front-end component that has a scroll instead of being responsive to its fixed widget height and width, unless it is specifically meant to be used in a canvas tab.

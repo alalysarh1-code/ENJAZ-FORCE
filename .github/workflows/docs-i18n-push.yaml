@@ -9,21 +9,21 @@ on:
   push:
     branches: ['main']
     paths:
-      - 'packages/twenty-docs/**/*.mdx'
-      - '!packages/twenty-docs/ar/**'
-      - '!packages/twenty-docs/cs/**'
-      - '!packages/twenty-docs/de/**'
-      - '!packages/twenty-docs/es/**'
-      - '!packages/twenty-docs/fr/**'
-      - '!packages/twenty-docs/it/**'
-      - '!packages/twenty-docs/ja/**'
-      - '!packages/twenty-docs/ko/**'
-      - '!packages/twenty-docs/pt/**'
-      - '!packages/twenty-docs/ro/**'
-      - '!packages/twenty-docs/ru/**'
-      - '!packages/twenty-docs/tr/**'
-      - '!packages/twenty-docs/zh/**'
-      - 'packages/twenty-docs/navigation/navigation.template.json'
+      - 'packages/enjaz-force-docs/**/*.mdx'
+      - '!packages/enjaz-force-docs/ar/**'
+      - '!packages/enjaz-force-docs/cs/**'
+      - '!packages/enjaz-force-docs/de/**'
+      - '!packages/enjaz-force-docs/es/**'
+      - '!packages/enjaz-force-docs/fr/**'
+      - '!packages/enjaz-force-docs/it/**'
+      - '!packages/enjaz-force-docs/ja/**'
+      - '!packages/enjaz-force-docs/ko/**'
+      - '!packages/enjaz-force-docs/pt/**'
+      - '!packages/enjaz-force-docs/ro/**'
+      - '!packages/enjaz-force-docs/ru/**'
+      - '!packages/enjaz-force-docs/tr/**'
+      - '!packages/enjaz-force-docs/zh/**'
+      - 'packages/enjaz-force-docs/navigation/navigation.template.json'
       - '.github/crowdin-docs.yml'
 
 concurrency:
@@ -55,7 +55,7 @@ jobs:
           upload_translations: false
           download_translations: false
           localization_branch_name: i18n-docs
-          base_url: 'https://twenty.api.crowdin.com'
+          base_url: 'https://enjaz-force.api.crowdin.com'
           config: '.github/crowdin-docs.yml'
         env:
           # Docs translations project

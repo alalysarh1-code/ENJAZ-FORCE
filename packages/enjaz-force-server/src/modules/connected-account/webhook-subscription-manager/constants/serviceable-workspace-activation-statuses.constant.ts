@@ -1,0 +1,4 @@
+import { WorkspaceActivationStatus } from 'enjaz-force-shared/workspace';
+
+export const SERVICEABLE_WORKSPACE_ACTIVATION_STATUSES: WorkspaceActivationStatus[] =
+  [WorkspaceActivationStatus.CREATED, WorkspaceActivationStatus.ACTIVE];

@@ -1,18 +1,18 @@
 # Threat model
 
 ## What this project does
-Twenty is an open-source, multi-tenant CRM. It runs as a cloud service (twenty.com) and is self-hosted by many
+ENJAZ FORCE is an open-source, multi-tenant CRM. It runs as a cloud service (enjaz-force.com) and is self-hosted by many
 organizations, usually exposed to the internet. It stores business data (people, companies, deals, notes), synced
 emails and calendar events, files, and credentials for connected Google, Microsoft and IMAP/SMTP/CalDAV accounts.
 
-- `packages/twenty-server`: NestJS + TypeORM + PostgreSQL + Redis, BullMQ workers. Each workspace has its own Postgres
+- `packages/enjaz-force-server`: NestJS + TypeORM + PostgreSQL + Redis, BullMQ workers. Each workspace has its own Postgres
   schema; instance-wide tables live in the `core` schema. The workspace schema and the GraphQL schema are generated
   from per-workspace metadata (custom objects and fields).
-- `packages/twenty-front`: React app.
-- `packages/twenty-shared`: types and utils shared by front and server.
-- `packages/twenty-sdk`, `packages/twenty-front-component-renderer`: the third-party application platform (see below).
+- `packages/enjaz-force-front`: React app.
+- `packages/enjaz-force-shared`: types and utils shared by front and server.
+- `packages/enjaz-force-sdk`, `packages/enjaz-force-front-component-renderer`: the third-party application platform (see below).
 
-Paths below are relative to `packages/twenty-server/src/` unless stated otherwise.
+Paths below are relative to `packages/enjaz-force-server/src/` unless stated otherwise.
 
 ## Where untrusted input enters
 - **APIs** (`engine/api/`): the GraphQL core API (`/graphql`, workspace records), the GraphQL metadata API
@@ -42,7 +42,7 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
   actions. `PublicEndpointGuard`, `NoPermissionGuard` and `CustomPermissionGuard` are labels that always allow: the
   real check is in the handler.
 - Record-level authorization is not in resolvers. Object, field and row-level permissions are enforced inside
-  `engine/twenty-orm/` from the role(s) resolved from the auth context. `shouldBypassPermissionChecks` and the system
+  `engine/enjaz-force-orm/` from the role(s) resolved from the auth context. `shouldBypassPermissionChecks` and the system
   auth context turn them off. GraphQL, REST, MCP and AI tools all depend on this layer.
 - An application token's role is the application's default role, intersected with the user's role when the token
   carries a user. API keys have their own role.
@@ -67,7 +67,7 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
    (key-value, jobs, connections, billing, message channels, SDK client, public domains) must act only on the calling
    application's own rows in its own workspace. Instance-wide registration trust flags must change only through
    instance-admin paths. Front components run in a sandboxed iframe plus a Worker; they must not escape into the
-   Twenty origin or call host APIs as the viewing user beyond what the bridge allows.
+   ENJAZ FORCE origin or call host APIs as the viewing user beyond what the bridge allows.
 6. **AI agents, chat and MCP.** The model reads attacker-controlled content (emails, records, files, tool output),
    so assume prompt injection. The property to hold is that no tool grants more than the executing principal's role,
    checked at call time, and that nothing in an agent run, workflow step, trigger or deferred tool call widens that
@@ -86,9 +86,9 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
     set of folders. Path traversal, cross-workspace file access, and file tokens usable beyond their file are in scope.
 
 ## Out of scope / known false positives
-- `packages/twenty-website`, `packages/twenty-docs`, `packages/twenty-e2e-testing`, `packages/twenty-apps` (example and
-  internal apps), `packages/twenty-zapier`, `packages/twenty-utils`, `packages/twenty-docker`, storybook, tests and
-  test helpers (`packages/twenty-server/test/`), dev seed data (`engine/workspace-manager/dev-seeder`), and their
+- `packages/enjaz-force-website`, `packages/enjaz-force-docs`, `packages/enjaz-force-e2e-testing`, `packages/enjaz-force-apps` (example and
+  internal apps), `packages/enjaz-force-zapier`, `packages/enjaz-force-utils`, `packages/enjaz-force-docker`, storybook, tests and
+  test helpers (`packages/enjaz-force-server/test/`), dev seed data (`engine/workspace-manager/dev-seeder`), and their
   placeholder secrets.
 - The `LOCAL` logic-function driver and the `LOCAL` code-interpreter driver run code on the server host. They are
   development only (the code interpreter refuses `LOCAL` in production). Report escapes from `LAMBDA` or `E2B`, not
@@ -104,7 +104,7 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
   registration, by design of the publisher model.
 - Issues that need an insecure configuration set on purpose (for example allowing all internal hosts), missing rate
   limiting, missing security headers, user enumeration without further impact, and self-XSS.
-- Vulnerabilities that live entirely in third-party dependencies, unless Twenty's own code makes them reachable.
+- Vulnerabilities that live entirely in third-party dependencies, unless ENJAZ FORCE's own code makes them reachable.
 
 ## How to exercise it
 - The image has Postgres 18 and Redis. Start them with `service postgresql start && service redis-server start`.
@@ -112,11 +112,11 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
   `jony.ive@apple.dev`, `phil.schiler@apple.dev` and `jane.austen@apple.dev` belong to both;
   `scott.forstall@apple.dev` belongs only to Apple. All have the password `tim@apple.dev`. Roles differ per user
   (admin, member, guest), which makes them useful for permission and isolation tests.
-- Start the server with `npx nx start twenty-server` (port 3000) and the worker with `npx nx run twenty-server:worker`.
-- Unit tests: `npx nx test twenty-server`, `npx nx test twenty-front`, `npx nx test twenty-shared`.
+- Start the server with `npx nx start enjaz-force-server` (port 3000) and the worker with `npx nx run enjaz-force-server:worker`.
+- Unit tests: `npx nx test enjaz-force-server`, `npx nx test enjaz-force-front`, `npx nx test enjaz-force-shared`.
 - Integration tests boot their own server against the `test` database:
-  `npx nx run twenty-server:test:integration:with-db-reset`. Tokens for admin, member, guest and API-key principals
-  are in `packages/twenty-server/test/integration/constants/test-tokens.json`, and `test/integration/` shows how to
+  `npx nx run enjaz-force-server:test:integration:with-db-reset`. Tokens for admin, member, guest and API-key principals
+  are in `packages/enjaz-force-server/test/integration/constants/test-tokens.json`, and `test/integration/` shows how to
   make authenticated GraphQL, metadata and REST requests. This is the easiest way to write a proof of concept for
   permission or isolation bugs.
 
@@ -135,6 +135,6 @@ Paths below are relative to `packages/twenty-server/src/` unless stated otherwis
 
 ## Reports
 - Include a proof of concept against the code in this image: ideally an integration test under
-  `packages/twenty-server/test/integration`, otherwise a sequence of HTTP requests against the seeded server.
+  `packages/enjaz-force-server/test/integration`, otherwise a sequence of HTTP requests against the seeded server.
 - Proposed patches should be minimal and follow the surrounding code.
 - Deduplicate by root cause: one report per missing or broken check, listing every endpoint it affects.

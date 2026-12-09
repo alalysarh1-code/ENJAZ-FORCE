@@ -1,0 +1,9 @@
+{
+  "name": "enjaz-force-utils",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/enjaz-force-utils",
+  "projectType": "application",
+  "targets": {
+    "test": {}
+  }
+}

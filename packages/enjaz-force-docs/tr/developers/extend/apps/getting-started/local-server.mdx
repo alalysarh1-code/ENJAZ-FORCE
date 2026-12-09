@@ -1,0 +1,86 @@
+---
+title: Yerel Sunucu
+description: Yerel ENJAZ FORCE Docker sunucusunu yönetin — başlatın, durdurun, yükseltin, paralel test örneği çalıştırın ve manuel SDK kurulumu yapın.
+---
+
+## Yerel sunucuyu yönetme {#start-enjaz-force-locally}
+
+Yerel ENJAZ FORCE konteynerini kontrol etmek için `yarn enjaz-force docker:*` kullanın:
+
+| Komut                                  | Ne yapar                                                  |
+| -------------------------------------- | --------------------------------------------------------- |
+| `yarn enjaz-force docker:start`             | Sunucuyu başlatır (gerekirse imajı çeker)                 |
+| `yarn enjaz-force docker:start 2.2.0`       | Belirli bir sunucu sürümünü başlatın                      |
+| `yarn enjaz-force docker:start --port 3030` | Özel bir portta başlatır                                  |
+| `yarn enjaz-force docker:stop`              | Sunucuyu durdurur (verileri korur)                        |
+| `yarn enjaz-force docker:status`            | URL'yi, sürümü ve oturum açma kimlik bilgilerini gösterir |
+| `yarn enjaz-force docker:logs`              | Sunucu günlüklerini akış olarak gösterir                  |
+| `yarn enjaz-force docker:reset`             | Verileri siler ve sıfırdan başlatır                       |
+| `yarn enjaz-force docker:upgrade`           | En güncel `enjaz-force-app-dev` imajını çeker                  |
+| `yarn enjaz-force docker:upgrade 2.2.0`     | Belirli bir sürüme yükseltir                              |
+
+Veriler, yeniden başlatmalar arasında iki Docker biriminde kalıcıdır (PostgreSQL için `enjaz-force-app-dev-data`, dosyalar için `enjaz-force-app-dev-storage`). Her şeyi silmek için `reset` kullanın.
+
+## Sunucu sürümünü sabitleme {#upgrade-or-reset}
+
+Herhangi bir sürüm iletilmediğinde, `docker:start` sürümü uygulamanızın `package.json` içindeki `engines.enjazForce` aralığından çözümler — bu, uygulamanız yüklendiğinde sunucunun doğruladığı aralıkla aynıdır. Bu komut, aralığı karşılayan en yeni yayımlanmış `enjaz-force-app-dev` imajını başlatır; alan yoksa veya hiçbir yayımlanmış sürüm eşleşmiyorsa `latest` değerine geri döner:
+
+```json filename="package.json"
+{
+  "engines": {
+    "enjaz-force": ">=2.2.0"
+  }
+}
+```
+
+Aralığı tek bir çalıştırma için geçersiz kılmak amacıyla sürümü açıkça iletin: `yarn enjaz-force docker:start 2.3.0`. Bir kapsayıcı zaten farklı bir sürümde mevcutsa, `docker:start` onu yerinde yükseltir (veri birimlerinizi korurken kapsayıcıyı yeniden oluşturarak).
+
+## Sunucu imajını yükseltme {#integration-tests}
+
+`yarn enjaz-force docker:upgrade`, en güncel imajı çeker, özetleri karşılaştırır ve yalnızca gerçekten bir şey değiştiyse konteyneri yeniden oluşturur. Birimler korunur — yalnızca konteyner değiştirilir. Yeni bir imaj çekildiyse ve konteyner çalışıyorsa, yükseltme otomatik olarak yeni bir konteyner başlatır; sağlıklı hale gelmesini beklemek için ardından `yarn enjaz-force docker:start` çalıştırın.
+
+```bash filename="Terminal"
+yarn enjaz-force docker:upgrade            # Latest
+yarn enjaz-force docker:upgrade 2.2.0      # Specific version
+```
+
+Çalışan sürümü `yarn enjaz-force docker:status` ile doğrulayabilirsiniz (konteynere gömülü `APP_VERSION` değerini gösterir).
+
+## Paralel bir test örneği çalıştırma {#other-local-setups}
+
+Ana geliştirme verilerinize dokunmadan entegrasyon testlerini veya denemeleri yürütmek için, herhangi bir `docker:*` komutuna `--test` parametresini vererek ikinci, tamamen yalıtılmış bir örneği yönetebilirsiniz:
+
+| Komut                               | Ne yapar                                                      |
+| ----------------------------------- | ------------------------------------------------------------- |
+| `yarn enjaz-force docker:start --test`   | Test örneğini başlatır (varsayılan bağlantı noktası 2021'dir) |
+| `yarn enjaz-force docker:stop --test`    | Durdurur                                                      |
+| `yarn enjaz-force docker:status --test`  | Durumunu gösterir                                             |
+| `yarn enjaz-force docker:logs --test`    | Günlüklerini akış olarak gösterir                             |
+| `yarn enjaz-force docker:reset --test`   | Verilerini siler                                              |
+| `yarn enjaz-force docker:upgrade --test` | İmajını yükseltir                                             |
+
+Test örneği, kendine ait bir Docker konteynerinde (`enjaz-force-app-dev-test`), ayrılmış birimlerle (`enjaz-force-app-dev-test-data`, `enjaz-force-app-dev-test-storage`) ve yapılandırmayla çalışır; böylece ana örneğinizle çakışma olmadan paralel olarak çalışabilir. Varsayılan 2021'i geçersiz kılmak için `--test` ile `--port`'u birlikte kullanın.
+
+## Manuel kurulum (iskelet oluşturucu olmadan) {#project-dependencies}
+
+SDK'yı mevcut bir projeye ekliyorsanız iskelet oluşturma adımını atlayın:
+
+```bash filename="Terminal"
+yarn add enjaz-force-sdk enjaz-force-client-sdk
+```
+
+`package.json` dosyasına betiği ekleyin:
+
+```json filename="package.json"
+{
+  "scripts": {
+    "enjaz-force": "enjaz-force"
+  }
+}
+```
+
+Artık `yarn enjaz-force dev`, `yarn enjaz-force docker:start` ve diğerlerini çalıştırabilirsiniz.
+
+<Note>
+`enjaz-force-sdk`'yi global olarak kurmayın — her uygulama kendi sürümünü kullansın diye proje bazında sabitleyin.
+</Note>

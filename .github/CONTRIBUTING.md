@@ -2,20 +2,20 @@
 
 Thanks for considering contributing to ENJAZ FORCE!
 
-Please make sure to go through the [documentation](https://docs.twenty.com) before.
+Please make sure to go through the [documentation](https://docs.enjaz-force.com) before.
 
 <br>
 
 
 ## Good first issues
 
-Good first issues are a great way to start contributing and get familiar with the codebase. You can find them on by filtering on the [good first issue](https://github.com/twentyhq/twenty/labels/good%20first%20issue) label.
+Good first issues are a great way to start contributing and get familiar with the codebase. You can find them on by filtering on the [good first issue](https://github.com/enjaz-force/enjaz-force/labels/good%20first%20issue) label.
 
 ## Issue assignment
 
 To avoid conflicts, we follow these guidelines:
 
-1. For `Good First Issue` and `Experienced Contributor` issues without `size: long` labels, we'll merge the first PRs that meet our [code quality standards](https://docs.twenty.com/developers). **We don't assign contributors to these issues**. For `priority: high` issues, our core team will step in within days if no adequate contributions are received.
+1. For `Good First Issue` and `Experienced Contributor` issues without `size: long` labels, we'll merge the first PRs that meet our [code quality standards](https://docs.enjaz-force.com/developers). **We don't assign contributors to these issues**. For `priority: high` issues, our core team will step in within days if no adequate contributions are received.
 2. For `size: long` Issues, assigned contributors have one week to submit their first draft PR.
 
 ## How to Contribute
@@ -25,8 +25,8 @@ To avoid conflicts, we follow these guidelines:
 2. **Clone the Repository:** Clone your forked repository to your local machine using `git clone`.
 
 ```shell
-git clone https://github.com/yourusername/twenty.git
-cd twenty
+git clone https://github.com/yourusername/enjaz-force.git
+cd enjaz-force
 ```
 
 3. **Create a New Branch:** Create a new branch for your changes instead of using the main branch.
@@ -63,4 +63,4 @@ git push origin your-branch-name
 
 ## Reporting Issues
 
-If you face any issues or have suggestions, please feel free to [create an issue on ENJAZ FORCE's GitHub repository](https://github.com/twentyhq/twenty/issues/new). Please provide as much detail as possible.
+If you face any issues or have suggestions, please feel free to [create an issue on ENJAZ FORCE's GitHub repository](https://github.com/enjaz-force/enjaz-force/issues/new). Please provide as much detail as possible.
