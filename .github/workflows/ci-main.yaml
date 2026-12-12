@@ -56,7 +56,7 @@ jobs:
     needs: front
     uses: ./.github/workflows/visual-regression-dispatch.yaml
     with:
-      project: twenty-front
+      project: enjaz-force-front
     secrets: inherit
     permissions:
       actions: read
@@ -65,8 +65,8 @@ jobs:
   knip:
     uses: ./.github/workflows/ci-knip.yaml
     secrets: inherit
-  twenty-apps:
-    uses: ./.github/workflows/ci-twenty-apps.yaml
+  enjaz-force-apps:
+    uses: ./.github/workflows/ci-enjaz-force-apps.yaml
     secrets: inherit
   ui:
     uses: ./.github/workflows/ci-ui.yaml
@@ -75,7 +75,7 @@ jobs:
     needs: ui
     uses: ./.github/workflows/visual-regression-dispatch.yaml
     with:
-      project: twenty-ui
+      project: enjaz-force-ui
     secrets: inherit
     permissions:
       actions: read

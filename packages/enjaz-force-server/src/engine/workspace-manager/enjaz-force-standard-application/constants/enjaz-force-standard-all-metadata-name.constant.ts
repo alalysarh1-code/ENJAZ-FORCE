@@ -1,0 +1,25 @@
+import { type AllMetadataName } from 'enjaz-force-shared/metadata';
+
+export const ENJAZ_FORCE_STANDARD_ALL_METADATA_NAME = [
+  'index',
+  'searchFieldMetadata',
+  'objectMetadata',
+  'fieldMetadata',
+  'fieldMetadataOption',
+  'viewField',
+  'viewFieldGroup',
+  'viewFilter',
+  'viewGroup',
+  'view',
+  'navigationMenuItem',
+  'permissionFlag',
+  'agent',
+  'skill',
+  'pageLayout',
+  'pageLayoutTab',
+  'pageLayoutWidget',
+  'commandMenuItem',
+  'timelineActivityType',
+  'agentChatChannel',
+  'relatedRecordPath',
+] as const satisfies AllMetadataName[];

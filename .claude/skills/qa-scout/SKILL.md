@@ -1,6 +1,6 @@
 ---
 name: qa-scout
-description: Browser QA of a PR against a running Twenty app, post-merge on main or pre-merge via the qa-scout label. Derives user-visible scenarios from the PR diff, executes them with the Playwright MCP browser, attests database effects over SQL, watches server and worker logs for swallowed errors, and writes a structured verdict plus a report. Invoked by ci-e2e-main.yaml after the deterministic e2e suite; also runnable locally against a dev stack.
+description: Browser QA of a PR against a running ENJAZ FORCE app, post-merge on main or pre-merge via the qa-scout label. Derives user-visible scenarios from the PR diff, executes them with the Playwright MCP browser, attests database effects over SQL, watches server and worker logs for swallowed errors, and writes a structured verdict plus a report. Invoked by ci-e2e-main.yaml after the deterministic e2e suite; also runnable locally against a dev stack.
 ---
 
 # QA Scout
@@ -108,7 +108,7 @@ unfinished file, because a checkpoint no scenario has failed in is silence.
   "headline": "one sentence, user language",
   "prNumber": 12345,
   "scenarios": [{ "name": "...", "result": "pass | fail", "notes": "..." }],
-  "suspects": ["packages/twenty-server/src/..."],
+  "suspects": ["packages/enjaz-force-server/src/..."],
   "newLogErrors": 0
 }
 ```
@@ -152,4 +152,4 @@ unfinished file, because a checkpoint no scenario has failed in is silence.
 Start the stack (`yarn start` or the e2e recipe), then from the repo root run
 Claude Code with the Playwright MCP configured and ask for `/qa-scout`, giving
 it a PR number plus paths for context and output. Same contract applies; use
-`packages/twenty-e2e-testing/.env.example` for the local URLs and credentials.
+`packages/enjaz-force-e2e-testing/.env.example` for the local URLs and credentials.

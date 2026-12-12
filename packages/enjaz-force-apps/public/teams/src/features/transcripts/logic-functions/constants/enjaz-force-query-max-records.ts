@@ -1,0 +1,1 @@
+export const ENJAZ_FORCE_QUERY_MAX_RECORDS = 200;

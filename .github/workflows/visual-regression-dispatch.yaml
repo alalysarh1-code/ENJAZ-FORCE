@@ -1,12 +1,12 @@
 name: Visual Regression Dispatch
 
-# Dispatches visual regression processing to twenty-factory after CI completes.
+# Dispatches visual regression processing to enjaz-force-factory after CI completes.
 # Runs in the context of the base repo (not the fork) so it has access to secrets,
 # making it work for external contributor PRs. On main, CI Main calls it as soon as
 # CI UI or CI Front succeeds, without waiting for the rest of the run.
 #
-# All paths trigger the same twenty-factory workflow (post-visual-regression-comment.yaml)
-# via workflow_dispatch, passing the project as an input. twenty-factory routes to the
+# All paths trigger the same enjaz-force-factory workflow (post-visual-regression-comment.yaml)
+# via workflow_dispatch, passing the project as an input. enjaz-force-factory routes to the
 # correct Argos project based on it.
 
 on:
@@ -50,11 +50,11 @@ jobs:
           script: |
             const name = context.payload.workflow_run?.name ?? context.workflow;
             const projectByWorkflow = {
-              'CI UI': 'twenty-ui',
-              'CI Front': 'twenty-front',
+              'CI UI': 'enjaz-force-ui',
+              'CI Front': 'enjaz-force-front',
             };
             const project =
-              process.env.CALLER_PROJECT || (projectByWorkflow[name] ?? 'twenty-front');
+              process.env.CALLER_PROJECT || (projectByWorkflow[name] ?? 'enjaz-force-front');
             const artifactName = `argos-screenshots-${project}`;
             core.setOutput('workflow_name', name);
             core.setOutput('project', project);
@@ -174,17 +174,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Mint twenty-factory dispatch token
+      - name: Mint enjaz-force-factory dispatch token
         id: app-token
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
         with:
-          client-id: ${{ vars.TWENTY_WORKFLOW_DISPATCHER_CLIENT_ID }}
-          private-key: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
-          owner: twentyhq
-          repositories: twenty-factory
+          client-id: ${{ vars.ENJAZ_FORCE_WORKFLOW_DISPATCHER_CLIENT_ID }}
+          private-key: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+          owner: enjaz-force
+          repositories: enjaz-force-factory
           permission-actions: write
 
-      - name: Dispatch to twenty-factory
+      - name: Dispatch to enjaz-force-factory
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           PROJECT: ${{ needs.resolve-context.outputs.project }}
@@ -216,4 +216,4 @@ jobs:
             ARGS+=(-f parent_commits="$PARENT_COMMITS")
           fi
 
-          gh workflow run post-visual-regression-comment.yaml --repo twentyhq/twenty-factory --ref main "${ARGS[@]}"
+          gh workflow run post-visual-regression-comment.yaml --repo enjaz-force/enjaz-force-factory --ref main "${ARGS[@]}"

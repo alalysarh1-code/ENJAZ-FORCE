@@ -1,8 +1,8 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "ignoreWorkspaces": [
-    "packages/twenty-docs",
-    "packages/twenty-front-component-renderer"
+    "packages/enjaz-force-docs",
+    "packages/enjaz-force-front-component-renderer"
   ],
   "rules": {
     "binaries": "warn",
@@ -21,7 +21,7 @@
     ".": {
       "ignoreDependencies": ["eslint-plugin-lingui"]
     },
-    "packages/twenty-server": {
+    "packages/enjaz-force-server": {
       "entry": [
         "src/main.ts",
         "src/command/command.ts",
@@ -58,7 +58,7 @@
       ],
       "ignoreDependencies": ["@types/psl"]
     },
-    "packages/twenty-front": {
+    "packages/enjaz-force-front": {
       "entry": [
         "public/service-worker.js",
         "src/**/graphql/**/*.{ts,tsx}",
@@ -82,11 +82,11 @@
         "rollup-plugin-node-polyfills"
       ]
     },
-    "packages/twenty-oxlint-rules": {
+    "packages/enjaz-force-oxlint-rules": {
       "entry": ["scripts/**/*.mjs"],
       "ignoreDependencies": ["eslint", "eslint-plugin-lingui", "oxlint"]
     },
-    "packages/twenty-ui": {
+    "packages/enjaz-force-ui": {
       "entry": [
         "scripts/**/*.ts",
         "docs/**/*.ts",
@@ -95,31 +95,31 @@
       "ignore": ["src/styles/abstracts/**"],
       "ignoreDependencies": ["@storybook/addon-coverage", "@swc/core"]
     },
-    "packages/create-twenty-app": {
+    "packages/create-enjaz-force-app": {
       "ignoreDependencies": ["jest-environment-node"]
     },
-    "packages/twenty-cli": {
+    "packages/enjaz-force-cli": {
       "entry": ["scripts/**/*.mjs"],
       "ignoreDependencies": ["vite-tsconfig-paths"]
     },
-    "packages/twenty-companion": {
+    "packages/enjaz-force-companion": {
       "entry": ["lingui.config.ts"]
     },
-    "packages/twenty-e2e-testing": {
+    "packages/enjaz-force-e2e-testing": {
       "entry": ["playwright.config.ts", "tests/**/*.ts", "reporters/**/*.ts"],
       "playwright": false
     },
-    "packages/twenty-emails": {
+    "packages/enjaz-force-emails": {
       "ignoreDependencies": ["@lingui/swc-plugin"]
     },
-    "packages/twenty-sdk": {
+    "packages/enjaz-force-sdk": {
       "ignoreDependencies": ["preact"]
     },
-    "packages/twenty-website": {
+    "packages/enjaz-force-website": {
       "entry": ["lingui.config.ts", "wyw-in-js.config.cjs"],
       "ignoreDependencies": ["@lingui/swc-plugin"]
     },
-    "packages/twenty-zapier": {
+    "packages/enjaz-force-zapier": {
       "ignoreDependencies": ["jest-environment-node"]
     }
   }

@@ -13,11 +13,11 @@ jobs:
     uses: ./.github/workflows/changed-files.yaml
     with:
       files: |
-        packages/twenty-companion/**
-        packages/twenty-ui/**
-        packages/twenty-front/**
-        packages/twenty-oxlint-rules/**
-        packages/twenty-shared/**
+        packages/enjaz-force-companion/**
+        packages/enjaz-force-ui/**
+        packages/enjaz-force-front/**
+        packages/enjaz-force-oxlint-rules/**
+        packages/enjaz-force-shared/**
         package.json
         yarn.lock
         .github/workflows/ci-companion.yaml
@@ -35,13 +35,13 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - uses: ./.github/actions/yarn-install
-      - name: Build Twenty UI
-        run: yarn nx build twenty-ui
+      - name: Build ENJAZ FORCE UI
+        run: yarn nx build enjaz-force-ui
       - name: Typecheck
-        run: yarn workspace @twentyhq/companion typecheck
+        run: yarn workspace @enjaz-force/companion typecheck
       - name: Lingui strings
-        run: yarn workspace @twentyhq/companion lint:unlocalized-strings
+        run: yarn workspace @enjaz-force/companion lint:unlocalized-strings
       - name: Test
-        run: yarn workspace @twentyhq/companion test
+        run: yarn workspace @enjaz-force/companion test
       - name: Build
-        run: yarn workspace @twentyhq/companion build
+        run: yarn workspace @enjaz-force/companion build

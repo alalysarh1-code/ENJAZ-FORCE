@@ -10,9 +10,9 @@ on:
   push:
     branches: ['main']
     paths-ignore:
-      - 'packages/twenty-front/src/locales/**'
-      - 'packages/twenty-emails/src/locales/**'
-      - 'packages/twenty-server/src/engine/core-modules/i18n/locales/**'
+      - 'packages/enjaz-force-front/src/locales/**'
+      - 'packages/enjaz-force-emails/src/locales/**'
+      - 'packages/enjaz-force-server/src/engine/core-modules/i18n/locales/**'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
@@ -39,7 +39,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config --global user.name 'github-actions'
-          git config --global user.email 'github-actions@twenty.com'
+          git config --global user.email 'github-actions@enjaz-force.com'
           # The branch only holds regenerable output, so restart it from main when
           # there is no open PR to keep or when keeping it would conflict with main
           if [ "$(gh pr list --head i18n --base main --state open --json number --jq length)" = 0 ]; then
@@ -53,13 +53,13 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Build dependencies
-        run: npx nx build twenty-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Extract translations
         run: |
-          npx nx run twenty-server:lingui:extract
-          npx nx run twenty-emails:lingui:extract
-          npx nx run twenty-front:lingui:extract
+          npx nx run enjaz-force-server:lingui:extract
+          npx nx run enjaz-force-emails:lingui:extract
+          npx nx run enjaz-force-front:lingui:extract
 
       - name: Check and commit extracted files
         id: check_extract_changes
@@ -74,9 +74,9 @@ jobs:
 
       - name: Compile translations
         run: |
-          npx nx run twenty-server:lingui:compile
-          npx nx run twenty-emails:lingui:compile
-          npx nx run twenty-front:lingui:compile
+          npx nx run enjaz-force-server:lingui:compile
+          npx nx run enjaz-force-emails:lingui:compile
+          npx nx run enjaz-force-front:lingui:compile
 
       - name: Check and commit compiled files
         id: check_compile_changes
@@ -103,7 +103,7 @@ jobs:
           upload_translations: true
           download_translations: false
           localization_branch_name: i18n
-          base_url: 'https://twenty.api.crowdin.com'
+          base_url: 'https://enjaz-force.api.crowdin.com'
           config: '.github/crowdin-app.yml'
         env:
           # App translations project
@@ -120,5 +120,5 @@ jobs:
       branch: i18n
       title: 'i18n - translations'
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

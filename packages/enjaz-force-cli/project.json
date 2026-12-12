@@ -1,0 +1,42 @@
+{
+  "name": "enjaz-force-cli",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/enjaz-force-cli/src",
+  "projectType": "application",
+  "tags": ["scope:cli"],
+  "implicitDependencies": ["enjaz-force-sdk"],
+  "targets": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "start": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["build"],
+      "options": {
+        "cwd": "packages/enjaz-force-cli",
+        "command": "node dist/cli.cjs"
+      }
+    },
+    "typecheck": {},
+    "lint": {},
+    "test:package": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["build"],
+      "cache": false,
+      "options": {
+        "command": "node --test packages/enjaz-force-cli/scripts/test-npm-resolution.mjs packages/enjaz-force-cli/scripts/test-check-publish.mjs packages/enjaz-force-cli/scripts/test-template-lock.mjs packages/enjaz-force-cli/scripts/test-package.mjs"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": ["default", "^default"],
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "vitest run --config ./vitest.config.ts"
+      }
+    }
+  }
+}

@@ -15,7 +15,7 @@ jobs:
     with:
       files: |
         package.json
-        packages/twenty-agent-skills/**
+        packages/enjaz-force-agent-skills/**
         .github/workflows/ci-agent-skills.yaml
 
   # Concurrency sits on the gated jobs so a run with no relevant change never
@@ -38,18 +38,18 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Agent Skills / Build and validate
-        run: npx nx run twenty-agent-skills:validate
+        run: npx nx run enjaz-force-agent-skills:validate
 
       - name: Agent Skills / Test
-        run: npx nx run twenty-agent-skills:test
+        run: npx nx run enjaz-force-agent-skills:test
 
       - name: Agent Skills / List with the skills CLI
         run: |
           set -euo pipefail
-          LISTING="$(npx -y skills@latest add ./packages/twenty-agent-skills/dist --list)"
+          LISTING="$(npx -y skills@latest add ./packages/enjaz-force-agent-skills/dist --list)"
           echo "$LISTING"
 
-          for SKILL in create-app develop-app manage-app publish-app use-twenty-mcp; do
+          for SKILL in create-app develop-app manage-app publish-app use-enjaz-force-mcp; do
             grep -q "$SKILL" <<<"$LISTING" || {
               echo "::error::$SKILL missing from the collection listing"
               exit 1
@@ -66,14 +66,14 @@ jobs:
       - name: Agent Skills / Install each skill independently
         run: |
           set -euo pipefail
-          for SKILL in create-app develop-app manage-app publish-app use-twenty-mcp; do
+          for SKILL in create-app develop-app manage-app publish-app use-enjaz-force-mcp; do
             INSTALL_DIR="$(mktemp -d)"
             (
               cd "$INSTALL_DIR"
-              npx -y skills@latest add "$GITHUB_WORKSPACE/packages/twenty-agent-skills/dist" \
+              npx -y skills@latest add "$GITHUB_WORKSPACE/packages/enjaz-force-agent-skills/dist" \
                 --skill "$SKILL" --agent claude-code --agent codex --copy -y
             )
-            npx nx run twenty-agent-skills:verify:install -- "$INSTALL_DIR" "$SKILL"
+            npx nx run enjaz-force-agent-skills:verify:install -- "$INSTALL_DIR" "$SKILL"
             rm -rf "$INSTALL_DIR"
           done
 
@@ -83,28 +83,28 @@ jobs:
           INSTALL_DIR="$(mktemp -d)"
           (
             cd "$INSTALL_DIR"
-            npx -y skills@latest add "$GITHUB_WORKSPACE/packages/twenty-agent-skills/dist" \
+            npx -y skills@latest add "$GITHUB_WORKSPACE/packages/enjaz-force-agent-skills/dist" \
               --skill '*' --agent claude-code --agent codex --copy -y
           )
-          npx nx run twenty-agent-skills:verify:install -- "$INSTALL_DIR"
+          npx nx run enjaz-force-agent-skills:verify:install -- "$INSTALL_DIR"
           rm -rf "$INSTALL_DIR"
 
       - name: Archive the verified distribution
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: tar -C packages/twenty-agent-skills/dist -czf "$RUNNER_TEMP/twenty-agent-skills.tar.gz" .
+        run: tar -C packages/enjaz-force-agent-skills/dist -czf "$RUNNER_TEMP/enjaz-force-agent-skills.tar.gz" .
 
       - name: Upload the verified distribution
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: twenty-agent-skills
-          path: ${{ runner.temp }}/twenty-agent-skills.tar.gz
+          name: enjaz-force-agent-skills
+          path: ${{ runner.temp }}/enjaz-force-agent-skills.tar.gz
           retention-days: 1
           if-no-files-found: error
 
   agent-skills-publish:
     needs: agent-skills-validate
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'twentyhq/twenty'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'enjaz-force/enjaz-force'
     concurrency:
       group: ci-agent-skills-publish-${{ github.ref }}
       cancel-in-progress: false
@@ -121,7 +121,7 @@ jobs:
       - name: Download the verified distribution
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
-          name: twenty-agent-skills
+          name: enjaz-force-agent-skills
           path: ${{ runner.temp }}/agent-skills-artifact
 
       - name: Publish distribution branch
@@ -129,7 +129,7 @@ jobs:
         run: |
           set -euo pipefail
           git fetch --depth=1 --no-tags origin main
-          if [ "$(git rev-parse "$GITHUB_SHA:packages/twenty-agent-skills")" != "$(git rev-parse 'FETCH_HEAD:packages/twenty-agent-skills')" ]; then
+          if [ "$(git rev-parse "$GITHUB_SHA:packages/enjaz-force-agent-skills")" != "$(git rev-parse 'FETCH_HEAD:packages/enjaz-force-agent-skills')" ]; then
             echo 'Skipping this distribution because the skills source has changed on main.'
             exit 0
           fi
@@ -137,7 +137,7 @@ jobs:
           DISTRIBUTION_DIR="$RUNNER_TEMP/agent-skills-dist"
           PUBLISH_DIR="$RUNNER_TEMP/agent-skills-release"
           mkdir "$DISTRIBUTION_DIR"
-          tar -xzf "$RUNNER_TEMP/agent-skills-artifact/twenty-agent-skills.tar.gz" -C "$DISTRIBUTION_DIR"
+          tar -xzf "$RUNNER_TEMP/agent-skills-artifact/enjaz-force-agent-skills.tar.gz" -C "$DISTRIBUTION_DIR"
 
           REMOTE_BRANCH="$(git ls-remote --heads origin refs/heads/agent-skills)"
           if [ -n "$REMOTE_BRANCH" ]; then
@@ -180,19 +180,19 @@ jobs:
       - name: Download the verified distribution
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
-          name: twenty-agent-skills
+          name: enjaz-force-agent-skills
           path: ${{ runner.temp }}/agent-skills-artifact
 
       - name: Agent Skills / Install from the documented remote source
         run: |
           set -euo pipefail
-          mkdir -p packages/twenty-agent-skills/dist
-          tar -xzf "$RUNNER_TEMP/agent-skills-artifact/twenty-agent-skills.tar.gz" -C packages/twenty-agent-skills/dist
+          mkdir -p packages/enjaz-force-agent-skills/dist
+          tar -xzf "$RUNNER_TEMP/agent-skills-artifact/enjaz-force-agent-skills.tar.gz" -C packages/enjaz-force-agent-skills/dist
           INSTALL_DIR="$(mktemp -d)"
           (
             cd "$INSTALL_DIR"
-            npx -y skills@latest add 'https://github.com/twentyhq/twenty/tree/agent-skills' \
+            npx -y skills@latest add 'https://github.com/enjaz-force/enjaz-force/tree/agent-skills' \
               --skill '*' --agent claude-code --agent codex --copy -y
           )
-          node packages/twenty-agent-skills/scripts/verify-install.js "$INSTALL_DIR"
+          node packages/enjaz-force-agent-skills/scripts/verify-install.js "$INSTALL_DIR"
           rm -rf "$INSTALL_DIR"

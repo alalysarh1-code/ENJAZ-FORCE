@@ -1,8 +1,8 @@
 name: CI Agent Skills Drift
 
-# When a PR changes the app-development surface (twenty-cli, twenty-sdk,
-# twenty-client-sdk, or shared manifest types), an agent checks
-# whether the canonical skill content under packages/twenty-agent-skills is impacted and,
+# When a PR changes the app-development surface (enjaz-force-cli, enjaz-force-sdk,
+# enjaz-force-client-sdk, or shared manifest types), an agent checks
+# whether the canonical skill content under packages/enjaz-force-agent-skills is impacted and,
 # only when it is, posts a single sticky comment with its findings.
 #
 # This is the skills counterpart to ci-app-docs-drift.yaml: the same source
@@ -25,11 +25,11 @@ jobs:
     uses: ./.github/workflows/changed-files.yaml
     with:
       files: |
-        packages/twenty-cli/**
-        packages/twenty-sdk/**
-        packages/twenty-client-sdk/**
-        packages/twenty-shared/src/application/**
-        packages/twenty-shared/src/types/**
+        packages/enjaz-force-cli/**
+        packages/enjaz-force-sdk/**
+        packages/enjaz-force-client-sdk/**
+        packages/enjaz-force-shared/src/application/**
+        packages/enjaz-force-shared/src/types/**
 
   agent-skills-drift-check:
     needs: changed-files-check
@@ -58,22 +58,22 @@ jobs:
           claude_args: |
             --max-turns 60 --json-schema '{"type":"object","properties":{"hasDrift":{"type":"boolean"},"summary":{"type":"string"}},"required":["hasDrift","summary"]}' --allowedTools "Bash(git diff *),Bash(git log *),Bash(git show *),Bash(grep *),Bash(cat *),Bash(ls *),Bash(find *),Bash(head *),Bash(tail *),Bash(gh pr comment *)"
           prompt: |
-            You are the agent-skills drift checker for the twenty repository.
+            You are the agent-skills drift checker for the enjaz-force repository.
 
             A pull request changed files in the app-development platform. Your job is to
-            decide whether the skill guidance under `packages/twenty-agent-skills/`
+            decide whether the skill guidance under `packages/enjaz-force-agent-skills/`
             is impacted, and report your findings as ONE pull request comment.
 
-            These skills tell coding agents how to build Twenty apps. When they go stale
+            These skills tell coding agents how to build ENJAZ FORCE apps. When they go stale
             an agent confidently runs a command that no longer exists, so wrong guidance
             is worse here than a missing doc page.
 
             ## Canonical source only
 
-            `packages/twenty-agent-skills/skills/` and
-            `packages/twenty-agent-skills/references/` are the canonical content.
+            `packages/enjaz-force-agent-skills/skills/` and
+            `packages/enjaz-force-agent-skills/references/` are the canonical content.
 
-            `packages/twenty-agent-skills/dist/` is generated for distribution and is
+            `packages/enjaz-force-agent-skills/dist/` is generated for distribution and is
             not committed to main. Report the canonical file that needs an edit.
 
             ## Step 1 — Understand the change
@@ -83,18 +83,18 @@ jobs:
             see fit. Only these kinds of changes are skill-relevant:
 
             - CLI commands, subcommands, flags, defaults, or help text
-              (`packages/twenty-cli/src/commands/**`)
+              (`packages/enjaz-force-cli/src/commands/**`)
             - `define*` function signatures, config properties, validation rules,
-              or their warnings (`packages/twenty-sdk/src/sdk/define/**`)
+              or their warnings (`packages/enjaz-force-sdk/src/sdk/define/**`)
             - Enum / string-union values and manifest types
-              (`packages/twenty-shared/src/application/**`, `packages/twenty-shared/src/types/**`)
-            - Exports added/removed/renamed in the `exports` maps of `twenty`, `twenty-sdk`, or
-              `twenty-client-sdk` package.json, or in their public entry points
+              (`packages/enjaz-force-shared/src/application/**`, `packages/enjaz-force-shared/src/types/**`)
+            - Exports added/removed/renamed in the `exports` maps of `enjaz-force`, `enjaz-force-sdk`, or
+              `enjaz-force-client-sdk` package.json, or in their public entry points
             - Front-component runtime hooks and host API
-              (`packages/twenty-sdk/src/sdk/front-component/**`)
-            - Scaffold templates (`packages/twenty-cli/app-template/**`)
-              and scaffolder flags/prompts (`packages/twenty-cli/src/commands/app/init/**`,
-              `packages/twenty-cli/src/app/create-app-project.ts`)
+              (`packages/enjaz-force-sdk/src/sdk/front-component/**`)
+            - Scaffold templates (`packages/enjaz-force-cli/app-template/**`)
+              and scaffolder flags/prompts (`packages/enjaz-force-cli/src/commands/app/init/**`,
+              `packages/enjaz-force-cli/src/app/create-app-project.ts`)
             - Environment variables injected into logic functions or front components
             - Error codes surfaced to app developers
             - Default ports and instance URLs used during development
@@ -105,11 +105,11 @@ jobs:
             ## Step 2 — Map to skill content
 
             Use this mapping to know which files to check (read the actual files, all
-            paths relative to `packages/twenty-agent-skills/`):
+            paths relative to `packages/enjaz-force-agent-skills/`):
 
             | Source area | Skill content |
             |---|---|
-            | CLI commands (`twenty-cli/src/commands`) | `references/manage-app/cli-and-sync.md`, `skills/manage-app/SKILL.md`, `references/concepts/operating-rules.md` |
+            | CLI commands (`enjaz-force-cli/src/commands`) | `references/manage-app/cli-and-sync.md`, `skills/manage-app/SKILL.md`, `references/concepts/operating-rules.md` |
             | Scaffolder flags, prompts, template | `skills/create-app/SKILL.md`, `references/develop-app/app-structure.md` |
             | `defineObject`/`defineField`/relations/indexes | `references/develop-app/data-model.md` |
             | `defineApplication`/roles/install hooks/variables | `references/concepts/how-apps-work.md`, `references/publish-app/prepare-for-app-store.md` |
@@ -119,7 +119,7 @@ jobs:
             | Front components, SDK imports, runtime hooks | `references/develop-app/front-components.md`, `references/design/front-component-ui.md` |
             | Test layout, test target ports | `references/develop-app/tests.md`, `references/concepts/operating-rules.md` |
             | Publish/install/deploy, versioning | `references/publish-app/prepare-for-app-store.md`, `skills/publish-app/SKILL.md` |
-            | MCP endpoints, transport, auth | `references/use-twenty-mcp/setup.md`, `references/use-twenty-mcp/result-formatting.md` |
+            | MCP endpoints, transport, auth | `references/use-enjaz-force-mcp/setup.md`, `references/use-enjaz-force-mcp/result-formatting.md` |
             | Enum value sets (FieldType, ViewType, availabilityType, NavigationMenuItemType, ...) | the reference documenting that value set (search for the enum name) |
 
             Two extra checks specific to this package:
@@ -152,7 +152,7 @@ jobs:
               (`✅ already updated in this PR` / `⚠️ needs update`), and **Suggested fix**
               (one concrete sentence, e.g. the exact command to replace).
             - When any row needs an update, end with one line reminding the author to run
-              `npx nx run twenty-agent-skills:validate` after editing the canonical content.
+              `npx nx run enjaz-force-agent-skills:validate` after editing the canonical content.
             - Be terse. No preamble, no sign-off. Only report genuine drift — if unsure
               whether something is user-facing, say it's uncertain rather than asserting.
 

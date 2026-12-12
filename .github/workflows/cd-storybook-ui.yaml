@@ -11,9 +11,9 @@ on:
       - yarn.lock
       - nx.json
       - tsconfig.base.json
-      - packages/twenty-ui/**
-      - packages/twenty-shared/**
-      - packages/twenty-docs/**
+      - packages/enjaz-force-ui/**
+      - packages/enjaz-force-shared/**
+      - packages/enjaz-force-docs/**
 
 permissions: {}
 
@@ -37,16 +37,16 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Build public Storybook
-        run: npx nx storybook:build twenty-ui --configuration=docs
+        run: npx nx storybook:build enjaz-force-ui --configuration=docs
 
       - name: Check embedded stories against the build
-        run: npx tsx packages/twenty-docs/scripts/check-ui-story-embeds.mts packages/twenty-ui/storybook-static/index.json
+        run: npx tsx packages/enjaz-force-docs/scripts/check-ui-story-embeds.mts packages/enjaz-force-ui/storybook-static/index.json
 
       - name: Upload public Storybook
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: storybook-twenty-ui-public
-          path: packages/twenty-ui/storybook-static
+          name: storybook-enjaz-force-ui-public
+          path: packages/enjaz-force-ui/storybook-static
           if-no-files-found: error
           retention-days: 7
 
@@ -56,14 +56,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Mint twenty-factory dispatch token
+      - name: Mint enjaz-force-factory dispatch token
         id: app-token
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1
         with:
-          client-id: ${{ vars.TWENTY_WORKFLOW_DISPATCHER_CLIENT_ID }}
-          private-key: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
-          owner: twentyhq
-          repositories: twenty-factory
+          client-id: ${{ vars.ENJAZ_FORCE_WORKFLOW_DISPATCHER_CLIENT_ID }}
+          private-key: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+          owner: enjaz-force
+          repositories: enjaz-force-factory
           permission-actions: write
 
       - name: Request Storybook deployment
@@ -71,5 +71,5 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           SOURCE_RUN_ID: ${{ github.run_id }}
         run: |
-          gh workflow run deploy-storybook-ui.yaml --repo twentyhq/twenty-factory --ref main \
+          gh workflow run deploy-storybook-ui.yaml --repo enjaz-force/enjaz-force-factory --ref main \
             -f source_run_id="$SOURCE_RUN_ID"

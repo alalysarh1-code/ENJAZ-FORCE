@@ -3,30 +3,30 @@
   "resolveSourceMapLocations": ["${workspaceFolder}/**", "!**/node_modules/**"],
   "configurations": [
     {
-      "name": "twenty-server - start debug",
+      "name": "enjaz-force-server - start debug",
       "type": "node",
       "runtimeVersion": "24.5",
       "request": "launch",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["nx", "run", "twenty-server:start"],
+      "runtimeArgs": ["nx", "run", "enjaz-force-server:start"],
       "outputCapture": "std",
       "internalConsoleOptions": "openOnSessionStart",
       "console": "internalConsole",
-      "cwd": "${workspaceFolder}/packages/twenty-server/"
+      "cwd": "${workspaceFolder}/packages/enjaz-force-server/"
     },
     {
-      "name": "twenty-server - worker debug",
+      "name": "enjaz-force-server - worker debug",
       "type": "node",
       "request": "launch",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["nx", "run", "twenty-server:worker"],
+      "runtimeArgs": ["nx", "run", "enjaz-force-server:worker"],
       "outputCapture": "std",
       "internalConsoleOptions": "openOnSessionStart",
       "console": "internalConsole",
-      "cwd": "${workspaceFolder}/packages/twenty-server/"
+      "cwd": "${workspaceFolder}/packages/enjaz-force-server/"
     },
     {
-      "name": "twenty-server - command debug example",
+      "name": "enjaz-force-server - command debug example",
       "type": "node",
       "request": "launch",
       "runtimeExecutable": "npx",
@@ -34,35 +34,35 @@
       "runtimeArgs": [
         "nx",
         "run",
-        "twenty-server:command",
+        "enjaz-force-server:command",
         "my-command",
         "--my-parameter value"
       ],
       "outputCapture": "std",
       "internalConsoleOptions": "openOnSessionStart",
       "console": "internalConsole",
-      "cwd": "${workspaceFolder}/packages/twenty-server/"
+      "cwd": "${workspaceFolder}/packages/enjaz-force-server/"
     },
     {
       "name": "Playwright Test current file",
       "type": "node",
       "request": "launch",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["nx", "test", "twenty-e2e-testing", "${file}"],
+      "runtimeArgs": ["nx", "test", "enjaz-force-e2e-testing", "${file}"],
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}",
       "internalConsoleOptions": "neverOpen",
-      "envFile": "${workspaceFolder}/packages/twenty-e2e-testing/.env"
+      "envFile": "${workspaceFolder}/packages/enjaz-force-e2e-testing/.env"
     },
     {
       "type": "node",
       "request": "launch",
-      "name": "twenty-server - debug integration test file (to launch with test file open)",
+      "name": "enjaz-force-server - debug integration test file (to launch with test file open)",
       "runtimeExecutable": "npx",
       "runtimeArgs": [
         "nx",
         "run",
-        "twenty-server:jest",
+        "enjaz-force-server:jest",
         "--",
         "--config",
         "./jest-integration.config.ts",
@@ -70,7 +70,7 @@
         "--silent=false",
         "${input:updateSnapshot}"
       ],
-      "cwd": "${workspaceFolder}/packages/twenty-server",
+      "cwd": "${workspaceFolder}/packages/enjaz-force-server",
       "console": "integratedTerminal",
       "internalConsoleOptions": "neverOpen",
       "env": {
@@ -81,18 +81,18 @@
     {
       "type": "node",
       "request": "launch",
-      "name": "twenty-server - debug unit test file (to launch with test file open)",
+      "name": "enjaz-force-server - debug unit test file (to launch with test file open)",
       "runtimeExecutable": "npx",
       "runtimeArgs": [
         "nx",
         "run",
-        "twenty-server:jest",
+        "enjaz-force-server:jest",
         "--",
         "--config",
         "./jest.config.mjs",
         "${relativeFile}"
       ],
-      "cwd": "${workspaceFolder}/packages/twenty-server",
+      "cwd": "${workspaceFolder}/packages/enjaz-force-server",
       "console": "integratedTerminal",
       "internalConsoleOptions": "neverOpen",
       "env": {

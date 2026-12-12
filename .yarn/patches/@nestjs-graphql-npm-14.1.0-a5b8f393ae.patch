@@ -209,7 +209,7 @@ index 13d1cc2..ecbf8d3 100644
          this.typeDefinitionsStorage.clear();
 -        if (includeModules?.length) {
 +        if (reachableTypes) {
-+            // Twenty: scope the schema to types reachable from the scoped resolvers
++            // ENJAZ FORCE: scope the schema to types reachable from the scoped resolvers
 +            const TMS = TypeMetadataStorage;
 +            const unionMetadata = TMS.getUnionsMetadata().filter((unionMetadata) => {
 +                if (reachableTypes.has(unionMetadata.id)) {

@@ -1,0 +1,86 @@
+---
+title: Lokaler Server
+description: Den lokalen ENJAZ FORCE Docker-Server verwalten – starten, stoppen, aktualisieren, parallele Testinstanz und manuelle SDK-Einrichtung.
+---
+
+## Lokalen Server verwalten {#start-enjaz-force-locally}
+
+Verwenden Sie `yarn enjaz-force docker:*`, um den lokalen ENJAZ FORCE-Container zu steuern:
+
+| Befehl                                 | Was es tut                                          |
+| -------------------------------------- | --------------------------------------------------- |
+| `yarn enjaz-force docker:start`             | Server starten (lädt das Image bei Bedarf herunter) |
+| `yarn enjaz-force docker:start 2.2.0`       | Eine bestimmte Serverversion starten                |
+| `yarn enjaz-force docker:start --port 3030` | Auf einem benutzerdefinierten Port starten          |
+| `yarn enjaz-force docker:stop`              | Server stoppen (Daten bleiben erhalten)             |
+| `yarn enjaz-force docker:status`            | URL, Version und Anmeldedaten anzeigen              |
+| `yarn enjaz-force docker:logs`              | Serverprotokolle streamen                           |
+| `yarn enjaz-force docker:reset`             | Alle Daten löschen und neu starten                  |
+| `yarn enjaz-force docker:upgrade`           | Das neueste `enjaz-force-app-dev`-Image herunterladen    |
+| `yarn enjaz-force docker:upgrade 2.2.0`     | Auf eine bestimmte Version aktualisieren            |
+
+Daten bleiben über Neustarts hinweg in zwei Docker-Volumes bestehen (`enjaz-force-app-dev-data` für PostgreSQL, `enjaz-force-app-dev-storage` für Dateien). Verwenden Sie `reset`, um alles zu löschen.
+
+## Serverversion fixieren {#upgrade-or-reset}
+
+Wenn keine Version übergeben wird, ermittelt `docker:start` die Version aus dem `engines.enjazForce`-Bereich deiner App in der `package.json` – derselbe Bereich, gegen den der Server beim Installieren deiner App validiert. Es startet das neueste veröffentlichte `enjaz-force-app-dev`-Image, das den Bereich erfüllt, und greift auf `latest` zurück, wenn das Feld fehlt oder keine veröffentlichte Version übereinstimmt:
+
+```json filename="package.json"
+{
+  "engines": {
+    "enjaz-force": ">=2.2.0"
+  }
+}
+```
+
+Gib eine Version explizit an, um den Bereich für einen einzelnen Lauf zu überschreiben: `yarn enjaz-force docker:start 2.3.0`. Wenn bereits ein Container mit einer anderen Version existiert, aktualisiert `docker:start` ihn direkt (der Container wird neu erstellt, während deine Daten-Volumes erhalten bleiben).
+
+## Aktualisieren des Server-Images {#integration-tests}
+
+`yarn enjaz-force docker:upgrade` lädt das neueste Image herunter, vergleicht die Digests und erstellt den Container nur neu, wenn sich tatsächlich etwas geändert hat. Die Volumes bleiben erhalten — nur der Container wird ersetzt. Wenn ein neues Image heruntergeladen wurde und der Container lief, startet das Upgrade automatisch einen neuen Container; führen Sie anschließend `yarn enjaz-force docker:start` aus, um zu warten, bis er betriebsbereit ist.
+
+```bash filename="Terminal"
+yarn enjaz-force docker:upgrade            # Latest
+yarn enjaz-force docker:upgrade 2.2.0      # Specific version
+```
+
+Überprüfen Sie die laufende Version mit `yarn enjaz-force docker:status` (dies zeigt die im Container enthaltene `APP_VERSION` an).
+
+## Eine parallele Testinstanz ausführen {#other-local-setups}
+
+Übergeben Sie `--test` an jeden `docker:*`-Befehl, um eine zweite, vollständig isolierte Instanz zu verwalten — nützlich für Integrationstests oder Experimente, ohne Ihre Hauptentwicklungsdaten anzutasten:
+
+| Befehl                              | Was es tut                                        |
+| ----------------------------------- | ------------------------------------------------- |
+| `yarn enjaz-force docker:start --test`   | Die Testinstanz starten (standardmäßig Port 2021) |
+| `yarn enjaz-force docker:stop --test`    | Anhalten                                          |
+| `yarn enjaz-force docker:status --test`  | Status anzeigen                                   |
+| `yarn enjaz-force docker:logs --test`    | Protokolle streamen                               |
+| `yarn enjaz-force docker:reset --test`   | Daten löschen                                     |
+| `yarn enjaz-force docker:upgrade --test` | Image aktualisieren                               |
+
+Die Testinstanz hat ihren eigenen Container (`enjaz-force-app-dev-test`), eigene Volumes (`enjaz-force-app-dev-test-data`, `enjaz-force-app-dev-test-storage`) und eine eigene Konfiguration — sie läuft parallel zu Ihrer Hauptinstanz ohne Konflikte. Kombinieren Sie `--test` mit `--port`, um den Port 2021 zu überschreiben.
+
+## Manuelle Einrichtung (ohne Scaffolding-Tool) {#project-dependencies}
+
+Überspringen Sie das Scaffolding-Tool, wenn Sie das SDK zu einem bestehenden Projekt hinzufügen:
+
+```bash filename="Terminal"
+yarn add enjaz-force-sdk enjaz-force-client-sdk
+```
+
+Fügen Sie der `package.json` das Skript hinzu:
+
+```json filename="package.json"
+{
+  "scripts": {
+    "enjaz-force": "enjaz-force"
+  }
+}
+```
+
+Sie können jetzt `yarn enjaz-force dev`, `yarn enjaz-force docker:start` und den Rest ausführen.
+
+<Note>
+Installieren Sie `enjaz-force-sdk` nicht global — fixieren Sie es pro Projekt, damit jede App ihre eigene Version verwendet.
+</Note>

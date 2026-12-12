@@ -96,22 +96,22 @@ jobs:
             node_modules/.cache
             packages/*/node_modules/.cache
 
-      - name: Build twenty-shared
-        run: npx nx build twenty-shared
+      - name: Build enjaz-force-shared
+        run: npx nx build enjaz-force-shared
 
       - name: Install Playwright Browsers
-        run: npx nx setup twenty-e2e-testing
+        run: npx nx setup enjaz-force-e2e-testing
 
       - name: Setup environment files
         run: |
-          cp packages/twenty-front/.env.example packages/twenty-front/.env
-          npx nx reset:env:e2e-testing-server twenty-server
+          cp packages/enjaz-force-front/.env.example packages/enjaz-force-front/.env
+          npx nx reset:env:e2e-testing-server enjaz-force-server
 
       - name: Build frontend
-        run: NODE_ENV=production npx nx build twenty-front
+        run: NODE_ENV=production npx nx build enjaz-force-front
 
       - name: Build server
-        run: npx nx build twenty-server
+        run: npx nx build enjaz-force-server
 
       - name: Save Nx build cache
         if: always()
@@ -127,31 +127,31 @@ jobs:
         run: |
           PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -d postgres -c 'CREATE DATABASE "default";'
           PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -d postgres -c 'CREATE DATABASE "test";'
-          npx nx run twenty-server:database:reset
+          npx nx run enjaz-force-server:database:reset
 
       # Cookie sessions are credentialed, so the front only authenticates from
       # the API's own origin, workspace subdomains included.
       - name: Serve the frontend from the server
-        run: cp -r packages/twenty-front/build packages/twenty-server/dist/front
+        run: cp -r packages/enjaz-force-front/build packages/enjaz-force-server/dist/front
 
       # Logs are teed to files so the QA Scout can diff its own log window; the
       # console output is unchanged.
       - name: Start server
         run: |
           mkdir -p /tmp/qa-scout
-          npx nx run twenty-server:start:ci 2>&1 | tee /tmp/qa-scout/server.log &
+          npx nx run enjaz-force-server:start:ci 2>&1 | tee /tmp/qa-scout/server.log &
           echo "Waiting for server to be ready..."
           timeout 120 bash -c 'until curl -sf http://localhost:3000/healthz > /dev/null; do sleep 2; done'
 
       - name: Start worker
         run: |
-          npx nx run twenty-server:worker 2>&1 | tee /tmp/qa-scout/worker.log &
+          npx nx run enjaz-force-server:worker 2>&1 | tee /tmp/qa-scout/worker.log &
           echo "Worker started"
 
       - name: Run Playwright tests
         env:
           FRONTEND_BASE_URL: http://localhost:3000
-        run: npx nx test twenty-e2e-testing
+        run: npx nx test enjaz-force-e2e-testing
 
       - name: Upload Playwright results
         if: always()
@@ -159,8 +159,8 @@ jobs:
         with:
           name: playwright-results
           path: |
-            packages/twenty-e2e-testing/run_results/
-            packages/twenty-e2e-testing/test-results/
+            packages/enjaz-force-e2e-testing/run_results/
+            packages/enjaz-force-e2e-testing/test-results/
           retention-days: 7
 
       # ── QA Scout ─────────────────────────────────────────────────────────
@@ -593,9 +593,9 @@ jobs:
         continue-on-error: true
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
         with:
-          client-id: ${{ vars.TWENTY_WORKFLOW_DISPATCHER_CLIENT_ID }}
-          private-key: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
-          owner: twentyhq
+          client-id: ${{ vars.ENJAZ_FORCE_WORKFLOW_DISPATCHER_CLIENT_ID }}
+          private-key: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+          owner: enjaz-force
           repositories: core-team-issues
           permission-issues: write
 
@@ -604,7 +604,7 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ steps.core-team-token.outputs.token }}
-          ISSUES_REPO: twentyhq/core-team-issues
+          ISSUES_REPO: enjaz-force/core-team-issues
           PR_NUMBER: ${{ needs.e2e-test.outputs.qa-scout-pr-number }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           CLEARED: ${{ steps.comment.outputs.cleared }}

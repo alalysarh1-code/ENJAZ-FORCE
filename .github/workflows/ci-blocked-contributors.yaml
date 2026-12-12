@@ -32,7 +32,7 @@ jobs:
         with:
           sparse-checkout: |
             /.nvmrc
-            /packages/twenty-server/scripts/check-blocked-contributors.ts
+            /packages/enjaz-force-server/scripts/check-blocked-contributors.ts
           sparse-checkout-cone-mode: false
 
       - name: Setup Node
@@ -41,7 +41,7 @@ jobs:
           node-version-file: .nvmrc
 
       - name: Check PR commits, description, comments and reviews for blocked contributors
-        run: node packages/twenty-server/scripts/check-blocked-contributors.ts
+        run: node packages/enjaz-force-server/scripts/check-blocked-contributors.ts
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}

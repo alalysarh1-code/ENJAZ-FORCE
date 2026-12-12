@@ -19,9 +19,9 @@ jobs:
     with:
       files: |
         .github/workflows/ci-test-docker-compose.yaml
-        packages/twenty-docker/**
-        packages/twenty-server/src/engine/core-modules/frontend/**
-        packages/twenty-server/src/engine/core-modules/client-config/**
+        packages/enjaz-force-docker/**
+        packages/enjaz-force-server/src/engine/core-modules/frontend/**
+        packages/enjaz-force-server/src/engine/core-modules/client-config/**
         docker-compose.yml
   test-compose:
     needs: changed-files-check
@@ -42,8 +42,8 @@ jobs:
           echo "Patching docker-compose.yml..."
           yq eval 'del(.services.server.image)' -i docker-compose.yml
           yq eval '.services.server.build.context = "../../"' -i docker-compose.yml
-          yq eval '.services.server.build.dockerfile = "./packages/twenty-docker/twenty/Dockerfile"' -i docker-compose.yml
-          yq eval '.services.server.build.target = "twenty"' -i docker-compose.yml
+          yq eval '.services.server.build.dockerfile = "./packages/enjaz-force-docker/enjaz-force/Dockerfile"' -i docker-compose.yml
+          yq eval '.services.server.build.target = "enjaz-force"' -i docker-compose.yml
           yq eval '.services.server.restart = "no"' -i docker-compose.yml
 
           echo "Setting up .env file..."
@@ -65,10 +65,10 @@ jobs:
 
           echo "Waiting for database to start..."
           count=0
-          while [ ! $(docker inspect --format='{{.State.Health.Status}}' twenty-db-1) = "healthy" ]; do
+          while [ ! $(docker inspect --format='{{.State.Health.Status}}' enjaz-force-db-1) = "healthy" ]; do
               sleep 1;
               count=$((count+1));
-              if [ $(docker inspect --format='{{.State.Status}}' twenty-db-1) = "exited" ]; then
+              if [ $(docker inspect --format='{{.State.Status}}' enjaz-force-db-1) = "exited" ]; then
                   echo "Database exited"
                   docker compose logs db
                   exit 1
@@ -83,10 +83,10 @@ jobs:
 
           echo "Waiting for server to start..."
           count=0
-          while [ ! $(docker inspect --format='{{.State.Health.Status}}' twenty-server-1) = "healthy" ]; do
+          while [ ! $(docker inspect --format='{{.State.Health.Status}}' enjaz-force-server-1) = "healthy" ]; do
               sleep 1;
               count=$((count+1));
-              if [ $(docker inspect --format='{{.State.Status}}' twenty-server-1) = "exited" ]; then
+              if [ $(docker inspect --format='{{.State.Status}}' enjaz-force-server-1) = "exited" ]; then
                   echo "Server exited"
                   docker compose logs server
                   exit 1
@@ -98,7 +98,7 @@ jobs:
               fi
               echo "Still waiting for server... (${count}/300s)"
           done
-        working-directory: ./packages/twenty-docker/
+        working-directory: ./packages/enjaz-force-docker/
   test-app-dev:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
@@ -115,24 +115,24 @@ jobs:
           sudo systemctl restart docker
       - name: Create frontend placeholder
         run: |
-          mkdir -p packages/twenty-front/build
-          echo '<html><head></head><body>CI placeholder</body></html>' > packages/twenty-front/build/index.html
+          mkdir -p packages/enjaz-force-front/build
+          echo '<html><head></head><body>CI placeholder</body></html>' > packages/enjaz-force-front/build/index.html
       - name: Build app-dev image
         run: |
           docker build \
-            --target twenty-app-dev \
-            -f packages/twenty-docker/twenty/Dockerfile \
-            -t twenty-app-dev-ci \
+            --target enjaz-force-app-dev \
+            -f packages/enjaz-force-docker/enjaz-force/Dockerfile \
+            -t enjaz-force-app-dev-ci \
             .
       - name: Start container
         run: |
-          docker run -d --name twenty-app-dev \
+          docker run -d --name enjaz-force-app-dev \
             -p 2020:2020 \
-            twenty-app-dev-ci
-          docker logs twenty-app-dev -f &
+            enjaz-force-app-dev-ci
+          docker logs enjaz-force-app-dev -f &
       - name: Wait for server health
         run: |
-          echo "Waiting for twenty-app-dev to become healthy..."
+          echo "Waiting for enjaz-force-app-dev to become healthy..."
           count=0
           while true; do
             status=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:2020/healthz 2>/dev/null || echo "000")
@@ -142,17 +142,17 @@ jobs:
               break
             fi
 
-            container_status=$(docker inspect --format='{{.State.Status}}' twenty-app-dev 2>/dev/null || echo "unknown")
+            container_status=$(docker inspect --format='{{.State.Status}}' enjaz-force-app-dev 2>/dev/null || echo "unknown")
             if [ "$container_status" = "exited" ]; then
               echo "Container exited unexpectedly"
-              docker logs twenty-app-dev
+              docker logs enjaz-force-app-dev
               exit 1
             fi
 
             count=$((count+1))
             if [ $count -gt 300 ]; then
               echo "Server did not become healthy within 5 minutes"
-              docker logs twenty-app-dev
+              docker logs enjaz-force-app-dev
               exit 1
             fi
             echo "Still waiting... (${count}/300s) [HTTP ${status}]"
@@ -161,16 +161,16 @@ jobs:
       - name: Verify backend HTML bootstrap
         run: |
           for path in / /index.html /objects/people; do
-            curl --fail --silent --show-error --header "Accept: text/html" --dump-header /tmp/twenty-headers \
-              "http://localhost:2020${path}" --output /tmp/twenty-document
-            grep -qi '^cache-control: no-store' /tmp/twenty-headers
-            grep -qi "^content-security-policy: frame-ancestors 'self';" /tmp/twenty-headers
-            grep -q 'id="twenty-client-config" type="application/json"' /tmp/twenty-document
+            curl --fail --silent --show-error --header "Accept: text/html" --dump-header /tmp/enjaz-force-headers \
+              "http://localhost:2020${path}" --output /tmp/enjaz-force-document
+            grep -qi '^cache-control: no-store' /tmp/enjaz-force-headers
+            grep -qi "^content-security-policy: frame-ancestors 'self';" /tmp/enjaz-force-headers
+            grep -q 'id="enjaz-force-client-config" type="application/json"' /tmp/enjaz-force-document
           done
       - name: Verify ClickHouse migrations
         run: |
-          expected=$(ls packages/twenty-server/src/database/clickhouse/migrations/*.sql | wc -l)
-          applied=$(docker exec twenty-app-dev clickhouse client --query "SELECT count() FROM twenty._migration")
+          expected=$(ls packages/enjaz-force-server/src/database/clickhouse/migrations/*.sql | wc -l)
+          applied=$(docker exec enjaz-force-app-dev clickhouse client --query "SELECT count() FROM enjaz-force._migration")
           echo "Applied ${applied}/${expected} ClickHouse migrations"
           test "$applied" -eq "$expected"
   ci-test-docker-status-check:

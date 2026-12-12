@@ -1,0 +1,81 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: enjaz-force-server
+  name: enjaz-force-server
+  namespace: enjaz-force
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  strategy:
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+    type: RollingUpdate
+  selector:
+    matchLabels:
+      app: enjaz-force-server
+  template:
+    metadata:
+      labels:
+        app: enjaz-force-server
+    spec:
+      terminationGracePeriodSeconds: 120
+      volumes:
+        - name: enjaz-force-server-data
+          persistentVolumeClaim:
+            claimName: enjaz-force-server-pvc
+        - name: enjaz-force-docker-data
+          persistentVolumeClaim:
+            claimName: enjaz-force-docker-data-pvc
+      containers:
+        - name: enjaz-force
+          image: enjaz-force/enjaz-force:latest
+          imagePullPolicy: Always
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "20"]
+          env:
+            - name: NODE_PORT
+              value: 3000
+            - name: SERVER_URL
+              value: "https://crm.example.com:443"
+            - name: "PG_DATABASE_URL"
+              value: "postgres://postgres:postgres@enjaz-force-db.enjaz-force.svc.cluster.local/default"
+            - name: "REDIS_URL"
+              value: "redis://enjaz-force-redis.enjaz-force.svc.cluster.local:6379"
+            - name: SIGN_IN_PREFILLED
+              value: "false"
+            - name: STORAGE_TYPE
+              value: "local"
+            - name: "ACCESS_TOKEN_EXPIRES_IN"
+              value: "7d"
+            - name: "LOGIN_TOKEN_EXPIRES_IN"
+              value: "1h"
+            - name: APP_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: tokens
+                  key: accessToken
+          ports:
+            - containerPort: 3000
+              name: http-tcp
+              protocol: TCP
+          resources:
+            requests:
+              memory: "256Mi"
+              cpu: "250m"
+            limits:
+              memory: "1024Mi"
+              cpu: "1000m"
+          stdin: true
+          tty: true
+          volumeMounts:
+            - mountPath: /app/docker-data
+              name: enjaz-force-docker-data
+            - mountPath: /app/packages/enjaz-force-server/.local-storage
+              name: enjaz-force-server-data
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always

@@ -23,7 +23,7 @@ on:
         default: false
   pull_request:
     paths:
-      - 'packages/twenty-docs/**'
+      - 'packages/enjaz-force-docs/**'
       - '.github/crowdin-docs.yml'
       - '.github/workflows/docs-i18n-pull.yaml'
 
@@ -54,7 +54,7 @@ jobs:
       - name: Configure git
         run: |
           git config --global user.name 'github-actions'
-          git config --global user.email 'github-actions@twenty.com'
+          git config --global user.email 'github-actions@enjaz-force.com'
 
       - name: Setup i18n-docs branch
         if: github.event_name != 'pull_request'
@@ -84,7 +84,7 @@ jobs:
       - name: Pre-translate untranslated strings
         if: github.event_name != 'pull_request' && (inputs.force_pull == true || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: |
-          COMMON="--config .github/crowdin-docs.yml --token $CROWDIN_PERSONAL_TOKEN --base-url https://twenty.api.crowdin.com --scope untranslated --no-progress"
+          COMMON="--config .github/crowdin-docs.yml --token $CROWDIN_PERSONAL_TOKEN --base-url https://enjaz-force.api.crowdin.com --scope untranslated --no-progress"
           echo "=== TM pre-translate (perfect matches only) ==="
           crowdin auto-translate --method tm --translate-with-perfect-match-only $COMMON || echo "::warning::TM pre-translate failed (non-blocking)"
           echo "=== MT pre-translate (engine 2: Crowdin Translate) ==="
@@ -96,7 +96,7 @@ jobs:
 
       - name: Normalize translations in Crowdin
         if: github.event_name != 'pull_request' && (inputs.force_pull == true || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
-        run: npx tsx packages/twenty-utils/crowdin-normalizer/normalize-crowdin-translations.ts --project=2 --format=mdx --apply || echo "::warning::translation normalization failed (non-blocking)"
+        run: npx tsx packages/enjaz-force-utils/crowdin-normalizer/normalize-crowdin-translations.ts --project=2 --format=mdx --apply || echo "::warning::translation normalization failed (non-blocking)"
         env:
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
 
@@ -106,7 +106,7 @@ jobs:
         id: pull
         if: github.event_name != 'pull_request' && (inputs.force_pull == true || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: |
-          # Languages supported by Mintlify (see packages/twenty-docs/src/shared/supported-languages.ts)
+          # Languages supported by Mintlify (see packages/enjaz-force-docs/src/shared/supported-languages.ts)
           LANGUAGES="fr ar cs de es it ja ko pt ro ru tr zh-CN"
 
           FAILED_LANGUAGES=""
@@ -116,7 +116,7 @@ jobs:
             if ! crowdin download translations \
               --config .github/crowdin-docs.yml \
               --token "$CROWDIN_PERSONAL_TOKEN" \
-              --base-url "https://twenty.api.crowdin.com" \
+              --base-url "https://enjaz-force.api.crowdin.com" \
               --language "$lang" \
               --verbose; then
               echo "::warning::Crowdin download failed for $lang; its translations will be stale until fixed."
@@ -156,7 +156,7 @@ jobs:
       - name: Commit artifacts to pull request branch
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         run: |
-          git add packages/twenty-docs/docs.json packages/twenty-docs/navigation/navigation.template.json packages/twenty-shared/src/constants/DocumentationPaths.ts
+          git add packages/enjaz-force-docs/docs.json packages/enjaz-force-docs/navigation/navigation.template.json packages/enjaz-force-shared/src/constants/DocumentationPaths.ts
           if git diff --staged --quiet --exit-code; then
             echo "No navigation/doc changes to commit."
             exit 0
@@ -200,5 +200,5 @@ jobs:
       branch: i18n-docs
       title: 'i18n - docs translations'
     secrets:
-      TWENTY_PR_PRIVATE_KEY: ${{ secrets.TWENTY_PR_PRIVATE_KEY }}
-      TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.TWENTY_WORKFLOW_DISPATCHER_PRIVATE_KEY }}
+      ENJAZ_FORCE_PR_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_PR_PRIVATE_KEY }}
+      ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY: ${{ secrets.ENJAZ_FORCE_WORKFLOW_DISPATCHER_PRIVATE_KEY }}

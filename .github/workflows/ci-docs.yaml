@@ -20,11 +20,11 @@ jobs:
       files: |
         package.json
         yarn.lock
-        packages/twenty-ui/**
-        packages/twenty-shared/**
+        packages/enjaz-force-ui/**
+        packages/enjaz-force-shared/**
         .github/workflows/ci-docs.yaml
-        packages/twenty-docs/**
-        packages/twenty-server/src/engine/metadata-modules/ai/ai-front-component/constants/generated/ui-documentation.json
+        packages/enjaz-force-docs/**
+        packages/enjaz-force-server/src/engine/metadata-modules/ai/ai-front-component/constants/generated/ui-documentation.json
 
   docs-lint:
     needs: changed-files-check
@@ -41,13 +41,13 @@ jobs:
         uses: ./.github/actions/yarn-install
 
       - name: Docs / Lint
-        run: npx nx lint twenty-docs
+        run: npx nx lint enjaz-force-docs
 
       - name: Docs / Test
-        run: npx nx test twenty-docs
+        run: npx nx test enjaz-force-docs
 
       - name: Docs / Generated UI references
-        run: npx nx check:ui twenty-docs
+        run: npx nx check:ui enjaz-force-docs
 
       - name: Docs / Storybook embeds
-        run: npx nx check:ui-stories twenty-docs
+        run: npx nx check:ui-stories enjaz-force-docs

@@ -1,20 +1,20 @@
 ---
 version: alpha
-name: Twenty
-description: Product UI of Twenty, the open-source CRM. A calm, dense, keyboard-first workspace built from twenty-ui components on a 4px grid.
+name: ENJAZ FORCE
+description: Product UI of ENJAZ FORCE, the open-source CRM. A calm, dense, keyboard-first workspace built from enjaz-force-ui components on a 4px grid.
 ---
 
-# Twenty
+# ENJAZ FORCE
 
-How Twenty's product UI looks and behaves. Read it before building or changing any screen in `twenty-front` or `twenty-ui`.
+How ENJAZ FORCE's product UI looks and behaves. Read it before building or changing any screen in `enjaz-force-front` or `enjaz-force-ui`.
 
-Values live in code: the Display P3 tokens in `packages/twenty-ui/design-tokens`, exposed through `themeCssVariables` as `--t-*` CSS variables. This file cites tokens by their path, such as `font.color.secondary`. Component APIs are documented at [docs.twenty.com/ui](https://docs.twenty.com/ui).
+Values live in code: the Display P3 tokens in `packages/enjaz-force-ui/design-tokens`, exposed through `themeCssVariables` as `--t-*` CSS variables. This file cites tokens by their path, such as `font.color.secondary`. Component APIs are documented at [docs.enjaz-force.com/ui](https://docs.enjaz-force.com/ui).
 
-In twenty-front, style with Linaria and `themeCssVariables`; read `useTheme()` only for values a component takes as props, such as an icon's `size` and `stroke`. In twenty-ui, SCSS modules read the same tokens as `var(--t-spacing-2)` and share mixins such as `@include focus-ring`.
+In enjaz-force-front, style with Linaria and `themeCssVariables`; read `useTheme()` only for values a component takes as props, such as an icon's `size` and `stroke`. In enjaz-force-ui, SCSS modules read the same tokens as `var(--t-spacing-2)` and share mixins such as `@include focus-ring`.
 
 ```tsx
 import { styled } from '@linaria/react';
-import { themeCssVariables } from 'twenty-ui/theme';
+import { themeCssVariables } from 'enjaz-force-ui/theme';
 
 const StyledRow = styled.div`
   color: ${themeCssVariables.font.color.secondary};
@@ -28,9 +28,9 @@ Out of scope: the website, the docs site and marketing visuals. They use other f
 
 ## Overview
 
-Twenty should feel like one calm, unified workspace, closer to Notion than to Salesforce. Apps contribute objects, fields, commands and widgets to that workspace; they never become separate rooms with their own navigation.
+ENJAZ FORCE should feel like one calm, unified workspace, closer to Notion than to Salesforce. Apps contribute objects, fields, commands and widgets to that workspace; they never become separate rooms with their own navigation.
 
-The bar for any new screen is **native**: it looks like it shipped with the product. Native comes from reuse. Build from existing twenty-ui and twenty-front components, copy the **sibling** (the closest screen already doing the same job), and add a new pattern only when no sibling exists.
+The bar for any new screen is **native**: it looks like it shipped with the product. Native comes from reuse. Build from existing enjaz-force-ui and enjaz-force-front components, copy the **sibling** (the closest screen already doing the same job), and add a new pattern only when no sibling exists.
 
 - Dense but quiet. 13px Inter, neutral grays, one blue accent. Hierarchy comes from weight and gray steps before size or color.
 - Keyboard-first. Every action is a command reachable from ⌘K.
@@ -39,7 +39,7 @@ The bar for any new screen is **native**: it looks like it shipped with the prod
 
 ## Colors
 
-Pick colors by role, through semantic tokens. Palette steps (`color.blue9`, `color.red3`) are for components that need a hue, such as tags and avatars. In twenty-front, lint (`twenty/no-hardcoded-colors`) rejects hex and rgb colors.
+Pick colors by role, through semantic tokens. Palette steps (`color.blue9`, `color.red3`) are for components that need a hue, such as tags and avatars. In enjaz-force-front, lint (`enjaz-force/no-hardcoded-colors`) rejects hex and rgb colors.
 
 | Role | Token |
 |---|---|
@@ -76,7 +76,7 @@ Inter everywhere in the product, with a 13px root: `font.size.md` is `1rem` = 13
 | Group and section labels | `Text size="xs"` | 11px | semibold |
 | Chat messages | chat components | 13px on 24px lines | regular |
 
-- Use `Heading` and `Text` from `twenty-ui/primitives/typography` instead of setting font sizes by hand.
+- Use `Heading` and `Text` from `enjaz-force-ui/primitives/typography` instead of setting font sizes by hand.
 - Three weights: regular for reading, medium for emphasis and unread items, semibold for titles and labels.
 - Put secondary information on the same line, to the right, in a lighter step, before stacking a second line.
 - Next to text, use the size the component gives the icon (14px beside body text). Never enlarge an icon to add emphasis.
@@ -97,7 +97,7 @@ Everything sits on a 4px grid: `spacing[n]` is `n × 4px`. The usual steps are 2
 
 ## Elevation & Depth
 
-Twenty is mostly flat. Depth comes from surfaces (white panes on the gray frame) and 1px borders.
+ENJAZ FORCE is mostly flat. Depth comes from surfaces (white panes on the gray frame) and 1px borders.
 
 - Each line has one owner. A header owns its bottom border; each row owns its bottom border except the last. Two borders touching is a bug.
 - Cards in a page use an outline, not a shadow.
@@ -105,7 +105,7 @@ Twenty is mostly flat. Depth comes from surfaces (white panes on the gray frame)
 
 ## Shapes
 
-Twenty uses squircles where the browser supports `corner-shape` (Chromium 139+). There the theme doubles the radius tokens, because a squircle needs about twice the radius to read as the same size; other browsers get round corners at the base values.
+ENJAZ FORCE uses squircles where the browser supports `corner-shape` (Chromium 139+). There the theme doubles the radius tokens, because a squircle needs about twice the radius to read as the same size; other browsers get round corners at the base values.
 
 - Squircle the rectangles: buttons, inputs, menus, cards, panels.
 - Keep round things round: avatars, checkboxes, switch handles, chips, tags, pills, dots, spinners. They use `border.radius.smRound`, `mdRound`, `lgRound`, `pill` or `rounded`, which never double.
@@ -126,7 +126,7 @@ Motion shows what changed. Durations come from `animation.duration`; `fast` and 
 
 ## Iconography
 
-Tabler icons, imported from `twenty-ui/icon`. Product concepts (objects, views, layouts, fields) use their canonical icon from [`icon-dictionary.md`](packages/twenty-ui/src/icon/icon-dictionary.md); actions use action icons, statuses use status icons. One concept, one icon: when two concepts share an icon, fix one of them.
+Tabler icons, imported from `enjaz-force-ui/icon`. Product concepts (objects, views, layouts, fields) use their canonical icon from [`icon-dictionary.md`](packages/enjaz-force-ui/src/icon/icon-dictionary.md); actions use action icons, statuses use status icons. One concept, one icon: when two concepts share an icon, fix one of them.
 
 - Sizes: 16px by default (`icon.size.md`), 14px in dense rows, table cells and inline metadata, 16px in a table's first column. A lone icon can go up to 20px; repeated icons stay small. Provider and app logos share one optical size.
 - Stroke: `icon.stroke.sm` (1.6) for nearly all UI icons.
@@ -140,7 +140,7 @@ Tabler icons, imported from `twenty-ui/icon`. Product concepts (objects, views, 
 
 Reuse is the first rule. Before writing a styled component, find what the sibling uses.
 
-1. **Copy the sibling.** Use the same component with the same props, size and variant as the control next to it or the screen doing the same job. Model composite patterns (pickers, selects, forms) on a production usage, not on a twenty-ui story. Where the sibling breaks a rule in this file, follow the rule.
+1. **Copy the sibling.** Use the same component with the same props, size and variant as the control next to it or the screen doing the same job. Model composite patterns (pickers, selects, forms) on a production usage, not on a enjaz-force-ui story. Where the sibling breaks a rule in this file, follow the rule.
 2. **Use shared components as they are,** without overriding their styles from a feature. When one lacks something, use its closest existing variant (gray for tags) and flag the gap. Changing a shared component, or adding a prop or variant to a primitive, waits for the design owner's request.
 3. **One component per concept.** Variants become properties, look-alike components merge, and a component made for one screen is a fork to avoid.
 4. **Verify in the real parent.** Render the change inside its actual page or panel, in light and dark mode and in every state (collapsed sidebar, edit mode, side panel open, empty, loading, long content), and compare icon size, stroke, color and spacing with the neighbours. An isolated story hides mismatches.
@@ -176,7 +176,7 @@ Pick components by need:
 | Reference to a record | `RecordChip` | bold text or a plain "@name" |
 | Agent | `AssistantAvatar` | robot or brick icons |
 | Menu, picker or compact form panel | `Dropdown` (`type` menu, picker or panel) | a custom popover |
-| Menu title | `Dropdown.Header`, or `DropdownMenuHeader` in twenty-front | a section label as the first row |
+| Menu title | `Dropdown.Header`, or `DropdownMenuHeader` in enjaz-force-front | a section label as the first row |
 | Groups inside a menu | `Dropdown.Section` with its quiet label, `Dropdown.Separator` between groups and after `Dropdown.Search` | gray bands |
 | One choice from a list, such as an access level | `Select` | a custom dropdown |
 | Several choices | `Dropdown type="picker"` with `Dropdown.SelectionGroup multiple` (checkbox rows) and a `MultiSelectControl` trigger | `Select multiple` with check marks |

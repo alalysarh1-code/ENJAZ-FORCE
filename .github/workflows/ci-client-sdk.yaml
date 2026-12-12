@@ -18,11 +18,11 @@ jobs:
     uses: ./.github/workflows/changed-files.yaml
     with:
       files: |
-        packages/twenty-client-sdk/**
-        packages/twenty-shared/**
+        packages/enjaz-force-client-sdk/**
+        packages/enjaz-force-shared/**
         yarn.lock
         .github/workflows/ci-client-sdk.yaml
-        !packages/twenty-client-sdk/package.json
+        !packages/enjaz-force-client-sdk/package.json
   client-sdk-test:
     needs: changed-files-check
     if: needs.changed-files-check.outputs.any_changed == 'true'
