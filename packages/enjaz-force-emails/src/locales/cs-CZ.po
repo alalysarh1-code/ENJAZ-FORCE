@@ -114,6 +114,21 @@ msgid "Enabled"
 msgstr "Povoleno"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "ENJAZ FORCE"
+msgstr "ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "ENJAZ FORCE email"
+msgstr "E-mail od ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "ENJAZ FORCE logo"
+msgstr "Logo ENJAZ FORCE"
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Úplný přístup k panelu správce: {fullAdminStatus}"
@@ -148,6 +163,11 @@ msgid "Hi {userName},"
 msgstr "Dobrý den, {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Pokud vám ENJAZ FORCE vyhovuje, je vše nastaveno — nemusíte dělat nic. Pokud vám nevyhovuje, můžete do té doby jedním kliknutím zrušit a nebude vám nic účtováno."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Pokud jste to nebyli vy, změňte si heslo a v části Nastavení, Profil, Dvoufaktorové ověření vygenerujte nové záložní kódy."
@@ -162,11 +182,6 @@ msgstr "Pokud jste to nebyli vy, změňte si heslo a vygenerujte nové záložn�
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Pokud jste to nebyli vy, kontaktujte správce svého pracovního prostoru a změňte si heslo."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Pokud vám ENJAZ FORCE vyhovuje, je vše nastaveno — nemusíte dělat nic. Pokud vám nevyhovuje, můžete do té doby jedním kliknutím zrušit a nebude vám nic účtováno."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -199,7 +214,7 @@ msgid "Impersonation: {impersonateStatus}"
 msgstr "Zosobnění: {impersonateStatus}"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "It's a CRM, a software to help businesses manage their customer data and relationships efficiently."
 msgstr "Je to CRM, software, který pomáhá firmám efektivně spravovat jejich zákaznická data a vztahy."
 
@@ -336,21 +351,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Abyste si zachovali svůj pracovní prostor a vše, co jste vytvořili, přidejte platební metodu a vyberte si tarif."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "ENJAZ FORCE email"
-msgstr "E-mail od ENJAZ FORCE"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "ENJAZ FORCE logo"
-msgstr "Logo ENJAZ FORCE"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "ENJAZ FORCE"
-msgstr "ENJAZ FORCE"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Vydán obnovovací kód pro dvoufaktorové ověření"
@@ -412,7 +412,7 @@ msgid "Website"
 msgstr "Webové stránky"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "What is ENJAZ FORCE?"
 msgstr "Co je ENJAZ FORCE?"
 

@@ -114,6 +114,21 @@ msgid "Enabled"
 msgstr "Омогућено"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "ENJAZ FORCE"
+msgstr "ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "ENJAZ FORCE email"
+msgstr "ENJAZ FORCE имејл"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "ENJAZ FORCE logo"
+msgstr "ENJAZ FORCE логотип"
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Пуни приступ администраторској табли: {fullAdminStatus}"
@@ -148,6 +163,11 @@ msgid "Hi {userName},"
 msgstr "Здраво {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Ако вам ENJAZ FORCE одговара, све је спремно — не морате ништа да радите. Ако ипак није прави избор, можете отказати једним кликом пре тог датума и нећете бити терећени."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Ако ово нисте били ви, промените лозинку и генеришите нове резервне кодове у одељку Подешавања, Профил, Двофакторска аутентификација."
@@ -162,11 +182,6 @@ msgstr "Ако ово нисте били ви, промените лозинк�
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Ако ово нисте били ви, обратите се администратору радног простора и промените лозинку."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Ако вам ENJAZ FORCE одговара, све је спремно — не морате ништа да радите. Ако ипак није прави избор, можете отказати једним кликом пре тог датума и нећете бити терећени."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -199,7 +214,7 @@ msgid "Impersonation: {impersonateStatus}"
 msgstr "Имитација: {impersonateStatus}"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "It's a CRM, a software to help businesses manage their customer data and relationships efficiently."
 msgstr "То је CRM, софтвер који помаже компанијама да ефикасно управљају подацима о клијентима и њиховим односима."
 
@@ -336,21 +351,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Да бисте задржали свој радни простор и све што сте направили, додајте начин плаћања и изаберите план."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "ENJAZ FORCE email"
-msgstr "ENJAZ FORCE имејл"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "ENJAZ FORCE logo"
-msgstr "ENJAZ FORCE логотип"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "ENJAZ FORCE"
-msgstr "ENJAZ FORCE"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Издат је кôд за опоравак двофакторске аутентификације"
@@ -412,7 +412,7 @@ msgid "Website"
 msgstr "Вебсајт"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "What is ENJAZ FORCE?"
 msgstr "Шта је ENJAZ FORCE?"
 

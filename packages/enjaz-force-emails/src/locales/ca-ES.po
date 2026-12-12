@@ -114,6 +114,21 @@ msgid "Enabled"
 msgstr "Activat"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "ENJAZ FORCE"
+msgstr "ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "ENJAZ FORCE email"
+msgstr "Correu electrònic de ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "ENJAZ FORCE logo"
+msgstr "Logotip de ENJAZ FORCE"
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Accés complet al tauler d'administració: {fullAdminStatus}"
@@ -148,6 +163,11 @@ msgid "Hi {userName},"
 msgstr "Hola {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Si ENJAZ FORCE us funciona, ja està tot preparat — no heu de fer res. Si no és el producte adequat, la podeu cancel·lar amb un sol clic abans d'aquesta data i no se us cobrarà res."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Si no heu estat vós, canvieu la contrasenya i genereu codis de còpia de seguretat nous a Configuració, Perfil, Autenticació de dos factors."
@@ -162,11 +182,6 @@ msgstr "Si no heu estat vós, canvieu la contrasenya i genereu codis de còpia d
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Si no heu estat vós, poseu-vos en contacte amb l'administrador de l'espai de treball i canvieu la contrasenya."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Si ENJAZ FORCE us funciona, ja està tot preparat — no heu de fer res. Si no és el producte adequat, la podeu cancel·lar amb un sol clic abans d'aquesta data i no se us cobrarà res."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -199,7 +214,7 @@ msgid "Impersonation: {impersonateStatus}"
 msgstr "Suplantació d'identitat: {impersonateStatus}"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "It's a CRM, a software to help businesses manage their customer data and relationships efficiently."
 msgstr "És un CRM, un programari per ajudar les empreses a gestionar les seves dades de clients i relacions de manera eficient."
 
@@ -336,21 +351,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Per conservar el vostre espai de treball i tot el que hi heu creat, afegiu un mètode de pagament i trieu un pla."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "ENJAZ FORCE email"
-msgstr "Correu electrònic de ENJAZ FORCE"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "ENJAZ FORCE logo"
-msgstr "Logotip de ENJAZ FORCE"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "ENJAZ FORCE"
-msgstr "ENJAZ FORCE"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Codi de recuperació de l'autenticació de dos factors emès"
@@ -412,7 +412,7 @@ msgid "Website"
 msgstr "Lloc web"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "What is ENJAZ FORCE?"
 msgstr "Què és ENJAZ FORCE?"
 

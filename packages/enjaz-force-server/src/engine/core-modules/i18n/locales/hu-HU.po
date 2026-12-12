@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Gondosan kiválasztott emberekből álló célközönség"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Előzetes figyelmeztetés, mielőtt an ENJAZ FORCE próbaidőszaka lejár"
 
@@ -2365,8 +2365,8 @@ msgstr "Visszapattanás időpontja"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Hozza be vállalatait, kapcsolatait és üzleteit bármely CRM-exportból."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Hozza be csapatát an ENJAZ FORCEbe."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Adatmodell"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Az adatszerkezet érvénytelen."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Kapcsolótábla, amely az üzenetcsatorna üzenet-társításait az üzenetmappákhoz kapcsolja"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Csatlakozzon a csapatához an ENJAZ FORCEn"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Résztvevők"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "A partnerkódok csak új ENJAZ FORCE-ügyfelekre vonatkoznak."
 
@@ -11667,7 +11667,7 @@ msgstr "Kérjük, a kezdési dátum és időpont utánra válasszon befejezési 
 msgid "Please confirm your updated email"
 msgstr ""
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Adjon meg egy domainnevet, például: enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "A rendszermezők nem törölhetők."
 msgid "System fields cannot be updated"
 msgstr "A rendszermezők nem módosíthatók."
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "A rendszerindexek szükségesek ahhoz, hogy an ENJAZ FORCE működjön, és nem törölhetők."
 
@@ -15691,9 +15691,9 @@ msgstr "Ehhez az API-kulcshoz nincs szerepkör hozzárendelve."
 msgid "This app has no pending permissions to approve."
 msgstr "Ehhez az alkalmazáshoz nincsenek jóváhagyásra váró engedélyek."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Ez az alkalmazás an ENJAZ FORCE kiszolgáló újabb verzióját igényli. Frissítse a kiszolgálót, vagy használjon kompatibilis alkalmazásverziót."
 
@@ -15934,8 +15934,8 @@ msgstr "Ez a tartomány már regisztrálva van."
 msgid "This domain is already taken."
 msgstr "Ez a tartomány már foglalt."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Ezt a domaint maga an ENJAZ FORCE használja, ezért nem lehet nyilvános domain."
 
@@ -18424,8 +18424,8 @@ msgstr "Webhook nem található."
 msgid "Wednesday"
 msgstr "Szerda"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Üdvözöljük an ENJAZ FORCE-ben: Kérjük, erősítse meg e-mail-címét"
 
@@ -19136,8 +19136,8 @@ msgstr "A munkaterület nem található az előfizetési eseményhez."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Munkaterület nem található."
@@ -19550,6 +19550,16 @@ msgstr "A napi korlátja {limitValue, plural, one {# e-mail} other {# e-mail}}, 
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Az e-mail-kiszolgálója biztonsági tanúsítványa érvénytelen (lejárt, önaláírt, vagy más gépnévre lett kiállítva). Kérje meg e-mail-szolgáltatóját, hogy javítsa ki, majd próbálja újra."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "An ENJAZ FORCE csomagod hamarosan megújul"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "An ENJAZ FORCE próbaidőszakod hamarosan lejár"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "A munkamenete lejárt. Jelentkezzen be újra a böngészőértesítések
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Az Ön csapatának megbízott tagja, aki a cégfiókot kezeli"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "An ENJAZ FORCE csomagod hamarosan megújul"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "An ENJAZ FORCE próbaidőszakod hamarosan lejár"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

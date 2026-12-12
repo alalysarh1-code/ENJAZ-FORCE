@@ -114,6 +114,21 @@ msgid "Enabled"
 msgstr "활성화됨"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "ENJAZ FORCE"
+msgstr "ENJAZ FORCE"
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "ENJAZ FORCE email"
+msgstr "ENJAZ FORCE 이메일"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "ENJAZ FORCE logo"
+msgstr "ENJAZ FORCE 로고"
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "전체 관리자 패널 액세스: {fullAdminStatus}"
@@ -148,6 +163,11 @@ msgid "Hi {userName},"
 msgstr "{userName}님, 안녕하세요."
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "ENJAZ FORCE가 만족스러우시다면, 이미 모두 준비된 상태이므로 따로 하실 일은 없습니다. 맞지 않는다고 느끼신다면, 그 전에 한 번의 클릭으로 취소하실 수 있으며 요금이 청구되지 않습니다."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "본인이 수행한 작업이 아니라면 비밀번호를 변경하고 설정, 프로필, 이중 인증에서 새 백업 코드를 생성하세요."
@@ -162,11 +182,6 @@ msgstr "본인이 수행한 작업이 아니라면 비밀번호를 변경하고 
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "본인이 하지 않은 경우 워크스페이스 관리자에게 문의하고 비밀번호를 변경하세요."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If ENJAZ FORCE is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "ENJAZ FORCE가 만족스러우시다면, 이미 모두 준비된 상태이므로 따로 하실 일은 없습니다. 맞지 않는다고 느끼신다면, 그 전에 한 번의 클릭으로 취소하실 수 있으며 요금이 청구되지 않습니다."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -199,7 +214,7 @@ msgid "Impersonation: {impersonateStatus}"
 msgstr "가장: {impersonateStatus}"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "It's a CRM, a software to help businesses manage their customer data and relationships efficiently."
 msgstr "이는 CRM이며, 기업이 고객 데이터를 효율적으로 관리할 수 있도록 돕는 소프트웨어입니다."
 
@@ -336,21 +351,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "워크스페이스와 지금까지 구축한 모든 내용을 유지하려면 결제 수단을 추가하고 요금제를 선택하세요."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "ENJAZ FORCE email"
-msgstr "ENJAZ FORCE 이메일"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "ENJAZ FORCE logo"
-msgstr "ENJAZ FORCE 로고"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "ENJAZ FORCE"
-msgstr "ENJAZ FORCE"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "이중 인증 복구 코드 발급됨"
@@ -412,7 +412,7 @@ msgid "Website"
 msgstr "웹사이트"
 
 #. js-lingui-explicit-id
-#: src/components/WhatIsENJAZ FORCE.tsx
+#: src/components/WhatIsEnjazForce.tsx
 msgid "What is ENJAZ FORCE?"
 msgstr "트웬티란 무엇인가요?"
 

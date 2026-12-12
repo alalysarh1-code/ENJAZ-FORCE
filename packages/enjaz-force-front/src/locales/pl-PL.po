@@ -2121,8 +2121,8 @@ msgstr "Dostęp do {objectLabelPlural} jest ustawiany według ról, a nie osobno
 msgid "Access to specific features"
 msgstr "Dostęp do określonych funkcji"
 
-#: src/modules/settings/mcp/utils/mcpSetup.ts
 #. js-lingui-id: kFM5ym
+#: src/modules/settings/mcp/utils/mcpSetup.ts
 msgid "Access your ENJAZ FORCE workspace through MCP"
 msgstr "Uzyskaj dostęp do swojego środowiska pracy ENJAZ FORCE przez MCP"
 
@@ -2640,6 +2640,11 @@ msgstr "Dodaj kanał e-mail"
 msgid "Add embedded website"
 msgstr "Dodaj osadzoną stronę internetową"
 
+#. js-lingui-id: OQrlSl
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Add ENJAZ FORCE as a Streamable HTTP extension in Goose."
+msgstr "Dodaj ENJAZ FORCE jako rozszerzenie Streamable HTTP w Goose."
+
 #. js-lingui-id: Va3xJe
 #: src/modules/object-record/record-table/record-table-header/components/RecordTableHeaderLabelIdentifierCellPlusButton.tsx
 #: src/modules/settings/data-model/object-details/components/tabs/SettingsObjectSearchSection.tsx
@@ -2941,38 +2946,38 @@ msgstr "Dodaj kolumny tabeli wyświetlające pole powiązanego rekordu, na przyk
 msgid "Add teammates"
 msgstr "Dodaj członków zespołu"
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: 5Awtfk
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE MCP server as a remote context server in Zed."
 msgstr "Dodaj serwer MCP ENJAZ FORCE jako zdalny serwer kontekstu w Zed."
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: 3i9gg/
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE MCP server from Augment Code settings."
 msgstr "Dodaj serwer MCP ENJAZ FORCE w ustawieniach Augment Code."
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: zopQWn
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE MCP server from Raycast's MCP commands or settings."
 msgstr "Dodaj serwer MCP ENJAZ FORCE z poziomu poleceń MCP lub ustawień Raycast."
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: FBYRHN
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE MCP server in Gemini CLI settings."
 msgstr "Dodaj serwer MCP ENJAZ FORCE w ustawieniach Gemini CLI."
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: 8/95iL
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE MCP server to your LibreChat configuration file."
 msgstr "Dodaj serwer MCP ENJAZ FORCE do swojego pliku konfiguracyjnego LibreChat."
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: eBjDjz
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the ENJAZ FORCE remote server with LM Studio's install link."
 msgstr "Dodaj zdalny serwer ENJAZ FORCE za pomocą linku instalacyjnego LM Studio."
 
-#: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 #. js-lingui-id: CSxwlJ
+#: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Add these records at your DNS provider. ENJAZ FORCE checks them automatically."
 msgstr "Dodaj te rekordy u swojego dostawcy DNS. ENJAZ FORCE automatycznie je sprawdzi."
 
@@ -3007,11 +3012,6 @@ msgstr "Dodaj temat"
 #: src/modules/object-core/agents/components/CoreAgentTriggersSection.tsx
 msgid "Add trigger"
 msgstr "Dodaj wyzwalacz"
-
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-#. js-lingui-id: OQrlSl
-msgid "Add ENJAZ FORCE as a Streamable HTTP extension in Goose."
-msgstr "Dodaj ENJAZ FORCE jako rozszerzenie Streamable HTTP w Goose."
 
 #. js-lingui-id: XnwceV
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsInput.tsx
@@ -4561,8 +4561,8 @@ msgstr "zmienna aplikacji"
 msgid "Applications"
 msgstr "Aplikacje"
 
-#: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
 #. js-lingui-id: duA3ZG
+#: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
 msgid "Applications below have not been reviewed by ENJAZ FORCE. Use at your own risk."
 msgstr "Poniższe aplikacje nie zostały zweryfikowane przez ENJAZ FORCE. Używaj ich na własne ryzyko."
 
@@ -4897,7 +4897,6 @@ msgstr "Poproś administratora obszaru roboczego o dodanie nadawcy."
 #. js-lingui-id: xWEvuo
 #: src/modules/command-menu-item/display/components/CommandMenuAskAiFallbackItem.tsx
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
-#: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 #: src/modules/side-panel/components/SidePanelAskAiInfo.tsx
 #: src/modules/side-panel/hooks/useOpenAskAiPageInSidePanel.ts
@@ -5346,8 +5345,8 @@ msgstr "Automatycznie twórz rekordy osób po otrzymaniu lub wysłaniu wiadomoś
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Automatycznie instaluj tę aplikację w każdej nowo utworzonej przestrzeni roboczej"
 
-#: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
 #. js-lingui-id: 1ZErEs
+#: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
 msgid "Automatically selected by ENJAZ FORCE for this mode."
 msgstr "Automatycznie wybrane przez ENJAZ FORCE dla tego trybu."
 
@@ -5671,8 +5670,8 @@ msgstr "Interwał rozliczeniowy"
 msgid "Billing period"
 msgstr "Okres rozliczeniowy"
 
-#: src/modules/settings/billing/hooks/useBillingPortalSession.ts
 #. js-lingui-id: kCGw9A
+#: src/modules/settings/billing/hooks/useBillingPortalSession.ts
 msgid "Billing portal session error. Please retry or contact ENJAZ FORCE team"
 msgstr "Błąd sesji portalu rozliczeń. Spróbuj ponownie lub skontaktuj się z zespołem ENJAZ FORCE"
 
@@ -5983,8 +5982,8 @@ msgstr "autor: {author}"
 msgid "by {trimmedAuthor}"
 msgstr "autor: {trimmedAuthor}"
 
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
 #. js-lingui-id: z1tXRt
+#: src/modules/auth/sign-in-up/components/FooterNote.tsx
 msgid "By using ENJAZ FORCE, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Korzystając z ENJAZ FORCE, zgadzasz się na <0>Warunki świadczenia usług</0> i <1>Politykę prywatności</1>."
 
@@ -6626,8 +6625,8 @@ msgstr "Dziennik zmian"
 msgid "Changes"
 msgstr "Zmiany"
 
-#: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
 #. js-lingui-id: 8of9sh
+#: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
 msgid "Changes saved. Reload open ENJAZ FORCE tabs to apply the updated permissions. Reloading ends active calls and recordings."
 msgstr "Zmiany zapisano. Odśwież otwarte karty ENJAZ FORCE, aby zastosować zaktualizowane uprawnienia. Odświeżenie zakończy aktywne połączenia i nagrania."
 
@@ -6828,9 +6827,9 @@ msgstr "Sprawdzane tylko podczas zapisywania rekordu, do którego należy ta reg
 msgid "Checking calendar availability…"
 msgstr "Sprawdzanie dostępności kalendarza…"
 
-#: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
-#: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 #. js-lingui-id: qACbGx
+#: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
+#: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 msgid "Checkout session error. Please retry or contact ENJAZ FORCE team"
 msgstr "Błąd sesji przy realizacji zakupu. Spróbuj ponownie lub skontaktuj się z zespołem ENJAZ FORCE"
 
@@ -7005,6 +7004,11 @@ msgstr "Wybierz format używany do wyświetlania daty"
 msgid "Choose values"
 msgstr "Wybierz wartości"
 
+#. js-lingui-id: nE/qKA
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
+msgid "Choose what ENJAZ FORCE can access to support you and improve the product."
+msgstr "Wybierz, do czego ENJAZ FORCE może uzyskiwać dostęp, aby Cię wspierać i ulepszać produkt."
+
 #. js-lingui-id: CiPJbh
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click a link"
@@ -7019,11 +7023,6 @@ msgstr "Wybierz, co ma się stać po kliknięciu numeru telefonu"
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click an email"
 msgstr "Wybierz, co ma się stać po kliknięciu adresu e-mail"
-
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
-#. js-lingui-id: nE/qKA
-msgid "Choose what ENJAZ FORCE can access to support you and improve the product."
-msgstr "Wybierz, do czego ENJAZ FORCE może uzyskiwać dostęp, aby Cię wspierać i ulepszać produkt."
 
 #. js-lingui-id: Fi1ujk
 #: src/pages/settings/ai/components/SettingsAiBehaviorSection.tsx
@@ -7933,6 +7932,16 @@ msgstr "Konfiguruj wyszukiwanie"
 msgid "Configure SMTP settings to send emails from your account."
 msgstr "Skonfiguruj ustawienia SMTP, aby wysyłać e-maile z Twojego konta."
 
+#. js-lingui-id: fb/+kB
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the ENJAZ FORCE MCP server manually in Cascade."
+msgstr "Skonfiguruj ręcznie serwer MCP ENJAZ FORCE w Cascade."
+
+#. js-lingui-id: qSmhgY
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the ENJAZ FORCE MCP server manually in Cline."
+msgstr "Skonfiguruj ręcznie serwer MCP ENJAZ FORCE w Cline."
+
 #. js-lingui-id: CcCy4C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote MCP server through Warp's agent settings."
@@ -7942,16 +7951,6 @@ msgstr "Skonfiguruj zdalny serwer MCP w ustawieniach agenta Warp."
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote server in Amazon Q Developer's MCP settings."
 msgstr "Skonfiguruj zdalny serwer w ustawieniach MCP Amazon Q Developer."
-
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-#. js-lingui-id: fb/+kB
-msgid "Configure the ENJAZ FORCE MCP server manually in Cascade."
-msgstr "Skonfiguruj ręcznie serwer MCP ENJAZ FORCE w Cascade."
-
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-#. js-lingui-id: qSmhgY
-msgid "Configure the ENJAZ FORCE MCP server manually in Cline."
-msgstr "Skonfiguruj ręcznie serwer MCP ENJAZ FORCE w Cline."
 
 #. js-lingui-id: qA9AGQ
 #: src/modules/settings/domains/components/SettingsDomainRecords.tsx
@@ -8900,8 +8899,8 @@ msgstr "Policz wszystkie"
 msgid "Count by"
 msgstr "Policz według"
 
-#: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
 #. js-lingui-id: 4xAMPb
+#: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
 msgid "Count clicks by routing campaign links through ENJAZ FORCE before the original page."
 msgstr "Zliczaj kliknięcia, kierując linki kampanii przez ENJAZ FORCE przed stroną docelową."
 
@@ -11754,7 +11753,7 @@ msgstr "np. GPT-4o"
 msgid "e.g. My OpenAI Proxy"
 msgstr "np. Moje proxy OpenAI"
 
-#. js-lingui-id: SwLZ5l
+#. js-lingui-id: VEMUBH
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "e.g. my-enjaz-force-app"
 msgstr "np. my-enjaz-force-app"
@@ -12608,6 +12607,37 @@ msgstr "Angielski"
 msgid "Enhances security by requiring a code along with your password"
 msgstr "Zwiększa bezpieczeństwo, wymagając podania kodu wraz z hasłem"
 
+#. js-lingui-id: qrvVnV
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "ENJAZ FORCE adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "ENJAZ FORCE dodaje osoby, do których piszesz i z którymi się spotykasz, oraz aktualizuje ich dane bez ręcznego wprowadzania."
+
+#. js-lingui-id: cYhfXJ
+#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
+msgid "ENJAZ FORCE Cloud"
+msgstr "Chmuran ENJAZ FORCE"
+
+#. js-lingui-id: ffzTJw
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "ENJAZ FORCE fields"
+msgstr "Polan ENJAZ FORCE"
+
+#. js-lingui-id: zLBD7Z
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "ENJAZ FORCE fills each level with the best model that meets your requirements"
+msgstr "ENJAZ FORCE wypełnia każdy poziom najlepszym modelem spełniającym Twoje wymagania"
+
+#. js-lingui-id: OikQB6
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "ENJAZ FORCE team"
+msgstr "Zespół ENJAZ FORCE"
+
+#. js-lingui-id: qN9VaF
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "ENJAZ FORCE works better with your team"
+msgstr "ENJAZ FORCE działa lepiej z Twoim zespołem"
+
 #. js-lingui-id: 6iUnle
 #: src/modules/settings/enterprise/components/EnterprisePlanModal.tsx
 msgid "Enjoy a 30-day free trial"
@@ -13162,8 +13192,8 @@ msgstr "Błąd podczas anulowania przełączania interwałów."
 msgid "Error while cancelling plan switching."
 msgstr "Błąd podczas anulowania przełączania planu."
 
-#: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
 #. js-lingui-id: BtiXgK
+#: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
 msgid "Error while ending trial period. Please contact ENJAZ FORCE team."
 msgstr "Błąd podczas kończenia okresu próbnego. Proszę skontaktować się z zespołem ENJAZ FORCE."
 
@@ -13324,6 +13354,30 @@ msgstr "Każdy kanał, w tym utworzone później"
 msgid "every day"
 msgstr "codziennie"
 
+#. js-lingui-id: SEkmK6
+#: src/modules/applications/utils/getStandardApplicationReadme.ts
+msgid ""
+"Every ENJAZ FORCE workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"\n"
+"## ✨ What you get\n"
+"\n"
+"- **People & Companies**: your contacts and the accounts they belong to\n"
+"- **Opportunities**: your sales pipeline, stage by stage\n"
+"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
+"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
+"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
+"\n"
+"## 📌 Good to know\n"
+"\n"
+"- Installed on every workspace and maintained by ENJAZ FORCE\n"
+"- Cannot be uninstalled: the rest of the workspace is built on it\n"
+"- Your own objects, fields and layouts live in the **Custom** app\n"
+"\n"
+"## 💳 Billing\n"
+"\n"
+"**Free**: no credits, no metering."
+msgstr ""
+
 #. js-lingui-id: XWj/lX
 #: src/utils/cron-to-human/describeCronExpression.ts
 #: src/utils/cron-to-human/descriptors/getHoursDescription.ts
@@ -13364,11 +13418,6 @@ msgstr "Każdy obiekt w tym obszarze roboczym jako pliki CSV w jednym archiwum Z
 msgid "Every provider that handles your data"
 msgstr "Każdy dostawca, który obsługuje Twoje dane"
 
-#: src/modules/applications/utils/getStandardApplicationReadme.ts
-#. js-lingui-id: GQJA13
-msgid "\"\"Every ENJAZ FORCE workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n\"\"\n\"\"## ✨ What you get\n\"\"\n\"\"- **People & Companies**: your contacts and the accounts they belong to\n\"\"- **Opportunities**: your sales pipeline, stage by stage\n\"\"- **Notes & Tasks**: activity and follow-ups attached to any record\n\"\"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n\"\"- **Workflows & Dashboards**: automation and reporting on top of your data\n\"\"\n\"\"## 📌 Good to know\n\"\"\n\"\"- Installed on every workspace and maintained by ENJAZ FORCE\n\"\"- Cannot be uninstalled: the rest of the workspace is built on it\n\"\"- Your own objects, fields and layouts live in the **Custom** app\n\"\"\n\"\"## 💳 Billing\n\"\"\n\"\"**Free**: no credits, no metering."
-msgstr "\"\"Każdy obszar roboczy ENJAZ FORCE zaczyna się od tej aplikacji. Określa ona strukturę Twojego CRM: podstawowe obiekty, ich wzajemne relacje oraz widoki i strony rekordów, w których pracuje Twój zespół. Aplikacje Marketplace, agenci AI i Twoje własne dostosowania są na niej oparte.\n\"\"\n\"\"## ✨ Co otrzymujesz\n\"\"\n\"\"- **Osoby i firmy**: Twoje kontakty i konta, do których należą\n\"\"- **Szanse sprzedaży**: Twój lejek sprzedażowy, etap po etapie\n\"\"- **Notatki i zadania**: aktywności i działania następcze dołączone do dowolnego rekordu\n\"\"- **E-maile i wydarzenia w kalendarzu**: synchronizowane z połączonymi kontami i powiązane z odpowiednimi rekordami\n\"\"- **Przepływy pracy i pulpity**: automatyzacja i raportowanie na podstawie Twoich danych\n\"\"\n\"\"## 📌 Warto wiedzieć\n\"\"\n\"\"- Zainstalowana w każdym obszarze roboczym i utrzymywana przez ENJAZ FORCE\n\"\"- Nie można jej odinstalować: reszta obszaru roboczego jest na niej oparta\n\"\"- Twoje własne obiekty, pola i układy znajdują się w aplikacji **Custom**\n\"\"\n\"\"## 💳 Rozliczenia\n\"\"\n\"\"**Bezpłatnie**: bez kredytów, bez naliczania opłat."
-
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemVisibilityOption.ts
@@ -13391,10 +13440,27 @@ msgstr "Wszyscy z dostępem do {objectLabelPlural}"
 msgid "Everything"
 msgstr "Wszystko"
 
+#. js-lingui-id: 9Os83L
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
-#. js-lingui-id: gDpGXh
-msgid "\"\"Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n\"\"\n\"\"## ✨ What you get\n\"\"\n\"\"- **Custom objects and fields**: your own data model, next to the standard objects\n\"\"- **Views, navigation items and record layouts**: the screens that shape how your team works\n\"\"- **Logic functions, front components and agents**: automation and extensions specific to this workspace\n\"\"\n\"\"## 📌 Good to know\n\"\"\n\"\"- Created with your workspace and unique to it\n\"\"- Cannot be uninstalled: it holds your workspace's customizations\n\"\"- Customizations you make from the ENJAZ FORCE interface are saved here automatically\n\"\"\n\"\"## 💳 Billing\n\"\"\n\"\"**Free**: no credits, no metering."
-msgstr "\"\"Wszystko, co tworzysz bezpośrednio w tym obszarze roboczym, znajduje się tutaj. Każdy obiekt, pole, widok lub automatyzacja dodane do aplikacji Standard są grupowane w obszarze Custom, dzięki czemu zmiany schematu, interfejsu i logika specyficzna dla obszaru roboczego pozostają w jednym miejscu.\n\"\"\n\"\"## ✨ Co otrzymujesz\n\"\"\n\"\"- **Niestandardowe obiekty i pola**: własny model danych obok standardowych obiektów\n\"\"- **Widoki, elementy nawigacji i układy rekordów**: ekrany kształtujące sposób pracy Twojego zespołu\n\"\"- **Funkcje logiki, komponenty front-endowe i agenci**: automatyzacje i rozszerzenia specyficzne dla tego obszaru roboczego\n\"\"\n\"\"## 📌 Warto wiedzieć\n\"\"\n\"\"- Tworzone wraz z obszarem roboczym i unikalne dla niego\n\"\"- Nie można odinstalować: zawiera dostosowania obszaru roboczego\n\"\"- Dostosowania wprowadzone w interfejsie ENJAZ FORCE są automatycznie zapisywane tutaj\n\"\"\n\"\"## 💳 Rozliczenia\n\"\"\n\"\"**Bezpłatne**: bez kredytów i bez naliczania opłat."
+msgid ""
+"Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
+"\n"
+"## ✨ What you get\n"
+"\n"
+"- **Custom objects and fields**: your own data model, next to the standard objects\n"
+"- **Views, navigation items and record layouts**: the screens that shape how your team works\n"
+"- **Logic functions, front components and agents**: automation and extensions specific to this workspace\n"
+"\n"
+"## 📌 Good to know\n"
+"\n"
+"- Created with your workspace and unique to it\n"
+"- Cannot be uninstalled: it holds your workspace's customizations\n"
+"- Customizations you make from the ENJAZ FORCE interface are saved here automatically\n"
+"\n"
+"## 💳 Billing\n"
+"\n"
+"**Free**: no credits, no metering."
+msgstr ""
 
 #. js-lingui-id: LG6l5T
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UserTableColumn.tsx
@@ -15510,8 +15576,8 @@ msgstr "Uzyskaj pomoc"
 msgid "Get more credits"
 msgstr "Kup więcej kredytów"
 
-#: src/modules/settings/experience/components/SettingsExperienceNotificationsSection.tsx
 #. js-lingui-id: mRqzgp
+#: src/modules/settings/experience/components/SettingsExperienceNotificationsSection.tsx
 msgid "Get notified of new inbox messages on this device when you are not looking at ENJAZ FORCE. Your choices below apply to every device"
 msgstr "Otrzymuj powiadomienia o nowych wiadomościach w skrzynce odbiorczej na tym urządzeniu, gdy nie korzystasz z ENJAZ FORCE. Twoje ustawienia poniżej dotyczą każdego urządzenia"
 
@@ -16057,8 +16123,8 @@ msgstr "Pomoc"
 msgid "Help center"
 msgstr "Centrum pomocy"
 
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 #. js-lingui-id: a5KVjs
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 msgid "Help improve ENJAZ FORCE"
 msgstr "Pomóż ulepszać ENJAZ FORCE"
 
@@ -16193,8 +16259,8 @@ msgstr "Wysoki"
 msgid "Highlighted quotation"
 msgstr "Wyróżniony cytat"
 
-#: src/pages/settings/community/SettingsCommunity.tsx
 #. js-lingui-id: aXoBah
+#: src/pages/settings/community/SettingsCommunity.tsx
 msgid "Hire a partner to help you implement and customize ENJAZ FORCE."
 msgstr "Zatrudnij partnera, który pomoże Ci wdrożyć i dostosować ENJAZ FORCE."
 
@@ -16696,8 +16762,8 @@ msgstr "Importuj tylko wybrane foldery/etykiety"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Zaimportuj lub dodaj konfigurację MCP w ustawieniach JetBrains."
 
-#: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
 #. js-lingui-id: BYK0M4
+#: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
 msgid "Import the attached files into ENJAZ FORCE. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
 msgstr "Zaimportuj załączone pliki do ENJAZ FORCE. Ustal, jakie rekordy zawierają, i dostosuj do nich przestrzeń roboczą: wykorzystaj ponownie pasujące obiekty i pola, dodaj brakujące, a następnie utwórz rekordy i połącz je ze sobą."
 
@@ -17739,6 +17805,12 @@ msgstr "Kanban"
 msgid "Kanban widget"
 msgstr "Widget Kanban"
 
+#. js-lingui-id: i8fUAl
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep ENJAZ FORCE"
+msgstr "Zachowaj ENJAZ FORCE"
+
 #. js-lingui-id: LHkoee
 #: src/modules/side-panel/pages/workflow/step/settings/components/SidePanelWorkflowStepSettingsContent.tsx
 msgid "Keep executing the next nodes even if this one fails"
@@ -17763,12 +17835,6 @@ msgstr "Nadal śledź moje otwarcia"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Nadal śledź moje otwarcia i kliknięcia"
-
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#. js-lingui-id: i8fUAl
-msgid "Keep ENJAZ FORCE"
-msgstr "Zachowaj ENJAZ FORCE"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -19150,8 +19216,8 @@ msgstr "Od najniższej"
 msgid "M"
 msgstr "mln"
 
-#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 #. js-lingui-id: I9msvy
+#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "macOS can block notifications even when {browserLabel} allows ENJAZ FORCE. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
 msgstr "macOS może blokować powiadomienia, nawet gdy {browserLabel} zezwala aplikacji ENJAZ FORCE na ich wyświetlanie. Otwórz Powiadomienia, wybierz {settingsEntryLabel} i włącz opcję Zezwalaj na powiadomienia. Jeśli Tryb skupienia jest włączony, wyłącz go. Następnie wyślij test."
 
@@ -20031,8 +20097,8 @@ msgstr "Model jest wymagany"
 msgid "Model tier · switches to an allowed model"
 msgstr "Poziom modelu · przełącza na dozwolony model"
 
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 #. js-lingui-id: vVPzxG
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Model used when you chat with ENJAZ FORCE"
 msgstr "Model używany podczas czatu z ENJAZ FORCE"
 
@@ -20635,8 +20701,8 @@ msgstr "Nigdy wyklucza {assistantName}. Tylko po wzmiance prosi {assistantName} 
 msgid "Never shown at sign-in. Members use the workspace URL."
 msgstr "Nigdy nie wyświetlane podczas logowania. Członkowie używają adresu URL przestrzeni roboczej."
 
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 #. js-lingui-id: Tpp157
+#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Never, by ENJAZ FORCE or providers"
 msgstr "Nigdy, ani przez ENJAZ FORCE, ani dostawców"
 
@@ -21186,7 +21252,7 @@ msgstr "Brak dostępnych kluczy API"
 msgid "No API keys match your search"
 msgstr "Żadne klucze API nie pasują do twojego wyszukiwania"
 
-#. js-lingui-id: OaNsaF
+#. js-lingui-id: twuVR1
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "No application found. If you just published it to npm with the \"enjaz-force-app\" keyword, sync the catalog and try again."
 msgstr "Nie znaleziono aplikacji. Jeśli dopiero co opublikowałeś ją w npm z użyciem słowa kluczowego \"enjaz-force-app\", zsynchronizuj katalog i spróbuj ponownie."
@@ -22826,8 +22892,8 @@ msgstr "Jedna część daty jako liczba w UTC: YEAR, QUARTER, MONTH, WEEK, DAY, 
 msgid "One per run"
 msgstr "Jeden na uruchomienie"
 
-#: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #. js-lingui-id: bl5Bn6
+#: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install ENJAZ FORCE on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
 msgstr "Jedna subskrypcja zapewnia jeden klucz Organizacji, który obsługuje jedną instancję produkcyjną oraz jedną potencjalną instancję stagingową lub testową. Aby uruchomić środowisko stagingowe lub testowe, zainstaluj ENJAZ FORCE na drugim serwerze, aktywuj go tym samym kluczem Organizacji, a następnie zarejestruj ten serwer jako instancję deweloperską. Instancje deweloperskie odblokowują funkcje premium bez dodatkowego rozliczania i nie są wliczane do twoich miejsc produkcyjnych."
 
@@ -22897,8 +22963,8 @@ msgstr "Włączaj tylko dla kroków, które można bezpiecznie uruchomić dwukro
 msgid "Only for a formula that reads its own record"
 msgstr "Tylko dla formuły, która odczytuje własny rekord"
 
-#: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 #. js-lingui-id: lmqxsf
+#: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "Only if an ENJAZ FORCE partner referred you. Once applied, it can't be changed."
 msgstr "Tylko jeśli polecił Cię partner ENJAZ FORCE. Po zastosowaniu nie można go zmienić."
 
@@ -23048,8 +23114,8 @@ msgstr "Otwórz rozmowę"
 msgid "Open chats in"
 msgstr "Otwieraj czaty w"
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: cf+wzr
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Claude with the ENJAZ FORCE connector name and MCP URL prefilled."
 msgstr "Otwórz Claude z wypełnioną nazwą konektoran ENJAZ FORCE i adresem URL MCP."
 
@@ -23063,10 +23129,15 @@ msgstr "Otwórz menu kolumny"
 msgid "Open conversation"
 msgstr "Otwórz konwersację"
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: UqHk+o
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Cursor's MCP installer with the ENJAZ FORCE remote server config."
 msgstr "Otwórz instalator MCP Cursor z wypełnioną konfiguracją zdalnego serweran ENJAZ FORCE."
+
+#. js-lingui-id: BIz58Y
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Open ENJAZ FORCE's official ChatGPT integration for your workspace."
+msgstr "Otwórz oficjalną integrację ChatGPT ENJAZ FORCE dla swojej przestrzeni roboczej."
 
 #. js-lingui-id: JvSHIq
 #: src/modules/getting-started/components/GettingStartedSidebarCard.tsx
@@ -23145,8 +23216,8 @@ msgstr "Otwórz rekord w"
 msgid "Open records on a dedicated page"
 msgstr "Otwieraj rekordy na dedykowanej stronie"
 
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 #. js-lingui-id: hcWwRY
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Replit with the ENJAZ FORCE remote server config."
 msgstr "Otwórz Replit z wypełnioną konfiguracją zdalnego serweran ENJAZ FORCE."
 
@@ -23179,11 +23250,6 @@ msgstr "Otwórz panel boczny"
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Open system settings"
 msgstr "Otwórz ustawienia systemowe"
-
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-#. js-lingui-id: BIz58Y
-msgid "Open ENJAZ FORCE's official ChatGPT integration for your workspace."
-msgstr "Otwórz oficjalną integrację ChatGPT ENJAZ FORCE dla swojej przestrzeni roboczej."
 
 #. js-lingui-id: tirDue
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23752,8 +23818,8 @@ msgstr "Układy strony"
 msgid "Page name"
 msgstr "Nazwa strony"
 
-#: src/pages/not-found/NotFound.tsx
 #. js-lingui-id: RphkOW
+#: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | ENJAZ FORCE"
 msgstr "Nie znaleziono strony | ENJAZ FORCE"
 
@@ -25768,8 +25834,8 @@ msgstr "Zarejestruj zewnętrzne serwery MCP w ustawieniach deweloperskich i udos
 msgid "Registered as a development instance. This instance will not be billed."
 msgstr "Zarejestrowano jako instancję deweloperską. Ta instancja nie będzie rozliczana."
 
-#: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 #. js-lingui-id: C0uIUj
+#: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "Registered with ENJAZ FORCE as the official {appName}"
 msgstr "Zarejestrowano w ENJAZ FORCE jako oficjalne {appName}"
 
@@ -28941,8 +29007,8 @@ msgstr "Udostępnij"
 msgid "Share record"
 msgstr "Udostępnij rekord"
 
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 #. js-lingui-id: lAPjIk
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 msgid "Share session replays and AI conversations to help us improve ENJAZ FORCE"
 msgstr "Udostępniaj nagrania sesji i rozmowy AI, aby pomóc nam ulepszać ENJAZ FORCE"
 
@@ -29001,8 +29067,8 @@ msgstr "Udostępnianie rekordu"
 msgid "Sharing settings could not be loaded."
 msgstr "Nie można było załadować ustawień udostępniania."
 
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 #. js-lingui-id: jD89Vd
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithEnjazForce.tsx
 msgid "Sharing with ENJAZ FORCE"
 msgstr "Udostępnianie danych firmie ENJAZ FORCE"
 
@@ -30225,7 +30291,7 @@ msgstr "Pola podrzędne"
 msgid "Subdomain"
 msgstr "Subdomena"
 
-#. js-lingui-id: Sv4BSp
+#. js-lingui-id: SDHR6W
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 msgid "Subdomain (yourco.enjaz-force.com)"
 msgstr "Subdomena (yourco.enjaz-force.com)"
@@ -30332,11 +30398,11 @@ msgstr "Subskrypcja"
 msgid "Subscription activated."
 msgstr "Subskrypcja aktywowana."
 
-#: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
-#: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
-#: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
-#: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
 #. js-lingui-id: WP1whT
+#: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
+#: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
+#: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
+#: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
 msgid "Subscription error. Please retry or contact ENJAZ FORCE team"
 msgstr "Błąd subskrypcji. Spróbuj ponownie lub skontaktuj się z zespołem ENJAZ FORCE"
 
@@ -31059,8 +31125,8 @@ msgstr "Średnia pola liczbowego dla powiązanych rekordów lub tych spełniają
 msgid "The AWS region for Bedrock"
 msgstr "Region AWS dla Bedrock"
 
-#: src/modules/applications/utils/getStandardApplicationDescription.ts
 #. js-lingui-id: TShgLw
+#: src/modules/applications/utils/getStandardApplicationDescription.ts
 msgid "The base data model every ENJAZ FORCE workspace runs on."
 msgstr "Podstawowy model danych, na którym działa każdy obszar roboczy ENJAZ FORCE."
 
@@ -31089,8 +31155,8 @@ msgstr "Nagranie rozmowy jest przetwarzane…"
 msgid "The code lets {memberName} sign in to this workspace once without their authenticator app. Using it removes their current authenticator and signs them out of their other sessions here. They will be notified by email."
 msgstr "Kod pozwala użytkownikowi {memberName} zalogować się jednorazowo do tej przestrzeni roboczej bez aplikacji uwierzytelniającej. Jego użycie usuwa bieżące uwierzytelnienie i wylogowuje tę osobę z pozostałych sesji tutaj. Otrzyma ona powiadomienie e-mail."
 
-#: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 #. js-lingui-id: UuzSyL
+#: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "The code of the ENJAZ FORCE partner who referred you"
 msgstr "Kod partneran ENJAZ FORCE, który Cię polecił"
 
@@ -31321,8 +31387,8 @@ msgstr "Nie udało się załadować opcji"
 msgid "The page you're seeking is either gone or never was. Let's get you back on track"
 msgstr "Strona, której szukasz, albo zniknęła, albo nigdy nie istniała. Pokierujemy Cię z powrotem na właściwą ścieżkę"
 
-#: src/pages/settings/legal/SettingsLegalDpaNew.tsx
 #. js-lingui-id: nTq+qN
+#: src/pages/settings/legal/SettingsLegalDpaNew.tsx
 msgid "The PDF is pre-signed by ENJAZ FORCE and executed with your legal entity and authorized signatory."
 msgstr "Plik PDF jest wstępnie podpisany przez ENJAZ FORCE i zawierany z twoim podmiotem prawnym oraz upoważnionym sygnatariuszem."
 
@@ -31725,8 +31791,8 @@ msgstr "Ten agent współdzieli swoją rolę z innymi członkami lub agentami. Z
 msgid "This agent shares its role with other members or agents. Change its tools in Settings > Roles."
 msgstr "Ten agent współdzieli swoją rolę z innymi członkami lub agentami. Zmień jego narzędzia w Ustawienia > Role."
 
-#: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 #. js-lingui-id: +Hr7mb
+#: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "This app calls itself {appName}, but ENJAZ FORCE could not confirm it is. Only continue if you started this connection from {appName}."
 msgstr "Ta aplikacja nazywa siebie {appName}, ale ENJAZ FORCE nie mogło tego potwierdzić. Kontynuuj tylko, jeśli to połączenie zostało rozpoczęte z {appName}."
 
@@ -31781,9 +31847,9 @@ msgstr "Ta aplikacja nie jest dostępna w marketplace. Mogła zostać usunięta 
 msgid "This application is not installed on this workspace. It may have been uninstalled or the link is incorrect."
 msgstr "Ta aplikacja nie jest zainstalowana w tym środowisku pracy. Mogła zostać odinstalowana lub link jest nieprawidłowy."
 
+#. js-lingui-id: 2ACKot
 #: src/modules/marketplace/components/SettingsApplicationInstallPermissionValidationModal.tsx
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
-#. js-lingui-id: 2ACKot
 msgid "This application is not listed on the marketplace and has not been reviewed by ENJAZ FORCE. Use at your own risk."
 msgstr "Ta aplikacja nie jest widoczna w Marketplace i nie została sprawdzona przez ENJAZ FORCE. Korzystasz z niej na własne ryzyko."
 
@@ -32995,37 +33061,6 @@ msgstr "Zmienia true na false, a false na true."
 #: src/pages/settings/ai/constants/SettingsAiAssistantColorLabels.ts
 msgid "Turquoise"
 msgstr "Turkusowy"
-
-#: src/pages/onboarding/SyncEmails.tsx
-#. js-lingui-id: qrvVnV
-msgid "ENJAZ FORCE adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "ENJAZ FORCE dodaje osoby, do których piszesz i z którymi się spotykasz, oraz aktualizuje ich dane bez ręcznego wprowadzania."
-
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-#. js-lingui-id: cYhfXJ
-msgid "ENJAZ FORCE Cloud"
-msgstr "Chmuran ENJAZ FORCE"
-
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-#. js-lingui-id: ffzTJw
-msgid "ENJAZ FORCE fields"
-msgstr "Polan ENJAZ FORCE"
-
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-#. js-lingui-id: zLBD7Z
-msgid "ENJAZ FORCE fills each level with the best model that meets your requirements"
-msgstr "ENJAZ FORCE wypełnia każdy poziom najlepszym modelem spełniającym Twoje wymagania"
-
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-#. js-lingui-id: OikQB6
-msgid "ENJAZ FORCE team"
-msgstr "Zespół ENJAZ FORCE"
-
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-#. js-lingui-id: qN9VaF
-msgid "ENJAZ FORCE works better with your team"
-msgstr "ENJAZ FORCE działa lepiej z Twoim zespołem"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -35319,8 +35354,8 @@ msgstr "Osiągnięto tygodniowy limit osobistego użycia AI. Teraz używane są 
 msgid "weeks"
 msgstr ""
 
-#: src/pages/auth/SignInUp.tsx
 #. js-lingui-id: w8aglc
+#: src/pages/auth/SignInUp.tsx
 msgid "Welcome to ENJAZ FORCE"
 msgstr "Witaj w ENJAZ FORCE"
 
@@ -35581,8 +35616,8 @@ msgstr "Nie powiedzie się"
 msgid "Will get this email"
 msgstr "Otrzyma ten e-mail"
 
-#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 #. js-lingui-id: DJhxDw
+#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Windows can block {browserLabel} even when ENJAZ FORCE is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
 msgstr "System Windows może blokować {browserLabel}, nawet gdy aplikacjan ENJAZ FORCE jest dozwolona. Otwórz Powiadomienia, włącz {settingsEntryLabel} i wyłącz opcję Nie przeszkadzać. Następnie wyślij test."
 
@@ -36372,8 +36407,8 @@ msgstr "twoja przeglądarka"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Twoja przeglądarka zamknęła prośbę lub wyświetliła ją jako ikonę na pasku adresu. Kliknij tę ikonę i wybierz opcję Zezwól, a następnie kontynuuj."
 
-#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 #. js-lingui-id: 09NR9a
+#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your browser will ask to show notifications from ENJAZ FORCE. Choose Allow."
 msgstr "Twoja przeglądarka poprosi o zgodę na wyświetlanie powiadomień od ENJAZ FORCE. Wybierz opcję Zezwól."
 
@@ -36564,8 +36599,8 @@ msgstr "Konfiguracja Twojej subskrypcji nie została ukończona."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Status Twojej subskrypcji: {statusLabel}"
 
-#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 #. js-lingui-id: VvsBNa
+#: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your system can block {browserLabel} even when ENJAZ FORCE is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
 msgstr "System może blokować {browserLabel}, nawet gdy aplikacjan ENJAZ FORCE jest dozwolona. Zezwól na powiadomienia dla {browserLabel} w ustawieniach systemowych, a następnie wyślij test."
 

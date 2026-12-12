@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Một tập khách hàng được chọn thủ công"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Thông báo trước khi bản dùng thử ENJAZ FORCE của bạn kết thúc"
 
@@ -2365,8 +2365,8 @@ msgstr "Bị trả lại lúc"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Mang các công ty, liên hệ và thương vụ của bạn từ bất kỳ dữ liệu xuất CRM nào."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Đưa đội ngũ của bạn vào ENJAZ FORCE."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Mô hình dữ liệu"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Cấu trúc dữ liệu không hợp lệ."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Bảng nối liên kết các liên kết tin nhắn của kênh với các thư mục tin nhắn"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Tham gia vào đội ngũ của bạn trên ENJAZ FORCE"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Người tham gia"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Mã đối tác chỉ áp dụng cho khách hàng mới củan ENJAZ FORCE."
 
@@ -11667,7 +11667,7 @@ msgstr "Vui lòng chọn ngày và giờ kết thúc sau ngày và giờ bắt �
 msgid "Please confirm your updated email"
 msgstr ""
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Vui lòng nhập tên miền, chẳng hạn như enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "Các trường hệ thống không thể bị xóa"
 msgid "System fields cannot be updated"
 msgstr "Các trường hệ thống không thể được cập nhật"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "Các chỉ mục hệ thống là bắt buộc để ENJAZ FORCE hoạt động và không thể bị xóa."
 
@@ -15691,9 +15691,9 @@ msgstr "Khóa API này chưa được gán vai trò."
 msgid "This app has no pending permissions to approve."
 msgstr "Ứng dụng này không có quyền nào đang chờ phê duyệt."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Ứng dụng này yêu cầu phiên bản máy chủ ENJAZ FORCE mới hơn. Vui lòng nâng cấp máy chủ của bạn hoặc dùng phiên bản ứng dụng tương thích."
 
@@ -15934,8 +15934,8 @@ msgstr "Tên miền này đã được đăng ký."
 msgid "This domain is already taken."
 msgstr "Tên miền này đã được sử dụng."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Tên miền này được chính ENJAZ FORCE sử dụng và không thể là tên miền công khai."
 
@@ -18424,8 +18424,8 @@ msgstr "Không tìm thấy webhook."
 msgid "Wednesday"
 msgstr "Thứ Tư"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Chào mừng đến với ENJAZ FORCE: Vui lòng xác nhận email của bạn"
 
@@ -19136,8 +19136,8 @@ msgstr "Không tìm thấy không gian làm việc cho sự kiện đăng ký."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Không tìm thấy không gian làm việc."
@@ -19550,6 +19550,16 @@ msgstr "Giới hạn hằng ngày của bạn là {limitValue, plural, other {# 
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Chứng chỉ bảo mật của máy chủ email của bạn không hợp lệ (đã hết hạn, tự ký hoặc được cấp cho một tên máy chủ khác). Hãy yêu cầu nhà cung cấp email của bạn khắc phục rồi thử lại."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Gói ENJAZ FORCE của bạn sẽ gia hạn sớm"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Bản dùng thử ENJAZ FORCE của bạn sắp kết thúc"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Phiên của bạn đã hết hạn. Hãy đăng nhập lại để bậ
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Thành viên trong nhóm của bạn phụ trách quản lý tài khoản công ty"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "Gói ENJAZ FORCE của bạn sẽ gia hạn sớm"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "Bản dùng thử ENJAZ FORCE của bạn sắp kết thúc"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

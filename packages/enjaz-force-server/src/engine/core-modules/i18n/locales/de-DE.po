@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Eine handverlesene Zielgruppe von Personen"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Ein Hinweis, bevor Ihre ENJAZ FORCE-Testphase endet"
 
@@ -2365,8 +2365,8 @@ msgstr "Zurückgewiesen am"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Importieren Sie Ihre Unternehmen, Kontakte und Deals aus einem beliebigen CRM-Export."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Holen Sie Ihr Team zu ENJAZ FORCE."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Datenmodell"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Datenstruktur ist ungültig."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Join-Tabelle, die Nachrichtenkanal-Nachrichtenassoziationen mit Nachrichtenordnern verknüpft"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Treten Sie Ihrem Team auf ENJAZ FORCE bei"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Teilnehmer"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Partnercodes gelten nur für neue ENJAZ FORCE-Kunden."
 
@@ -11667,7 +11667,7 @@ msgstr "Bitte wählen Sie ein Enddatum und eine Endzeit, die nach dem Startdatum
 msgid "Please confirm your updated email"
 msgstr "Bitte bestätige deine aktualisierte E-Mail-Adresse"
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Bitte geben Sie einen Domainnamen wie enjaz-force.com ein"
@@ -14328,8 +14328,8 @@ msgstr "Systemfelder können nicht gelöscht werden"
 msgid "System fields cannot be updated"
 msgstr "Systemfelder können nicht aktualisiert werden"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "Systemindizes sind erforderlich, damit ENJAZ FORCE funktioniert, und können nicht gelöscht werden."
 
@@ -15691,9 +15691,9 @@ msgstr "Diesem API-Schlüssel ist keine Rolle zugewiesen."
 msgid "This app has no pending permissions to approve."
 msgstr "Diese App hat keine ausstehenden Berechtigungen zur Genehmigung."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Diese App erfordert eine neuere Version des ENJAZ FORCE-Servers. Bitte aktualisieren Sie Ihren Server oder verwenden Sie eine kompatible App-Version."
 
@@ -15934,8 +15934,8 @@ msgstr "Diese Domäne ist bereits registriert."
 msgid "This domain is already taken."
 msgstr "Diese Domäne ist bereits vergeben."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Diese Domain wird von ENJAZ FORCE selbst verwendet und kann keine öffentliche Domain sein."
 
@@ -18424,8 +18424,8 @@ msgstr "Webhook nicht gefunden."
 msgid "Wednesday"
 msgstr "Mittwoch"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Willkommen bei ENJAZ FORCE: Bitte bestätigen Sie Ihre E-Mail-Adresse"
 
@@ -19136,8 +19136,8 @@ msgstr "Arbeitsbereich für Abonnementereignis nicht gefunden."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Arbeitsbereich nicht gefunden."
@@ -19550,6 +19550,16 @@ msgstr "Ihr tägliches Limit beträgt {limitValue, plural, one {# E-Mail} other 
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Das Sicherheitszertifikat Ihres E-Mail-Servers ist ungültig (abgelaufen, selbstsigniert oder für einen anderen Hostnamen ausgestellt). Bitten Sie Ihren E-Mail-Anbieter, es zu beheben, und versuchen Sie es dann erneut."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Ihr ENJAZ FORCE-Tarif wird bald verlängert"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Ihre ENJAZ FORCE-Testphase endet bald"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an, um Browser-Benac
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Ihr Teammitglied, das für die Verwaltung des Unternehmenskontos verantwortlich ist"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "Ihr ENJAZ FORCE-Tarif wird bald verlängert"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "Ihre ENJAZ FORCE-Testphase endet bald"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

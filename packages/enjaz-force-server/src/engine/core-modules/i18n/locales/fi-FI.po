@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Harkiten valittu joukko ihmisiä"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Ilmoitus ennen kuin ENJAZ FORCE-kokeilusi päättyy"
 
@@ -2365,8 +2365,8 @@ msgstr "Palautunut"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Tuo yrityksesi, yhteyshenkilösi ja kauppasi mistä tahansa CRM-viennistä."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Tuo tiimisi ENJAZ FORCEyn."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Tietomalli"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Tietorakenne on virheellinen."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Liitostaulu, joka yhdistää viestikanavan viestiyhdistykset viestikansioihin"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Liity tiimiisi ENJAZ FORCEssä"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Osallistujat"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Kumppanikoodit koskevat vain uusian ENJAZ FORCE-asiakkaita."
 
@@ -11667,7 +11667,7 @@ msgstr "Valitse päättymispäivä ja -aika, joka on aloituspäivän ja -ajan j�
 msgid "Please confirm your updated email"
 msgstr ""
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Anna verkkotunnus, kuten enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "Järjestelmäkenttiä ei voi poistaa"
 msgid "System fields cannot be updated"
 msgstr "Järjestelmäkenttiä ei voi päivittää"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "Järjestelmäindeksit ovat välttämättömiä, jottan ENJAZ FORCE toimii, eikä niitä voi poistaa."
 
@@ -15691,9 +15691,9 @@ msgstr "Tähän API-avaimeen ei ole liitetty roolia."
 msgid "This app has no pending permissions to approve."
 msgstr "Tällä sovelluksella ei ole hyväksyttäviä odottavia käyttöoikeuksia."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Tämä sovellus edellyttää ENJAZ FORCE-palvelimen uudempaa versiota. Päivitä palvelimesi tai käytä yhteensopivaa sovellusversiota."
 
@@ -15934,8 +15934,8 @@ msgstr "Tämä verkkotunnus on jo rekisteröity."
 msgid "This domain is already taken."
 msgstr "Tämä verkkotunnus on jo varattu."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "ENJAZ FORCE käyttää tätä verkkotunnusta itse, eikä se voi olla julkinen verkkotunnus."
 
@@ -18424,8 +18424,8 @@ msgstr "Webhookia ei löytynyt."
 msgid "Wednesday"
 msgstr "Keskiviikko"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Tervetuloan ENJAZ FORCEyn: Vahvista sähköpostisi"
 
@@ -19136,8 +19136,8 @@ msgstr "Työtilaa ei löytynyt tilaustapahtumalle."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Työtilaa ei löytynyt."
@@ -19550,6 +19550,16 @@ msgstr "Päivittäinen rajasi on {limitValue, plural, one {# sähköposti} other
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Sähköpostipalvelimesi varmenne ei ole kelvollinen (se on vanhentunut, itse allekirjoitettu tai myönnetty toiselle isäntänimelle). Pyydä sähköpostipalveluntarjoajaasi korjaamaan se ja yritä sitten uudelleen."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "ENJAZ FORCE-tilauksesi uusiutuu pian"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "ENJAZ FORCE-kokeilujaksosi päättyy pian"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Istuntosi on vanhentunut. Kirjaudu uudelleen sisään ottaaksesi selaini
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Tiimin jäsen vastuussa yritystilin hallinnasta"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "ENJAZ FORCE-tilauksesi uusiutuu pian"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "ENJAZ FORCE-kokeilujaksosi päättyy pian"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

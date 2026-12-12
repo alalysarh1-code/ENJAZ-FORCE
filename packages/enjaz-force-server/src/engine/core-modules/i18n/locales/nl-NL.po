@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Een zorgvuldig geselecteerde doelgroep van mensen"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Een seintje voordat je ENJAZ FORCE-proefperiode eindigt"
 
@@ -2365,8 +2365,8 @@ msgstr "Gebounced op"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Haal je bedrijven, contactpersonen en deals uit elke CRM-export."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Haal je team naar ENJAZ FORCE."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Gegevensmodel"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Gegevensstructuur is ongeldig."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Koppeltabel die berichtkanaal-berichtassociaties koppelt aan berichtenmappen"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Sluit je aan bij je team op ENJAZ FORCE"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Deelnemers"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Partnercodes zijn alleen van toepassing op nieuwe klanten van ENJAZ FORCE."
 
@@ -11667,7 +11667,7 @@ msgstr "Kies een einddatum en -tijd die later zijn dan de startdatum en -tijd."
 msgid "Please confirm your updated email"
 msgstr ""
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Voer een domeinnaam in, zoals enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "Systeemvelden kunnen niet worden verwijderd"
 msgid "System fields cannot be updated"
 msgstr "Systeemvelden kunnen niet worden bijgewerkt"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "Systeemindexen zijn vereist voor ENJAZ FORCE om te werken en kunnen niet worden verwijderd."
 
@@ -15691,9 +15691,9 @@ msgstr "Aan deze API-sleutel is geen rol toegewezen."
 msgid "This app has no pending permissions to approve."
 msgstr "Deze app heeft geen openstaande machtigingen om goed te keuren."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Deze app vereist een nieuwere versie van de ENJAZ FORCE-server. Werk uw server bij of gebruik een compatibele app-versie."
 
@@ -15934,8 +15934,8 @@ msgstr "Dit domein is al geregistreerd."
 msgid "This domain is already taken."
 msgstr "Dit domein is al in gebruik."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Dit domein wordt door ENJAZ FORCE zelf gebruikt en kan geen openbaar domein zijn."
 
@@ -18424,8 +18424,8 @@ msgstr "Webhook niet gevonden."
 msgid "Wednesday"
 msgstr "Woensdag"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Welkom bij ENJAZ FORCE: Bevestig alstublieft uw e-mail"
 
@@ -19136,8 +19136,8 @@ msgstr "Werkruimte niet gevonden voor abonnementsgebeurtenis."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Werkruimte niet gevonden."
@@ -19550,6 +19550,16 @@ msgstr "Je dagelijkse limiet is {limitValue, plural, one {# e-mail} other {# e-m
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Het beveiligingscertificaat van je e-mailserver is ongeldig (verlopen, zelfondertekend of uitgegeven voor een andere hostnaam). Vraag je e-mailprovider om dit te herstellen en probeer het daarna opnieuw."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Je ENJAZ FORCE-abonnement wordt binnenkort verlengd"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Je ENJAZ FORCE-proefperiode loopt binnenkort af"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Je sessie is verlopen. Meld je opnieuw aan om browsermeldingen in te sch
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Uw teamlid verantwoordelijk voor het beheer van het bedrijfsaccount"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "Je ENJAZ FORCE-abonnement wordt binnenkort verlengd"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "Je ENJAZ FORCE-proefperiode loopt binnenkort af"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

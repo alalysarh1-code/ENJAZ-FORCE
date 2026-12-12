@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Pažljivo odabrana publika ljudi"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "Obaveštenje pre isteka vašeg ENJAZ FORCE probnog perioda"
 
@@ -2365,8 +2365,8 @@ msgstr "Odbijeno u"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Prenesite svoje kompanije, kontakte i prilike iz bilo kog CRM izvoza."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Dovedite svoj tim u ENJAZ FORCE."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Model podataka"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Struktura podataka je nevažeća."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Spojna tabela koja povezuje asocijacije poruka kanala poruka sa fasciklama poruka"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "Pridružite se svom timu nan ENJAZ FORCE"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Učesnici"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Partnerski kodovi važe samo za nove ENJAZ FORCE korisnike."
 
@@ -11667,7 +11667,7 @@ msgstr "Izaberite datum i vreme završetka nakon datuma i vremena početka."
 msgid "Please confirm your updated email"
 msgstr "Potvrdite ažuriranu e-poštu"
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Unesite naziv domena, kao što je enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "Sistemska polja ne mogu biti izbrisana"
 msgid "System fields cannot be updated"
 msgstr "Sistemska polja ne mogu biti ažurirana"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "Sistemski indeksi su neophodni da bi ENJAZ FORCE radio i ne mogu se izbrisati."
 
@@ -15691,9 +15691,9 @@ msgstr "Ovom API ključu nije dodeljena uloga."
 msgid "This app has no pending permissions to approve."
 msgstr "Ova aplikacija nema dozvole na čekanju za odobravanje."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Ova aplikacija zahteva noviju verziju ENJAZ FORCE servera. Molimo, nadogradite svoj server ili koristite kompatibilnu verziju aplikacije."
 
@@ -15934,8 +15934,8 @@ msgstr "Ovaj domen je već registrovan."
 msgid "This domain is already taken."
 msgstr "Ovaj domen je već zauzet."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Ovaj domen koristi sam ENJAZ FORCE i ne može biti javni domen."
 
@@ -18424,8 +18424,8 @@ msgstr "Vebhuk nije pronađen."
 msgid "Wednesday"
 msgstr "Sreda"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "Dobrodošli u ENJAZ FORCE: Molimo potvrdite vaš imejl"
 
@@ -19136,8 +19136,8 @@ msgstr "Radni prostor nije pronađen za događaj pretplate."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Radni prostor nije pronađen."
@@ -19550,6 +19550,16 @@ msgstr "Vaše dnevno ograničenje je {limitValue, plural, one {# e-poruka} few {
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Bezbednosni sertifikat vašeg servera e-pošte nije važeći (istekao je, samopotpisan je ili je izdat za drugo ime hosta). Zatražite od svog provajdera e-pošte da ga popravi, a zatim pokušajte ponovo."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Vaš ENJAZ FORCE plan će uskoro biti obnovljen"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Vaš ENJAZ FORCE probni period uskoro ističe"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Vaša sesija je istekla. Ponovo se prijavite da biste uključili obaveš
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Vaš timski član zadužen za upravljanje nalogom kompanije"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "Vaš ENJAZ FORCE plan će uskoro biti obnovljen"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "Vaš ENJAZ FORCE probni period uskoro ističe"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Qo‘l bilan tanlab olingan odamlar auditoriyasi"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "ENJAZ FORCE sinovingiz yakunlanishidan oldin ogohlantirish"
 
@@ -2365,8 +2365,8 @@ msgstr "Qaytarilgan vaqt"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Istalgan CRM eksportidan kompaniyalaringizni, kontaktlaringizni va bitimlaringizni olib keling."
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "Jamoangizni ENJAZ FORCE’ga olib keling."
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "Maʼlumot modeli"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "Ma’lumotlar tuzilmasi yaroqsiz."
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Xabar kanali xabar assotsiatsiyalarini xabar jildlariga bog‘lovchi qo‘shma jadval"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "ENJAZ FORCE’da jamoangizga qoʻshiling"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Ishtirokchilar"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "Hamkor kodlari faqat yangi ENJAZ FORCE mijozlariga tatbiq etiladi."
 
@@ -11667,7 +11667,7 @@ msgstr "Iltimos, tugash sanasi va vaqtini boshlanish sanasi va vaqtidan keyin qi
 msgid "Please confirm your updated email"
 msgstr "Iltimos, yangilangan elektron pochtangizni tasdiqlang"
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "Iltimos, enjaz-force.com kabi domen nomini kiriting"
@@ -14328,8 +14328,8 @@ msgstr "Tizim maydonlarini o‘chirib bo‘lmaydi"
 msgid "System fields cannot be updated"
 msgstr "Tizim maydonlarini yangilab bo‘lmaydi"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "ENJAZ FORCE ishlashi uchun tizim indekslari zarur va ularni o‘chirib bo‘lmaydi."
 
@@ -15691,9 +15691,9 @@ msgstr "Ushbu API kalitiga hech qanday rol biriktirilmagan."
 msgid "This app has no pending permissions to approve."
 msgstr "Bu ilovada tasdiqlash uchun kutilayotgan ruxsatlar yo‘q."
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "Bu ilovan ENJAZ FORCE serverining yangiroq versiyasini talab qiladi. Iltimos, serveringizni yangilang yoki mos keluvchi ilova versiyasidan foydalaning."
 
@@ -15934,8 +15934,8 @@ msgstr "Ushbu domen allaqachon ro‘yxatdan o‘tgan."
 msgid "This domain is already taken."
 msgstr "Ushbu domen allaqachon band qilingan."
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "Bu domen ENJAZ FORCE tomonidan ishlatiladi va ochiq domen bo‘la olmaydi."
 
@@ -18424,8 +18424,8 @@ msgstr "Webhook topilmadi."
 msgid "Wednesday"
 msgstr "Chorshanba"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "ENJAZ FORCE’ga xush kelibsiz: Iltimos, elektron pochtangizni tasdiqlang"
 
@@ -19136,8 +19136,8 @@ msgstr "Obuna hodisasi uchun ish maydoni topilmadi."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "Ish maydoni topilmadi."
@@ -19550,6 +19550,16 @@ msgstr "Kunlik limitingiz {limitValue, plural, one {# ta xat} other {# ta xat}},
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "Elektron pochta serveringizning xavfsizlik sertifikati yaroqsiz (muddati tugagan, o‘zi imzolangan yoki boshqa xost nomi uchun berilgan). Elektron pochta provayderingizdan uni tuzatishni so‘rang, so‘ngra qayta urinib ko‘ring."
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "Sizning ENJAZ FORCE tarif rejangiz tez orada yangilanadi"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "Sizning ENJAZ FORCE sinov davringiz tez orada tugaydi"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "Seansingiz muddati tugadi. Brauzer bildirishnomalarini yoqish uchun qayt
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Kompaniya akkauntini boshqarishga mas'ul bo‘lgan jamoangiz a'zosi"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "Sizning ENJAZ FORCE tarif rejangiz tez orada yangilanadi"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "Sizning ENJAZ FORCE sinov davringiz tez orada tugaydi"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

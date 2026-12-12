@@ -372,8 +372,8 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "精選的人員受眾"
 
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 #. js-lingui-id: 1pmA/2
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your ENJAZ FORCE trial ends"
 msgstr "在您的 ENJAZ FORCE 試用結束前的提醒"
 
@@ -2365,8 +2365,8 @@ msgstr "退信時間"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "從任何 CRM 匯出檔匯入您的公司、聯絡人和商機。"
 
-#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 #. js-lingui-id: dj0Cun
+#: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into ENJAZ FORCE."
 msgstr "將您的團隊帶入 ENJAZ FORCE。"
 
@@ -4517,8 +4517,8 @@ msgid "Data Model"
 msgstr "資料模型"
 
 #. js-lingui-id: Bv/LBb
-#: src/engine/permissions/permissions.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/permissions/permissions.exception.ts
 msgid "Data structure is invalid."
 msgstr "資料結構無效。"
 
@@ -8457,8 +8457,8 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "將訊息通道訊息關聯連結至訊息資料夾的聯結表"
 
-#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 #. js-lingui-id: NuIgI7
+#: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on ENJAZ FORCE"
 msgstr "加入您的團隊，使用 ENJAZ FORCE"
 
@@ -11334,8 +11334,8 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "參與者"
 
-#: src/engine/core-modules/billing/billing.exception.ts
 #. js-lingui-id: yZmbqX
+#: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new ENJAZ FORCE customers."
 msgstr "合作夥伴代碼僅適用於 ENJAZ FORCE 的新客戶。"
 
@@ -11667,7 +11667,7 @@ msgstr "請選擇開始日期和時間之後的結束日期和時間。"
 msgid "Please confirm your updated email"
 msgstr ""
 
-#. js-lingui-id: Zm9s4F
+#. js-lingui-id: rAKzkV
 #: src/engine/api/common/common-args-processors/data-arg-processor/validator-utils/validate-links-field-or-throw.util.ts
 msgid "Please enter a domain name, like enjaz-force.com"
 msgstr "請輸入網域名稱，例如 enjaz-force.com"
@@ -14328,8 +14328,8 @@ msgstr "系統欄位無法刪除"
 msgid "System fields cannot be updated"
 msgstr "系統欄位無法更新"
 
-#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 #. js-lingui-id: 4e6sIL
+#: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for ENJAZ FORCE to work and cannot be deleted."
 msgstr "系統索引是 ENJAZ FORCE 正常運作所必需的，且無法刪除。"
 
@@ -15691,9 +15691,9 @@ msgstr "此 API 金鑰未指派角色。"
 msgid "This app has no pending permissions to approve."
 msgstr "此應用程式沒有待核准的權限。"
 
+#. js-lingui-id: 9kC5Jf
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-#. js-lingui-id: 9kC5Jf
 msgid "This app requires a newer version of the ENJAZ FORCE server. Please upgrade your server or use a compatible app version."
 msgstr "此應用程式需要較新版本的 ENJAZ FORCE 伺服器。請升級您的伺服器，或使用相容的應用程式版本。"
 
@@ -15934,8 +15934,8 @@ msgstr "此網域已註冊。"
 msgid "This domain is already taken."
 msgstr "此網域已被使用。"
 
-#: src/engine/core-modules/public-domain/public-domain.exception.ts
 #. js-lingui-id: 3JTkIW
+#: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by ENJAZ FORCE itself and cannot be a public domain."
 msgstr "此網域由 ENJAZ FORCE 本身使用，無法作為公開網域。"
 
@@ -18424,8 +18424,8 @@ msgstr "找不到 Webhook。"
 msgid "Wednesday"
 msgstr "星期三"
 
-#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 #. js-lingui-id: A1dLxP
+#: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to ENJAZ FORCE: Please Confirm Your Email"
 msgstr "歡迎來到 ENJAZ FORCE：請確認您的電子郵件"
 
@@ -19136,8 +19136,8 @@ msgstr "找不到與訂閱事件對應的工作區。"
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 #: src/engine/core-modules/workspace-data-export/workspace-data-export.exception.ts
 #: src/engine/core-modules/workspace/workspace.exception.ts
-#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/enjaz-force-orm/exceptions/enjaz-force-orm.exception.ts
+#: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
 msgid "Workspace not found."
 msgstr "找不到工作區。"
@@ -19550,6 +19550,16 @@ msgstr "您的每日上限為 {limitValue, plural, other {# 封電子郵件}}，
 msgid "Your email server's security certificate is invalid (expired, self-signed or issued for another hostname). Ask your email provider to fix it, then try again."
 msgstr "您的電子郵件伺服器安全性憑證無效（已過期、為自我簽署，或是針對其他主機名稱簽發）。請要求您的電子郵件服務提供者修正，然後再試一次。"
 
+#. js-lingui-id: AF40H1
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE plan renews soon"
+msgstr "您的 ENJAZ FORCE 方案即將續約"
+
+#. js-lingui-id: g0bPs6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your ENJAZ FORCE trial is ending soon"
+msgstr "您的 ENJAZ FORCE 試用即將到期"
+
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -19596,16 +19606,6 @@ msgstr "您的工作階段已過期。請重新登入以開啟瀏覽器通知。
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "負責管理公司帳戶的團隊成員"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: AF40H1
-msgid "Your ENJAZ FORCE plan renews soon"
-msgstr "您的 ENJAZ FORCE 方案即將續約"
-
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-#. js-lingui-id: g0bPs6
-msgid "Your ENJAZ FORCE trial is ending soon"
-msgstr "您的 ENJAZ FORCE 試用即將到期"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
