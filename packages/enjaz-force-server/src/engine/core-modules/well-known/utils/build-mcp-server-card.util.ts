@@ -13,7 +13,7 @@ export const buildMcpServerCard = ({
 }: BuildMcpServerCardArgs) => ({
   $schema:
     'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json',
-  name: 'com.enjazForce/enjaz-force',
+  name: 'com.enjaz-force/enjaz-force',
   version,
   title: 'ENJAZ FORCE CRM',
   description:

@@ -75,7 +75,7 @@ const CardHeader = styled.div`
   padding: 8px 8px 4px;
 `;
 
-// The identifier renders as enjazForce-front's RecordChip: a rounded initial
+// The identifier renders as enjaz-force-front's RecordChip: a rounded initial
 // avatar (the record's hashed tone) + the name at regular weight in a
 // transparent chip. The slot flexes so the name ellipsizes and the selection
 // checkbox (only shown on selected cards) sits at the right.

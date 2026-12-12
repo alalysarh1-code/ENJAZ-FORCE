@@ -381,7 +381,7 @@ export class ApplicationInstallService {
 
     if (params.skipWorkspaceCompatibilityCheck !== true) {
       const requiredServerVersion =
-        resolvedPackage.packageJson.engines?.['enjaz-force'];
+        resolvedPackage.packageJson.engines?.enjazForce;
 
       const versionValidation =
         await this.applicationVersionValidationService.validateWorkspaceCompatibility(

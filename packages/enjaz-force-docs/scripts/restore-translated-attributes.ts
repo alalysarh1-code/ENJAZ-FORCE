@@ -82,7 +82,7 @@ const getComparableValues = (
   getRestorableAttributes(element).map(
     (attribute) =>
       `${attribute.name}=${getWhitespaceInsensitiveValue(attribute).replace(
-        new RegExp(`^(https://docs\\.enjazForce\\.com)?/${language}/`),
+        new RegExp(`^(https://docs\\.enjaz-force\\.com)?/${language}/`),
         '$1/',
       )}`,
   );

@@ -381,7 +381,7 @@ export class SyncMessageListRecordPageCommand extends ProvisionedWorkspaceComman
 
   // The members tab is new, so it is created wherever the list record page
   // exists. The two members widgets are only aligned with the standard shape
-  // while they are still as enjazForce-standard provisioned them: a workspace that
+  // while they are still as enjaz-force-standard provisioned them: a workspace that
   // edited a widget, or pointed it at another view, keeps what it built.
   private computeRecordPageOperations({
     workspaceId,

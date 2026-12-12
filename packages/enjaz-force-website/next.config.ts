@@ -107,13 +107,13 @@ const nextConfig: LinariaConfig = {
       },
       {
         source: '/',
-        has: [{ type: 'host', value: 'www.enjazForce-main.com' }],
+        has: [{ type: 'host', value: 'www.enjaz-force-main.com' }],
         destination: 'https://enjaz-force-main.com/',
         permanent: true,
       },
       {
         source: '/:path*',
-        has: [{ type: 'host', value: 'www.enjazForce-main.com' }],
+        has: [{ type: 'host', value: 'www.enjaz-force-main.com' }],
         destination: 'https://enjaz-force-main.com/:path*',
         permanent: true,
       },
